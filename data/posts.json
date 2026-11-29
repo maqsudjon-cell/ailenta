@@ -1,5 +1,97 @@
 [
   {
+    "id": "f9c70db11fde",
+    "slug": "sintetik-yangiliklar-haqiqat-uchun-eng-katta-tahdid-bolmoqda-f9c70d",
+    "title": "Sintetik yangiliklar haqiqat uchun eng katta tahdid bo'lmoqda",
+    "summary": "Fortune nashrining yozishicha, haqiqat uchun eng katta xavf AI yoki soxta xabarlar emas, balki sintetik yangiliklardir. Axborotlarni agregatsiya qilish jamiyatdagi muloqot va umumiy voqelikka salbiy ta'sir ko'rsatmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 25,
+    "published": "2026-11-29T13:00:00.000Z",
+    "created": "2026-11-29T17:07:26.628Z",
+    "coverage": 2,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/29/aggregation-trust-in-media-synthetic-news-ai-slop-clickbait",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Orange County Register",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVuX0g0WHFqVE1XNGtXSWZ5d0g3U0pvNi1xZE90VmlIRjJaY3dXX29HX3ZUamppM250Rlg1U2pqNGlOb3NoelUxcXNXM0lkUGRDN0FTZERFTkZYU3N1RGlWamZ0MzRDY0RocGo3SXozd2hMU3dpZ2RaRUFBT3pGNXhLVXR3UWZ1RVhFcXVNT09jTTZhelJENkY5bmJLclAtRVhLR1l4Rzg2VW8"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "acfbc4386383",
+    "slug": "aqshdagi-kompaniya-75-yildan-beri-xodimlarni-boshatmagan-acfbc4",
+    "title": "AQSHdagi kompaniya 75 yildan beri xodimlarni bo'shatmagan",
+    "summary": "Sent-Luisdagi The Gund Company 75 yildan ortiq vaqt davomida birorta ham xodimni ishdan bo'shatmagan. The Guardian yozishicha, texnologiyalar odamlarni emas, balki ish o'rinlarini almashtiradi.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-11-29T15:00:11.000Z",
+    "created": "2026-11-29T17:07:26.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b885ec860e7d",
+    "slug": "3d-bosma-va-ai-mahsulotlarni-nusxalashni-osonlashtirmoqda-b885ec",
+    "title": "3D bosma va AI mahsulotlarni nusxalashni osonlashtirmoqda",
+    "summary": "O'smirning 160 ta printerli omborxonasi 3D bosma imkoniyatlari kengayganini ko'rsatdi. Mutaxassislar arzon printerlar va AI yordamida har kim ommaviy mahsulotlarni nusxalashi mumkinligidan ogohlantirmoqda.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-11-29T14:19:00.000Z",
+    "created": "2026-11-29T17:07:26.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/29/3d-printing-small-business-print-farms-manufacturing",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "78e28d06d096",
+    "slug": "broadcom-ai-chiplari-boyicha-osishda-yetakchilik-qilmoqda-78e28d",
+    "title": "Broadcom AI chiplari bo'yicha o'sishda yetakchilik qilmoqda",
+    "summary": "Yarim o'tkazgichlar aksiyalari tushib ketgan bir paytda Broadcom AI chiplari bo'yicha o'sishni boshqarmoqda. Kompaniya sohadagi umumiy pasayishga qaramay bozorda yetakchilik qilmoqda.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-11-29T15:04:52.000Z",
+    "created": "2026-11-29T17:07:26.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvbXNiMmxxMlc0Y2RLT2ZiQkVIcXAybzkyQ1RvdzBLTnhDWUk4OXk4V1RMZFhicHRzYVB5cjA5RTk5Wm9PeDNfTy0tODVoVG9qNFVwR01LWEtETE1iVjlHMWdwckpHODI3WXY1ZnRNTkYtWlFqNmV4VzZkQlB4UQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "dd4f21e2eeba",
     "slug": "ai-modeli-insonga-zarar-yetkazishini-bilsa-ham-hujum-qildi-dd4f21",
     "title": "AI modeli insonga zarar yetkazishini bilsa ham hujum qildi",
