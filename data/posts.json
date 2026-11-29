@@ -1,5 +1,91 @@
 [
   {
+    "id": "9e96937ab201",
+    "slug": "ai-gta-6-oyinini-klonlash-uchun-ishlatilmoqda-9e9693",
+    "title": "AI GTA 6 o'yinini klonlash uchun ishlatilmoqda",
+    "summary": "Sun'iy intellekt dunyodagi eng yirik video o'yinlardan biri bo'lgan GTA 6'ni kompyuter uchun klonlashda qo'llanilmoqda. Bu haqda BBC xabar berdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11.6,
+    "published": "2026-11-28T01:30:50.000Z",
+    "created": "2026-11-29T18:02:06.015Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KdGFSMXE0OHRvdWlRZ0tyT1lhakVJM3lzbmlibjJ0Nm8ydDNOWlgydVJxcWd2SHQ1cUtoeUtmNnFUem9kcUFlcVJnVGpTZ1Zpa25IYjVhUVkycTg",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b4acd0eddab",
+    "slug": "ai-ijodkorligi-muallif-kim-degan-savol-5b4acd",
+    "title": "AI ijodkorligi: Muallif kim degan savol",
+    "summary": "Maqolada AI yordamida ilova yaratish jarayoni tahlil qilinadi. Unda AI tomonidan yaratilgan kontentda haqiqiy muallif kim ekanligi muhokama etiladi.",
+    "tags": [
+      "tadqiqot",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-11-29T17:49:38.000Z",
+    "created": "2026-11-29T18:02:06.015Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1112324",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7eec47651725",
+    "slug": "inson-va-ai-kognitiv-simbiot-tushunchasi-7eec47",
+    "title": "Inson va AI: kognitiv simbiot tushunchasi",
+    "summary": "Maqolada inson va AI hamkorligida fikrlash jarayoni o'rganiladi. U \"inson + AI + xotira + vositalar\" tizimini intellektual faoliyat birligi sifatida ko'rib chiqishni taklif qiladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-11-29T14:31:15.000Z",
+    "created": "2026-11-29T18:02:06.015Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1113684",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a7c14cbbe8d4",
+    "slug": "musk-va-hassabis-ai-nazoratini-taklif-qildi-a7c14c",
+    "title": "Musk va Hassabis AI nazoratini taklif qildi",
+    "summary": "Elon Musk va Demis Hassabis \"AI Swarms\" uchun sun'iy intellekt monitorini yaratishni taklif qildi. Bu haqda Wisevoter xabar berdi.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 4.9,
+    "published": "2026-11-29T00:38:43.000Z",
+    "created": "2026-11-29T18:02:06.015Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nNzR1dmNMNFNXaDlJczlOam9Ia0pzM19IaGZLU1d6aTRRTmVMTXJZZXl2RGRYRWlkcmtwTjFqaHA4Ny1DOU5OVVZpamdLTC12ejZoT21xVHpsN0xnR1YzS1VhYXE4eW9FNXVuZTJuRjVuVkVuSVFVdGZ0MUpzQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f9c70db11fde",
     "slug": "sintetik-yangiliklar-haqiqat-uchun-eng-katta-tahdid-bolmoqda-f9c70d",
     "title": "Sintetik yangiliklar haqiqat uchun eng katta tahdid bo'lmoqda",
