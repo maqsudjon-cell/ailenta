@@ -1,5 +1,26 @@
 [
   {
+    "id": "e5a574d568a7",
+    "slug": "macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574",
+    "title": "macOS uchun Phasm nomli yangi IDE yaratildi",
+    "summary": "Dasturchi macOS uchun Swift va Ghostty asosida Phasm nomli yangi IDE ishlab chiqdi. U Electron'dan foydalanmaydi hamda terminal va AI-agentlar bilan birga ishlash imkoniyatini beradi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-11-29T15:19:37.000Z",
+    "created": "2026-11-29T18:36:14.166Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1113764",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9e96937ab201",
     "slug": "ai-gta-6-oyinini-klonlash-uchun-ishlatilmoqda-9e9693",
     "title": "AI GTA 6 o'yinini klonlash uchun ishlatilmoqda",

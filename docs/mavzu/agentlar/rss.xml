@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sun, 29 Nov 2026 18:12:18 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 18:46:10 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>AI ijodkorligi: Muallif kim degan savol</title>
@@ -16,6 +16,16 @@
     <category>tadqiqot</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/ai-ijodkorligi-muallif-kim-degan-savol-5b4acd.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-ijodkorligi-muallif-kim-degan-savol-5b4acd.jpg"/>
+  </item>
+  <item>
+    <title>macOS uchun Phasm nomli yangi IDE yaratildi</title>
+    <link>https://ailenta.uz/x/macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574/</guid>
+    <pubDate>Sun, 29 Nov 2026 15:19:37 GMT</pubDate>
+    <description>Dasturchi macOS uchun Swift va Ghostty asosida Phasm nomli yangi IDE ishlab chiqdi. U Electron'dan foydalanmaydi hamda terminal va AI-agentlar bilan birga ishlash imkoniyatini beradi.</description>
+    <category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574.jpg"/>
   </item>
   <item>
     <title>Windows 11 va VirtualBox'da AI uchun RAM muammosi</title>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/yangi-ai-fishing-mexanizmi-6-chatbotdan-foydalanmoqda-87a8d6.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/yangi-ai-fishing-mexanizmi-6-chatbotdan-foydalanmoqda-87a8d6.jpg"/>
-  </item>
-  <item>
-    <title>AI agentlar ruxsatini cheklash mexanizmlari muhokama qilindi</title>
-    <link>https://ailenta.uz/x/ai-agentlar-ruxsatini-cheklash-mexanizmlari-muhokama-qilindi-cece9d/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlar-ruxsatini-cheklash-mexanizmlari-muhokama-qilindi-cece9d/</guid>
-    <pubDate>Sun, 22 Nov 2026 13:31:57 GMT</pubDate>
-    <description>Habr nashri AI agentlarining ruxsatlarini cheklash bo'yicha to'rt darajali xavfsizlik mexanizmlarini tahlil qildi. Agentlar ba'zan ruxsatsiz harakatlarni amalga oshirishi mumkinligi ta'kidlandi.</description>
-    <category>xavfsizlik</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/ai-agentlar-ruxsatini-cheklash-mexanizmlari-muhokama-qilindi-cece9d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-agentlar-ruxsatini-cheklash-mexanizmlari-muhokama-qilindi-cece9d.jpg"/>
   </item>
 </channel>
 </rss>
