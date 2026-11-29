@@ -1,16 +1,16 @@
 [
   {
     "id": "4649ef75452f",
-    "slug": "ai-sababli-yuzaga-kelayotgan-pensiya-inqirozi-4649ef",
-    "title": "AI sababli yuzaga kelayotgan pensiya inqirozi",
-    "summary": "Pensionerlar bo'yicha o'tkazilgan tadqiqotlar ish o'rinlari yo'qolganida nima sodir bo'lishini ko'rsatmoqda. Ish beruvchilar va AI kompaniyalari ushbu muammoga hozirdanoq tayyorgarlik ko'rishlari zarur.",
+    "slug": "ai-sabab-yuzaga-kelayotgan-bandlik-inqirozi-4649ef",
+    "title": "AI sabab yuzaga kelayotgan bandlik inqirozi",
+    "summary": "Nafaqaxo'rlar bo'yicha o'tkazilgan tadqiqotlar ish yo'qolishi va pul muammo bo'lmaganida nima sodir bo'lishini ko'rsatmoqda. Ish beruvchilar va AI kompaniyalari ushbu holatga hozirdanoq tayyorgarlik ko'rishni boshlashi kerak.",
     "tags": [
       "mehnat bozori"
     ],
-    "importance": 3,
+    "importance": 2,
     "score": 19,
     "published": "2026-11-29T12:00:00.000Z",
-    "created": "2026-11-29T12:36:36.796Z",
+    "created": "2026-11-29T12:48:57.609Z",
     "coverage": 1,
     "source": {
       "name": "Fortune",
@@ -22,44 +22,21 @@
   },
   {
     "id": "63b4e1664298",
-    "slug": "ai-dengiz-dronlari-harbiy-flotlar-safini-kengaytiradi-63b4e1",
-    "title": "AI dengiz dronlari harbiy flotlar safini kengaytiradi",
-    "summary": "Ukrainaning dengiz dronlari ishlab chiqaruvchisi dunyo flotlarida AI boshqaruvidagi arzon kemalar ko'payishini kutmoqda. Ukrainaning dronlari Rossiya harbiy kemalari va mudofaa tizimlariga zarba bergan.",
+    "slug": "ai-boshqaruvidagi-dengiz-dronlari-kopayishi-kutilmoqda-63b4e1",
+    "title": "AI boshqaruvidagi dengiz dronlari ko'payishi kutilmoqda",
+    "summary": "Ukrainaning dengiz dronlari Rossiya harbiy kemalari, samolyotlari va mudofaa tizimlariga zarba berdi. NATO ittifoqchilari esa boshqariladigan va boshqarilmaydigan kemalarni birlashtirgan flotlarga o'tmoqda.",
     "tags": [
-      "robototexnika",
-      "xavfsizlik"
+      "robototexnika"
     ],
     "importance": 3,
     "score": 15,
     "published": "2026-11-29T12:13:01.000Z",
-    "created": "2026-11-29T12:36:36.796Z",
+    "created": "2026-11-29T12:48:57.609Z",
     "coverage": 1,
     "source": {
       "name": "Business Insider",
       "url": "https://businessinsider.com/ukraine-naval-drone-maker-predicts-navies-swell-cheap-ai-vessels-2026-11",
       "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "3603109ebcb0",
-    "slug": "sanksiyalar-ai-chiplari-bozorini-ikkiga-bolmoqda-360310",
-    "title": "Sanksiyalar AI chiplari bozorini ikkiga bo'lmoqda",
-    "summary": "Sanksiyalar sun'iy intellekt chiplari bozorini ikkita qismga ajratmoqda. Ushbu jarayonda kim g'olib bo'lishini energiya manbalari hal qiladi.",
-    "tags": [
-      "chiplar",
-      "iqtisod"
-    ],
-    "importance": 3,
-    "score": -5.7,
-    "published": "2026-11-27T16:48:42.000Z",
-    "created": "2026-11-29T12:36:36.796Z",
-    "coverage": 1,
-    "source": {
-      "name": "Live Trading News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnRHV2lscFdPOEdWRjZRak01Nmx0WEttZUYweFpqOFUxWEdXTzVjNFNPNU5DcjRhZ2I3UUZFbWx0RFJMVmI5Uy1hdFRMSFJhaEFLa3ZaZzRJaGdmYTFYUDdSc01QVU53eG1aWHZ6bmFnRVVhR0EtWWdwWWFCbGZCdGRCZjZncGx1UmloQUtnQk5uUnIzM2RDb2FVdTdpdXZGQlhEek9yMzgwUmZMN3VIME1RYw",
-      "indirect": true
     },
     "also": [],
     "model": "gemini"
