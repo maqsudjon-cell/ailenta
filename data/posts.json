@@ -1,17 +1,66 @@
 [
   {
+    "id": "4193f290e672",
+    "slug": "aidan-uchrashuvlarni-yashirincha-yozib-olishda-foydalanish-4193f2",
+    "title": "AI'dan uchrashuvlarni yashirincha yozib olishda foydalanish",
+    "summary": "Bir xedj-fond menejeri romantik uchrashuvlarini optimallashtirish maqsadida AI'dan foydalanib, ularni yashirincha yozib olgan. Bu holat AI'ning shaxsiy hayotda noto'g'ri qo'llanilishiga misol bo'ldi.",
+    "tags": [
+      "maxfiylik",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-11-29T21:29:31.000Z",
+    "created": "2026-11-29T22:12:50.608Z",
+    "coverage": 2,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0R5X0M0QXcyU3h6UDRFY0M1OUFIZXpWdERDZDBtMFVKZC1tazNVWGxvMlZRdzVZZ29xWEgzOUp0amxsay02TFExYndZemRWeDdZRExoYlc3enlqbTVOeXE0SGJQT1RUNm1fb1kwMmVORTZ0SGtPWkVBSFFkS3VJd2J1MzlXeXBxcE4waVQtU3N4aEpmNm91OTRmOW44Qmcya1E"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "a852a8e7390b",
+    "slug": "ai-lablar-kriptografik-tosiqni-yorishga-yaqin-a852a8",
+    "title": "AI lablar kriptografik to'siqni yorishga yaqin",
+    "summary": "Kriptografiya bo'yicha ekspertlar guruhi AI laboratoriyalari nazariy kriptoanalizda yutuqqa erishgani haqida bayonot tayyorlamoqda. Bu hozirgi kriptotizimlarga bevosita xavf tug'dirmaydi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 5,
+    "score": 18,
+    "published": "2026-11-29T19:04:31.000Z",
+    "created": "2026-11-29T22:12:50.608Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "646cd4d36a5d",
-    "slug": "harris-ai-nazoratdan-chiqqanini-aytdi-646cd4",
-    "title": "Harris AI nazoratdan chiqqanini aytdi",
-    "summary": "Harrisning ta'kidlashicha, sun'iy intellekt nazorat qilib bo'lmaydigan darajaga yetgan. Bu AI xavfsizligi borasidagi xavotirlarni kuchaytiradi.",
+    "slug": "harris-ai-nazoratdan-chiqish-nuqtasiga-yetganini-aytdi-646cd4",
+    "title": "Harris AI nazoratdan chiqish nuqtasiga yetganini aytdi",
+    "summary": "Wisevoter xabariga ko'ra, Harris sun'iy intellekt nazoratdan chiqib ketadigan nuqtaga yetganini ta'kidladi. Bu AI xavfsizligi bo'yicha xavotirlarni kuchaytiradi.",
     "tags": [
       "siyosat",
       "xavfsizlik"
     ],
     "importance": 3,
-    "score": 5.2,
+    "score": 5.1,
     "published": "2026-11-29T05:18:17.000Z",
-    "created": "2026-11-29T21:43:12.778Z",
+    "created": "2026-11-29T22:12:50.608Z",
     "coverage": 1,
     "source": {
       "name": "Wisevoter",
@@ -22,10 +71,10 @@
     "model": "gemini"
   },
   {
-    "id": "5c938683424f",
-    "slug": "lekun-faqat-matnli-oqitish-inson-darajasidagi-aiga-yetmaydi-5c9386",
-    "title": "Lekun: Faqat matnli o'qitish inson darajasidagi AI'ga yetmaydi",
-    "summary": "Yan Lekun faqat matnlar yordamida o'qitish inson darajasidagi sun'iy intellektga erishish uchun yetarli emasligini ta'kidladi. U ushbu yondashuv orqali to'liq AI darajasiga chiqib bo'lmasligini bildirdi.",
+    "id": "5a9aa9d6d9b9",
+    "slug": "ai-vp-vnp-tengsizligi-uchun-isbotlar-yaratdi-5a9aa9",
+    "title": "AI VP ≠ VNP tengsizligi uchun isbotlar yaratdi",
+    "summary": "Sun'iy intellekt VP ≠ VNP tengsizligi uchun isbotlar yaratdi. Bu isbotlar hozirda ko'rib chiqilmoqda.",
     "tags": [
       "tadqiqot"
     ],
