@@ -1,5 +1,48 @@
 [
   {
+    "id": "7e81bc013217",
+    "slug": "ferrari-bosh-direktori-innovatsiyalar-haqida-7e81bc",
+    "title": "Ferrari bosh direktori innovatsiyalar haqida",
+    "summary": "Ferrari bosh direktori Benedetto Vigna \"Luce\" modeli haqida gapirib, innovatsiyalar hech qachon demokratik bo'lmasligini ta'kidladi. Uning so'zlariga ko'ra, yetakchilar mavjud holatga qarshi chiqishga jur'at etishlari kerak.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 1,
+    "published": "2026-11-27T09:56:11.000Z",
+    "created": "2026-11-29T19:02:38.193Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/11/25/2026/innovation-is-never-democratic-benedetto-vigna-on-ferraris-electric-shock",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0c6e0378870f",
+    "slug": "whatsapp-ilova-ichida-esim-sotishni-boshlaydi-0c6e03",
+    "title": "WhatsApp ilova ichida eSIM sotishni boshlaydi",
+    "summary": "WhatsApp Verizon va Jio bilan hamkorlikda o'z ilovasi ichida sayohat eSIMlarini sotishni rejalashtirmoqda. Bu foydalanuvchilarga ilova orqali eSIM xarid qilish imkonini beradi.",
+    "tags": [
+      "Meta",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": -2,
+    "published": "2026-11-28T08:29:34.000Z",
+    "created": "2026-11-29T19:02:38.193Z",
+    "coverage": 1,
+    "source": {
+      "name": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW81ckNSLVJVU0x3SUlSMEh5cm1uYklUX254alZFUUY2T2JtQmsyLWxCZWk1M0ViSkZNcHo5Slo5Z2FublBkVnA2Rm5jVkRsS3puT29lcmpGWjdRZWROeGxMSFFJMEtlU2NWNVZTYU9jWUZJWUpjYmJDYXlvNkcxYmRFYjdKZHJHTTBCbWs0cFhiQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e5a574d568a7",
     "slug": "macos-uchun-phasm-nomli-yangi-ide-yaratildi-e5a574",
     "title": "macOS uchun Phasm nomli yangi IDE yaratildi",
