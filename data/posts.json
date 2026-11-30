@@ -1,5 +1,69 @@
 [
   {
+    "id": "135115ef6963",
+    "slug": "al-sharpton-ai-boyicha-oquv-mashgulotlari-otkazmoqda-135115",
+    "title": "Al Sharpton AI bo'yicha o'quv mashg'ulotlari o'tkazmoqda",
+    "summary": "Fuqaro huquqlari yetakchisi Al Sharpton mamlakat bo'ylab yangi boshlovchilar uchun AI mashg'ulotlarini o'tkazmoqda. U ushbu texnologiya rivojida qora tanli amerikaliklar ortda qolmasligini xohlaydi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-11-30T10:00:00.000Z",
+    "created": "2026-11-30T12:03:48.903Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/technology/2026/11/30/sounding-alarm-about-ai-destroying-american-dream",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "02182dc8d46c",
+    "slug": "mit-odamlar-va-ai-hamkorligini-yaxshilovchi-tizim-yaratdi-02182d",
+    "title": "MIT odamlar va AI hamkorligini yaxshilovchi tizim yaratdi",
+    "summary": "MIT tadqiqotchilari sun'iy intellekt yordami inson unumdorligiga qachon foyda yoki zarar keltirishini aniqlaydigan tizim ishlab chiqdi. Ushbu model AI va inson hamkorligini yaxshilash bo'yicha ko'rsatmalar beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-11-30T05:00:00.000Z",
+    "created": "2026-11-30T12:03:48.903Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3f8cdd52b637",
+    "slug": "ai-agentlari-onlayn-xaridlarda-vositachiga-aylanishi-mumkin-3f8cdd",
+    "title": "AI agentlari onlayn xaridlarda vositachiga aylanishi mumkin",
+    "summary": "Sun'iy intellekt agentlari Amazon'ning onlayn savdodagi ustunligini pasaytirishi mumkin. Biroq mutaxassislar ular iste'molchilar va sotuvchilar o'rtasida shunchaki yangi vositachiga aylanishidan ogohlantirmoqda.",
+    "tags": [
+      "Amazon",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-11-30T09:34:01.000Z",
+    "created": "2026-11-30T12:03:48.903Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/ai-shopping-amazon-middleman-economy-2026-11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "99871a9e7e1d",
     "slug": "ai-kod-yozganda-dasturchilarni-qanday-oqitish-kerak-99871a",
     "title": "AI kod yozganda dasturchilarni qanday o'qitish kerak",
