@@ -1,5 +1,69 @@
 [
   {
+    "id": "228d7d9e602a",
+    "slug": "aqshda-qora-juma-savdolari-11-ga-oshdi-228d7d",
+    "title": "AQSHda Qora juma savdolari 11% ga oshdi",
+    "summary": "AQSHda Qora juma savdolari o'tgan yilga nisbatan 11% ga oshdi. Texnologik xaridlar, AI agentlari va narxlarni taqqoslash saytlari bu o'sishda muhim rol o'ynadi.",
+    "tags": [
+      "iqtisod",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-11-30T11:50:39.000Z",
+    "created": "2026-11-30T14:35:00.666Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/11/30/2026/black-friday-saw-record-us-sales-despite-cost-of-living-pressures",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44217cf16ee9",
+    "slug": "ai-detektori-muallifni-notogri-aybladi-44217c",
+    "title": "AI detektori muallifni noto'g'ri aybladi",
+    "summary": "Simbarashe Kundizeza ismli muallifning asari AI tomonidan yaratilganlikda ayblangan. Caine Prize qo'mitasi AI detektorlariga tayanmasdan, dastlabki qoralamalar va elektron pochta xabarlarini tekshirib, muallifni oqladi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-11-30T14:23:14.000Z",
+    "created": "2026-11-30T14:35:00.667Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "52bce95442e8",
+    "slug": "ai-talimda-masuliyatni-tushunish-muammosi-52bce9",
+    "title": "AI ta'limda mas'uliyatni tushunish muammosi",
+    "summary": "IT mutaxassisi Elena Marchenko AI yordamida bajarilgan vazifalar uchun inson mas'uliyatini tushunish muammosini muhokama qildi. Uning fikricha, bu muammo AI bilan ishlashni o'rgatishdagi kamchiliklardan kelib chiqadi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-11-30T13:02:36.000Z",
+    "created": "2026-11-30T14:35:00.667Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/beeline_tech/articles/1113946",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6f534bb148fb",
     "slug": "ai-shifrlash-tizimlariga-tahdid-solmoqda-6f534b",
     "title": "AI shifrlash tizimlariga tahdid solmoqda",
