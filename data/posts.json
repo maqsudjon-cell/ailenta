@@ -1,5 +1,90 @@
 [
   {
+    "id": "2cb265dc8cfa",
+    "slug": "bel-0-nomli-shifrlangan-ai-chatboti-taqdim-etildi-2cb265",
+    "title": "Bel-0 nomli shifrlangan AI chatboti taqdim etildi",
+    "summary": "Wired xabariga ko'ra, Bel-0 to'liq gomomorfik shifrlashni taklif etuvchi birinchi katta til modeli bo'ldi. U sekin ishlaydi va imkoniyatlari cheklangan bo'lsa-da, maxfiy AI vositalari uchun yangi yo'nalish ochishi mumkin.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 29,
+    "published": "2026-11-30T08:00:00.000Z",
+    "created": "2026-11-30T09:01:45.076Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "817b30fd5341",
+    "slug": "zendesk-mijozlarga-xizmatning-90-foizini-aiga-topshirdi-817b30",
+    "title": "Zendesk mijozlarga xizmatning 90 foizini AIga topshirdi",
+    "summary": "Zendesk kompaniyasi bosh direktori Tom Eggemeier mijozlarga xizmat ko'rsatish vazifalarining 90 foizigacha qismini AI bajarayotganini aytdi. Kompaniya kelajakda ikkinchi marotaba birjaga chiqishni va natijaga asoslangan narxlash tizimini joriy etishni mo'ljallamoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-11-30T08:08:00.000Z",
+    "created": "2026-11-30T09:01:45.077Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4561bc770b72",
+    "slug": "imvision-innovation-c-bosqichida-1-mlrd-yuan-yigdi-4561bc",
+    "title": "Imvision Innovation C bosqichida 1 mlrd yuan yig'di",
+    "summary": "Xitoyning AI chiplari ishlab chiqaruvchisi Imvision Innovation C seriyali investitsiya raundida 1 milliard yuandan ortiq mablag' jalb qildi. So'nggi olti oyda kompaniya olgan jami moliyalashtirish 2 milliard yuandan oshdi.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-11-30T07:09:45.000Z",
+    "created": "2026-11-30T09:01:45.077Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "37534e145c1f",
+    "slug": "bpmsoft-platformasining-2-0-versiyasi-elon-qilindi-37534e",
+    "title": "BPMSoft platformasining 2.0 versiyasi e'lon qilindi",
+    "summary": "BPMSoft kompaniyasi o'zining low-code platformasining yangi 2.0 versiyasini taqdim etdi. Yangilanishga AI-agentlarni boshqarish tizimi va AI-driven low-code konsepsiyasi kiritilgan.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-11-30T08:09:17.000Z",
+    "created": "2026-11-30T09:01:45.077Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/lansoft_career/articles/1113880",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7ad943940759",
     "slug": "claude-va-chatgptga-qaramlikni-davolash-dasturi-7ad943",
     "title": "Claude va ChatGPT’ga qaramlikni davolash dasturi",
