@@ -5,8 +5,28 @@
   <link>https://ailenta.uz</link>
   <description>Dunyodagi sun'iy intellekt yangiliklari o'zbek tilida. Har soatda yangilanadi, har bir xabarda asl manbaga havola.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 30 Nov 2026 13:14:46 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:15:40 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agenti loyihasini serverga joylashtirish</title>
+    <link>https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</guid>
+    <pubDate>Mon, 30 Nov 2026 13:05:46 GMT</pubDate>
+    <description>Habr nashri AI agentlari yordamida yaratilgan loyihalarni serverga xavfsiz joylashtirish (deploy) masalasini muhokama qildi. Agent noto'g'ri o'zgarishlar kiritishi yoki loyihani ishga tushira olmasligi mumkinligi sababli, deployni oldindan rejalashtirish tavsiya etiladi.</description>
+    <category>agentlar</category><category>bulut</category>
+    <media:content url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg"/>
+  </item>
+  <item>
+    <title>Neyron tarmoq Vikipediya matnini siqishda ikkinchi</title>
+    <link>https://ailenta.uz/x/neyron-tarmoq-vikipediya-matnini-siqishda-ikkinchi-acbb61/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/neyron-tarmoq-vikipediya-matnini-siqishda-ikkinchi-acbb61/</guid>
+    <pubDate>Mon, 30 Nov 2026 13:01:45 GMT</pubDate>
+    <description>Large Text Compression Benchmark'da neyron tarmoq yordamida Vikipediya matnini siqish bo'yicha ikkinchi o'rin egallandi. Bir milliard bayt matn 105,39 MB gacha siqildi. Tizim 12 qatlamli va 163 million parametrli transformerga asoslangan.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/neyron-tarmoq-vikipediya-matnini-siqishda-ikkinchi-acbb61.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/neyron-tarmoq-vikipediya-matnini-siqishda-ikkinchi-acbb61.jpg"/>
+  </item>
   <item>
     <title>G'arb va Xitoyda AIga munosabat har xil</title>
     <link>https://ailenta.uz/x/garb-va-xitoyda-aiga-munosabat-har-xil-89763e/</link>
@@ -258,6 +278,16 @@
     <media:thumbnail url="https://ailenta.uz/og/aqsh-va-xitoy-ai-modellari-ortasidagi-farq-kengayadi-474257.jpg"/>
   </item>
   <item>
+    <title>AI shifrlash tizimlariga tahdid solmoqda</title>
+    <link>https://ailenta.uz/x/ai-shifrlash-tizimlariga-tahdid-solmoqda-6f534b/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-shifrlash-tizimlariga-tahdid-solmoqda-6f534b/</guid>
+    <pubDate>Sun, 29 Nov 2026 22:48:58 GMT</pubDate>
+    <description>Mutaxassislar AI va kiber taraqqiyot raqamli iqtisodiyotning asosini tashkil etuvchi shifrlash tizimlarini zaiflashtirishi mumkinligidan xavotirda.</description>
+    <category>xavfsizlik</category>
+    <media:content url="https://ailenta.uz/og/ai-shifrlash-tizimlariga-tahdid-solmoqda-6f534b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-shifrlash-tizimlariga-tahdid-solmoqda-6f534b.jpg"/>
+  </item>
+  <item>
     <title>Xitoy harbiylari &quot;tinchlik kasalligi&quot;dan aziyat chekmoqda</title>
     <link>https://ailenta.uz/x/xitoy-harbiylari-tinchlik-kasalligi-dan-aziyat-chekmoqda-392fb9/</link>
     <guid isPermaLink="true">https://ailenta.uz/x/xitoy-harbiylari-tinchlik-kasalligi-dan-aziyat-chekmoqda-392fb9/</guid>
@@ -476,36 +506,6 @@
     <category>Anthropic</category>
     <media:content url="https://ailenta.uz/og/claude-yangi-versiyasida-uzun-tire-ishlatilishi-kamaytirildi-ce614e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/claude-yangi-versiyasida-uzun-tire-ishlatilishi-kamaytirildi-ce614e.jpg"/>
-  </item>
-  <item>
-    <title>Kembrij professori AI davrida faktlarni yodlashni yoqladi</title>
-    <link>https://ailenta.uz/x/kembrij-professori-ai-davrida-faktlarni-yodlashni-yoqladi-aafa1f/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/kembrij-professori-ai-davrida-faktlarni-yodlashni-yoqladi-aafa1f/</guid>
-    <pubDate>Sun, 29 Nov 2026 10:31:02 GMT</pubDate>
-    <description>Kembrij professori Genri Shevlin AI davrida talabalar faktlarni yodlashi shartligini ta'kidladi. Uning fikricha, bu mustaqil fikrlash va chalg'ituvchi da'volarni aniqlash uchun zarur.</description>
-    <category>ta'lim</category>
-    <media:content url="https://ailenta.uz/og/kembrij-professori-ai-davrida-faktlarni-yodlashni-yoqladi-aafa1f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/kembrij-professori-ai-davrida-faktlarni-yodlashni-yoqladi-aafa1f.jpg"/>
-  </item>
-  <item>
-    <title>Fey-Fey Li AI harbiy sohada qo'llanishi haqida gapirdi</title>
-    <link>https://ailenta.uz/x/fey-fey-li-ai-harbiy-sohada-qollanishi-haqida-gapirdi-366215/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/fey-fey-li-ai-harbiy-sohada-qollanishi-haqida-gapirdi-366215/</guid>
-    <pubDate>Sun, 29 Nov 2026 10:29:00 GMT</pubDate>
-    <description>AMD kompaniyasining yangi bosh olimi Fey-Fey Li urushlarda har doim eng so'nggi texnologiyalar qo'llanganini ta'kidladi. U 2018-yilda AI'ni qurollantirish o'z tamoyillariga zid ekanini aytgan edi.</description>
-    <category>AMD</category><category>siyosat</category>
-    <media:content url="https://ailenta.uz/og/fey-fey-li-ai-harbiy-sohada-qollanishi-haqida-gapirdi-366215.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/fey-fey-li-ai-harbiy-sohada-qollanishi-haqida-gapirdi-366215.jpg"/>
-  </item>
-  <item>
-    <title>AI modeli tarixdagi topishmoqni 22 daqiqada hal qildi</title>
-    <link>https://ailenta.uz/x/ai-modeli-tarixdagi-topishmoqni-22-daqiqada-hal-qildi-25dea7/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-modeli-tarixdagi-topishmoqni-22-daqiqada-hal-qildi-25dea7/</guid>
-    <pubDate>Sun, 29 Nov 2026 10:14:12 GMT</pubDate>
-    <description>GPT-6.2 Astra modeli kanadalik tarixchini yillar davomida qiynagan jumboqni 22 daqiqada yechdi. U 1808-yildagi chizmalar muallifini aniqlab, noma'lum sayohat kundaligini topdi. Mutaxassislar AI tarix fanini o'zgartirishi haqida bahslashmoqda.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/ai-modeli-tarixdagi-topishmoqni-22-daqiqada-hal-qildi-25dea7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-modeli-tarixdagi-topishmoqni-22-daqiqada-hal-qildi-25dea7.jpg"/>
   </item>
 </channel>
 </rss>

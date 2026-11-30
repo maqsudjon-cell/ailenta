@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 30 Nov 2026 13:14:46 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:15:39 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agenti loyihasini serverga joylashtirish</title>
+    <link>https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</guid>
+    <pubDate>Mon, 30 Nov 2026 13:05:46 GMT</pubDate>
+    <description>Habr nashri AI agentlari yordamida yaratilgan loyihalarni serverga xavfsiz joylashtirish (deploy) masalasini muhokama qildi. Agent noto'g'ri o'zgarishlar kiritishi yoki loyihani ishga tushira olmasligi mumkinligi sababli, deployni oldindan rejalashtirish tavsiya etiladi.</description>
+    <category>agentlar</category><category>bulut</category>
+    <media:content url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg"/>
+  </item>
   <item>
     <title>AI agentlari onlayn xaridlarda vositachiga aylanishi mumkin</title>
     <link>https://ailenta.uz/x/ai-agentlari-onlayn-xaridlarda-vositachiga-aylanishi-mumkin-3f8cdd/</link>
@@ -296,16 +306,6 @@
     <category>agentlar</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/claudeda-ai-agentlarining-kompaniyasi-yaratildi-897fbf.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/claudeda-ai-agentlarining-kompaniyasi-yaratildi-897fbf.jpg"/>
-  </item>
-  <item>
-    <title>Ko'proq agentlar har doim ham yaxshi degani emas</title>
-    <link>https://ailenta.uz/x/koproq-agentlar-har-doim-ham-yaxshi-degani-emas-f85d62/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/koproq-agentlar-har-doim-ham-yaxshi-degani-emas-f85d62/</guid>
-    <pubDate>Mon, 23 Nov 2026 14:41:09 GMT</pubDate>
-    <description>Ushbu maqolada ko'proq AI agentlari har doim ham samaraliroq bo'lmasligi muhokama qilinadi. Misol sifatida 32 ta GPT-6.2 Astra agenti keltirilgan.</description>
-    <category>tadqiqot</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/koproq-agentlar-har-doim-ham-yaxshi-degani-emas-f85d62.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/koproq-agentlar-har-doim-ham-yaxshi-degani-emas-f85d62.jpg"/>
   </item>
 </channel>
 </rss>

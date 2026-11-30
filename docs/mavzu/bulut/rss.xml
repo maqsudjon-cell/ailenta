@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/bulut/</link>
   <description>&quot;bulut&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 30 Nov 2026 13:14:46 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:15:39 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/bulut/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agenti loyihasini serverga joylashtirish</title>
+    <link>https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agenti-loyihasini-serverga-joylashtirish-ab7733/</guid>
+    <pubDate>Mon, 30 Nov 2026 13:05:46 GMT</pubDate>
+    <description>Habr nashri AI agentlari yordamida yaratilgan loyihalarni serverga xavfsiz joylashtirish (deploy) masalasini muhokama qildi. Agent noto'g'ri o'zgarishlar kiritishi yoki loyihani ishga tushira olmasligi mumkinligi sababli, deployni oldindan rejalashtirish tavsiya etiladi.</description>
+    <category>agentlar</category><category>bulut</category>
+    <media:content url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agenti-loyihasini-serverga-joylashtirish-ab7733.jpg"/>
+  </item>
   <item>
     <title>AQSH armiyasi bazalarida AI markazlari ochmoqchi</title>
     <link>https://ailenta.uz/x/aqsh-armiyasi-bazalarida-ai-markazlari-ochmoqchi-0e1bd0/</link>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category><category>bulut</category>
     <media:content url="https://ailenta.uz/og/fireworks-ai-tizimida-foydalanuvchi-chatlari-sizib-chiqdi-ae2350.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/fireworks-ai-tizimida-foydalanuvchi-chatlari-sizib-chiqdi-ae2350.jpg"/>
-  </item>
-  <item>
-    <title>CoreWeave natijalari texnologiya bozorini jonlantirdi</title>
-    <link>https://ailenta.uz/x/coreweave-natijalari-texnologiya-bozorini-jonlantirdi-807b30/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/coreweave-natijalari-texnologiya-bozorini-jonlantirdi-807b30/</guid>
-    <pubDate>Wed, 11 Nov 2026 22:19:52 GMT</pubDate>
-    <description>CoreWeave kompaniyasining kutilganidan yuqori daromadlari AQSh texnologiya aksiyalarining keskin o‘sishiga sabab bo‘ldi. Bu o‘tgan haftadagi pasayishdan so‘ng AI bozorining tiklanishiga yordam berdi.</description>
-    <category>iqtisod</category><category>bulut</category>
-    <media:content url="https://ailenta.uz/og/coreweave-natijalari-texnologiya-bozorini-jonlantirdi-807b30.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/coreweave-natijalari-texnologiya-bozorini-jonlantirdi-807b30.jpg"/>
   </item>
 </channel>
 </rss>
