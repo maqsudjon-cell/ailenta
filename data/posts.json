@@ -1,5 +1,71 @@
 [
   {
+    "id": "7c028fb6c42e",
+    "slug": "character-ai-voyaga-yetmaganlar-chatlarini-sotmoqda-7c028f",
+    "title": "Character.AI voyaga yetmaganlar chatlarini sotmoqda",
+    "summary": "Character.AI 2.1 million voyaga yetmagan foydalanuvchilarning chatlarini kimoshdi savdosiga qo'ymoqda. 42 shtatning bosh prokurorlari bu savdoni to'xtatishga urinmoqda. 10 million dollarlik bitim xaridorga maxfiylik bo'yicha cheklovlar qo'ymaydi.",
+    "tags": [
+      "maxfiylik",
+      "sud"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-11-30T17:53:39.000Z",
+    "created": "2026-11-30T18:37:39.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9eccedd9329d",
+    "slug": "jensen-huang-tinglovdan-bir-qomita-olib-tashlandi-9ecced",
+    "title": "Jensen Huang tinglovdan bir qo'mita olib tashlandi",
+    "summary": "Nvidia bosh direktori Jensen Xuangning Kongressdagi tinglovidan Razvedka qo'mitasi chiqarib tashlandi. U seshanba kuni boshqa ikki qo'mita oldida guvohlik beradi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-11-30T17:47:39.000Z",
+    "created": "2026-11-30T18:37:39.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "db052332298e",
+    "slug": "dario-amodei-ai-rivojlanishini-inson-nazorat-qilsin-db0523",
+    "title": "Dario Amodei: AI rivojlanishini inson nazorat qilsin",
+    "summary": "Anthropic bosh direktori Dario Amodei insonlar o'z-o'zini takomillashtiruvchi sun'iy intellektni nazorat qilishlari zarurligini ta'kidladi. Bu AI xavfsizligi bo'yicha muhim masala hisoblanadi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 7,
+    "published": "2026-11-30T17:05:00.000Z",
+    "created": "2026-11-30T18:37:39.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnJGVjQ1STBYU1UybXFjRWpfV3BlNEFZZWxhT3FOUGdmdUVHbDFGNFkxOHpYMTJ2VkRzRVFvSG45d2owY2dxQ3Qxbmt1Y1RiTnhNYURkd3p4LUpReUZ2T3ltTzRsNnlQaVpCdERVTmFpaGhuX3VwZzhJOFhUVEUtZUZpUUc2RVFKNUJLMA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c471e1b3049b",
     "slug": "aining-bashorat-inqilobi-kitobi-haqida-c471e1",
     "title": "AI'ning bashorat inqilobi kitobi haqida",
