@@ -1,5 +1,114 @@
 [
   {
+    "id": "b627dad8f3a7",
+    "slug": "zurix-startapi-enact-intelligence-30-mln-dollar-yigdi-b627da",
+    "title": "Zurix startapi Enact Intelligence 30 mln dollar yig'di",
+    "summary": "Zurichda joylashgan Enact Intelligence startapi 30 million dollarlik pre-seed raundini yakunladi. Ular robotlarga sezgi berish ustida ishlamoqda.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 4,
+    "score": 32,
+    "published": "2026-11-30T13:00:00.000Z",
+    "created": "2026-11-30T15:08:18.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bd1687e580e7",
+    "slug": "nigeriya-va-togo-malumot-markazlariga-50-mln-dollar-izlamoqd-bd1687",
+    "title": "Nigeriya va Togo ma'lumot markazlariga 50 mln dollar izlamoqda",
+    "summary": "G'arbiy Afrika davlatlari Nigeriya va Togo ma'lumot markazlariga sarmoya kiritish uchun 50 million dollar mablag' qidirmoqda. Ular markazlarni qulay joylarga qurishni rejalashtirmoqda.",
+    "tags": [
+      "iqtisod",
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-11-30T14:29:03.000Z",
+    "created": "2026-11-30T15:08:18.184Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/11/30/2026/nigeria-and-togo-seek-50million-for-data-center-investments",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b03c404d20d4",
+    "slug": "ai-loyihalarining-moliyaviy-natijasi-past-b03c40",
+    "title": "AI loyihalarining moliyaviy natijasi past",
+    "summary": "Korporativ AI loyihalarining atigi 3 foizi moliyaviy natija berayotgani xabar qilindi. MIT professori unumdorlikni daromadga aylantirishda kadrlar bo'limi muhimligini ta'kidladi.",
+    "tags": [
+      "biznes",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-11-30T14:05:07.000Z",
+    "created": "2026-11-30T15:08:18.184Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/30/ai-roi-problem-hr-bottleneck-financial-return-on-investment-time-savings",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6491b2063522",
+    "slug": "yangi-kitob-ai-davrida-deepfake-xavfidan-ogohlantiradi-6491b2",
+    "title": "Yangi kitob AI davrida deepfake xavfidan ogohlantiradi",
+    "summary": "\"Sunrise on the Reaping\" kitobi AI davrida deepfake va yolg'on ma'lumotlarga ishonmaslik haqida ogohlantiradi. Unda Haymitch Abernathy misolida deepfake va AI aloqasi ko'rsatilgan.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-11-30T13:08:01.000Z",
+    "created": "2026-11-30T15:08:18.184Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/hunger-games-sunrise-on-the-reaping-ai-media-manipulation-parallels-2026-11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "858fa5f6624c",
+    "slug": "belfort-shifrlangan-ai-oldindan-korish-versiyasini-ishga-tus-858fa5",
+    "title": "Belfort shifrlangan AI oldindan ko'rish versiyasini ishga tushirdi",
+    "summary": "Belfort shifrlangan AI oldindan ko'rish versiyasini taqdim etdi. Biroq, demo chatlarni hali ham deshifrlash mumkinligi aytilmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-11-30T08:12:59.000Z",
+    "created": "2026-11-30T15:08:18.184Z",
+    "coverage": 1,
+    "source": {
+      "name": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcm9rSmgxT19OVkhHODBqVjFYU2R4cl9OaTY1LVQzd3cxeVFLLWcwUTdpXzA5VFRMeHBEdTZWZkVfMXJWbVVEVDNxUlRJZWJlQVVyaGR6eW5RaEViRi0wZ1ZQR004azAyMDdTdklIRm42cWlPd1prd0xvUXpxOEtEaTZHT1dIa3F1dmtWRlZaNGNZWlR0TGZwQnNlc05qZV9uNi14TTNCVQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "228d7d9e602a",
     "slug": "aqshda-qora-juma-savdolari-11-ga-oshdi-228d7d",
     "title": "AQSHda Qora juma savdolari 11% ga oshdi",
