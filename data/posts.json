@@ -1,5 +1,49 @@
 [
   {
+    "id": "edc6d3799d60",
+    "slug": "google-ai-oqitishdan-voz-kechish-sozlamasini-chiqardi-edc6d3",
+    "title": "Google AI o'qitishdan voz kechish sozlamasini chiqardi",
+    "summary": "Google foydalanuvchilarga o'z ma'lumotlarini sun'iy intellektni o'qitishda ishlatmaslik imkonini beruvchi yangi sozlamani taqdim etdi. Bu parametr orqali qidiruv, xaritalar va xaridlar tarixini saqlab qolgan holda ma'lumotlarni o'qitishdan chiqarish mumkin.",
+    "tags": [
+      "Google",
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 39,
+    "published": "2026-11-30T15:00:00.000Z",
+    "created": "2026-11-30T15:58:31.440Z",
+    "coverage": 1,
+    "source": {
+      "name": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "33e059b08964",
+    "slug": "britaniya-dwp-tizimiga-kiberhujumda-ai-qollandi-33e059",
+    "title": "Britaniya DWP tizimiga kiberhujumda AI qo'llandi",
+    "summary": "Buyuk Britaniyaning Mehnat va pensiyalar vazirligi tizimlariga uyushtirilgan va to'lovlarni to'xtatib qo'ygan kiberhujum sun'iy intellekt yordamida amalga oshirilgani ma'lum qilindi. Rasmiylar texnologiya ustidan inson nazoratini saqlab qolish zarurligini bildirdi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-11-30T15:45:27.000Z",
+    "created": "2026-11-30T15:58:31.440Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "50f943c6b4e2",
     "slug": "ai-gaz-kompaniyalari-haqida-notogri-malumot-berdi-50f943",
     "title": "AI gaz kompaniyalari haqida noto'g'ri ma'lumot berdi",
