@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:11:31 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 03:09:52 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>InternLM 35 milliard parametrli tibbiy modelni e'lon qildi</title>
+    <link>https://ailenta.uz/x/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:01:38 GMT</pubDate>
+    <description>InternLM jamoasi 35 milliard parametrga ega Sage-Med-Preview tibbiy modelining og'irliklarini e'lon qildi. Ushbu modelda litsenziya ko'rsatilmagan va u klinik yordamga tayyor deb da'vo qilinmagan.</description>
+    <category>tibbiyot</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8.jpg"/>
+  </item>
   <item>
     <title>Habr: Rus tilida ModernBERT modelini o‘qitish usullari</title>
     <link>https://ailenta.uz/x/habr-rus-tilida-modernbert-modelini-o-qitish-usullari-583153/</link>
@@ -296,16 +306,6 @@
     <category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/llama-cpp-yordamida-lokal-ai-stekni-ishga-tushirish-b1ed36.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/llama-cpp-yordamida-lokal-ai-stekni-ishga-tushirish-b1ed36.jpg"/>
-  </item>
-  <item>
-    <title>r/opensource hamjamiyati AI loyihalarini taqiqladi</title>
-    <link>https://ailenta.uz/x/r-opensource-hamjamiyati-ai-loyihalarini-taqiqladi-6bffee/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/r-opensource-hamjamiyati-ai-loyihalarini-taqiqladi-6bffee/</guid>
-    <pubDate>Sun, 25 Oct 2026 13:25:32 GMT</pubDate>
-    <description>Reddit tarmog'idagi r/opensource hamjamiyati yangi qoidalarni e'lon qilib, AI loyihalarini taqiqladi. Moderatorlar AI orqali yaratilgan, AI qo'llangan yoki unga mo'ljallangan loyihalar ochiq kodli dasturiy ta'minot tamoyillariga mos kelmasligini bildirdi.</description>
-    <category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/r-opensource-hamjamiyati-ai-loyihalarini-taqiqladi-6bffee.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/r-opensource-hamjamiyati-ai-loyihalarini-taqiqladi-6bffee.jpg"/>
   </item>
 </channel>
 </rss>
