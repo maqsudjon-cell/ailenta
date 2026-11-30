@@ -1,5 +1,116 @@
 [
   {
+    "id": "2d4e1a82f992",
+    "slug": "fraimic-obuna-talab-qilmaydigan-ai-sanat-ramkasi-2d4e1a",
+    "title": "Fraimic: Obuna talab qilmaydigan AI san'at ramkasi",
+    "summary": "Fraimic – bu san'at asarlari uchun mo'ljallangan E Ink displey bo'lib, u obunasiz ishlaydi. U AI yordamida tasvirlarni namoyish etadi.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-11-30T19:00:00.000Z",
+    "created": "2026-11-30T21:36:12.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame",
+      "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2c22c277e804",
+    "slug": "dar-o-gil-biz-hisoblash-inqilobi-ortasidamiz-2c22c2",
+    "title": "Darío Gil: Biz hisoblash inqilobi o'rtasidamiz",
+    "summary": "AQSh fan bo'yicha kotib o'rinbosari Darío Gil MIT'dagi 2026 Nano Summit'da nutq so'zladi. U Genesis missiyasi, AI tezlashuvi va ta'lim kelajagi haqida gapirdi.",
+    "tags": [
+      "tadqiqot",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-11-30T21:00:00.000Z",
+    "created": "2026-11-30T21:36:12.581Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "40752b993802",
+    "slug": "targa-13-mlrd-dollarlik-xarid-bilan-permianni-kengaytirmoqda-40752b",
+    "title": "Targa 13 mlrd dollarlik xarid bilan Permianni kengaytirmoqda",
+    "summary": "Targa kompaniyasi Kinetikni 13 milliard dollarga sotib olib, Permian havzasidagi mavqeini 25% dan ortiqqa kengaytirmoqda. Bu AI va LNG ehtiyojlarini qondirishga qaratilgan.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-11-30T19:58:49.000Z",
+    "created": "2026-11-30T21:36:12.581Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/11/30/targa-dominate-permian-ai-lng-13-billion-acquisition",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "698fdc55e277",
+    "slug": "jensenning-tatili-ai-sanoatining-zaifligini-korsatdi-698fdc",
+    "title": "Jensenning ta'tili AI sanoatining zaifligini ko'rsatdi",
+    "summary": "Jensenning 11 kunlik ta'tili odamlarni AI sanoatining zaifligiga e'tibor qaratishga undadi. Bu holat Silikon vodiysidagi kadrlar bo'limlari uchun muammo bo'lishi mumkin.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-11-30T10:15:00.000Z",
+    "created": "2026-11-30T21:36:12.581Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c145b6f5aac5",
+    "slug": "habr-ai-bu-qulay-yordamchi-ammo-xavfli-c145b6",
+    "title": "Habr: AI — bu qulay yordamchi, ammo xavfli",
+    "summary": "Habr nashri AI'ni sivilizatsiya uchun yomonlik, ammo shaxsiy foydalanishda qulay yordamchi deb hisoblaydi. Muallif neyron tarmoqlar rutinani kamaytirishini ta'kidladi.",
+    "tags": [
+      "tadqiqot",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-11-30T18:14:08.000Z",
+    "created": "2026-11-30T21:36:12.582Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114198",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6df371de287c",
     "slug": "ambarella-va-liquid-ai-agentik-aini-chekka-qurilmalarga-olib-6df371",
     "title": "Ambarella va Liquid AI agentik AI'ni chekka qurilmalarga olib keldi",
