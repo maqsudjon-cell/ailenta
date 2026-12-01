@@ -1,5 +1,98 @@
 [
   {
+    "id": "138a03ff88ec",
+    "slug": "suv-ayiqchasi-oqsili-dnkni-shikastlanishdan-asradi-138a03",
+    "title": "Suv ayiqchasi oqsili DNKni shikastlanishdan asradi",
+    "summary": "Tajribada inson nafas yo'llari hujayralari sekinyurarning Dsup oqsilini ishlab chiqarganda DNK kamroq zarar ko'rdi. O'smaga qarshi dori ta'siriga qaramay, hujayralar odatdagidek bo'linishda davom etgan.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-01T06:00:24.000Z",
+    "created": "2026-12-01T07:36:24.137Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/01/suv-ayiqchasi-oqsili-opka-hujayralarining-dnksini-asradi-62962",
+      "title": "«Suv ayiqçasi» oqsili öpka hujayralarining DNKsini asradi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c5d3fa7efc46",
+    "slug": "ozbekistonda-haqsiz-stajirovka-tizimi-taklif-qilindi-c5d3fa",
+    "title": "O'zbekistonda haqsiz stajirovka tizimi taklif qilindi",
+    "summary": "O'zbekistonda uch oygacha maosh to'lanmaydigan stajirovka tizimini joriy etish taklif etilmoqda. Shuningdek, xodimlarni SMS orqali ishdan bo'shatish hamda masofaviy ta'lim oluvchilarga o'quv ta'tili berish ko'zda tutilgan.",
+    "tags": [
+      "O'zbekiston",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-01T06:30:38.000Z",
+    "created": "2026-12-01T07:36:32.456Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/01/uch-oygacha-ish-haqi-tolanmaydigan-stajyorlik-tizimini-joriy-etish-taklif-qilinmoqda-62958",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d7e0eb7574ce",
+    "slug": "huawei-cloud-ascend-950-xizmatini-xorijda-ishga-tushirdi-d7e0eb",
+    "title": "Huawei Cloud Ascend 950 xizmatini xorijda ishga tushirdi",
+    "summary": "Huawei Cloud 30-noyabr kuni Lingqu Ascend 950 klaster xizmatini xorijda tijorat maqsadida taqdim eta boshladi. Xu Chjijun ta'minotda Xitoy bozori birinchi o'rinda turishini va 950DT modeli hali sinovda ekanini bildirdi.",
+    "tags": [
+      "bulut",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 24,
+    "published": "2026-12-01T07:10:16.000Z",
+    "created": "2026-12-01T07:36:32.456Z",
+    "coverage": 2,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/huawei-cloud-lingqu-ascend-950-overseas-commercial-service",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "TechNode",
+        "url": "https://technode.com/2026/12/01/huawei-cloud-brings-ascend-950-ai-computing-service-to-overseas-markets"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "8e3692b03c6b",
+    "slug": "angliya-davlat-xizmatlariga-ai-mutaxassislari-biriktiriladi-8e3692",
+    "title": "Angliya davlat xizmatlariga AI mutaxassislari biriktiriladi",
+    "summary": "Buyuk Britaniya hukumati beshta shaharga 2,5 million funtdan mablag' ajratdi. Tizim doirasida sun'iy intellekt mutaxassislari tibbiyot, uy-joy va ijtimoiy xizmatlarni bog'lovchi vositalar ishlab chiqadi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-01T06:00:15.000Z",
+    "created": "2026-12-01T07:36:32.456Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "fbb16e5389a5",
     "slug": "reonic-yashil-energiya-ai-loyihasiga-40-mln-yevro-jalb-qildi-fbb16e",
     "title": "Reonic yashil energiya AI loyihasiga 40 mln yevro jalb qildi",
