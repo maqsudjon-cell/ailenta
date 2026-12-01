@@ -1,5 +1,112 @@
 [
   {
+    "id": "2cc9e25c4e1f",
+    "slug": "suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2",
+    "title": "Sun'iy intellekt ilm-fanni o'zgartirmoqda",
+    "summary": "AI olimlarga matematikadan biologiyagacha bo'lgan ilmiy muammolarni hal qilishda yordam bermoqda. Bu natijalar ilm-fan tarixida yangi bosqichni boshlab berdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 51,
+    "published": "2026-12-01T05:44:51.000Z",
+    "created": "2026-12-01T15:43:26.806Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pivot",
+      "url": "https://pivot.uz/uz/suniy-intellekt-ilm-fanni-qanday-ozgartirdi-va-kelajakda-nimalar-kutmoqda",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8240c66d1894",
+    "slug": "squashfs-ai-bilan-bogliq-muammolarni-tuzatdi-8240c6",
+    "title": "Squashfs AI bilan bog'liq muammolarni tuzatdi",
+    "summary": "Squashfs fayl tizimi AI bilan bog'liq ko'plab muammolar va uslubiy kamchiliklarni bartaraf etdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 22.1,
+    "published": "2026-12-01T12:13:00.000Z",
+    "created": "2026-12-01T15:43:26.806Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "35bfd60a1ce7",
+    "slug": "ai-nobelga-loyiq-izlanishlarni-kengaytirishi-mumkin-35bfd6",
+    "title": "AI Nobelga loyiq izlanishlarni kengaytirishi mumkin",
+    "summary": "Nature nashrining xabar berishicha, sun'iy intellekt Nobel mukofotiga loyiq ilmiy izlanishlar doirasini kengaytirishi mumkin.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 21.6,
+    "published": "2026-12-01T00:00:00.000Z",
+    "created": "2026-12-01T15:43:26.806Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-03908-0",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3a48608b1aaf",
+    "slug": "ai-yaratgan-molekulalar-samaradorligi-soroq-ostida-3a4860",
+    "title": "AI yaratgan molekulalar samaradorligi so'roq ostida",
+    "summary": "AI tomonidan yaratilgan molekulalar ta'sirchan ko'rinsa-da, ularning amalda qanchalik tez-tez ishlashi haqida savollar tug'ilmoqda.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 21.6,
+    "published": "2026-12-01T00:00:00.000Z",
+    "created": "2026-12-01T15:43:26.807Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-03887-2",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "39c5aa0c0843",
+    "slug": "autofa-aini-maqsadli-takomillashtirishga-intilish-39c5aa",
+    "title": "AutoFA: AI'ni maqsadli takomillashtirishga intilish",
+    "summary": "Hugging Face AutoFA loyihasi AI'ni maqsadli ravishda takomillashtirishga qaratilgan.",
+    "tags": [
+      "Hugging Face",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19.5,
+    "published": "2026-11-30T13:56:10.000Z",
+    "created": "2026-12-01T15:43:26.807Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f0054d0cac2e",
     "slug": "janubiy-koreya-eksporti-1-trillion-dollarga-yetdi-f0054d",
     "title": "Janubiy Koreya eksporti 1 trillion dollarga yetdi",

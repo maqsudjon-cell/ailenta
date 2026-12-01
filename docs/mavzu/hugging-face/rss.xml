@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/hugging-face/</link>
   <description>&quot;Hugging Face&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 01 Dec 2026 15:12:03 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 15:56:32 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/hugging-face/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AutoFA: AI'ni maqsadli takomillashtirishga intilish</title>
+    <link>https://ailenta.uz/x/autofa-aini-maqsadli-takomillashtirishga-intilish-39c5aa/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/autofa-aini-maqsadli-takomillashtirishga-intilish-39c5aa/</guid>
+    <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
+    <description>Hugging Face AutoFA loyihasi AI'ni maqsadli ravishda takomillashtirishga qaratilgan.</description>
+    <category>Hugging Face</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/autofa-aini-maqsadli-takomillashtirishga-intilish-39c5aa.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/autofa-aini-maqsadli-takomillashtirishga-intilish-39c5aa.jpg"/>
+  </item>
   <item>
     <title>GGUF modellarida kvantlash usullari tushuntirildi</title>
     <link>https://ailenta.uz/x/gguf-modellarida-kvantlash-usullari-tushuntirildi-8e7302/</link>
@@ -296,16 +306,6 @@
     <category>Hugging Face</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/350m-model-tuzilmali-natijalar-uchun-takomillashtirildi-450207.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/350m-model-tuzilmali-natijalar-uchun-takomillashtirildi-450207.jpg"/>
-  </item>
-  <item>
-    <title>Nvidia Hugging Face'ni 14 milliard dollarga sotib olmoqchi</title>
-    <link>https://ailenta.uz/x/nvidia-hugging-faceni-14-milliard-dollarga-sotib-olmoqchi-723b1e/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/nvidia-hugging-faceni-14-milliard-dollarga-sotib-olmoqchi-723b1e/</guid>
-    <pubDate>Wed, 02 Sep 2026 04:06:00 GMT</pubDate>
-    <description>Nvidia kompaniyasi Hugging Face'ni 14 milliard dollarga sotib olishni maqsad qilgan. Bu harakat token inferensiyasiga bo'lgan talab ortib borayotgan bir paytda amalga oshirilmoqda.</description>
-    <category>Nvidia</category><category>Hugging Face</category>
-    <media:content url="https://ailenta.uz/og/nvidia-hugging-faceni-14-milliard-dollarga-sotib-olmoqchi-723b1e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/nvidia-hugging-faceni-14-milliard-dollarga-sotib-olmoqchi-723b1e.jpg"/>
   </item>
 </channel>
 </rss>
