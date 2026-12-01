@@ -1,5 +1,136 @@
 [
   {
+    "id": "d04e785ad8fe",
+    "slug": "kanada-ham-ai-hujumlariga-uchraganini-tan-oldi-d04e78",
+    "title": "Kanada ham AI hujumlariga uchraganini tan oldi",
+    "summary": "Kanada, Buyuk Britaniya va Yevropa Komissiyasi sun'iy intellekt yordamida amalga oshirilgan kiberhujumlar qurboni bo'lganini ma'lum qildi. Kanadaning o'qotar qurollar va harbiy mahsulotlar import/eksport tizimi buzilgan.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-01T17:23:00.000Z",
+    "created": "2026-12-01T18:36:27.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "38c6f5b03138",
+    "slug": "meta-muse-charm-ai-gadjetini-sotuvga-chiqardi-38c6f5",
+    "title": "Meta Muse Charm AI gadjetini sotuvga chiqardi",
+    "summary": "Meta kompaniyasi o'zining Muse Charm nomli AI gadjetini taqdim etdi. Uning narxi 299 dollar bo'lib, Meta do'konlarida sotuvga chiqariladi. Bu kichik ekranli gadjet AI agenti orqali buyurtma berish imkonini beradi.",
+    "tags": [
+      "Meta",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-01T17:34:13.000Z",
+    "created": "2026-12-01T18:36:27.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "77def88138ba",
+    "slug": "cursor-grok-build-deb-qayta-nomlanishi-tanqid-qilindi-77def8",
+    "title": "Cursor Grok Build deb qayta nomlanishi tanqid qilindi",
+    "summary": "SpaceXSI kompaniyasi Cursor nomini Grok Build deb o'zgartirishi texnologiya ixlosmandlari tomonidan tanqid qilindi. Ba'zilar Grokni \"eski, tarafkash va zamonaviy emas\" deb atadi.",
+    "tags": [
+      "xAI",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T17:25:19.000Z",
+    "created": "2026-12-01T18:36:27.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/elon-musk-cursor-rebrand-grok-build-skepticism-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8ab2c2cf5ea2",
+    "slug": "bytedance-seed-audio-1-5-modelini-ishga-tushirdi-8ab2c2",
+    "title": "ByteDance Seed Audio 1.5 modelini ishga tushirdi",
+    "summary": "ByteDance 30-noyabr kuni Seed Audio 1.5 modelini chiqardi. U video orqali boshqariladigan generatsiya, alohida audio treklarni qo'llab-quvvatlaydi va olti daqiqagacha audio yaratishi mumkin. Model kino, reklama va audiokitoblar kabi sohalarga mo'ljallangan.",
+    "tags": [
+      "ByteDance",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T06:58:17.000Z",
+    "created": "2026-12-01T18:36:27.628Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e5ee215d76d8",
+    "slug": "doubao-work-dreamina-plaginlarini-qoshdi-e5ee21",
+    "title": "Doubao Work Dreamina plaginlarini qo'shdi",
+    "summary": "Doubao Work platformasi 30-noyabr kuni Dreamina va Dreamina qisqa drama plaginlarini qo'shdi. Bu yangi model emas, balki mavjud mahsulotga qo'shimcha funksiyalar hisoblanadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 13.2,
+    "published": "2026-12-01T02:08:28.000Z",
+    "created": "2026-12-01T18:36:27.629Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/doubao-work-exclusive-dreamina-short-drama-plugins",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a46f4421cbba",
+    "slug": "openid-foundation-ai-agentlar-uchun-guruh-tuzdi-a46f44",
+    "title": "OpenID Foundation AI agentlar uchun guruh tuzdi",
+    "summary": "OpenID Foundation AI agentlarining identifikatsiyasi bo'yicha Agent Auth ishchi guruhini tuzdi. Guruh AI agenti kimning nomidan harakat qilayotganini va unga qanday operatsiyalarga ruxsat berilganini aniqlash usullarini ishlab chiqadi.",
+    "tags": [
+      "agentlar",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-01T17:32:20.000Z",
+    "created": "2026-12-01T18:36:27.629Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114470",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8571a5d69007",
     "slug": "ai-shifrlashni-buzishga-yaqinlashmoqda-8571a5",
     "title": "AI shifrlashni buzishga yaqinlashmoqda",
