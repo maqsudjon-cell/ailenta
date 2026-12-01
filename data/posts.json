@@ -1,5 +1,225 @@
 [
   {
+    "id": "5f01b7583fa2",
+    "slug": "andy-burnham-ai-bo-yicha-qo-mita-yig-ilishida-ishtirok-etdi-5f01b7",
+    "title": "Andy Burnham AI bo‘yicha qo‘mita yig‘ilishida ishtirok etdi",
+    "summary": "Bosh vazir Andy Burnham qo‘mita yig‘ilishida sun'iy intellekt masalalarini muhokama qildi. U AI rivojlanishi bo‘yicha xavotirlarni bildirdi, ammo vahima qo‘zg‘atishni istamasligini ta’kidladi.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19.5,
+    "published": "2026-11-30T19:12:22.000Z",
+    "created": "2026-12-01T16:05:05.782Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
+      "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1a479cb66aed",
+    "slug": "o-zbekistonda-ai-axborot-makoni-monitoring-platformasi-1a479c",
+    "title": "O‘zbekistonda AI axborot makoni monitoring platformasi",
+    "summary": "O‘zbekistonda “Obsera” nomli platforma yaratildi. U sun’iy intellekt yordamida Telegram’dagi 70 ming kanal va 36 ming guruhni monitoring qila oladi. Platforma audio va videomateriallardan kerakli axborotni izlab topish imkonini beradi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-01T13:15:31.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "42e75c4eeacc",
+    "slug": "openai-ai-xavfsizligi-standartlari-bo-yicha-taklif-kiritdi-42e75c",
+    "title": "OpenAI AI xavfsizligi standartlari bo‘yicha taklif kiritdi",
+    "summary": "OpenAI sun'iy intellekt xavfsizligi bo‘yicha umumiy standartlar uchun boshlang‘ich nuqtani taklif qildi. Maqsad – AI imkoniyatlari oshgani sari odamlar nazoratni saqlab qolishini ta’minlash.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 24.8,
+    "published": "2026-11-30T00:00:00.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a99342d3962c",
+    "slug": "generativ-ai-yordamida-to-qimalarni-rekonstruksiya-qilish-a99342",
+    "title": "Generativ AI yordamida to‘qimalarni rekonstruksiya qilish",
+    "summary": "Nature nashri generativ sun'iy intellekt yordamida to‘qimalarni rekonstruksiya qilish bo‘yicha tadqiqot haqida xabar berdi. Bu AI'ning tibbiyot sohasidagi yangi imkoniyatlarini ko‘rsatadi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 21.4,
+    "published": "2026-12-01T00:00:00.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41592-026-03332-2",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d72bab6d9ab7",
+    "slug": "ai-rahbarlari-muvofiqlashtirilgan-sekinlashuvni-talab-qilmoq-d72bab",
+    "title": "AI rahbarlari muvofiqlashtirilgan sekinlashuvni talab qilmoqda",
+    "summary": "Anthropic va OpenAI kompaniyalari sun'iy intellekt rivojlanishini muvofiqlashtirilgan holda sekinlashtirishga chaqirmoqda. Biroq, bu harakat katta xarajatlarga olib kelishi mumkin.",
+    "tags": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "importance": 4,
+    "score": 21,
+    "published": "2026-12-01T13:32:40.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/anthropic-openai-ai-slowdown-costs-amodei-altman-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0540a5a85398",
+    "slug": "crowdgpt-hamkorlikda-o-qitilgan-ai-modeli-0540a5",
+    "title": "CrowdGPT – hamkorlikda o‘qitilgan AI modeli",
+    "summary": "Hacker News hamkorlikda o‘qitilgan CrowdGPT nomli sun'iy intellekt modeli haqida xabar berdi. Bu model jamoaviy sa’y-harakatlar bilan yaratilgan AI yondashuvini ifodalaydi.",
+    "tags": [
+      "tadqiqot",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 19.7,
+    "published": "2026-11-30T19:48:01.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://crowdgpt.net",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "81444a97e489",
+    "slug": "etsy-bosh-direktori-ai-qoidalarini-qayta-yozdi-81444a",
+    "title": "Etsy bosh direktori AI qoidalarini qayta yozdi",
+    "summary": "Etsy bosh direktori sotuvchilar noroziligidan so‘ng AI qoidalarini o‘zgartirdi. Ba’zi sotuvchilar bozorga qaytishni istamayapti, bu ularning daromadiga ta’sir qilmoqda.",
+    "tags": [
+      "biznes",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-01T15:26:23.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3b019f59db59",
+    "slug": "opus-5-5-eng-takabbur-model-deb-topildi-3b019f",
+    "title": "Opus 5.5 eng takabbur model deb topildi",
+    "summary": "Hacker News xabariga ko‘ra, Opus 5.5 modeli eng takabbur deb topildi. Bu AI modelining xususiyatlari va uning foydalanuvchilar bilan o‘zaro munosabati haqida muhokamalar boshlandi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 17.2,
+    "published": "2026-11-30T22:54:47.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "042396d3a254",
+    "slug": "foodmarble-ai-bilan-ichak-mikrobiomiga-8-9m-jalb-qildi-042396",
+    "title": "FoodMarble AI bilan ichak mikrobiomiga 8.9M$ jalb qildi",
+    "summary": "FoodMarble startapi nafas testlari va AI yordamida ichak mikrobiomini o‘rganish uchun 8.9 million dollar sarmoya yig‘di. Kompaniya uy sharoitida va klinikada foydalanish uchun qurilmalar taklif etadi.",
+    "tags": [
+      "tibbiyot",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-01T14:00:00.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0489663c74d1",
+    "slug": "openai-codex-brauzer-va-ish-stolini-boshqara-oladi-048966",
+    "title": "OpenAI Codex brauzer va ish stolini boshqara oladi",
+    "summary": "OpenAI'ning Codex kodlash agenti endi Codex Cloud ichida brauzer va ish stolini boshqara oladi. Bu unga veb-ilovalarni avtonom tarzda yaratish va sinovdan o‘tkazish imkonini beradi.",
+    "tags": [
+      "OpenAI",
+      "agentlar"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-01T12:28:12.000Z",
+    "created": "2026-12-01T16:05:22.239Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2cc9e25c4e1f",
     "slug": "suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2",
     "title": "Sun'iy intellekt ilm-fanni o'zgartirmoqda",
