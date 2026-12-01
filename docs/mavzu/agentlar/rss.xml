@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 01 Dec 2026 20:16:43 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:14:32 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agent uy laboratoriyasini boshqarishga o'rgatildi</title>
+    <link>https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</guid>
+    <pubDate>Tue, 01 Dec 2026 18:45:55 GMT</pubDate>
+    <description>Bir foydalanuvchi uy laboratoriyasi infratuzilmasini boshqarishni AI agentiga topshirdi. Bu Kubernetes klasterini joylashtirishdan tortib, disk nosozliklarini diagnostika qilishgacha bo'lgan vazifalarni o'z ichiga oladi.</description>
+    <category>agentlar</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg"/>
+  </item>
   <item>
     <title>Meta Muse Charm AI gadjetini sotuvga chiqardi</title>
     <link>https://ailenta.uz/x/meta-muse-charm-ai-gadjetini-sotuvga-chiqardi-38c6f5/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/ai-agentlari-inson-vositasisiz-muloqot-qilishi-f01971.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-agentlari-inson-vositasisiz-muloqot-qilishi-f01971.jpg"/>
-  </item>
-  <item>
-    <title>AI agentlari korxona tarmoqlariga yuklamani oshirmoqda</title>
-    <link>https://ailenta.uz/x/ai-agentlari-korxona-tarmoqlariga-yuklamani-oshirmoqda-a1954c/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlari-korxona-tarmoqlariga-yuklamani-oshirmoqda-a1954c/</guid>
-    <pubDate>Tue, 24 Nov 2026 15:15:16 GMT</pubDate>
-    <description>Kompaniyalar sun'iy intellektni joriy etishi bilan korxona tarmoqlari katta bosim ostida qolmoqda. AI agentlari tomonidan bajariladigan vazifalar odamlar tomonidan bajarilganiga nisbatan 450% ko‘proq tarmoq trafigini hosil qiladi.</description>
-    <category>biznes</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/ai-agentlari-korxona-tarmoqlariga-yuklamani-oshirmoqda-a1954c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-agentlari-korxona-tarmoqlariga-yuklamani-oshirmoqda-a1954c.jpg"/>
   </item>
 </channel>
 </rss>

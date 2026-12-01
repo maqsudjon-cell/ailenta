@@ -1,5 +1,135 @@
 [
   {
+    "id": "4d761ffe92f8",
+    "slug": "david-fincher-va-alanis-morissette-ai-ishlatgani-muxlislarni-4d761f",
+    "title": "David Fincher va Alanis Morissette AI ishlatgani muxlislarni g'azablantirdi",
+    "summary": "Rejissyor David Fincher va qo'shiqchi Alanis Morissettening sun'iy intellektdan foydalanishlari muxlislar tomonidan norozilik bilan kutib olindi. Ular o'zlarini xiyonatga uchragandek his qilishmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-01T16:08:37.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e3c7aefbd904",
+    "slug": "cisa-aqsh-hukumatiga-ai-hujumlari-haqida-ogohlantirdi-e3c7ae",
+    "title": "CISA AQSh hukumatiga AI hujumlari haqida ogohlantirdi",
+    "summary": "CISA AQSh hukumati va muhim infratuzilma tizimlariga ko'plab AI hujumlari bo'lganidan ogohlantirdi. Bu ogohlantirish Buyuk Britaniya va Kanadaning shunga o'xshash bayonotlaridan keyin berildi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-01T19:15:38.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e0c5c7bb92c3",
+    "slug": "at-protocol-spaces-ommaviy-beta-versiyasini-ishga-tushirdi-e0c5c7",
+    "title": "AT Protocol Spaces ommaviy beta-versiyasini ishga tushirdi",
+    "summary": "AT Protocol o'zining Spaces ommaviy beta-versiyasini ishga tushirdi. Bu yangi funksiya shaxsiy va tanlab olingan ma'lumotlarni almashish imkonini beradi.",
+    "tags": [
+      "maxfiylik",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T20:48:54.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6c0696c069c3",
+    "slug": "narwal-robot-tozalagichlari-ozini-tozalashni-talab-qiladi-6c0696",
+    "title": "Narwal robot tozalagichlari o'zini tozalashni talab qiladi",
+    "summary": "Narwal robot tozalagichlari polni yuvgandan so'ng, ularning nam padlarini qo'lda yuvish kerak bo'ladi. Bu uy ishlarini yengillashtirish uchun sotib olingan mashinaning noqulay tomonidir.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T09:55:33.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/01/narwal-stop-cleaning-the-cleaner-hong-kong-ipo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f76f6ce3b9cb",
+    "slug": "ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c",
+    "title": "AI agent uy laboratoriyasini boshqarishga o'rgatildi",
+    "summary": "Bir foydalanuvchi uy laboratoriyasi infratuzilmasini boshqarishni AI agentiga topshirdi. Bu Kubernetes klasterini joylashtirishdan tortib, disk nosozliklarini diagnostika qilishgacha bo'lgan vazifalarni o'z ichiga oladi.",
+    "tags": [
+      "agentlar",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-01T18:45:55.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1104714",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "941ada65bdfc",
+    "slug": "prinston-olimlari-jonli-miya-hujayrali-kompyuter-yaratdi-941ada",
+    "title": "Prinston olimlari jonli miya hujayrali kompyuter yaratdi",
+    "summary": "Prinston universiteti tadqiqotchilari jonli kalamush miya hujayralari va ilg'or elektronikani birlashtirgan yangi hisoblash qurilmasini ishlab chiqdi. Ular biologik neyron tarmoqlarni hisoblash usullari bilan birlashtirib, tizimni tasvirlarni aniqlashga o'rgatishdi.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 5,
+    "score": 11,
+    "published": "2026-12-01T18:42:55.000Z",
+    "created": "2026-12-01T21:06:09.824Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114726",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d04e785ad8fe",
     "slug": "kanada-ham-ai-hujumlariga-uchraganini-tan-oldi-d04e78",
     "title": "Kanada ham AI hujumlariga uchraganini tan oldi",
