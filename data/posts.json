@@ -1,5 +1,115 @@
 [
   {
+    "id": "6c228023d2bc",
+    "slug": "anthropic-server-dasturiy-taminotidagi-zaiflikni-tuzatdi-6c2280",
+    "title": "Anthropic server dasturiy ta'minotidagi zaiflikni tuzatdi",
+    "summary": "Anthropic server dasturiy ta'minotida 18 yillik zaiflikni aniqladi va uni tuzatdi. Bu kompaniyaning kiberxavfsizlikka e'tiborini ko'rsatadi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-11-30T17:22:46.000Z",
+    "created": "2026-12-01T03:39:15.226Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8b00dd117420",
+    "slug": "kanada-ai-yordamida-kiberhujumdan-ogohlantirdi-8b00dd",
+    "title": "Kanada AI yordamida kiberhujumdan ogohlantirdi",
+    "summary": "Kanada hukumati raqamli tarmoqlarida AI vositalari ishtirokidagi ruxsatsiz faoliyatni aniqladi. Ba'zi davlat veb-saytlari va xizmatlari vaqtincha ishlamay qolishi mumkin.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-01T03:19:08.000Z",
+    "created": "2026-12-01T03:39:15.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c7381d6e0cad",
+    "slug": "aqsh-xitoyning-yangi-qoidalari-xavfini-oshirdi-c7381d",
+    "title": "AQSh Xitoyning yangi qoidalari xavfini oshirdi",
+    "summary": "AQSh Xitoyning yangi qoidalari biznes uchun yuqori xavf tug'dirishi haqida ogohlantirdi. Bu ogohlantirish Nvidia bosh direktori Jensen Huangning rejalashtirilgan ko'rsatmasidan bir kun oldin berildi.",
+    "tags": [
+      "siyosat",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-11-30T22:02:52.000Z",
+    "created": "2026-12-01T03:39:15.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8df0b8932ba2",
+    "slug": "artex-ai-pentesting-vositasi-ozini-buzishi-mumkin-8df0b8",
+    "title": "ARTEX AI pentesting vositasi o'zini buzishi mumkin",
+    "summary": "AI quvvatiga ega ARTEX pentesting vositasi xavfli bo'lishi bilan birga, o'zini buzishga qodir. Uning zaifligi ichki tarmoq manzillarini farqlay olmasligida.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-11-30T21:28:18.000Z",
+    "created": "2026-12-01T03:39:15.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0eeabd531799",
+    "slug": "core-scientific-1-1-mlrd-dollarlik-kredit-oldi-0eeabd",
+    "title": "Core Scientific 1.1 mlrd dollarlik kredit oldi",
+    "summary": "Core Scientific AI infratuzilmasini qurish uchun 1.1 milliard dollarlik ko'prik krediti oldi. Bu AI bilan bog'liq qarzlar bo'yicha yuqori daromadlar tufayli uzoq muddatli moliyalashtirish imkoniyatlari toraygan bir paytda amalga oshdi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-01T03:05:03.000Z",
+    "created": "2026-12-01T03:39:15.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261130/p55",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "17b173e0871d",
     "slug": "ai-sorovlarini-shifrlash-taklif-qilindi-17b173",
     "title": "AI so'rovlarini shifrlash taklif qilindi",
