@@ -1,5 +1,48 @@
 [
   {
+    "id": "94ad4cc88911",
+    "slug": "gumanoid-robotlarning-sanoatdagi-orni-ortmoqda-94ad4c",
+    "title": "Gumanoid robotlarning sanoatdagi o'rni ortmoqda",
+    "summary": "Gumanoid robotlar sanoat va logistika bozoriga kirib kelmoqda. The Economist tahliliga ko'ra, ularning AI bilan integratsiyasi ishlab chiqarish xarajatlariga ta'sir ko'rsatadi. Xitoy ushbu texnologiyani ishlab chiqarishda yetakchilik qilmoqda.",
+    "tags": [
+      "robototexnika",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-01T07:56:17.000Z",
+    "created": "2026-12-01T13:07:23.085Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pivot",
+      "url": "https://pivot.uz/uz/kelajak-zavodlarida-kim-ishlaydi-insonlarmi-yoki-robotlar",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0c44d5b9fd39",
+    "slug": "devid-fincher-filmda-ai-ishlatilganini-himoya-qildi-0c44d5",
+    "title": "Devid Fincher filmda AI ishlatilganini himoya qildi",
+    "summary": "Rejissyor Devid Fincher yangi filmida Bred Pitt parigini to'g'rilash uchun AI ishlatilganini himoya qildi. U kinematografiya yangi texnologiyalarni qabul qilishi kerakligini ta'kidladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-01T13:00:00.000Z",
+    "created": "2026-12-01T13:07:23.085Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0c5fae2b6a37",
     "slug": "dwp-kiberhujumi-ai-orqali-amalga-oshirilgani-aytildi-0c5fae",
     "title": "DWP kiberhujumi AI orqali amalga oshirilgani aytildi",
