@@ -1,5 +1,49 @@
 [
   {
+    "id": "306a8d7564e6",
+    "slug": "ozbekiston-vakillari-gonkongda-ai-boyicha-oqimoqda-306a8d",
+    "title": "O'zbekiston vakillari Gonkongda AI bo'yicha o'qimoqda",
+    "summary": "O'zbekiston davlat tashkilotlarining 39 nafar rahbari va mutaxassisi Gonkongda sun'iy intellekt va kiberxavfsizlik bo'yicha ta'lim olmoqda.",
+    "tags": [
+      "O'zbekiston",
+      "ta'lim"
+    ],
+    "importance": 4,
+    "score": 44,
+    "published": "2026-12-01T09:10:00.000Z",
+    "created": "2026-12-01T09:40:49.098Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/%C3%B6zbekiston-davlat-organlarining-39-nafar-vakili-gonkongda-talim-olmoqda",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ea156abbc080",
+    "slug": "nvidia-rahbari-aqsh-qonunchilari-oldida-soroqqa-tutiladi-ea156a",
+    "title": "Nvidia rahbari AQSh qonunchilari oldida so'roqqa tutiladi",
+    "summary": "Nvidia bosh direktori Jensen Huang AQSh qonunchilari tomonidan so'roqqa tutiladi. Bu AI sanoatiga qarshi keng siyosiy norozilik va uning Xitoy josusi bilan aloqasi haqidagi iddaolar fonida yuz bermoqda.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 26,
+    "published": "2026-12-01T03:00:11.000Z",
+    "created": "2026-12-01T09:40:49.099Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0e0b1c5783ea",
     "slug": "ovoz-aktrisasi-ai-kompaniyalarga-ovozini-ijaraga-berib-darom-0e0b1c",
     "title": "Ovoz aktrisasi AI kompaniyalarga ovozini ijaraga berib daromad",
