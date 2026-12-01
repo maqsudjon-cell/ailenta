@@ -1,5 +1,158 @@
 [
   {
+    "id": "8571a5d69007",
+    "slug": "ai-shifrlashni-buzishga-yaqinlashmoqda-8571a5",
+    "title": "AI shifrlashni buzishga yaqinlashmoqda",
+    "summary": "Anthropic kompaniyasi shifrlash kodlarini buzgani haqidagi mish-mishlar fonida faqat \"nazariy\" yutuqni e'lon qildi. Bu AI'ning onlayn aloqa va ma'lumotlarni himoyalovchi shifrlashga yaqinlashayotganini ko'rsatadi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 30,
+    "published": "2026-12-01T16:47:02.000Z",
+    "created": "2026-12-01T17:05:23.431Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "09e6debc1770",
+    "slug": "ai-alkogolsiz-ichimliklarda-tam-oxshashligini-topdi-09e6de",
+    "title": "AI alkogolsiz ichimliklarda ta'm o'xshashligini topdi",
+    "summary": "Mashinani o'rganish modellari alkogolsiz ichimliklarda alkogol ta'mini beruvchi birikmalarni aniqladi. Bu tadqiqot ichimlik sanoatida yangi imkoniyatlar yaratishi mumkin.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-01T00:00:00.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41467-026-79234-w",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5a8aa9d4d46e",
+    "slug": "mark-cuban-aiga-qarshi-ishchilar-ofisda-qolib-ketadi-5a8aa9",
+    "title": "Mark Cuban: AIga qarshi ishchilar ofisda qolib ketadi",
+    "summary": "Milliarder Mark Cuban AIga qarshi chiqqan ishchilarni ofisda qolib ketishdan ogohlantirdi. Uning so'zlariga ko'ra, texnologiyani o'zlashtirganlar yaxshiroq ish-hayot muvozanatiga erishadi.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-01T15:32:34.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/01/billionaire-mark-cuban-warns-workers-push-back-on-ai-stuck-at-the-office-tech-savvy-peers-more-work-life-balance",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "de85c4b56553",
+    "slug": "ai-ishni-bajaradi-ammo-boshliq-kerak-boladi-de85c4",
+    "title": "AI ishni bajaradi, ammo boshliq kerak bo'ladi",
+    "summary": "Johns Hopkins Business School professorlari AI ko'p ishlarni bajarishini ta'kidladi. Biroq, ular boshqaruv va rahbarlik uchun insonlar zarurligini qayd etdi.",
+    "tags": [
+      "mehnat bozori",
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-01T12:30:00.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/01/business-education-ai-mba-management-skills-johns-hopkins-carey",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "83e2a013e9e5",
+    "slug": "jensen-huang-guvohlikda-imtiyoz-talab-qilmadi-83e2a0",
+    "title": "Jensen Huang guvohlikda imtiyoz talab qilmadi",
+    "summary": "Manbalarga ko'ra, Oq uy Nvidia bosh direktori Jensen Huangga guvohlik paytida ijroiya imtiyozini talab qilishni buyurmagan. Ba'zi qonunchilar uning savollarga javob berishdan qochishidan xavotirda.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-01T16:45:01.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261201/p29",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "56de21806c86",
+    "slug": "gitex-global-dubayda-texnologiya-gigantlarini-birlashtirdi-56de21",
+    "title": "GITEX GLOBAL Dubayda texnologiya gigantlarini birlashtirdi",
+    "summary": "Dubayda 7-11 dekabr kunlari GITEX GLOBAL ko'rgazmasi bo'lib o'tmoqda. Unda Microsoft va Nvidia kabi AQSh gigantlari Huawei va Xitoy robototexnika ishlab chiqaruvchilari bilan birga ishtirok etmoqda.",
+    "tags": [
+      "Microsoft",
+      "Nvidia"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T16:01:18.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9846783286ae",
+    "slug": "valve-steam-next-fest-tadbirini-bekor-qildi-984678",
+    "title": "Valve Steam Next Fest tadbirini bekor qildi",
+    "summary": "Valve 2027-yil fevral oyiga rejalashtirilgan Steam Next Fest tadbirini bekor qildi. Kompaniya o'yinlar va tegishli kontentning sezilarli darajada ko'payishi sababli ko'rib chiqish jarayonini yaxshilashga vaqt ajratmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-01T11:48:41.000Z",
+    "created": "2026-12-01T17:05:23.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5f01b7583fa2",
     "slug": "andy-burnham-ai-bo-yicha-qo-mita-yig-ilishida-ishtirok-etdi-5f01b7",
     "title": "Andy Burnham AI bo‘yicha qo‘mita yig‘ilishida ishtirok etdi",
