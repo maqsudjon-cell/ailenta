@@ -1,5 +1,47 @@
 [
   {
+    "id": "df5b0278531c",
+    "slug": "ovoz-chiqarmay-matn-yozuvchi-quloqchin-yaratilmoqda-df5b02",
+    "title": "Ovoz chiqarmay matn yozuvchi quloqchin yaratilmoqda",
+    "summary": "San-Fransiskodagi startap pichirlab aytilgan so'zlarni matnga aylantiruvchi quloqchin ishlab chiqish uchun 93,5 million dollar jalb qildi. Loyiha ovozsiz diktovka qilish bozorida Apple bilan raqobatlashadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-01T10:03:57.000Z",
+    "created": "2026-12-01T11:08:01.254Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2249e41e1569",
+    "slug": "kaliforniya-rasmiysi-chat-botlarni-nazoratga-olmoqda-2249e4",
+    "title": "Kaliforniya rasmiysi chat-botlarni nazoratga olmoqda",
+    "summary": "Kaliforniyaning yangi agentligi rahbari Rohit Chopra sun'iy intellekt va chat-botlar faoliyatini tartibga solishini ma'lum qildi. U iste'molchilar huquqlarini himoya qilish va yirik korporatsiyalarni nazorat qilish niyatida.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-01T11:00:51.000Z",
+    "created": "2026-12-01T11:08:01.254Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "306a8d7564e6",
     "slug": "ozbekiston-vakillari-gonkongda-ai-boyicha-oqimoqda-306a8d",
     "title": "O'zbekiston vakillari Gonkongda AI bo'yicha o'qimoqda",
