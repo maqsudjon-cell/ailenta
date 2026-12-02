@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>AI Lenta — dasturlash</title>
+  <link>https://ailenta.uz/mavzu/dasturlash/</link>
+  <description>&quot;dasturlash&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
+  <language>uz</language>
+  <lastBuildDate>Wed, 02 Dec 2026 09:20:04 GMT</lastBuildDate>
+  <atom:link href="https://ailenta.uz/mavzu/dasturlash/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Eski kodlar bazasida AI agentlarini kod yozishga o'rgatish</title>
+    <link>https://ailenta.uz/x/eski-kodlar-bazasida-ai-agentlarini-kod-yozishga-orgatish-9d3eba/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/eski-kodlar-bazasida-ai-agentlarini-kod-yozishga-orgatish-9d3eba/</guid>
+    <pubDate>Wed, 02 Dec 2026 07:01:23 GMT</pubDate>
+    <description>Ko'p yillik tarixga ega yirik loyihalarda AI agentlari turlicha yondashuvlarni qo'llashi mumkin. Jamoalar ularni loyiha standartlariga mos kod yozishga o'rgatish yo'llarini izlamoqda.</description>
+    <category>dasturlash</category>
+    <media:content url="https://ailenta.uz/og/eski-kodlar-bazasida-ai-agentlarini-kod-yozishga-orgatish-9d3eba.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/eski-kodlar-bazasida-ai-agentlarini-kod-yozishga-orgatish-9d3eba.jpg"/>
+  </item>
+  <item>
+    <title>raea: JSX yordamida Rustda animatsiyalar yaratish imkoniyati</title>
+    <link>https://ailenta.uz/x/raea-jsx-yordamida-rustda-animatsiyalar-yaratish-imkoniyati-9fb1ed/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/raea-jsx-yordamida-rustda-animatsiyalar-yaratish-imkoniyati-9fb1ed/</guid>
+    <pubDate>Thu, 12 Nov 2026 08:37:47 GMT</pubDate>
+    <description>raea platformasi 9-noyabrda ishga tushirildi. U React yordamida sahnalarni yozish va Bevy o‘yin dvigateli orqali Rustda kadrlar chizish imkonini beradi. Bu brauzersiz animatsiyalar yaratishga mo‘ljallangan.</description>
+    <category>tadqiqot</category><category>dasturlash</category>
+    <media:content url="https://ailenta.uz/og/raea-jsx-yordamida-rustda-animatsiyalar-yaratish-imkoniyati-9fb1ed.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/raea-jsx-yordamida-rustda-animatsiyalar-yaratish-imkoniyati-9fb1ed.jpg"/>
+  </item>
+  <item>
+    <title>Loyihalar kontekstini repozitoriyda saqlash usuli</title>
+    <link>https://ailenta.uz/x/loyihalar-kontekstini-repozitoriyda-saqlash-usuli-0091e9/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/loyihalar-kontekstini-repozitoriyda-saqlash-usuli-0091e9/</guid>
+    <pubDate>Wed, 04 Nov 2026 17:55:31 GMT</pubDate>
+    <description>Habr nashri muallifi loyiha kontekstini chatda emas, repozitoriyda saqlashni taklif qildi. U &quot;GRACE&quot; metodikasiga asoslangan &quot;doubled-graph&quot; utilitasini ishlab chiqqanini ma'lum qildi.</description>
+    <category>tadqiqot</category><category>dasturlash</category>
+    <media:content url="https://ailenta.uz/og/loyihalar-kontekstini-repozitoriyda-saqlash-usuli-0091e9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/loyihalar-kontekstini-repozitoriyda-saqlash-usuli-0091e9.jpg"/>
+  </item>
+</channel>
+</rss>

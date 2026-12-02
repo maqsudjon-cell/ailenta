@@ -1,5 +1,91 @@
 [
   {
+    "id": "8f7b962d597c",
+    "slug": "ai-bumu-yaponiya-iqtisodiyotiga-ijobiy-tasir-korsatdi-8f7b96",
+    "title": "AI bumu Yaponiya iqtisodiyotiga ijobiy ta'sir ko'rsatdi",
+    "summary": "Sun'iy intellekt texnologiyalarining o'sishi Yaponiyadagi korporativ muhit va biznes faolligini yaxshiladi. Mutaxassislar mamlakatda ijobiy o'zgarishlar kuzatilayotganini qayd etdi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T08:00:00.000Z",
+    "created": "2026-12-02T09:06:57.435Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/02/ai-japan-hardware-tdk-olympus",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "058ac6903279",
+    "slug": "noutbukda-35b-olchamdagi-modelni-ishga-tushirish-sinaldi-058ac6",
+    "title": "Noutbukda 35B o'lchamdagi modelni ishga tushirish sinaldi",
+    "summary": "Dasturchi 8 GB video xotiraga ega noutbukda 35B o'lchamdagi modelni mahalliy tarzda ishga tushirdi. Buning uchun xotirani taqsimlash va maxsus usullardan foydalanishga to'g'ri keldi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-02T08:59:06.000Z",
+    "created": "2026-12-02T09:06:57.435Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114918",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "56577041dca9",
+    "slug": "ai-agentlarining-ozaro-aloqasi-va-xavfsizligi-organildi-565770",
+    "title": "AI agentlarining o'zaro aloqasi va xavfsizligi o'rganildi",
+    "summary": "Bir xil ma'lumotlar asosida o'qitilgan AI agentlari mustaqil ravishda bir xil xulosaga kelishi mumkin. Mutaxassislar ularning izolyatsiya qilingan muhitdagi xatti-harakatlarini tahlil qildi.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-02T08:20:49.000Z",
+    "created": "2026-12-02T09:06:57.435Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1112138",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9d3eba36f3e8",
+    "slug": "eski-kodlar-bazasida-ai-agentlarini-kod-yozishga-orgatish-9d3eba",
+    "title": "Eski kodlar bazasida AI agentlarini kod yozishga o'rgatish",
+    "summary": "Ko'p yillik tarixga ega yirik loyihalarda AI agentlari turlicha yondashuvlarni qo'llashi mumkin. Jamoalar ularni loyiha standartlariga mos kod yozishga o'rgatish yo'llarini izlamoqda.",
+    "tags": [
+      "dasturlash"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-02T07:01:23.000Z",
+    "created": "2026-12-02T09:06:57.435Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/yandex/articles/1114438",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d76c36bc17fe",
     "slug": "moldovaning-fintex-kompaniyasi-ozbekistonga-kirmoqchi-d76c36",
     "title": "Moldovaning fintex kompaniyasi O'zbekistonga kirmoqchi",
