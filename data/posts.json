@@ -1,5 +1,68 @@
 [
   {
+    "id": "7ddced5d3654",
+    "slug": "mxx-shifrlashni-tezroq-yangilashga-chaqirdi-7ddced",
+    "title": "MXX shifrlashni tezroq yangilashga chaqirdi",
+    "summary": "AQSh Milliy xavfsizlik agentligi shifrlashni yangilash jarayonini tezlashtirishni talab qildi. Bunga ilg'or sun'iy intellekt tadqiqotlari keltirib chiqarayotgan xavfsizlik xatarlari sabab bo'lmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-02T21:28:43.000Z",
+    "created": "2026-12-02T22:01:11.871Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "36d910decb39",
+    "slug": "mercury-3-tili-modellarining-tezligi-sinaldi-36d910",
+    "title": "Mercury 3 tili modellarining tezligi sinaldi",
+    "summary": "Mercury 3 diffuzion til modeli raqobatchilardan 4-8 barobar tezroq ishlashini va'da qilmoqda. Biroq minglab so'rovlar sinovi yuqori tezlik har doim ham vazifani tez hal qilishni anglatmasligini ko'rsatdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-02T19:10:16.000Z",
+    "created": "2026-12-02T22:01:11.871Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1108550",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fbf7f901be1d",
+    "slug": "suniy-intellekt-matematika-boshqotirmasini-yechdi-fbf7f9",
+    "title": "Sun'iy intellekt matematika boshqotirmasini yechdi",
+    "summary": "167 yildan beri yechilmagan matematika jumbog'i sun'iy intellekt yordamida hal qilingani ma'lum bo'ldi. Bu yutuq ilmiy doiralarda katta qiziqish uyg'otdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-02T16:32:01.000Z",
+    "created": "2026-12-02T22:01:11.871Z",
+    "coverage": 1,
+    "source": {
+      "name": "HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE5pc0F2NmVQX0ZsbXprZUlvZW4wTm5venNCMmMtUUlVd21Nblcxd0ZVOXRIR0ttc2ltM2dPRWFYaGhDOTh5TTFxalZtcHRZbjVMVG84bG5hdWlUbWlILU45dHN3RkhtUDRhUFRDTGVfOWM5dkFwelFKenhLTExJc2s2S2x5XzROaVdIRWVfZWxEMi1adWNWSkpLaWxyMEk4RUxPZzFnNEV3Wms",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6872adc311c3",
     "slug": "peloton-kompaniyasi-ish-jarayoniga-suniy-intellektni-kiritmo-6872ad",
     "title": "Peloton kompaniyasi ish jarayoniga sun'iy intellektni kiritmoqda",
