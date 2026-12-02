@@ -1,5 +1,47 @@
 [
   {
+    "id": "73bd85ce68ae",
+    "slug": "ai-multfilmlarining-inson-ruhiyatiga-tasiri-tushuntirildi-73bd85",
+    "title": "AI multfilmlarining inson ruhiyatiga ta'siri tushuntirildi",
+    "summary": "Psixolog internetda tarqalayotgan bema'ni syujetli videolar bolalar va kattalarga qanday ta'sir qilishini tushuntirdi. U bunday kontent nima uchun foyda keltirmasligini ma'lum qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-02T09:10:53.000Z",
+    "created": "2026-12-02T09:37:42.798Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/02/mevalar-ishtirokidagi-suniy-intellekt-multfilmlari-ruhiyatga-qanday-tasir-korsatadi-mutaxassis-izohi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "15bdad2e1628",
+    "slug": "saraton-davosini-izlash-uchun-cellgemma-modeli-yaratildi-15bdad",
+    "title": "Saraton davosini izlash uchun CellGemma modeli yaratildi",
+    "summary": "Saraton kasalligini davolashning yangi usullarini kashf qilishni tezlashtirish uchun CellGemma AI modeli taqdim etildi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 17.4,
+    "published": "2026-12-02T08:41:23.000Z",
+    "created": "2026-12-02T09:37:42.798Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://deepmind.google/models/gemma/cellgemma",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8f7b962d597c",
     "slug": "ai-bumu-yaponiya-iqtisodiyotiga-ijobiy-tasir-korsatdi-8f7b96",
     "title": "AI bumu Yaponiya iqtisodiyotiga ijobiy ta'sir ko'rsatdi",
