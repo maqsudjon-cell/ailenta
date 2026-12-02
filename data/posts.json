@@ -1,5 +1,135 @@
 [
   {
+    "id": "4bd014495a1d",
+    "slug": "informatika-oqituvchilari-uchun-suniy-intellekt-kurslari-4bd014",
+    "title": "Informatika o'qituvchilari uchun sun'iy intellekt kurslari",
+    "summary": "O'zbekistonda 18,5 mingga yaqin informatika o'qituvchisining sun'iy intellekt bo'yicha malakasi oshiriladi. 2026/2027-o'quv yilida 451 mingdan ortiq maktab o'qituvchisini kasbiy rivojlantirish ko'zda tutilgan.",
+    "tags": [
+      "O'zbekiston",
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-02T18:10:45.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/02/ozbekistonda-18-5-mingga-yaqin-informatika-oqituvchisining-suniy-intellekt-boyicha-malakasi-oshiriladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cfb9644291c9",
+    "slug": "anthropic-shifrlashni-yechishning-yangi-usulini-topdi-cfb964",
+    "title": "Anthropic shifrlashni yechishning yangi usulini topdi",
+    "summary": "Anthropic kompaniyasining hali ommaga chiqmagan modeli shifrlashda ishlatiladigan murakkab muammolarni yechishning nazariy usulini aniqladi. Mutaxassislar superintellekt boshqaruvi bo'yicha ogohlantirmoqda.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 27.2,
+    "published": "2026-12-01T18:32:33.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2bd9ccbce231",
+    "slug": "ari-kuschnir-suniy-intellekt-sanati-haqida-gapirdi-2bd9cc",
+    "title": "Ari Kuschnir sun'iy intellekt san'ati haqida gapirdi",
+    "summary": "Rejissyor Ari Kuschnir texnologiya olamining taniqli vakillarini retrofuturistik sahnalarda tasvirlovchi videolarini e'lon qildi. U sun'iy intellekt atrofidagi zidiyatlarni satirik tarzda ko'rsatadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T18:18:33.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/02/2026/filmmaker-ari-kuschnir-on-the-tension-in-ai-art",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7e0659777021",
+    "slug": "oyinchilar-ichak-kasalliklarini-organishga-yordam-berdi-7e0659",
+    "title": "O'yinchilar ichak kasalliklarini o'rganishga yordam berdi",
+    "summary": "Borderlands 3 o'yinchilari bakteriyalar DNK ketma-ketligini tahlil qilishda sun'iy intellekt agentlarini o'qitishga ko'maklashdi. Bu tadqiqot ichak kasalliklari aloqalarini ochishga qaratilgan.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T17:34:45.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2318694c78f8",
+    "slug": "kiberxavfsizlik-firmalari-hujum-qurbonlarini-rad-etmoqda-231869",
+    "title": "Kiberxavfsizlik firmalari hujum qurbonlarini rad etmoqda",
+    "summary": "Sun'iy intellekt yordamida uyushtiriladigan kiberhujumlar keskin ko'paydi. Oqibatda ko'plab kiberxavfsizlik kompaniyalari jabrlanganlarga yordam bera olmayotganini ma'lum qildi.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 16.6,
+    "published": "2026-12-02T16:23:29.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://msn.com/en-us/news/other/ar-AA2ixkub",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c9a8a31df6bb",
+    "slug": "suniy-intellekt-inson-miyasidan-farq-qilishi-aniqlandi-c9a8a3",
+    "title": "Sun'iy intellekt inson miyasidan farq qilishi aniqlandi",
+    "summary": "York universiteti tadqiqotiga ko'ra, sun'iy intellekt inson miyasiga o'ylangandan ancha kam o'xshaydi. Vizual ma'lumotlarni qayta ishlovchi modellarda kutilmagan zaifliklar topildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-02T17:28:05.000Z",
+    "created": "2026-12-02T18:35:47.693Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1115228",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "488644cd2609",
     "slug": "the-bitter-lesson-ate-your-ai-factory-488644",
     "title": "The Bitter Lesson Ate Your AI Factory",
