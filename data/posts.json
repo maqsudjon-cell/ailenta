@@ -1,5 +1,47 @@
 [
   {
+    "id": "f44406b05b07",
+    "slug": "insilico-rahbari-ai-yordamida-ogriq-qoldiruvchi-yaratdi-f44406",
+    "title": "Insilico rahbari AI yordamida og'riq qoldiruvchi yaratdi",
+    "summary": "Insilico kompaniyasi bosh direktori Alex Zhavoronkov sun'iy intellekt yordamida opiat bo'lmagan yangi og'riq qoldiruvchi dori yaratdi. Uning so'zlariga ko'ra, mazkur dori morfiy kabi kuchli bo'lib, uning nojo'ya ta'siriga ega emas.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T10:50:15.000Z",
+    "created": "2026-12-02T12:35:52.813Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b0cf9590b984",
+    "slug": "moonshot-ai-modeli-distillatsiyasi-haqida-xabar-berildi-b0cf95",
+    "title": "Moonshot AI modeli distillatsiyasi haqida xabar berildi",
+    "summary": "Reuters agentligining ma'lumotiga ko'ra, Moonshot AI o'z modellarini distillatsiya qilish ustida ishlamoqda. Ushbu jarayon kichikroq modellarni yaratish va ularning samaradorligini oshirishga qaratilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 2,
+    "published": "2026-12-01T04:32:03.000Z",
+    "created": "2026-12-02T12:35:52.813Z",
+    "coverage": 1,
+    "source": {
+      "name": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOakNaM2EyYTRNRHdBS3NLdHBOX1hEUUtHN2cwek40TzFCN1FzQnMxb3NFMURQQ2xCanZONHhLQlZsci1NcVc0VlNFNUR3VWVTeWNrWTg3cDlMVWRXcVFfWkJ5RFpyeDJQYzF2T2JyZ1JRWUJZY3FEZzM2YlR6bmp0NkV1bXNsQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d46db594b4d8",
     "slug": "ozbekistonda-minglab-milliy-atamalar-yaratish-taklif-etildi-d46db5",
     "title": "O'zbekistonda minglab milliy atamalar yaratish taklif etildi",
