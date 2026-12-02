@@ -1,5 +1,70 @@
 [
   {
+    "id": "deac1f5f54df",
+    "slug": "ilgor-modellar-ozini-yaxshilashga-ojizligi-aniqlandi-deac1f",
+    "title": "Ilg'or modellar o'zini yaxshilashga ojizligi aniqlandi",
+    "summary": "Yangi sinov to'plami bugungi kundagi eng ilg'or modellarning imkoniyatlaridagi kutilmagan zaif tomonlarni fosh qildi. Tadqiqot shuni ko'rsatdiki, modellar o'zini o'zi yaxshilash uchun hali yetarlicha harakat qilmayapti.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-02T19:38:13.000Z",
+    "created": "2026-12-02T23:01:29.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "223e860d2f0e",
+    "slug": "tsmc-yangi-avlod-optik-datchiklarini-ishlab-chiqarishga-tayy-223e86",
+    "title": "TSMC yangi avlod optik datchiklarini ishlab chiqarishga tayyor",
+    "summary": "Ayar va MediaTek kompaniyalarining ma'lum qilishicha, TSMC yangi avlod optik datchiklarini ishlab chiqarishni boshlashga to'liq tayyor. Optik ulanishlar yirikroq sun'iy intellekt tizimlari va ma'lumotlar markazlari uchun imkoniyat ochadi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-02T21:00:00.000Z",
+    "created": "2026-12-02T23:01:29.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fa1329d6fb7c",
+    "slug": "agentli-hujum-paytida-minglab-tolov-kartalari-ogirlandi-fa1329",
+    "title": "Agentli hujum paytida minglab to'lov kartalari o'g'irlandi",
+    "summary": "To'lov platformalariga uyushtirilgan agentli hujum oqibatida minglab to'lov kartalari va ularning CVV kodlari o'g'irlandi. Hodisa ayniqsa Ispaniya va Buyuk Britaniya mijozlariga ta'sir ko'rsatdi.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-02T20:23:33.000Z",
+    "created": "2026-12-02T23:01:29.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7ddced5d3654",
     "slug": "mxx-shifrlashni-tezroq-yangilashga-chaqirdi-7ddced",
     "title": "MXX shifrlashni tezroq yangilashga chaqirdi",
