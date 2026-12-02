@@ -1,5 +1,27 @@
 [
   {
+    "id": "c49dcbc83a40",
+    "slug": "ai2-tadqiqotlar-uchun-dr-tulu-2-modelini-chiqardi-c49dcb",
+    "title": "Ai2 tadqiqotlar uchun DR Tulu 2 modelini chiqardi",
+    "summary": "Allen Institute for AI to'rt milliard parametrga ega DR Tulu 2 tadqiqot agentini taqdim etdi. Yangi model 128 000 tokenlik kontekst oynasini qo'llab-quvvatlaydi.",
+    "tags": [
+      "tadqiqot",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-02T14:30:58.000Z",
+    "created": "2026-12-02T15:01:40.456Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/selectel/articles/1114986",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a78584fe2486",
     "slug": "modellarni-mahalliy-ishga-tushirish-maxfiylikni-taminlaydi-a78584",
     "title": "Modellarni mahalliy ishga tushirish maxfiylikni ta'minlaydi",
