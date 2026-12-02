@@ -1,5 +1,92 @@
 [
   {
+    "id": "488644cd2609",
+    "slug": "the-bitter-lesson-ate-your-ai-factory-488644",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "summary": "Hacker News platformasida e'lon qilingan maqolada zamonaviy sun'iy intellekt infratuzilmasi va hisoblash quvvatlari bilan bog'liq yondashuvlar muhokama qilindi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-02T11:52:13.000Z",
+    "created": "2026-12-02T17:01:43.105Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "33f7c9fe6263",
+    "slug": "yevropada-deepfake-ilovalari-mavjudligicha-qolmoqda-33f7c9",
+    "title": "Yevropada deepfake ilovalari mavjudligicha qolmoqda",
+    "summary": "Yangi taqiqqa qaramay, Yevropa Ittifoqi hududida kiyimni sun'iy intellekt yordamida yechib tashlaydigan ilovalar hanuz erkin foydalanishda qolmoqda.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-02T16:53:30.000Z",
+    "created": "2026-12-02T17:01:58.324Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/deepfake-nude-ban-in-europe-not-working",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5227694e899f",
+    "slug": "spacex-tarkibidagi-xai-grok-build-ustida-ishlamoqda-522769",
+    "title": "SpaceX tarkibidagi xAI Grok Build ustida ishlamoqda",
+    "summary": "SpaceX kompaniyasiga qarashli xAI tuzilmasi Cursor platformasiga o'xshash Grok Build vositasini ishlab chiqmoqda. Bu jarayon kompaniyaning dasturlash yo'nalishidagi qadamlaridan biridir.",
+    "tags": [
+      "xAI",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15.9,
+    "published": "2026-12-01T16:10:18.000Z",
+    "created": "2026-12-02T17:01:58.324Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f5e778026f48",
+    "slug": "google-suniy-intellekti-hujayra-reaksiyalarini-bashorat-qilm-f5e778",
+    "title": "Google sun'iy intellekti hujayra reaksiyalarini bashorat qilmoqda",
+    "summary": "Google kompaniyasining bepul sun'iy intellekt vositasi hujayra reaksiyalarini oldindan bashorat qilish imkoniyatini taqdim etdi. Bu biologik tadqiqotlarni tezlashtirishga yordam beradi.",
+    "tags": [
+      "Google",
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-02T09:34:44.000Z",
+    "created": "2026-12-02T17:01:58.324Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Neuron",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNnQ2N2tvQnBQZlFrTThiaGJOSXhqa2wzeUJheHQtS1NBZFpWQXlWQnhWRk5BVkJ4LTM2Y1ZSc0ZRblR2dFdxbUhUOTZHTWF5cllpMWlabGdnaUdETUMweWJOQlJXQ3M4Uklmc2p5YzdsWk9iZ1h1SkR4ZDN4UQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "16ec523efd86",
     "slug": "review-uz-jahon-matbuoti-sharhi-16ec52",
     "title": "Review.uz: Jahon matbuoti sharhi",
