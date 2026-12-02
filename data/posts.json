@@ -1,5 +1,48 @@
 [
   {
+    "id": "924f3a7737fb",
+    "slug": "angliyada-infarktni-oldindan-aytuvchi-ai-testi-joriy-etiladi-924f3a",
+    "title": "Angliyada infarktni oldindan aytuvchi AI testi joriy etiladi",
+    "summary": "Angliyadagi bemorlarga yurak xuruji xavfini o'n yil oldin aniqlaydigan dunyodagi ilk AI testi taklif etiladi. Sog'liqni saqlash tashkiloti ko'krak qafasidagi og'riqlar bo'yicha tekshiruvdan o'tganlar uchun CaRi-Heart vositasidan foydalanishni tavsiya qildi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-02T06:00:25.000Z",
+    "created": "2026-12-02T06:01:24.202Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "af632f007cbd",
+    "slug": "xpeng-turing-chiplarini-boshqa-kompaniyalarga-sotmoqchi-af632f",
+    "title": "Xpeng Turing chiplarini boshqa kompaniyalarga sotmoqchi",
+    "summary": "Xpeng o'zining Turing AI chiplarini raqobatchi avtomobilsozlar va robototexnika kompaniyalariga yetkazib berishni rejalashtirmoqda. Prezident Brian Gu kompaniya ilgari Nvidia chiplariga tayanganidan so'ng o'z avtomobillarini Turing chiplariga o'tkazganini aytdi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-02T05:13:04.000Z",
+    "created": "2026-12-02T06:01:24.202Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/02/xpeng-plans-to-sell-turing-chips-to-rival-automakers-and-robotics-companies",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "32fd09769906",
     "slug": "chip-eksporti-nazorati-ai-rivojini-sekinlashtirishi-mumkin-32fd09",
     "title": "Chip eksporti nazorati AI rivojini sekinlashtirishi mumkin",
