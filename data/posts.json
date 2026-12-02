@@ -1,5 +1,48 @@
 [
   {
+    "id": "0fc6b2739f00",
+    "slug": "zelos-yangi-haydash-tizimini-amaliyotga-joriy-etdi-0fc6b2",
+    "title": "Zelos yangi haydash tizimini amaliyotga joriy etdi",
+    "summary": "Zelos kompaniyasi APEX modeliga asoslangan haydash tizimi to'liq o'rnatilganini ma'lum qildi. Ushbu tizim 50 ta shahardagi 5 000 dan ortiq avtomobillardan iborat parkda qo'llanilmoqda.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-02T02:22:55.000Z",
+    "created": "2026-12-02T03:36:19.344Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/zelos-advanced-defensive-driving-suite-fully-onboard",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5a410621e4c2",
+    "slug": "siri-yirik-nashrlar-maqolalarini-taqdim-eta-boshlaydi-5a4106",
+    "title": "Siri yirik nashrlar maqolalarini taqdim eta boshlaydi",
+    "summary": "Apple kompaniyasining Siri AI yordamchisi yirik nashriyotlarning yangiliklar maqolalarini yetkazishni boshlaydi. Tizim nashrlardan olingan axborotlarni foydalanuvchilarga taqdim etib boradi.",
+    "tags": [
+      "Apple"
+    ],
+    "importance": 3,
+    "score": 10.6,
+    "published": "2026-11-30T18:31:48.000Z",
+    "created": "2026-12-02T03:36:19.344Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ad57fdb92abc",
     "slug": "xitoyning-taqiqlangan-ai-chiplarini-olish-usullari-organildi-ad57fd",
     "title": "Xitoyning taqiqlangan AI chiplarini olish usullari o'rganildi",
