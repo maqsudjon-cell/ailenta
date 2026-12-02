@@ -1,5 +1,120 @@
 [
   {
+    "id": "ad57fdb92abc",
+    "slug": "xitoyning-taqiqlangan-ai-chiplarini-olish-usullari-organildi-ad57fd",
+    "title": "Xitoyning taqiqlangan AI chiplarini olish usullari o'rganildi",
+    "summary": "Nvidia bosh direktori Jensen Huang AQSh qonunchilariga Xitoyga chip sotish masalasi bo'yicha guvohlik berdi. The Guardian nashri Xitoy taqiqlangan chiplarni kontrabanda, lizing va zaxiralash yo'li bilan qanday qo'lga kiritayotgani haqida xabar berdi.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 4,
+    "score": 32,
+    "published": "2026-12-02T00:50:46.000Z",
+    "created": "2026-12-02T03:01:51.987Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk9rNjJNcTBGZDZkNXlfR3pGeVJ0UUNTSTctelhBLS1TU2VfaHVuSVRpRmxaQUxScEVnRl83c3FXaXFlcDY5REZjbUduM3NyU3RXSzhSUjVuWnBUcE1kMV9qaUJLaGJXdE9GLUE1UlktYm5SZm5HS2VDckhYMS1vYVFxTUJNTWVTNG5tSmFDR1c4ZUJHdWVMX1ZubnNmZkxiMzBVN0xXQkl6OUx4YkE"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "0cdb17a0c2c3",
+    "slug": "kongress-malumotlar-markazlarini-rivojlantirish-qonunini-tas-0cdb17",
+    "title": "Kongress ma'lumotlar markazlarini rivojlantirish qonunini tasdiqladi",
+    "summary": "AQSh Kongressi ma'lumotlar markazlari va energiya infratuzilmasi loyihalarini tezlashtirishga qaratilgan muhim qonun loyihasini ma'qulladi. Bu qadam AI sohasidagi o'sishni qo'llab-quvvatlashga qaratilgan.",
+    "tags": [
+      "biznes",
+      "bulut"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-02T00:34:42.000Z",
+    "created": "2026-12-02T03:01:51.988Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "97fe2dd81001",
+    "slug": "ai-infratuzilmasini-qurishda-siyosiy-xatarlar-muhokama-qilin-97fe2d",
+    "title": "AI infratuzilmasini qurishda siyosiy xatarlar muhokama qilindi",
+    "summary": "Blue Owl rahbari AI infratuzilmasini kengaytirish jarayonida siyosiy xatarlar muhim o'rin tutishini ta'kidladi. U jamoalarning adolatli kompensatsiya olishni xohlashini bildirdi.",
+    "tags": [
+      "biznes",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T00:41:01.000Z",
+    "created": "2026-12-02T03:01:51.988Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/01/2026/political-risk-is-part-and-parcel-of-the-ai-buildout-teplukhin-says",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7a51909322d2",
+    "slug": "kanadada-harbiy-eksport-tizimidan-125-mingdan-ortiq-fayl-ogi-7a5190",
+    "title": "Kanadada harbiy eksport tizimidan 125 mingdan ortiq fayl o'g'irlandi",
+    "summary": "Kanadaning tashqi ishlar vaziri Anita Anand kiberhujum natijasida harbiy eksport ruxsatnomalari tizimidan ko'plab fayllar o'g'irlanganini tasdiqladi. Bu hodisa AI yordamida amalga oshirilgan buzish harakati sifatida ko'rilmoqda.",
+    "tags": [
+      "maxfiylik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-02T00:55:01.000Z",
+    "created": "2026-12-02T03:01:51.988Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261201/p58",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3d050d45c4d5",
+    "slug": "mutaxassislar-qurilmalarda-ishlaydigan-ozini-kopaytiruvchi-a-3d050d",
+    "title": "Mutaxassislar qurilmalarda ishlaydigan o'zini ko'paytiruvchi AI haqida fikr bildirdi",
+    "summary": "Texnologiya mutaxassislari shaxsiy qurilmalarda ishlaydigan o'zini nusxalay oladigan AI tizimlari bo'yicha o'z xavotir va mulohazalarini bildirdi. Bu yo'nalish xavfsizlik masalalarini keltirib chiqarmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-02T01:17:34.000Z",
+    "created": "2026-12-02T03:01:51.988Z",
+    "coverage": 1,
+    "source": {
+      "name": "Northeastern Global News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMFNwMlBObEhNWGVKN091QkZiT1ljanRxOHozZTZ5RHNEd2lvbG00MEFpMTR5RHRGaUlySDNqdVQ1ZkI0UzgtdTJ3aU1pZExDY1lUQ0pmZ2k3anhoZmlYLWJNbUtJRGtIbkxueUN5Sll2SmFURU1QQlB4ekc",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ee9c62e3e045",
     "slug": "yangi-qonun-loyihasi-ai-bilan-bogliq-sanoatlarga-tasir-qilad-ee9c62",
     "title": "Yangi qonun loyihasi AI bilan bog'liq sanoatlarga ta'sir qiladi",
