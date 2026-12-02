@@ -1,5 +1,159 @@
 [
   {
+    "id": "d76c36bc17fe",
+    "slug": "moldovaning-fintex-kompaniyasi-ozbekistonga-kirmoqchi-d76c36",
+    "title": "Moldovaning fintex kompaniyasi O'zbekistonga kirmoqchi",
+    "summary": "Moldovaning WIC Worldcom Finance kompaniyasi Isroildan O'zbekistonga pul o'tkazish uchun mahalliy banklar va raqamli hamyonlarni o'z platformasiga ulashni rejalashtirmoqda. Bu haqda UzDaily xabar berdi.",
+    "tags": [
+      "biznes",
+      "O'zbekiston"
+    ],
+    "importance": 2,
+    "score": 41,
+    "published": "2026-12-02T06:25:00.000Z",
+    "created": "2026-12-02T07:01:13.132Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/moldovadagi-fintex-kompaniya-%C3%B6zbekiston-pul-%C3%B6tkazmalari-bozoriga-kirmoq%C3%A7i",
+      "title": "Moldovadagi fintex-kompaniya Özbekiston pul ötkazmalari bozoriga kirmoqçi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bfcb99626570",
+    "slug": "anthropic-shifrlash-yonalishida-yangi-natija-elon-qildi-bfcb99",
+    "title": "Anthropic shifrlash yo'nalishida yangi natija e'lon qildi",
+    "summary": "Anthropic kompaniyasi shifrlash bo'yicha yangi tadqiqot natijalarini e'lon qildi. Bu topilmalar ma'lumotlarni kvant xavfsizligidan himoya qiluvchi algoritmlarga ta'sir ko'rsatishi mumkin.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 20.7,
+    "published": "2026-12-01T13:10:00.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f0b3d365070d",
+    "slug": "alibabaning-qoder-bolimi-qbot-yordamchisini-chiqardi-f0b3d3",
+    "title": "Alibaba'ning Qoder bo'limi QBot yordamchisini chiqardi",
+    "summary": "Alibaba'ning Qoder bo'limi kecha kunu tun ishlaydigan QBot bulutli AI jamoasini ishga tushirdi. Obunachilar uchun maxsus kreditlar taqdim etilmoqda.",
+    "tags": [
+      "bulut",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-02T06:42:16.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/alibaba-qoder-launches-qbot-cloud-ai-team",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "52e6fc5633bd",
+    "slug": "buyuk-britaniyada-ai-xavfsizligi-va-rejalar-toqnash-keldi-52e6fc",
+    "title": "Buyuk Britaniyada AI xavfsizligi va rejalar to'qnash keldi",
+    "summary": "Buyuk Britaniyaning texnologiya sohasidagi ambitsiyalari ortib borayotgan xavfsizlik qo'rquvlari bilan to'qnash kelmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-02T05:00:34.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "Sifted",
+      "url": "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fe78dcf30514",
+    "slug": "tadqiqotda-neyrotarmoqlarning-axloqiy-tanlovi-sinaldi-fe78dc",
+    "title": "Tadqiqotda neyrotarmoqlarning axloqiy tanlovi sinaldi",
+    "summary": "Tadqiqotchilar beshta neyrotarmoqni simulyatsiyada sinovdan o'tkazdi. Virtual qahramonga qurol berilib, murakkab sharoitda axloqiy tanlov qo'yildi.",
+    "tags": [
+      "tadqiqot",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-02T06:19:54.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114840",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4a68e2cdc712",
+    "slug": "claude-code-kodlar-bazasidagi-qidiruv-natijalari-tahlil-qili-4a68e2",
+    "title": "Claude Code kodlar bazasidagi qidiruv natijalari tahlil qilindi",
+    "summary": "Claude Code dasturiy ta'minotining yadrosi va plaginlaridagi maxsus buyruqlar hamda matn fragmentlari bo'yicha qidiruv natijalari o'rganildi. Muallif binar fayllar bo'yicha qidiruv xatolarini tahlil qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-02T06:45:34.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1114794",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3cc7bffdcefd",
+    "slug": "xitoyga-ai-chiplarini-yashirincha-olib-kirish-tarmogi-aniqla-3cc7bf",
+    "title": "Xitoyga AI chiplarini yashirincha olib kirish tarmog'i aniqlandi",
+    "summary": "Hisobotda AQSh eksport cheklovlariga qaramay, Xitoyga AI chiplarini yashirincha olib o'tayotgan kontrabandachilar tarmog'i ochib berildi. Bu holat Nvidia rahbari Kongressda guvohlik berayotgan paytda yuzaga chiqdi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-01T21:03:00.000Z",
+    "created": "2026-12-02T07:06:23.870Z",
+    "coverage": 1,
+    "source": {
+      "name": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlc3llS0xpNmRaWHhReE80YTk5M1Nwa1R5Si1veTJIV29fZ0t3U3drNUwtd0VWV2pwakVkTHo1RjdpSlQ0RndyV2JFa1hKeW45QS13Y2NRTDVBcER2SHZ6OWktSzFqYTZjQkNrMkEzRE8wY0pjR2xWelZqYw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "924f3a7737fb",
     "slug": "angliyada-infarktni-oldindan-aytuvchi-ai-testi-joriy-etiladi-924f3a",
     "title": "Angliyada infarktni oldindan aytuvchi AI testi joriy etiladi",
