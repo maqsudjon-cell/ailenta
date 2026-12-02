@@ -1,5 +1,113 @@
 [
   {
+    "id": "6872adc311c3",
+    "slug": "peloton-kompaniyasi-ish-jarayoniga-suniy-intellektni-kiritmo-6872ad",
+    "title": "Peloton kompaniyasi ish jarayoniga sun'iy intellektni kiritmoqda",
+    "summary": "Fitnes kompaniyasi texnologiya direktori Frensis Shenaxanning ma'lum qilishicha, asosiy e'tibor mashg'ulotlar jarayoni hamda dasturiy ta'minot yaratish ishlarini qo'llab-quvvatlash uchun sun'iy intellektni joriy etishga qaratilmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T19:50:03.000Z",
+    "created": "2026-12-02T21:01:49.313Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/02/peloton-cto-on-ai-into-workouts-connected-fitness",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a1f2c989bbf2",
+    "slug": "britaniya-bosh-vaziri-xavfsizlik-choralarini-kuchaytirishga--a1f2c9",
+    "title": "Britaniya bosh vaziri xavfsizlik choralarini kuchaytirishga chaqirdi",
+    "summary": "Birlashgan Qirollik bosh vaziri sun'iy intellekt ustidan nazoratni yo'qotmaslik uchun global xavfsizlik choralarini ko'rishga chaqirdi. Xavfsizlik instituti ijtimoiy ta'minot tizimlariga qilingan hujumdan so'ng avtomatlashtirilgan tadqiqotlar nazoratdan chiqib ketishi mumkinligidan ogohlantirdi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 11.1,
+    "published": "2026-12-01T13:14:00.000Z",
+    "created": "2026-12-02T21:01:49.313Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7e5f14c1fbae",
+    "slug": "anthropic-shifrlash-standartlariga-hujum-qilish-usulini-ochi-7e5f14",
+    "title": "Anthropic shifrlash standartlariga hujum qilish usulini ochiqladi",
+    "summary": "Anthropic kompaniyasi AQSh Milliy standartlar va texnologiyalar instituti standartlariga qarshi sekinroq va qimmatroq hujum usulini e'lon qildi. Mutaxassislar ushbu yondashuv shifrlashni buzib yubormasligini ma'lum qildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 10.5,
+    "published": "2026-12-01T04:19:46.000Z",
+    "created": "2026-12-02T21:01:49.313Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7bede08253ad",
+    "slug": "kichik-til-modellarini-tayyorlashda-samaradorlik-organildi-7bede0",
+    "title": "Kichik til modellarini tayyorlashda samaradorlik o'rganildi",
+    "summary": "Kichik til modellarini yaratish uchun kattaroq modelni o'qitib, uni siqish usullari qo'llaniladi. Biroq to'liq xarajatlar hisobga olinganda bu yondashuvning afzalliklari aniq bo'lmay qolishi ta'kidlandi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 10.2,
+    "published": "2026-11-30T00:00:00.000Z",
+    "created": "2026-12-02T21:01:49.313Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e6f3816b23a0",
+    "slug": "hpe-bulutli-platformasida-agentlar-narxi-organildi-e6f381",
+    "title": "HPE bulutli platformasida agentlar narxi o'rganildi",
+    "summary": "Yangi hisobotlarda HPE Private Cloud AI platformasida sun'iy intellekt agentlarini ishlatish xarajatlari tahlil qilindi. Mutaxassislar ushbu texnologiyani joriy etish va saqlash sarflarini ko'rib chiqdi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 10,
+    "published": "2026-12-02T19:12:11.000Z",
+    "created": "2026-12-02T21:01:49.313Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR3ZYaXNJV1FSOXAxR2VrUkxQQWN6MkllV3J2ZndZYldjZ240OUlBRzNyakxQVDF3UFFaaXUzc2o3X2plVjY3Xzd6QVNnTVNHZlNkSXV1akMxQ0dhZlU5MDk3bXkzVDlGeWlfbm1IbTdNNG5hNnJabS04bHA2OGtvWGNoa2VyU3ZwaVY3aHpYSkVuYmRsd2lEb2NBdHdqQ2xOTGhGOXdTV28tUmtZN0RPakNzVExGdVE2QzJ5SFFCRHJKbDg",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c5e762147192",
     "slug": "nasa-saratonni-o-rganuvchi-suniy-intellekt-yaratdi-c5e762",
     "title": "NASA saratonni o‘rganuvchi sun’iy intellekt yaratdi",
