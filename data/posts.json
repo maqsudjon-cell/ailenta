@@ -1,5 +1,70 @@
 [
   {
+    "id": "8a858fbe35de",
+    "slug": "qozog-istonda-talim-platformasiga-kiberhujum-qilindi-8a858f",
+    "title": "Qozog‘istonda ta’lim platformasiga kiberhujum qilindi",
+    "summary": "Qozog‘istonda uchta ta’lim platformasida jiddiy nosozliklar yuzaga keldi. Sakkizinchi sinf o‘quvchisi mazkur tizimlarga kiberhujum uyushtirganlikda gumonlanib ushlandi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 45,
+    "published": "2026-12-03T16:25:59.000Z",
+    "created": "2026-12-03T17:02:00.667Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/03/qozogistonda-8-sinf-oquvchisi-talim-platformalariga-kiberhujum-uyushtirishda-gumonlanib-ushlandi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "577c0695f820",
+    "slug": "ford-elektromobillariga-yangi-avtonom-tizim-o-rnatadi-577c06",
+    "title": "Ford elektromobillariga yangi avtonom tizim o‘rnatadi",
+    "summary": "Ford kompaniyasi o‘zining Fathom elektr yuk mashinasiga qo‘llarni boshqaruvdan ozod qiluvchi BlueCruise tizimini qo‘shishni rejalashtirmoqda. Tizim Latitude AI sho‘ba korxonasi tomonidan ishlab chiqilgan bo‘lib, xarajatlarni qisqartirishni maqsad qilgan.",
+    "tags": [
+      "biznes",
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T14:40:01.000Z",
+    "created": "2026-12-03T17:02:00.667Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p35",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "511348dc152e",
+    "slug": "xitoy-robotaksilarni-tijorat-bosqichiga-olib-chiqmoqda-511348",
+    "title": "Xitoy robotaksilarni tijorat bosqichiga olib chiqmoqda",
+    "summary": "Xitoyda robotaksi sanoati sinovlardan tijorat xizmatlariga o‘tmoqda. Baidu avtonom haydash uchun simulyatsiya tizimini taqdim etdi, Pony.ai va Toyota esa Guanchjouda to‘liq haydovchisiz xizmatlarni boshladi.",
+    "tags": [
+      "biznes",
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T09:30:21.000Z",
+    "created": "2026-12-03T17:02:00.667Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6c105d2f0092",
     "slug": "ozbekistonda-suniy-intellekt-darslari-boshlanadi-6c105d",
     "title": "O'zbekistonda sun'iy intellekt darslari boshlanadi",
