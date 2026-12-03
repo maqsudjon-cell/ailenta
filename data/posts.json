@@ -1,5 +1,158 @@
 [
   {
+    "id": "6c105d2f0092",
+    "slug": "ozbekistonda-suniy-intellekt-darslari-boshlanadi-6c105d",
+    "title": "O'zbekistonda sun'iy intellekt darslari boshlanadi",
+    "summary": "Kelgusi o'quv yilidan boshlab maktab va texnikumlarning barcha sinflarida sun'iy intellekt bo'yicha darslar kiritiladi. Milliy sertifikat olgan informatika o'qituvchilariga ustama to'lanadi.",
+    "tags": [
+      "O'zbekiston",
+      "ta'lim"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-03T14:10:44.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "34ea63f75617",
+    "slug": "har-bir-mahalladan-startap-loyihasi-amalga-oshiriladi-34ea63",
+    "title": "Har bir mahalladan startap loyihasi amalga oshiriladi",
+    "summary": "Prezident raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o'tkazdi. Uchrashuvda har bir mahalladan kamida bitta startap loyihasini amalga oshirish ta'kidlandi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 45,
+    "published": "2026-12-03T15:30:28.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/03/har-bir-mahalladan-kamida-bitta-startap-loyihasi-amalga-oshiriladi-63395",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "47c06f0ffb2b",
+    "slug": "ai-xavfsizligida-aviatsiya-tajribasidan-foydalanish-taklif-q-47c06f",
+    "title": "AI xavfsizligida aviatsiya tajribasidan foydalanish taklif qilindi",
+    "summary": "Mutaxassis Andrey Karpati til modellarining natijalarini tushunish uchun aviatsiyada qo'llaniladigan cheklangan ingliz tilidan foydalanishni taklif qildi. Bu usul havo qatnovi xavfsizligini ta'minlash uchun yaratilgan edi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 28,
+    "published": "2026-12-03T16:00:02.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f856ca071e41",
+    "slug": "mistral-crashtral-fizik-modelini-taqdim-etdi-f856ca",
+    "title": "Mistral Crashtral fizik modelini taqdim etdi",
+    "summary": "Mistral kompaniyasi avtomobil halokatlari simulyatsiyalariga asoslangan yangi modelni e'lon qildi. Model sinov vaqtini va xarajatlarini qisqartirish uchun mo'ljallangan.",
+    "tags": [
+      "Mistral",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 24,
+    "published": "2026-12-03T14:35:03.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p34",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "46271bf62686",
+    "slug": "agentli-suniy-intellekt-davrida-virtual-mashinalar-ahamiyati-46271b",
+    "title": "Agentli sun'iy intellekt davrida virtual mashinalar ahamiyati",
+    "summary": "Yangi so'rovnoma ma'lumotlariga ko'ra, agentli sun'iy intellekt davrida ham chegaralar va virtual mashinalar muhimligicha qolmoqda.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 1,
+    "score": 22,
+    "published": "2026-12-03T16:00:00.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "85eb326f6a4a",
+    "slug": "plaud-one-suniy-intellekt-quloqchinlari-sinovdan-otdi-85eb32",
+    "title": "Plaud One sun'iy intellekt quloqchinlari sinovdan o'tdi",
+    "summary": "Plaud One quloqchinlari yaxshi ovoz sifati va eslatma olish imkoniyatlarini taqdim etadi. Biroq ovoz yozish jarayoni batareya quvvatiga ta'sir qilishi aniqlandi.",
+    "tags": [],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-03T14:25:02.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 2,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p32",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Engadget",
+        "url": "https://engadget.com/2331559/plaud-one-review"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "83d8a76707c8",
+    "slug": "kvant-hisoblash-va-shifrlash-xavfsizligi-tushuntirildi-83d8a7",
+    "title": "Kvant hisoblash va shifrlash xavfsizligi tushuntirildi",
+    "summary": "Kriptografiya va kvantdan keyingi shifrlash tushunchalari texnologiya sohasida keng qo'llanilmoqda. Ushbu atamalar raqamli xavfsizlikni ta'minlashda muhim o'rin tutadi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T15:59:54.000Z",
+    "created": "2026-12-03T16:02:40.061Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b8434aea3625",
     "slug": "alanis-morissette-suniy-intellektni-qollab-quvvatlagani-tanq-b8434a",
     "title": "Alanis Morissette sun'iy intellektni qo'llab-quvvatlagani tanqid qilindi",
