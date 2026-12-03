@@ -1,5 +1,111 @@
 [
   {
+    "id": "48f6de469116",
+    "slug": "eski-kitob-sotuvchilar-ai-oqitishidan-xavotirda-48f6de",
+    "title": "Eski kitob sotuvchilar AI o'qitishidan xavotirda",
+    "summary": "Eski kitob sotuvchilari o'zlariga kelayotgan g'ayrioddiy ommaviy buyurtmalardan daromad olmoqda. Biroq ba'zilar ushbu kitoblar sun'iy intellekt modellarini o'qitish uchun ishlatilayotganidan xavotirda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 36,
+    "published": "2026-12-03T10:00:40.000Z",
+    "created": "2026-12-03T12:41:06.407Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b2cfcb48100",
+    "slug": "fransiya-vaziri-yevropaning-ai-poygasidagi-ornini-yoqladi-5b2cfc",
+    "title": "Fransiya vaziri Yevropaning AI poygasidagi o'rnini yoqladi",
+    "summary": "Bessent Yevropa sun'iy intellekt sohasida hech narsa qilmayotganini aytdi. Fransiya vaziri Rolan Leskur esa Yevropa AI poygasida haligacha g'olib bo'lishi mumkinligini bildirdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-03T12:07:42.000Z",
+    "created": "2026-12-03T12:41:06.407Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "86ac46c6ad75",
+    "slug": "britaniyada-kiberhujumdan-song-tizim-qayta-tiklanmoqda-86ac46",
+    "title": "Britaniyada kiberhujumdan so'ng tizim qayta tiklanmoqda",
+    "summary": "Buyuk Britaniya ijtimoiy ta'minot tizimi onlayn hisoblarga kirishni qayta tikladi. Rasmiylar sun'iy intellekt yordamida amalga oshirilgani taxmin qilingan kiberhujumni o'rganmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-03T11:46:00.000Z",
+    "created": "2026-12-03T12:41:06.407Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "eb6941e74788",
+    "slug": "linkedin-postlarining-40-foizi-ai-yordamida-yaratilgan-eb6941",
+    "title": "LinkedIn postlarining 40 foizi AI yordamida yaratilgan",
+    "summary": "GPTZero tahliliga ko'ra, may oyidan oktyabrgacha LinkedIn platformasidagi 10 milliondan ortiq postlarning qariyb 40 foizi to'liq sun'iy intellekt yordamida yaratilgan. Bu ko'rsatkich Facebook va X platformalaridagidan yuqori.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-03T11:40:02.000Z",
+    "created": "2026-12-03T12:41:06.407Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p15",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b96c8cc9405",
+    "slug": "nvidia-sobiq-vitse-prezidenti-jensen-huang-haqida-gapirdi-5b96c8",
+    "title": "Nvidia sobiq vitse-prezidenti Jensen Huang haqida gapirdi",
+    "summary": "Nvidia kompaniyasida 21 yil ishlagan va vitse-prezident lavozimiga erishgan Sheril Huin Jensen Huangning rahbarlik uslubi haqida fikr bildirdi. U Huang ikkinchi imkoniyatga loyiq deb bilishini tushuntirdi.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T10:07:01.000Z",
+    "created": "2026-12-03T12:41:06.407Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/former-nvidia-vp-worked-with-jensen-huang-glad-hes-back-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "89df5275f166",
     "slug": "texnologiya-gigantlari-shifrlash-usullarini-ozgartirmoqda-89df52",
     "title": "Texnologiya gigantlari shifrlash usullarini o'zgartirmoqda",
