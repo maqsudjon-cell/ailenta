@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 03 Dec 2026 13:15:36 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 14:19:52 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mutaxassislar uchun ML modelidan agentga o'tish yo'llari</title>
+    <link>https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</guid>
+    <pubDate>Thu, 03 Dec 2026 13:52:35 GMT</pubDate>
+    <description>Habr nashri sun'iy intellekt va mashinali o'qitish mutaxassislariga yangi ko'nikmalar haqida ma'lumot berdi. Maqolada oddiy modellardan murakkab yechimlarga o'tishda kerak bo'ladigan bilimlar to'plami haqida so'z boradi.</description>
+    <category>tadqiqot</category><category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg"/>
+  </item>
   <item>
     <title>Zeta Global 725 million dollarlik bitim tuzmoqda</title>
     <link>https://ailenta.uz/x/zeta-global-725-million-dollarlik-bitim-tuzmoqda-80be8e/</link>
@@ -296,16 +306,6 @@
     <category>agentlar</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ai-agentlari-hearthstone-o-yinida-g-olib-bo-lishni-o-rgandi-056f8c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-agentlari-hearthstone-o-yinida-g-olib-bo-lishni-o-rgandi-056f8c.jpg"/>
-  </item>
-  <item>
-    <title>Habr: AI agentlarga qanday vazifalarni ishonib topshiramiz</title>
-    <link>https://ailenta.uz/x/habr-ai-agentlarga-qanday-vazifalarni-ishonib-topshiramiz-a777ad/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/habr-ai-agentlarga-qanday-vazifalarni-ishonib-topshiramiz-a777ad/</guid>
-    <pubDate>Thu, 26 Nov 2026 13:02:09 GMT</pubDate>
-    <description>Habr nashri AI agentlarga qanday vazifalarni ishonib topshirish va qaysilarini ishonmaslik haqida muhokama qildi. Maqolada AI agentlarning mustaqil ishlashiga ishonch masalasi ko‘tarilgan.</description>
-    <category>agentlar</category><category>mehnat bozori</category>
-    <media:content url="https://ailenta.uz/og/habr-ai-agentlarga-qanday-vazifalarni-ishonib-topshiramiz-a777ad.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/habr-ai-agentlarga-qanday-vazifalarni-ishonib-topshiramiz-a777ad.jpg"/>
   </item>
 </channel>
 </rss>

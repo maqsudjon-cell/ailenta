@@ -1,5 +1,213 @@
 [
   {
+    "id": "b8434aea3625",
+    "slug": "alanis-morissette-suniy-intellektni-qollab-quvvatlagani-tanq-b8434a",
+    "title": "Alanis Morissette sun'iy intellektni qo'llab-quvvatlagani tanqid qilindi",
+    "summary": "The Guardian nashri qo'shiqchi Alanis Morissette sun'iy intellekt texnologiyasini ma'qullagani uchun tanqidga uchragani haqida yozdi. Muallif san'atda generativ texnologiyalardan foydalanish odamlar hissiyotini yo'qqa chiqarishini ta'kidladi.",
+    "tags": [],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-03T14:00:18.000Z",
+    "created": "2026-12-03T14:06:14.500Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0dd4d83a4d6d",
+    "slug": "suniy-intellekt-yordamida-munosabatlarni-uzish-xizmati-rekla-0dd4d8",
+    "title": "Sun'iy intellekt yordamida munosabatlarni uzish xizmati reklama",
+    "summary": "Wired nashrining yozishicha, sun'iy intellekt yordamida munosabatlarni uzishni va'da qilgan Gentlr soxta стартап bo'lib chiqdi. Bu aslida qo'rqinchli film uchun uyushtirilgan marketing kampaniyasi edi.",
+    "tags": [],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-03T14:00:00.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "369909170534",
+    "slug": "marketing-sohasida-suniy-intellekt-jadal-joriy-etilmoqda-369909",
+    "title": "Marketing sohasida sun'iy intellekt jadal joriy etilmoqda",
+    "summary": "Fortune nashri Octopus Energy va Publicis Sapient marketing rahbarlarining fikrlarini e'lon qildi. Ular sun'iy intellekt haftalab bajariladigan ishlarni bir necha daqiqada bajarib, jamoalarga vaqt tejash imkonini berayotganini tushuntirdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T13:03:12.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/03/ai-can-do-in-minutes-what-marketing-teams-spent-weeks-on-that-leaves-cmos-with-nowhere-to-hide",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3a74febd5a15",
+    "slug": "yevropa-global-texnologiya-poygasida-ornini-topmoqchi-3a74fe",
+    "title": "Yevropa global texnologiya poygasida o'rnini topmoqchi",
+    "summary": "Semafor nashrining xabar qilishicha, Yevropa AQSh va Xitoy o'rtasidagi raqobatda ortda qolishdan qo'rqmoqda. Shu sababli kıt'a mamlakatlari sun'iy intellekt sohasidagi o'z rolini kuchaytirish choralarini ko'rmoqda.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T11:31:49.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/03/2026/europe-looks-to-assert-its-role-in-the-tech-race",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9a28ca804480",
+    "slug": "skip-true-9a28ca",
+    "title": "[{\"skip\": true}]",
+    "summary": "Techmeme nashrining yozishicha, hamshiralar uchun uy tashriflarini yozib oluvchi va muhim masalalarni aniqlovchi ilova yaratgan Roger Healthcare M13 boshchiligida 30 million dollar sarmoya jalb qildi.",
+    "tags": [
+      "tibbiyot",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T12:51:08.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p26",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7aaa01b7ce87",
+    "slug": "agentliklar-shifrlash-tizimlari-uchun-xavflardan-ogohlantird-7aaa01",
+    "title": "Agentliklar shifrlash tizimlari uchun xavflardan ogohlantirdi",
+    "summary": "The Decoder nashrining xabariga ko'ra, AQSh agentliklari zamonaviy shifrlash tizimlariga sun'iy intellekt modellaridan kelayotgan xavflar haqida ogohlantirdi. Mutaxassislar post-kvant kripto-tizimlariga tezroq o'tish zarurligini ta'kidlamoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-03T10:02:11.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "800e401ac4c6",
+    "slug": "mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40",
+    "title": "Mutaxassislar uchun ML modelidan agentga o'tish yo'llari",
+    "summary": "Habr nashri sun'iy intellekt va mashinali o'qitish mutaxassislariga yangi ko'nikmalar haqida ma'lumot berdi. Maqolada oddiy modellardan murakkab yechimlarga o'tishda kerak bo'ladigan bilimlar to'plami haqida so'z boradi.",
+    "tags": [
+      "tadqiqot",
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-03T13:52:35.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1115350",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8f9f6dcf3ba3",
+    "slug": "glowbyte-mutaxassisi-morphism-ai-loyihasi-haqida-yozdi-8f9f6d",
+    "title": "GlowByte mutaxassisi Morphism AI loyihasi haqida yozdi",
+    "summary": "Habrida e'lon qilingan maqolada GlowByte kompaniyasi konsultanti BI hisobotlarni ko'chirish jarayonida yuzaga kelgan murakkab xatolar va ularni bartaraf etish tajribasi haqida hikoya qildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-03T13:33:38.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/glowbyte/articles/1115592",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f98581a47b43",
+    "slug": "telekommunikatsiya-operatorlari-xavfsizlikni-kuchaytirishi-s-f98581",
+    "title": "Telekommunikatsiya operatorlari xavfsizlikni kuchaytirishi shart",
+    "summary": "TM Forum Inform nashri telekommunikatsiya operatorlari sun'iy intellekt xavfsizligi poygasida darhol harakat boshlashi kerakligini yozdi. Tarmoqlarni himoya qilish dolzarb masalaga aylangani ta'kidlandi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-03T11:23:43.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "TM Forum Inform",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXctNDZFSExnWk4ydUVYV0VmYl8waUhpSlNyWHBMT0xIMlZrcGNIWUVXbUx0a1I2ZENMbWM3TFBmU2JLVGJxNHlDT0tGS3R4dVBfcGYwU2ZOdDJqcE1tVGJELXQ4VGJoSTc0RGVjVGRidng5SElac0FGX2ZqQ0d5N3NlVVIxeDN2MDIxSnRUX0pmTkJjVjlDVGJIeHlaUk5QQXEzckFnNA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b9133cacc510",
+    "slug": "matematikada-ikki-tomonlama-qirralarni-tiklash-organildi-b9133c",
+    "title": "Matematikada ikki tomonlama qirralarni tiklash o'rganildi",
+    "summary": "arXiv cs.LG bazasida e'lon qilingan ilmiy ishda rasmiylashtirilgan matematika sohasidagi ikki tomonlama bilimlar graflari tadqiq qilindi. Mualliflar tabiiy va rasmiy tillardagi bayonotlar mosligini tekshirish muammosini ko'rib chiqdilar.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-03T05:00:00.000Z",
+    "created": "2026-12-03T14:06:14.501Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.02458",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8ad86dc7cea8",
     "slug": "fransiya-harbiy-idoralar-yaqinida-dron-uchirganlarni-haydadi-8ad86d",
     "title": "Fransiya harbiy idoralar yaqinida dron uchirganlarni haydadi",

@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 03 Dec 2026 13:15:36 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 14:19:52 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mutaxassislar uchun ML modelidan agentga o'tish yo'llari</title>
+    <link>https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</guid>
+    <pubDate>Thu, 03 Dec 2026 13:52:35 GMT</pubDate>
+    <description>Habr nashri sun'iy intellekt va mashinali o'qitish mutaxassislariga yangi ko'nikmalar haqida ma'lumot berdi. Maqolada oddiy modellardan murakkab yechimlarga o'tishda kerak bo'ladigan bilimlar to'plami haqida so'z boradi.</description>
+    <category>tadqiqot</category><category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg"/>
+  </item>
   <item>
     <title>LinkedIn postlarining 40 foizi AI yordamida yaratilgan</title>
     <link>https://ailenta.uz/x/linkedin-postlarining-40-foizi-ai-yordamida-yaratilgan-eb6941/</link>
@@ -56,6 +66,16 @@
     <category>tadqiqot</category><category>bulut</category>
     <media:content url="https://ailenta.uz/og/yevropadagi-ai-markazlari-belgiyadek-ifloslanish-keltirishi--bc06c9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/yevropadagi-ai-markazlari-belgiyadek-ifloslanish-keltirishi--bc06c9.jpg"/>
+  </item>
+  <item>
+    <title>Matematikada ikki tomonlama qirralarni tiklash o'rganildi</title>
+    <link>https://ailenta.uz/x/matematikada-ikki-tomonlama-qirralarni-tiklash-organildi-b9133c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/matematikada-ikki-tomonlama-qirralarni-tiklash-organildi-b9133c/</guid>
+    <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
+    <description>arXiv cs.LG bazasida e'lon qilingan ilmiy ishda rasmiylashtirilgan matematika sohasidagi ikki tomonlama bilimlar graflari tadqiq qilindi. Mualliflar tabiiy va rasmiy tillardagi bayonotlar mosligini tekshirish muammosini ko'rib chiqdilar.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/matematikada-ikki-tomonlama-qirralarni-tiklash-organildi-b9133c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/matematikada-ikki-tomonlama-qirralarni-tiklash-organildi-b9133c.jpg"/>
   </item>
   <item>
     <title>Tadqiqotchilar til modellaridagi semantik boshqaruvni o'rganishdi</title>
@@ -286,26 +306,6 @@
     <category>xavfsizlik</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/mutaxassislar-qurilmalarda-ishlaydigan-ozini-kopaytiruvchi-a-3d050d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/mutaxassislar-qurilmalarda-ishlaydigan-ozini-kopaytiruvchi-a-3d050d.jpg"/>
-  </item>
-  <item>
-    <title>AI agent uy laboratoriyasini boshqarishga o'rgatildi</title>
-    <link>https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:45:55 GMT</pubDate>
-    <description>Bir foydalanuvchi uy laboratoriyasi infratuzilmasini boshqarishni AI agentiga topshirdi. Bu Kubernetes klasterini joylashtirishdan tortib, disk nosozliklarini diagnostika qilishgacha bo'lgan vazifalarni o'z ichiga oladi.</description>
-    <category>agentlar</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg"/>
-  </item>
-  <item>
-    <title>Prinston olimlari jonli miya hujayrali kompyuter yaratdi</title>
-    <link>https://ailenta.uz/x/prinston-olimlari-jonli-miya-hujayrali-kompyuter-yaratdi-941ada/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/prinston-olimlari-jonli-miya-hujayrali-kompyuter-yaratdi-941ada/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:42:55 GMT</pubDate>
-    <description>Prinston universiteti tadqiqotchilari jonli kalamush miya hujayralari va ilg'or elektronikani birlashtirgan yangi hisoblash qurilmasini ishlab chiqdi. Ular biologik neyron tarmoqlarni hisoblash usullari bilan birlashtirib, tizimni tasvirlarni aniqlashga o'rgatishdi.</description>
-    <category>tadqiqot</category><category>tibbiyot</category>
-    <media:content url="https://ailenta.uz/og/prinston-olimlari-jonli-miya-hujayrali-kompyuter-yaratdi-941ada.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/prinston-olimlari-jonli-miya-hujayrali-kompyuter-yaratdi-941ada.jpg"/>
   </item>
 </channel>
 </rss>
