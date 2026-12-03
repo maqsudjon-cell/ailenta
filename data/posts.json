@@ -1,5 +1,98 @@
 [
   {
+    "id": "d875fae9d89a",
+    "slug": "nsa-shifrlash-uchun-xavf-haqida-ogohlantirdi-d875fa",
+    "title": "NSA shifrlash uchun xavf haqida ogohlantirdi",
+    "summary": "AQSh Milliy xavfsizlik agentligi sun'iy intellekt kompaniyalari tomonidan aniqlangan yangi kashfiyotlar shifrlash tizimlariga jiddiy xavf solayotganini ma'lum qildi. Shuningdek, idora post-kvant xavfsizligiga tezroq o'tish lozimligini ta'kidladi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 39,
+    "published": "2026-12-02T21:28:48.000Z",
+    "created": "2026-12-03T03:12:52.030Z",
+    "coverage": 3,
+    "source": {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y",
+      "indirect": true
+    },
+    "also": [
+      {
+        "name": "San Luis Obispo Tribune",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFYxSnF3SlRoZEhuejJ0Z3RyQ2xPM0FPNG8zRlFrYjFpTjg2N295eTJnZ0RKRDItRG82OU5vbG5MeEN1V3dyejZPUHlTbXR1c2Z2aDEtbXdDR2I2UU93TlZJdXpXQlMzc0ltRG54ZEZZLV9aYUdqU1BlUWYtdWNTbTE0aTA"
+      },
+      {
+        "name": "The Record from Recorded Future News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQangzNWVXU2hnS0JjSXczQ0U3MGxXYkdXYk11RlZBVWZ5WVRLMmVIVDYxNDY4RXVTNklUUEhUWng3a3JONkZhaHhSMmNhUE1Fdi00VHpjUlBSR0ZKVGg2bVJQODZOV0JRaUVjSnN3LXFEMm05VGMxM2dBNEpNb0RZMVBzUzdHY1FEQnRpRWM1dE0"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "1909c5694886",
+    "slug": "howard-lutnick-senat-eshituviga-tayyorligini-bildirdi-1909c5",
+    "title": "Howard Lutnick Senat eshituviga tayyorligini bildirdi",
+    "summary": "Savdo vaziri Howard Lutnick 17-dekabr kuni Senat bank qo'mitasida Nvidia chip eksporti va ularning Xitoyga yetkazilishi bo'yicha o'tkaziladigan eshituvda qatnashishini tasdiqladi. U yashiradigan hech vaqosi yo'qligini aytdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-02T23:16:08.000Z",
+    "created": "2026-12-03T03:12:52.030Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e8f3e4d9c27c",
+    "slug": "salesforce-choraklik-hisobotda-agentforce-korsatkichini-ozga-e8f3e4",
+    "title": "Salesforce choraklik hisobotda Agentforce ko'rsatkichini o'zgartirdi",
+    "summary": "Salesforce uchinchi chorak hisobotida Agentforce daromadi o'rniga sun'iy intellekt foydalanish hajmini e'lon qildi. Kompaniyaning choraklik daromadi Uoll-strit prognozlaridan yuqori keldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-03T03:01:39.000Z",
+    "created": "2026-12-03T03:12:52.030Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261202/p49",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "635af995fbd4",
+    "slug": "claude-modeli-2028-yil-uchun-narx-prognozlarini-aytdi-635af9",
+    "title": "Claude modeli 2028-yil uchun narx prognozlarini aytdi",
+    "summary": "Moliyaviy tahlil nashri Claude sun'iy intellekt modeli Hedera, Chainlink va Avalanche tokenlari bo'yicha 2028-yilgi narx maqsadlarini bashorat qilgani haqida yozdi.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-03T02:48:00.000Z",
+    "created": "2026-12-03T03:12:52.030Z",
+    "coverage": 1,
+    "source": {
+      "name": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmJiVmd4QW1EeEV6aURCOUo0dmVHRWJjbFBYUWtzYlpYRUZkVl9GOW53TXBtbnVSX2JaRTc4dEduX3pTcHFfeU5qN0l2S0ZSRHJrYzRqa2lrLVg5R2htOGc3SEZ6dFdYVWV4WjZFQVdmQ05yWXM1N1Z3Mi1QSGV0QlFCNHZReE81d1BzaHJKaFpJQVdnekEyWnVhcGxydjcydnVBbEFqS3QzYTAzUndqeEp4N2JJQUo5VzZHVC0zZTgwNUJaVHhmcWxpanlsVFU",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f9f78bf75028",
     "slug": "momentic-dasturiy-taminot-testlarini-taqdim-etdi-f9f78b",
     "title": "Momentic dasturiy ta'minot testlarini taqdim etdi",
