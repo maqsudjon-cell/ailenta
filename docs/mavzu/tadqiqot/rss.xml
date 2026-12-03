@@ -5,8 +5,28 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 03 Dec 2026 06:09:31 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 06:46:16 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>O'yin videochipi ob-havoni bashorat qilishni o'zgartirdi</title>
+    <link>https://ailenta.uz/x/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234/</guid>
+    <pubDate>Thu, 03 Dec 2026 06:23:58 GMT</pubDate>
+    <description>Meteorologiya sohasida so'nggi 3 yilda o'yin videochipi yordamida sezilarli o'zgarishlar yuz berdi. Ilgari bu ish uchun superkompyuter talab qilingan bo'lsa, hozirda oddiy videochipi yetarli bo'lmoqda.</description>
+    <category>chiplar</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg"/>
+  </item>
+  <item>
+    <title>PostgreSQL bazasida sun'iy intellekt imkoniyatlari yaratildi</title>
+    <link>https://ailenta.uz/x/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0/</guid>
+    <pubDate>Thu, 03 Dec 2026 06:10:57 GMT</pubDate>
+    <description>PostgreSQL bazasida pgvector va pgai vositalari yordamida vektor qidirish hamda RAG vazifalarini bevosita bajarish mumkin. Bu alohida infratuzilma va qo'shimcha sinxronizatsiyaga bo'lgan ehtiyojni kamaytiradi.</description>
+    <category>bulut</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0.jpg"/>
+  </item>
   <item>
     <title>Yevropadagi AI markazlari Belgiyadek ifloslanish keltirishi mumkin</title>
     <link>https://ailenta.uz/x/yevropadagi-ai-markazlari-belgiyadek-ifloslanish-keltirishi--bc06c9/</link>
@@ -16,6 +36,16 @@
     <category>tadqiqot</category><category>bulut</category>
     <media:content url="https://ailenta.uz/og/yevropadagi-ai-markazlari-belgiyadek-ifloslanish-keltirishi--bc06c9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/yevropadagi-ai-markazlari-belgiyadek-ifloslanish-keltirishi--bc06c9.jpg"/>
+  </item>
+  <item>
+    <title>Tadqiqotchilar til modellaridagi semantik boshqaruvni o'rganishdi</title>
+    <link>https://ailenta.uz/x/tadqiqotchilar-til-modellaridagi-semantik-boshqaruvni-organi-7aa504/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/tadqiqotchilar-til-modellaridagi-semantik-boshqaruvni-organi-7aa504/</guid>
+    <pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate>
+    <description>Olimlar Qwen3-30B-A3B-Instruct modelida semantik demensiya va afazi belgilarini simulyatsiya qildi. Ba'zi ekspertlar va e'tibor boshini o'chirish noyob so'zlarda to'g'ri nomni topish ehtimolini pasaytirdi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/tadqiqotchilar-til-modellaridagi-semantik-boshqaruvni-organi-7aa504.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/tadqiqotchilar-til-modellaridagi-semantik-boshqaruvni-organi-7aa504.jpg"/>
   </item>
   <item>
     <title>Neyrotarmoqlar yordamida ishlash bo'yicha qo'llanma</title>
@@ -276,36 +306,6 @@
     <category>biznes</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/soket-27-million-dollarlik-investitsiya-raundini-yakunladi-e9327b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/soket-27-million-dollarlik-investitsiya-raundini-yakunladi-e9327b.jpg"/>
-  </item>
-  <item>
-    <title>ByteDance Seed Audio 1.5 modelini ishga tushirdi</title>
-    <link>https://ailenta.uz/x/bytedance-seed-audio-1-5-modelini-ishga-tushirdi-8ab2c2/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/bytedance-seed-audio-1-5-modelini-ishga-tushirdi-8ab2c2/</guid>
-    <pubDate>Tue, 01 Dec 2026 06:58:17 GMT</pubDate>
-    <description>ByteDance 30-noyabr kuni Seed Audio 1.5 modelini chiqardi. U video orqali boshqariladigan generatsiya, alohida audio treklarni qo'llab-quvvatlaydi va olti daqiqagacha audio yaratishi mumkin. Model kino, reklama va audiokitoblar kabi sohalarga mo'ljallangan.</description>
-    <category>ByteDance</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/bytedance-seed-audio-1-5-modelini-ishga-tushirdi-8ab2c2.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/bytedance-seed-audio-1-5-modelini-ishga-tushirdi-8ab2c2.jpg"/>
-  </item>
-  <item>
-    <title>Sun'iy intellekt ilm-fanni o'zgartirmoqda</title>
-    <link>https://ailenta.uz/x/suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2/</guid>
-    <pubDate>Tue, 01 Dec 2026 05:44:51 GMT</pubDate>
-    <description>AI olimlarga matematikadan biologiyagacha bo'lgan ilmiy muammolarni hal qilishda yordam bermoqda. Bu natijalar ilm-fan tarixida yangi bosqichni boshlab berdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-ilm-fanni-ozgartirmoqda-2cc9e2.jpg"/>
-  </item>
-  <item>
-    <title>Moonshot AI modeli distillatsiyasi haqida xabar berildi</title>
-    <link>https://ailenta.uz/x/moonshot-ai-modeli-distillatsiyasi-haqida-xabar-berildi-b0cf95/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/moonshot-ai-modeli-distillatsiyasi-haqida-xabar-berildi-b0cf95/</guid>
-    <pubDate>Tue, 01 Dec 2026 04:32:03 GMT</pubDate>
-    <description>Reuters agentligining ma'lumotiga ko'ra, Moonshot AI o'z modellarini distillatsiya qilish ustida ishlamoqda. Ushbu jarayon kichikroq modellarni yaratish va ularning samaradorligini oshirishga qaratilgan.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/moonshot-ai-modeli-distillatsiyasi-haqida-xabar-berildi-b0cf95.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/moonshot-ai-modeli-distillatsiyasi-haqida-xabar-berildi-b0cf95.jpg"/>
   </item>
 </channel>
 </rss>

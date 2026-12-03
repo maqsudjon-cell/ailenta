@@ -1,5 +1,91 @@
 [
   {
+    "id": "cef061d8c73a",
+    "slug": "netflix-seriali-eng-kop-tomosha-qilingan-loyihaga-aylandi-cef061",
+    "title": "Netflix seriali eng ko'p tomosha qilingan loyihaga aylandi",
+    "summary": "Netflix platformasining yangi 8 qismli qo'rqinchli seriali eng ko'p tomosha qilingan loyihaga aylandi. Loyiha Rotten Tomatoes saytida tomoshabinlarning 95 foiz ijobiy bahosini oldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 45,
+    "published": "2026-12-03T05:55:23.000Z",
+    "created": "2026-12-03T06:36:10.607Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/03/netflixning-8-qismli-yangi-qorqinchli-seriali-platformada-eng-kop-tomosha-qilingan-loyihaga-aylandi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a012345018b7",
+    "slug": "oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234",
+    "title": "O'yin videochipi ob-havoni bashorat qilishni o'zgartirdi",
+    "summary": "Meteorologiya sohasida so'nggi 3 yilda o'yin videochipi yordamida sezilarli o'zgarishlar yuz berdi. Ilgari bu ish uchun superkompyuter talab qilingan bo'lsa, hozirda oddiy videochipi yetarli bo'lmoqda.",
+    "tags": [
+      "chiplar",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-03T06:23:58.000Z",
+    "created": "2026-12-03T06:36:10.608Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1113362",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c9b7d0af377e",
+    "slug": "postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0",
+    "title": "PostgreSQL bazasida sun'iy intellekt imkoniyatlari yaratildi",
+    "summary": "PostgreSQL bazasida pgvector va pgai vositalari yordamida vektor qidirish hamda RAG vazifalarini bevosita bajarish mumkin. Bu alohida infratuzilma va qo'shimcha sinxronizatsiyaga bo'lgan ehtiyojni kamaytiradi.",
+    "tags": [
+      "bulut",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-03T06:10:57.000Z",
+    "created": "2026-12-03T06:36:10.608Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1111452",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7aa504d0fd74",
+    "slug": "tadqiqotchilar-til-modellaridagi-semantik-boshqaruvni-organi-7aa504",
+    "title": "Tadqiqotchilar til modellaridagi semantik boshqaruvni o'rganishdi",
+    "summary": "Olimlar Qwen3-30B-A3B-Instruct modelida semantik demensiya va afazi belgilarini simulyatsiya qildi. Ba'zi ekspertlar va e'tibor boshini o'chirish noyob so'zlarda to'g'ri nomni topish ehtimolini pasaytirdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-03T05:00:00.000Z",
+    "created": "2026-12-03T06:36:10.608Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.02466",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "42880beae895",
     "slug": "jensen-huang-gtc-tadbirkorligida-kutilmagan-korinish-berdi-42880b",
     "title": "Jensen Huang GTC tadbirkorligida kutilmagan ko'rinish berdi",
