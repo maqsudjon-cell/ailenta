@@ -1,5 +1,241 @@
 [
   {
+    "id": "8ad86dc7cea8",
+    "slug": "fransiya-harbiy-idoralar-yaqinida-dron-uchirganlarni-haydadi-8ad86d",
+    "title": "Fransiya harbiy idoralar yaqinida dron uchirganlarni haydadi",
+    "summary": "Fransiya Parijdagi mudofaa va milliy xavfsizlik idoralari binosi yaqinida dron uchirgan rossiyaliklarni mamlakatdan chiqarib yubordi. Bu haqda Daryo nashri xabar berdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 45,
+    "published": "2026-12-03T10:13:04.000Z",
+    "created": "2026-12-03T13:02:16.259Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/03/fransiya-harbiy-idoralar-ustida-dron-uchirgan-rossiyaliklarni-haydab-yubordi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4ac44038840a",
+    "slug": "nyu-york-malumotlar-markazlariga-moratoriy-joriy-qildi-4ac440",
+    "title": "Nyu-York ma'lumotlar markazlariga moratoriy joriy qildi",
+    "summary": "Nyu-York ma'lumotlar markazlari qurilishiga qarshi qat'iy cheklovlar kiritdi. Shunga qaramay, mahalliy aholi yashaydigan hudud yaqinida yirik loyihani amalga oshirish masadlari muhokama qilinmoqda. Bu haqda The Guardian yozdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-03T13:00:52.000Z",
+    "created": "2026-12-03T13:02:16.259Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "dc4a87fcaa8a",
+    "slug": "aqsh-prezidentining-texnologiyani-qayta-nomlash-rejasi-sekin-dc4a87",
+    "title": "AQSh prezidentining texnologiyani qayta nomlash rejasi sekinlashdi",
+    "summary": "AQSh prezidenti sun'iy intellekt atamasini \"super intellekt\" deb o'zgartirishga urunmoqda. Biroq mazkur tashabbus kutilganidek tez amalga oshmayapti. Bu haqda The Washington Post xabar berdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-03T10:00:00.000Z",
+    "created": "2026-12-03T13:02:16.259Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5a044ee50377",
+    "slug": "malumotlar-markazlari-bumu-va-uoll-strit-xavfsizlik-choralar-5a044e",
+    "title": "Ma'lumotlar markazlari bumu va Uoll-strit xavfsizlik choralari",
+    "summary": "Ma'lumotlar markazlarini qurish sur'atlari nafaqat texnologiya sohasiga, balki moliyaviy jamg'armalarga ham ta'sir ko'rsatmoqda. Mutaxassislar 2008-yildagi moliyaviy xavfsizlik qoidalari hozirda boshqacha ishlayotganini ta'kidladi. Bu haqda Fortune yozdi.",
+    "tags": [
+      "iqtisod",
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-03T11:32:00.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/03/ai-data-center-401k-sec-guardrails-optional",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "953369678fda",
+    "slug": "shifrlash-ogohlashuvidan-song-bitcoin-narxi-tushib-ketdi-953369",
+    "title": "Shifrlash ogohlashuvidan so'ng Bitcoin narxi tushib ketdi",
+    "summary": "AQSh Milliy xavfsizlik agentligi sun'iy intellekt kompaniyalari shifrlash xavfsizligiga ta'sir qiluvchi holatlarni aniqlagani haqida xabar bergach, Bitcoin narxi keskin pastladi. Valyuta so'nggi ikki yildagi eng past darajaga tushdi. Bu haqda Semafor yozdi.",
+    "tags": [
+      "iqtisod",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-03T13:00:08.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/03/2026/bitcoin-plunges-after-encryption-warnings",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44078fc24112",
+    "slug": "kiberuzilishlar-kompaniyalarning-moliyaviy-foydasini-korsatd-44078f",
+    "title": "Kiberuzilishlar kompaniyalarning moliyaviy foydasini ko'rsatdi",
+    "summary": "Yirik texnologik uzilishlar kiberhujumlar natijasi bo'lmagani aniqlandi. Ushbu holat kompaniya rahbarlarining xarajatlar va daromad nisbatini baholashdagi kamchiliklarini ko'rsatib berdi. Bu haqda Fortune xabar berdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T12:00:00.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/03/ai-push-tech-outages-corporate-boards-reliability-patching",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "976387aed444",
+    "slug": "senatorlar-nvidia-rahbarining-omma-oldidagi-chiqishini-muhok-976387",
+    "title": "Senatorlar Nvidia rahbarining omma oldidagi chiqishini muhokama qilmoqda",
+    "summary": "AQSh senatorlari Nvidia bosh direktori Jensen Huangning yopiq eshiklar ortidagi savollarga bergan javoblarini o'rganib chiqmoqda. Ular ushbu ma'lumotlarni kelgusidagi eshituvlarda foydalanishni rejalashtirgan. Bu haqda Semafor yozdi.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T09:58:33.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/03/2026/huangs-future-hinges-on-public-testimony",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d099e7acdfe5",
+    "slug": "eron-suniy-intellekt-markazlariga-tahdid-qildi-d099e7",
+    "title": "Eron sun'iy intellekt markazlariga tahdid qildi",
+    "summary": "Eron ma'lumotlar markazlariga hujum qilish bilan tahdid qilganidan so'ng, AQSh fuqarolari ushbu binolarning manzillarini yubora boshladi. Bu haqda Hacker News xabar berdi.",
+    "tags": [
+      "xavfsizlik",
+      "bulut"
+    ],
+    "importance": 3,
+    "score": 16.5,
+    "published": "2026-12-03T00:23:12.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "48ca3121c876",
+    "slug": "character-ai-oz-biznesini-sotib-yubordi-48ca31",
+    "title": "Character.AI o'z biznesini sotib yubordi",
+    "summary": "Bankrotlik jarayoniga uchragan Character.AI o'z brendi va qolgan biznes aktivlarini Smirks and Pangs Acquisition nomli noma'lum kompaniyaga sotdi. Bu haqda Engadget yozdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-03T12:31:32.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d10a6bfaf613",
+    "slug": "suniy-intellekt-shaxsiga-oid-huquqiy-va-ilmiy-muammolar-d10a6b",
+    "title": "Sun'iy intellekt shaxsiga oid huquqiy va ilmiy muammolar",
+    "summary": "Mutaxassislar sun'iy intellekt tizimlariga shaxs maqomini berishning huquqiy, axloqiy va ilmiy tomonlarini muhokama qilmoqda. Ushbu masala bo'yicha turli bahslar davom etmoqda. Bu haqda Hacker News xabar berdi.",
+    "tags": [
+      "qonun",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-02T20:55:39.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://therightsmonster.org",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "757fb0d2ef14",
+    "slug": "canva-tasvirlarni-tekshirish-xarajatlarini-85-foizga-qisqart-757fb0",
+    "title": "Canva tasvirlarni tekshirish xarajatlarini 85 foizga qisqartirdi",
+    "summary": "Dizayn vositalarini taqdim etuvchi Avstraliyaning Canva kompaniyasi grafik protsessorlarni soatbay ijaraga olishga o'tish orqali xarajatlarini kamaytirdi. Shuningdek, jarayonga o'z modeli joriy etildi. Bu haqda Habr yozdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-03T11:17:24.000Z",
+    "created": "2026-12-03T13:02:16.260Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1115478",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "48f6de469116",
     "slug": "eski-kitob-sotuvchilar-ai-oqitishidan-xavotirda-48f6de",
     "title": "Eski kitob sotuvchilar AI o'qitishidan xavotirda",
