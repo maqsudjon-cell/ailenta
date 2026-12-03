@@ -1,5 +1,166 @@
 [
   {
+    "id": "0b1b055bdd28",
+    "slug": "claude-chatbotiga-tahdid-qilgan-erkak-uyiga-kuch-ishlatar-0b1b05",
+    "title": "Claude chatbotiga tahdid qilgan erkak uyiga kuch ishlatar",
+    "summary": "Janubiy Koreyada Claude chatbotidan norozi bo'lgan erkak Anthropic kompaniyasi bosh ofisini portlatish bilan tahdid qildi. Kompaniya bu haqda AQSh FQBga xabar berdi, shundan so'ng uning uyiga maxsus kuchlar yuborildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 51,
+    "published": "2026-12-03T18:03:58.000Z",
+    "created": "2026-12-03T21:36:11.298Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/03/janubiy-koreyada-chatbotga-tahdid-qilgan-erkakning-uyiga-maxsus-kuchlar-yuborildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "66a22631f353",
+    "slug": "pillsbury-yuridik-bilimlar-bazasini-yangilamoqda-66a226",
+    "title": "Pillsbury yuridik bilimlar bazasini yangilamoqda",
+    "summary": "Pillsbury kompaniyasining bosh sun'iy intellekt direktori Oz Benamram yuristlarga o'zlarining avvalgi ishlaridan foydalanishda texnologiya qanday yordam berishini tushuntirdi. Shu bilan birga, yuridik qarorlar doim inson qo'lida qolishi ta'kidlandi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 32.4,
+    "published": "2026-12-03T08:00:00.000Z",
+    "created": "2026-12-03T21:36:11.298Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ce5a5399d02a",
+    "slug": "fastframes-tezkor-videolarni-yaratish-modellari-ce5a53",
+    "title": "FastFrames: tezkor videolarni yaratish modellari",
+    "summary": "Apple yangi avtoregressiv video diffuziya modellarini taqdim etdi. FastFrames deb nomlangan oila sifatni yo'qotmagan holda interaktiv kechikishga erishish imkonini beradi. Mutaxassislar VAE dekodlash va kesh yangilash kabi operatsiyalar tezligini o'rganib chiqdi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 32.2,
+    "published": "2026-12-03T00:00:00.000Z",
+    "created": "2026-12-03T21:36:11.299Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "32467c0c96d3",
+    "slug": "kiberhujumlar-kopayib-shifrlash-xavf-ostida-qoldi-32467c",
+    "title": "Kiberhujumlar ko'payib, shifrlash xavf ostida qoldi",
+    "summary": "Kiberxavfsizlik jamoalari sun'iy intellekt yordamida amalga oshirilayotgan hujumlar soni ortib borayotganiga duch kelmoqda. Anthropic tadqiqoti kvantdan keyingi migratsiya masalasini yanada dolzarb qildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-03T20:49:14.000Z",
+    "created": "2026-12-03T21:36:11.299Z",
+    "coverage": 2,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "1b35d1ca0f3f",
+    "slug": "keng-miqyosdagi-boshqaruv-tizimlari-korib-chiqilmoqda-1b35d1",
+    "title": "Keng miqyosdagi boshqaruv tizimlari ko'rib chiqilmoqda",
+    "summary": "MIT Technology Review nashrining yozishicha, yaxshi dizaynning oltin qoidasi eng murakkab yechimlarni deyarli sezilmas qilishdir. Transport va raqamli tizimlarni loyihalashtirishda foydalanuvchilar kutgan qulayliklar birinchi o'ringa qo'yilmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-03T14:00:00.000Z",
+    "created": "2026-12-03T21:36:11.299Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "dd8a18a033fe",
+    "slug": "suniy-intellekt-yordamidagi-hujumning-qisqacha-hikoyasi-dd8a18",
+    "title": "Sun'iy intellekt yordamidagi hujumning qisqacha hikoyasi",
+    "summary": "Hacker News platformasida texnologiya yordamida amalga oshiriladigan hujumlarning xayoliy va soddalashtirilgan misoli e'lon qilindi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": 22.5,
+    "published": "2026-12-03T08:18:38.000Z",
+    "created": "2026-12-03T21:36:11.299Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://ai-killchain.airwars.org",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0b04215aff9d",
+    "slug": "kiberxavfsizlik-aksiyalari-ogohlantirishlardan-song-osdi-0b0421",
+    "title": "Kiberxavfsizlik aksiyalari ogohlantirishlardan so'ng o'sdi",
+    "summary": "Yirik texnologiya kompaniyalari va AQSh Milliy xavfsizlik agentligi shifrlash tizimlariga kelayotgan xavflar haqida ogohlatdi. Shundan so'ng Cloudflare kabi bulutli xizmat ko'rsatuvchi kompaniyalar aksiyalari sezilarli darajada qimmatlashdi.",
+    "tags": [
+      "Cloudflare",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-03T14:49:27.000Z",
+    "created": "2026-12-03T21:36:11.299Z",
+    "coverage": 2,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/cybersecurity-stocks-surge-after-nsas-encryption-warning-2026-12",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Al-Monitor",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjlsYWlEUlh3b0pYZW9MbVVDQ2tXVHhEQlhGeTRmUGtwajZYOXlnMk5md1BtX0cxdGM3R3ZKZW8wcVc5eFdLaUZIVFdGdXZkb1JxdllON3g5MTRQaDdBeTluTVoza0lISWU1bUZnTzlnMHV0MG0zUGhKVUV5dkpONjFZcFhKellQUlF1NmJmdHU1OHVGdDNndU1xOFdfRzZiczVHZlRhYnNwWUdwYTEzR0ItUHZseWp0UWc"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "a1619a3d2faa",
     "slug": "nvidia-rahbari-aqsh-qonunchilari-savollariga-javob-berdi-a1619a",
     "title": "Nvidia rahbari AQSH qonunchilari savollariga javob berdi",
