@@ -1,5 +1,154 @@
 [
   {
+    "id": "31846eba6b67",
+    "slug": "deal-velocity-bootcamp-arizalarni-qabul-qilmoqda-31846e",
+    "title": "Deal Velocity Bootcamp arizalarni qabul qilmoqda",
+    "summary": "MOST C-Space Hub Pre-Seed va Seed bosqichidagi startaplar uchun mo'ljallangan 10 kunlik Deal Velocity Bootcamp dasturiga arizalar qabul qilinishini e'lon qildi. Mazkur investitsiyaga tayyorlash dasturi uchun hujjatlar 5-dekabrgacha qabul qilinadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 43.1,
+    "published": "2026-12-02T07:50:00.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pivot",
+      "url": "https://pivot.uz/uz/deal-velocity-bootcamp-ozbek-startaplaridan-ariza-qabul-qilmoqda-muddat-5-dekabr",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "902bface9520",
+    "slug": "hacker-news-platformasida-yangi-muhokamalar-902bfa",
+    "title": "Hacker News platformasida yangi muhokamalar",
+    "summary": "Hacker News saytida post-kvant WireGuard, WireGuard v2 va davom etayotgan tadqiqotlar mavzulari muhokama qilindi. Mutaxassislar ushbu yo'nalishlardagi so'nggi o'zgarishlarni ko'rib chiqishdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-02T21:26:00.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "18bf94fcbac6",
+    "slug": "orta-muddatli-istiqbol-uchun-tayyorgarlik-muhokamada-18bf94",
+    "title": "O'rta muddatli istiqbol uchun tayyorgarlik muhokamada",
+    "summary": "Hacker News platformasida o'rta muddatli istiqbolga tayyorgarlik ko'rish masalalari o'rtaga tashlandi. Mutaxassislar bu boradagi kelgusidagi qadamlarni tahlil qilishdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 20.8,
+    "published": "2026-12-02T16:04:33.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "145ea8b0684b",
+    "slug": "nsa-post-kvant-shifrlashga-otishni-talab-qilmoqda-145ea8",
+    "title": "NSA post-kvant shifrlashga o'tishni talab qilmoqda",
+    "summary": "AQSh Milliy xavfsizlik agentligi post-kvant kriptografiyasiga o'tishni faol ilgari surmoqda. Biroq mutaxassislar bunga faqat kvant kompyuterlari emas, balki sun'iy intellekt yordamida amalga oshiriladigan tahlillar ham sabab bo'layotganini ta'kidlashmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-02T21:59:00.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b41b18ea8662",
+    "slug": "dwarkesh-patel-laboratoriyalarga-yangi-talabni-aytdi-b41b18",
+    "title": "Dwarkesh Patel laboratoriyalarga yangi talabni aytdi",
+    "summary": "Podkastda ta'kidlanishicha, sun'iy intellekt laboratoriyalari o'z modellarini o'zini o'zi takomillashtirishda qo'llashdan oldin kamida 90 kun davomida ommaga ochiq holda ishlatishga ruxsat berishi kerak. Agar model jamoatchilik uchun xavfli bo'lsa, uni boshqa maqsadlarda ishlatish ham xavflidir.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-03T00:15:02.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261202/p43",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "815698ba972f",
+    "slug": "banklar-suniy-intellekt-laboratoriyalari-izlayotgan-malumotl-815698",
+    "title": "Banklar sun'iy intellekt laboratoriyalari izlayotgan ma'lumotlarga ega",
+    "summary": "PYMNTS.com xabariga ko'ra, banklar sun'iy intellekt laboratoriyalari ehtiyoj sexadigan qimmatli ma'lumotlarga ega. Bu esa ularga muzokaralarda ustunlik taqdim etmoqda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-03T00:22:30.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVpITE9Ici12UGxFd2lNc2ZXUnhwSmk3QUtGZmVNNFY1OVpRS0ZmR2g0Ynp5NDlaRWt1UHNZMFpQTlNVX1ZmQkc0SUtraDZhNmxyS3h2Qmt3UUh0bHJGRHVTbEFwd0Q5TmlzMWtleU1hNkI3dFdoMzBveFY1aFlfS0hydUJwR0xzRHVKU1lRWlY2TUx2SlpFZ3JNQjVCTi1vbllJYzVNSnVIR2Jzc3c",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7ca375cfea7e",
+    "slug": "vals-ai-huquqiy-tadqiqotlar-uchun-yangi-reytingni-taqdim-etd-7ca375",
+    "title": "Vals AI huquqiy tadqiqotlar uchun yangi reytingni taqdim etdi",
+    "summary": "Vals AI kompaniyasi huquqiy tadqiqotlar bo'yicha benchmark reytingi va uning metodologiyasini e'lon qildi. Ushbu vosita huquqiy yo'nalishdagi modellar imkoniyatlarini baholashga mo'ljallangan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-02T19:41:59.000Z",
+    "created": "2026-12-03T00:36:28.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Vals AI",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wcXVaNDNKdUdteW9QQjRaT3JNY0RTQmFiVWJ0dmNydHNoNEVBUUw2OGZpQXk2QWNqMnhNTk5uWXdwcV9KdlQ3UjlXSE5WTGg5U1FNT1NJbks",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8367868fa2dc",
     "slug": "respublikachilar-jensen-huangni-xitoy-boyicha-aybladi-836786",
     "title": "Respublikachilar Jensen Huangni Xitoy bo'yicha aybladi",
