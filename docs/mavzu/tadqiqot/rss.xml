@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 03 Dec 2026 01:10:57 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 02:14:21 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Neyrotarmoqlar yordamida ishlash bo'yicha qo'llanma</title>
+    <link>https://ailenta.uz/x/neyrotarmoqlar-yordamida-ishlash-boyicha-qollanma-915080/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/neyrotarmoqlar-yordamida-ishlash-boyicha-qollanma-915080/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:48:50 GMT</pubDate>
+    <description>Muallif neyrotarmoqlar va Claude Code agentidan foydalangan holda yirik muhandislik loyihalarini boshqarish tajribasi haqida yozdi. Unda Kubernetes, dasturlash tillari va infratuzilmani boshqarish masalalari ko'rib chiqilgan.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/neyrotarmoqlar-yordamida-ishlash-boyicha-qollanma-915080.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/neyrotarmoqlar-yordamida-ishlash-boyicha-qollanma-915080.jpg"/>
+  </item>
   <item>
     <title>Dwarkesh Patel laboratoriyalarga yangi talabni aytdi</title>
     <link>https://ailenta.uz/x/dwarkesh-patel-laboratoriyalarga-yangi-talabni-aytdi-b41b18/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>tibbiyot</category>
     <media:content url="https://ailenta.uz/og/ai-alkogolsiz-ichimliklarda-tam-oxshashligini-topdi-09e6de.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-alkogolsiz-ichimliklarda-tam-oxshashligini-topdi-09e6de.jpg"/>
-  </item>
-  <item>
-    <title>Generativ AI yordamida to‘qimalarni rekonstruksiya qilish</title>
-    <link>https://ailenta.uz/x/generativ-ai-yordamida-to-qimalarni-rekonstruksiya-qilish-a99342/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/generativ-ai-yordamida-to-qimalarni-rekonstruksiya-qilish-a99342/</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Nature nashri generativ sun'iy intellekt yordamida to‘qimalarni rekonstruksiya qilish bo‘yicha tadqiqot haqida xabar berdi. Bu AI'ning tibbiyot sohasidagi yangi imkoniyatlarini ko‘rsatadi.</description>
-    <category>tibbiyot</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/generativ-ai-yordamida-to-qimalarni-rekonstruksiya-qilish-a99342.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/generativ-ai-yordamida-to-qimalarni-rekonstruksiya-qilish-a99342.jpg"/>
   </item>
 </channel>
 </rss>

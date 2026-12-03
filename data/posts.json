@@ -1,5 +1,48 @@
 [
   {
+    "id": "f9f78bf75028",
+    "slug": "momentic-dasturiy-taminot-testlarini-taqdim-etdi-f9f78b",
+    "title": "Momentic dasturiy ta'minot testlarini taqdim etdi",
+    "summary": "Momentic kompaniyasi mahsulot o'zgarishlariga moslashuvchi dasturiy ta'minot testlarini yaratdi. GPT-6.2 Sol va GPT-6 Luna modellariga asoslangan agentlar ish jarayonlarini sinovdan o'tkazadi va xatolarni aniqlaydi.",
+    "tags": [
+      "OpenAI",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 27.4,
+    "published": "2026-12-02T00:00:00.000Z",
+    "created": "2026-12-03T02:01:23.820Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9150808c396a",
+    "slug": "neyrotarmoqlar-yordamida-ishlash-boyicha-qollanma-915080",
+    "title": "Neyrotarmoqlar yordamida ishlash bo'yicha qo'llanma",
+    "summary": "Muallif neyrotarmoqlar va Claude Code agentidan foydalangan holda yirik muhandislik loyihalarini boshqarish tajribasi haqida yozdi. Unda Kubernetes, dasturlash tillari va infratuzilmani boshqarish masalalari ko'rib chiqilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 17,
+    "published": "2026-12-03T01:48:50.000Z",
+    "created": "2026-12-03T02:01:23.821Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/aenix/articles/1115298",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "809f492075fd",
     "slug": "ai-xavfsizligi-harakati-keskin-choralarga-bormoqda-809f49",
     "title": "AI xavfsizligi harakati keskin choralarga bormoqda",
