@@ -1,5 +1,58 @@
 [
   {
+    "id": "89df5275f166",
+    "slug": "texnologiya-gigantlari-shifrlash-usullarini-ozgartirmoqda-89df52",
+    "title": "Texnologiya gigantlari shifrlash usullarini o'zgartirmoqda",
+    "summary": "Anthropic, Microsoft va OpenAI tashkilotlarni o'z tizimlarida ilg'or shifrlash usullariga tezroq o'tishga chaqirdi. AQSh Milliy xavfsizlik agentligi ham operatorlarga post-kvant kriptografiyasiga o'tishni tezlashtirishni tavsiya qildi.",
+    "tags": [
+      "Anthropic",
+      "Microsoft"
+    ],
+    "importance": 3,
+    "score": 41,
+    "published": "2026-12-03T10:42:34.000Z",
+    "created": "2026-12-03T11:02:20.791Z",
+    "coverage": 3,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Engadget",
+        "url": "https://engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat"
+      },
+      {
+        "name": "Engadget",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONy1jOXNKejlOcEZGZlNQX0lYWTdqdFQtRExta1o4VThzaFRYeVZCLWVVbWpVYzMyNGVweThLRGVCZTNFbk0zaHhxMWJuQjVEeGdaVW51N0I2V3RROEZZUWRBQk1DYlF4Y21hZndnTGdqa3psQ1NQWkRiaS1HdzBQU1d5RHUtZWc2UnduVHpscXMycl9GZ2FXbDF6Sk82dFVWaHpHSURob1dmVXpjSkE"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "9b889e61f2b2",
+    "slug": "skip-true-9b889e",
+    "title": "[{\"skip\": true}]",
+    "summary": "Tencent, Alibaba va ByteDance AQShning kuchaytirilgan cheklovlaridan so'ng Nvidia chiplari uchun rejalashtirilgan mablag'larning bir qismini mahalliy muqobillarga o'tkazmoqda. Xususan, Tencent Nvidia-ga oid budjetining yarmigacha bo'lgan qismini Xitoy ta'minotchilariga yo'naltirishni ko'rib chiqmoqda.",
+    "tags": [
+      "Tencent",
+      "Alibaba"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-03T07:17:36.000Z",
+    "created": "2026-12-03T11:02:20.791Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d0ef8770da52",
     "slug": "lucid-gravity-elektromobili-yangi-rekord-ornatdi-d0ef87",
     "title": "Lucid Gravity elektromobili yangi rekord o'rnatdi",
