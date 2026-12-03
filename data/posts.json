@@ -1,5 +1,49 @@
 [
   {
+    "id": "a1619a3d2faa",
+    "slug": "nvidia-rahbari-aqsh-qonunchilari-savollariga-javob-berdi-a1619a",
+    "title": "Nvidia rahbari AQSH qonunchilari savollariga javob berdi",
+    "summary": "Nvidia rahbari Jensen Huang AQSH qonunchilari qarshisida jonli efirda o'tkazilgan ommaviy eshittiruvda ishtirok etdi. Qonunchilar kompaniya faoliyati va bozor siyosati bo'yicha savollar berdi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-03T09:48:56.000Z",
+    "created": "2026-12-03T21:01:34.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "705fe42cbaad",
+    "slug": "hisoblash-quvvatlari-bozori-va-gpu-narxlari-barqaror-qolmoqd-705fe4",
+    "title": "Hisoblash quvvatlari bozori va GPU narxlari barqaror qolmoqda",
+    "summary": "TechCrunch xabariga ko'ra, GPU ijarasi narxlari hozircha barqaror holatni saqlab qolmoqda. Bozor ishtirokchilari Nvidia atroolidagi vaziyatni baholashda davom etmoqda.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-03T19:59:55.000Z",
+    "created": "2026-12-03T21:01:34.579Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c828c526886e",
     "slug": "maktablarda-suniy-intellekt-fani-oqitiladi-c828c5",
     "title": "Maktablarda sun'iy intellekt fani o'qitiladi",
