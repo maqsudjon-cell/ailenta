@@ -1,5 +1,113 @@
 [
   {
+    "id": "9a10bb6cc1dc",
+    "slug": "suniy-intellekt-kitob-dokonlariga-qanday-tasir-qilmoqda-9a10bb",
+    "title": "Sun'iy intellekt kitob do'konlariga qanday ta'sir qilmoqda",
+    "summary": "The New York Times nashri ikkilamchi kitob do'konlari uchun sun'iy intellekt texnologiyasi qanchalik foydali yoki xavfli ekanini muhokama qildi. Hozirda ushbu masalada turli fikrlar mavjud.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 27,
+    "published": "2026-12-03T10:00:40.000Z",
+    "created": "2026-12-03T18:03:22.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkZORkU0S2ZBNXNkWkp3NDMwV1dhdGluNFNWQ19WSHltSkdjV1ItZmRNQXlSWDNQNUp3X2FBQ1diZ2RWejB3MVZITHpJQ3R1Z3hDa0g2NXBlX2c2SUc0OUNfa1JCb04yUjd3MUlmTjBWQ3NVMXFqQmRwcW1NYUtBc1pn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b3f92c4d7b40",
+    "slug": "linkedin-platformasida-suniy-intellekt-postlari-kopaydi-b3f92c",
+    "title": "LinkedIn platformasida sun'iy intellekt postlari ko'paydi",
+    "summary": "The Verge nashrining xabariga ko'ra, GPTZero kompaniyasi ma'lumotlariga ko'ra LinkedIn tarmog'ida sun'iy intellekt yordamida yozilgan postlar ulushi oshgan. Bu platformaning cheklov siyosatiga qaram hisoblanadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-03T17:30:05.000Z",
+    "created": "2026-12-03T18:03:22.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9c8b3ebd852a",
+    "slug": "zocdoc-rahbari-suniy-intellekt-davriga-tayyorgarlik-kormoqda-9c8b3e",
+    "title": "Zocdoc rahbari sun'iy intellekt davriga tayyorgarlik ko'rmoqda",
+    "summary": "The Verge nashri bilan suhbatda Zocdoc bosh direktori Oliver Xarraz sun'iy intellekt agentlari kelajakda veb-saytlarsiz ishlash muhitini qanday o'zgartirishi haqida gapirdi.",
+    "tags": [
+      "agentlar",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-03T15:00:00.000Z",
+    "created": "2026-12-03T18:03:22.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c8d20ae83891",
+    "slug": "dasturchi-bolmaganlar-uchun-katta-til-modellari-darsligi-c8d20a",
+    "title": "Dasturchi bo'lmaganlar uchun katta til modellari darsligi",
+    "summary": "Habr nashrining yozishicha, muallif Claude yordamida mashinani o'rganish bo'yicha bazis bilimlarsiz ham o'qish mumkin bo'lgan bepul qo'llanma tuzdi. Darslik ingliz tilida va interaktiv tarzda taqdim etilgan.",
+    "tags": [
+      "Anthropic",
+      "ta'lim"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-03T14:10:46.000Z",
+    "created": "2026-12-03T18:03:22.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1115582",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b80ba7a80e9a",
+    "slug": "suniy-intellekt-agentlari-uchun-tashqi-xotira-zarurati-b80ba7",
+    "title": "Sun'iy intellekt agentlari uchun tashqi xotira zarurati",
+    "summary": "Habr nashrida e'lon qilingan maqolada sun'iy intellekt agentlariga qachon oddiy chat tarixi yetarli bo'lishi va qachon tashqi xotira kerakligi tahlil qilindi. Mutaxassislar agent xotirasini optimallashtirish yo'llarini ko'rib chiqdi.",
+    "tags": [
+      "agentlar",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-03T14:42:46.000Z",
+    "created": "2026-12-03T18:03:22.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1115632",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8a858fbe35de",
     "slug": "qozog-istonda-talim-platformasiga-kiberhujum-qilindi-8a858f",
     "title": "Qozog‘istonda ta’lim platformasiga kiberhujum qilindi",
