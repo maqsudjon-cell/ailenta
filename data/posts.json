@@ -1,5 +1,130 @@
 [
   {
+    "id": "28b623dd60bf",
+    "slug": "suniy-intellekt-kriptografik-hujumni-qaytadan-kashf-etgani-m-28b623",
+    "title": "Sun'iy intellekt kriptografik hujumni qaytadan kashf etgani muhokama qilinmoqda",
+    "summary": "Mutaxassislar sun'iy intellekt NSA 2015-yildan beri bilgan kriptografik hujum turini mustaqil ravishda qayta topgan bo'lishi mumkinligini muhokama qilmoqda. Bu xavfsizlik sohasida yangi savollarni tug'dirmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-04T16:00:11.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://an.dywa.ng/ecc.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "dd35fe17a178",
+    "slug": "martin-rovsonning-donald-tramp-va-suniy-intellekt-haqidagi-k-dd35fe",
+    "title": "Martin Rovsonning Donald Tramp va sun'iy intellekt haqidagi karikaturasi",
+    "summary": "The Guardian nashri karikatchisi Martin Rovson Donald Tramp va sun'iy intellekt mavzusiga bag'ishlangan yangi ishini taqdim etdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-04T15:35:37.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "25e8d7178483",
+    "slug": "generativ-suniy-intellektdan-keyingi-intellektual-qarz-muamm-25e8d7",
+    "title": "Generativ sun'iy intellektdan keyingi intellektual qarz muammosi",
+    "summary": "Generativ sun'iy intellekt texnologiyalarining keng tarqalishi dasturiy ta'minot va biznesda intellektual qarz tushunchasini o'zgartirmoqda. Mutaxassislar ushbu holatning kelajakdagi oqibatlarini tahlil qilmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 22.4,
+    "published": "2026-12-04T07:24:44.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c93a02a4bd61",
+    "slug": "dunyodagi-eng-yirik-ai-konferensiyasi-soha-kelajagini-korsat-c93a02",
+    "title": "Dunyodagi eng yirik AI konferensiyasi soha kelajagini ko'rsatdi",
+    "summary": "Nature nashri dunyodagi eng yirik sun'iy intellekt tadqiqot konferensiyasi yakunlari bo'yicha tahliliy maqola e'lon qildi. Unda sohaning kelgusi rivojlanish yo'nalishlari ochib berilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 19.4,
+    "published": "2026-12-04T00:00:00.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-02726-8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7379e9aa7898",
+    "slug": "kriptografiyadagi-yutuqlar-xitoy-tomonidan-tahdid-sifatida-k-7379e9",
+    "title": "Kriptografiyadagi yutuqlar Xitoy tomonidan tahdid sifatida ko'rilmoqda",
+    "summary": "Semafor nashrining yozishicha, agar Xitoy shifrlashni buzish uchun sun'iy intellektga asoslangan usul ishlab chiqsa, bu mustaqil chip sanoatidan ham kattaroq xavf tug'dirishi mumkin.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-04T18:20:39.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d685f12b85d4",
+    "slug": "janubiy-afrika-yadro-dasturi-uchun-xorijiy-moliyalashtirishn-d685f1",
+    "title": "Janubiy Afrika yadro dasturi uchun xorijiy moliyalashtirishni o'rganmoqda",
+    "summary": "Semafor nashrining xabar qilishicha, Janubiy Afrika hukumati 5200 megavattli yadro dasturini amalga oshirish doirasida Misrning moliyalashtirish modelini o'rganib chiqmoqda.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-04T12:30:15.000Z",
+    "created": "2026-12-04T21:02:37.664Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/04/2026/south-africa-nuclear-ambition-puts-foreign-financing-in-focus",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b344a65e0e5d",
     "slug": "buyuk-britaniyada-ai-rivojlanishi-tezlashgani-aytildi-b344a6",
     "title": "Buyuk Britaniyada AI rivojlanishi tezlashgani aytildi",
