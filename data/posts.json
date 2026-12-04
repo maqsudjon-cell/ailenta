@@ -1,5 +1,91 @@
 [
   {
+    "id": "4e8d4627758b",
+    "slug": "redmond-shahri-politsiyasi-kuzatuv-tizimini-joriy-qildi-4e8d46",
+    "title": "Redmond shahri politsiyasi kuzatuv tizimini joriy qildi",
+    "summary": "Hacker News xabariga ko'ra, Vashington shtatidagi Redmond shahri politsiyasi maxfiy ravishda ommaviy kuzatuv texnologiyasini amalda qo'lladi. Bu holat jamiyatda xavfsizlik va shaxslarning maxfiyligi bo'yicha muhokamalarni keltirib chiqardi.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-03T20:58:47.000Z",
+    "created": "2026-12-04T00:02:59.703Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e7c6d423c2a2",
+    "slug": "xiaomi-bosh-va-bilak-kameralari-uchun-model-chiqardi-e7c6d4",
+    "title": "Xiaomi bosh va bilak kameralari uchun model chiqardi",
+    "summary": "Xiaomi kompaniyasi robotning bosh va bilak kameralaridagi sahiralarni tahrirlaydigan Xiaomi-Robotics-U1 ochiq modelini e'lon qildi. 34 milliard parametrdan iborat ushbu modelning kodlari va texnik hisoboti ommaga taqdim etildi.",
+    "tags": [
+      "robototexnika",
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 19.1,
+    "published": "2026-12-03T07:12:24.000Z",
+    "created": "2026-12-04T00:02:59.704Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "16b402df928c",
+    "slug": "homiladorlik-asoratlarini-bashorat-qilish-organilmoqda-16b402",
+    "title": "Homiladorlik asoratlarini bashorat qilish o'rganilmoqda",
+    "summary": "MIT tadqiqotchilari shifokor ko'rigida to'plangan ma'lumotlardan foydalangan holda homiladorlik asoratlarini oldindan aniqlash imkoniyatlarini o'rgandi. Tadqiqot texnologiya yordamida tug'ruq jarayonidagi xavflarni kamaytirishga qaratilgan.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T22:00:00.000Z",
+    "created": "2026-12-04T00:02:59.704Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2466084dd368",
+    "slug": "san-fransiskodagi-ota-onalar-farzandlarini-himoya-qilmoqda-246608",
+    "title": "San-Fransiskodagi ota-onalar farzandlarini himoya qilmoqda",
+    "summary": "San-Fransisko shahriga ko'chib kelgan texnologiya sohasi vakillaridan biri o'z farzandini raqamli texnologiyalar ta'siridan asrashga harakat qilmoqda. Bu holat yirik texnologik markazlardagi oilalarning kundalik hayotdagi muammolarini ko'rsatadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-03T23:21:01.000Z",
+    "created": "2026-12-04T00:02:59.704Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/former-big-tech-worker-now-limit-child-tech-use-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0b1b055bdd28",
     "slug": "claude-chatbotiga-tahdid-qilgan-erkak-uyiga-kuch-ishlatar-0b1b05",
     "title": "Claude chatbotiga tahdid qilgan erkak uyiga kuch ishlatar",
