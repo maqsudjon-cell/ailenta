@@ -1,17 +1,17 @@
 [
   {
     "id": "aedd515c018f",
-    "slug": "tramp-tsmcning-arizonadagi-zavodiga-tashrif-buyuradi-aedd51",
-    "title": "Tramp TSMC’ning Arizonadagi zavodiga tashrif buyuradi",
-    "summary": "AQSh prezidenti Donald Tramp juma kuni Taiwan Semiconductor Manufacturing Company’ning Arizonadagi majmuasiga tashrif buyurishni rejalashtirmoqda. Ushbu kompaniya dunyodagi yetakchi ilg'or chiplar ishlab chiqaruvchisi hisoblanadi.",
+    "slug": "donald-tramp-tsmcning-arizonadagi-zavodiga-tashrif-buyuradi-aedd51",
+    "title": "Donald Tramp TSMC’ning Arizonadagi zavodiga tashrif buyuradi",
+    "summary": "AQSh prezidenti Donald Tramp juma kuni TSMC kompaniyasining Arizonadagi ishlab chiqarish majmuasiga tashrif buyurishni rejalashtirmoqda. Ushbu Tayvan kompaniyasi ilg'or chiplar ishlab chiqarish bo'yicha dunyoda yetakchi hisoblanadi.",
     "tags": [
       "chiplar",
       "iqtisod"
     ],
-    "importance": 3,
+    "importance": 4,
     "score": 33,
     "published": "2026-12-04T15:08:25.000Z",
-    "created": "2026-12-04T15:17:04.105Z",
+    "created": "2026-12-04T15:40:21.476Z",
     "coverage": 2,
     "source": {
       "name": "The New York Times",
@@ -24,6 +24,50 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB"
       }
     ],
+    "model": "gemini"
+  },
+  {
+    "id": "ca9fd5e64248",
+    "slug": "qirol-charlz-ai-xavfsizligi-boyicha-10-ta-prinsipni-elon-qil-ca9fd5",
+    "title": "Qirol Charlz AI xavfsizligi bo'yicha 10 ta prinsipni e'lon qildi",
+    "summary": "Qirol Charlz Bukingem saroyidagi tadbirda AI xavfsizligini ta'minlash uchun oz vaqt qolganini ta'kidladi. U mas'uliyatli foydalanish bo'yicha 10 ta ko'ngilli prinsipni taqdim etdi. Uchrashuvda texnologiya sohasi rahbarlari qatnashdi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-04T14:40:51.000Z",
+    "created": "2026-12-04T15:40:21.476Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "65c81640b712",
+    "slug": "ukrainalik-harbiylar-ai-sensorlaridan-foydalanmoqchi-65c816",
+    "title": "Ukrainalik harbiylar AI sensorlaridan foydalanmoqchi",
+    "summary": "Britaniya va Ukraina startapi dronlarni kuzatish uchun AI bilan ishlaydigan passiv sensorlar tarmog'ini yaratdi. Ukrainalik harbiylar uning yordamida Rossiya dronlarini erta aniqlashni rejalashtirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-04T15:35:05.000Z",
+    "created": "2026-12-04T15:40:21.476Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/ukrainian-troops-want-more-early-warning-sensors-spot-russian-drones-2026-12",
+      "indirect": false
+    },
+    "also": [],
     "model": "gemini"
   },
   {
