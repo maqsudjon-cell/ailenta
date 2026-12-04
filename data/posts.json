@@ -1,5 +1,68 @@
 [
   {
+    "id": "1a6c771930ea",
+    "slug": "ai-matematik-yechimlarini-tekshiruvchi-tizim-yaratildi-1a6c77",
+    "title": "AI matematik yechimlarini tekshiruvchi tizim yaratildi",
+    "summary": "Tadqiqotchilar HumanLean nomli tizim yaratdi. Ushbu tizim sun'iy intellekt chiqargan matematik yechimlarni tekshiradi va ularning insonlar uchun tushunarli bo'lishini ta'minlaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-04T10:30:00.000Z",
+    "created": "2026-12-04T11:13:57.099Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/ai-generated-math-problems-humans-fix-it",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "96f48aa5139b",
+    "slug": "oecd-ai-sababli-bozor-inqirozi-xavfidan-ogohlantirdi-96f48a",
+    "title": "OECD AI sababli bozor inqirozi xavfidan ogohlantirdi",
+    "summary": "Iqtisodiy hamkorlik va taraqqiyot tashkiloti sun'iy intellekt tufayli fond bozorida inqiroz yuz berishi mumkinligidan ogohlantirdi. Shuningdek, Yaqin Sharqdagi urush va energiya narxlaridagi tebranishlar ham global iqtisodiy o'sishni pasaytirishi mumkin.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-04T10:00:42.000Z",
+    "created": "2026-12-04T11:13:57.099Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d6c158ab36aa",
+    "slug": "robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158",
+    "title": "Robotaksilar uch yilda keng tarqalishi mumkin",
+    "summary": "Xitoyning DeepRoute.ai robotaksi kompaniyasi vitse-prezidenti Liu Xuan texnologiya yetarlicha tayyor ekanini ma'lum qildi. Uning aytishicha, uch yil ichida o'ziyurar avtomobillar keng miqyosda ommalashadi.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-04T10:31:25.000Z",
+    "created": "2026-12-04T11:13:57.099Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "50650d64a7c0",
     "slug": "netflix-dasturchilarni-yollash-tartibini-ozgartirdi-50650d",
     "title": "Netflix dasturchilarni yollash tartibini o'zgartirdi",
