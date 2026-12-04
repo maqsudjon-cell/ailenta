@@ -1,5 +1,32 @@
 [
   {
+    "id": "2ad3ebcebe87",
+    "slug": "anthropic-modeli-va-olim-rim-gipotezasini-isbotladi-2ad3eb",
+    "title": "Anthropic modeli va olim Rim gipotezasini isbotladi",
+    "summary": "Anthropic matematigi Levent Alpöge va Claude modeli matematika tarixidagi eng muhim muammolardan biri bo'lgan Rim gipotezasini isbotladi. Ushbu natija ilmiy hamjamiyatda qizg'in muhokamalarga sabab bo'ldi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 5,
+    "score": 20.2,
+    "published": "2026-12-02T16:00:01.000Z",
+    "created": "2026-12-04T07:01:24.655Z",
+    "coverage": 2,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "07605cba69b9",
     "slug": "yaponiyada-sovun-bilan-yuvish-mumkin-bolgan-smartfon-chiqdi-07605c",
     "title": "Yaponiyada sovun bilan yuvish mumkin bo'lgan smartfon chiqdi",
