@@ -1,5 +1,198 @@
 [
   {
+    "id": "008dedf75c00",
+    "slug": "masuliyat-inson-qolida-qolishi-kerak-008ded",
+    "title": "Mas'uliyat inson qo'lida qolishi kerak",
+    "summary": "Microsoft e'lon qilgan falsafiy maqolada sun'iy intellekt tizimlari ustidan asosiy mas'uliyat doimo inson qo'lida bo'lishi zarurligi ta'kidlandi. Muallif texnologik qarorlar qabul qilishda inson nazorati muhimligini qayd etdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 33,
+    "published": "2026-12-03T18:08:41.000Z",
+    "created": "2026-12-04T00:36:19.769Z",
+    "coverage": 1,
+    "source": {
+      "name": "Microsoft",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "37c549636774",
+    "slug": "apple-mutaxassislari-yangi-pinpoint-usulini-taqdim-etdi-37c549",
+    "title": "Apple mutaxassislari yangi PinPoint usulini taqdim etdi",
+    "summary": "Apple tadqiqotchilari tayyorgarliksiz segmentatsiya uchun PinPoint nomli usulni ishlab chiqdi. Mazkur yondashuv vizual belgilar va ko'rish-til modelidan foydalangan holda pikselli segmentatsiyani aniqroq bajarish imkonini beradi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 31,
+    "published": "2026-12-03T00:00:00.000Z",
+    "created": "2026-12-04T00:36:19.769Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/informative-point-selection",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "21c020eed140",
+    "slug": "shifrlashni-yangilash-suniy-intellekt-qoidalarini-talab-qila-21c020",
+    "title": "Shifrlashni yangilash sun'iy intellekt qoidalarini talab qiladi",
+    "summary": "Mutaxassislar shifrlash standartlarini yangilash jarayoni muddatsiz va murakkab ekanini ta'kidladi. Shu sababli, tashkilotlar xavfsizlikni ta'minlash uchun qat'iy tartibga solish qoidalariga muhtojligi aytildi.",
+    "tags": [
+      "xavfsizlik",
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T22:51:23.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "192b2d40bbd4",
+    "slug": "block-kompaniyasi-xodimlarni-tanlashda-tokenlardan-foydaland-192b2d",
+    "title": "Block kompaniyasi xodimlarni tanlashda tokenlardan foydalandi",
+    "summary": "Block kompaniyasining sobiq rahbari texnik mutaxassislarni sinovdan o'tkazish uchun an'anaviy rezyumelardan voz kechganini aytdi. Nomzodlarga ma'lum miqdorda tokenlar berilib, o'z ko'nikmalarini amalda ko'rsatish topshirig'i berilgan.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T21:55:37.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7a5a67da154e",
+    "slug": "yevropa-bozori-uchun-suveren-server-taqdim-etildi-7a5a67",
+    "title": "Yevropa bozori uchun suveren server taqdim etildi",
+    "summary": "Fransuz protsessorlari va Niderlandiya akseleratorlari asosida ishlaydigan yangi serverlar yaratildi. Mazkur tizim Yevropaning xavfsizlik va infratuzilma talablariga javob berishga mo'ljallangan.",
+    "tags": [
+      "chiplar",
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T20:27:32.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a65897d85f12",
+    "slug": "shifrlash-xavfsizligi-boyicha-ogohlantiruvlar-davom-etmoqda-a65897",
+    "title": "Shifrlash xavfsizligi bo'yicha ogohlantiruvlar davom etmoqda",
+    "summary": "Yirik texnologiya rahbarlari zamonaviy shifrlash standartlarini zudlik bilan kuchaytirish zarurligini ta'kidladi. Cloudflare bosh direktori Matthew Prince bu masalaga jiddiy yondashish kerakligini yozdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T22:59:14.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "66e6e29a5acf",
+    "slug": "jensen-huangning-qolyozma-eslatmalari-elon-qilindi-66e6e2",
+    "title": "Jensen Huangning qo'lyozma eslatmalari e'lon qilindi",
+    "summary": "Nvidia rahbari Jensen Huangning AQSH Senatidagi eshituv vaqtida foydalangan qo'lyozma eslatmalari surati tarqaldi. U yerda muhokama qilinishi kerak bo'lgan asosiy mavzular qayd etilgandi.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T20:24:15.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/jensen-huang-hearing-notes-caught-on-camera-photos-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "390b3ed16c7e",
+    "slug": "korporativ-modellar-bozori-uchun-raqobat-kuchaymoqda-390b3e",
+    "title": "Korporativ modellar bozori uchun raqobat kuchaymoqda",
+    "summary": "Korporativ mijozlar uchun mo'ljallangan modellar bozorida turli ishlab chiqaruvchilar o'rtasida raqobat davom etmoqda. Tashkilotlar o'z biznes jarayonlariga mos keladigan eng samarali yechimlarni tanlamoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 10,
+    "published": "2026-12-03T18:17:22.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2dfakZiN0JyUjBUcEVrTHhsMjNOUVN1dEdYNmlBV3VjQThiQ3VZV1Nva0ZzYTRCTEFEdzZWODdMR1h4bUZjMG14Y1k4ZHpfNFRKM3FkNTBRaUJWTVJvTDhrVWFlVEphSFRHVnJLaVZOLVNKTVV2dTAySUhMdGhyaVR5b0Ewdkh4eFJhTlBzX3JsNFdj",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6dd51d98b618",
+    "slug": "kriptovalyuta-bozori-pasayishidan-keyin-oltin-narxi-barqaror-6dd51d",
+    "title": "Kriptovalyuta bozori pasayishidan keyin oltin narxi barqaror",
+    "summary": "Raqamli aktivlar bozoridagi keskin o'zgarishlar fonida oltin narxi o'z o'rnini saqlab qoldi. Investorlar xavfsiz aktivlarga bo'lgan talabni qayta tiklamoqda.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-03T23:49:51.000Z",
+    "created": "2026-12-04T00:36:19.770Z",
+    "coverage": 1,
+    "source": {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlhtZnlXS19YdWdwMUVqMzl6RXB2RGVyQU5XN19CVzdwZDR6TWlPRGFoUHBEbTBhVDhNRk52cmFNbjlXeHZHQmNEMTJYZ3M3aUFSNU92dWlrSXo1ZFJoYTJhSmZUbWxEVzJ6VGZfNjlRTldJZzViSEVfNzJlUE4yOUwwQ05DUDJaNzVTd0I0cDF2emJjSVI5Q3F5MjNtYWxpbmRtbDkzRUhTY3Uwd1VWXzJR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4e8d4627758b",
     "slug": "redmond-shahri-politsiyasi-kuzatuv-tizimini-joriy-qildi-4e8d46",
     "title": "Redmond shahri politsiyasi kuzatuv tizimini joriy qildi",
