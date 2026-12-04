@@ -1,5 +1,92 @@
 [
   {
+    "id": "c8e00f271592",
+    "slug": "jensen-huangning-eslamasligi-kongressda-muhokama-qilindi-c8e00f",
+    "title": "Jensen Huangning eslamasligi Kongressda muhokama qilindi",
+    "summary": "AQSh Kongressida partiyalar ko'p masalalarda kelisha olmaydi. Biroq Nvidia rahbari Jensen Huangning tinglovdagi eslay olmasligi ikki partiya vakillarida bir xil taassurot qoldirdi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-03T22:10:01.000Z",
+    "created": "2026-12-04T02:01:29.072Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f6f5f7396e27",
+    "slug": "jensen-huang-federal-xavfsizlik-ruxsatiga-ega-bolganini-tan--f6f5f7",
+    "title": "Jensen Huang federal xavfsizlik ruxsatiga ega bo'lganini tan oldi",
+    "summary": "Nvidia bosh direktori tinglov vaqtida federal xavfsizlik ruxsatiga ega bo'lganini ilk bor tasdiqladi. U hukumatga shaxsiy ma'lumotlarini oshkor qilmaganini bildirdi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-03T18:30:06.000Z",
+    "created": "2026-12-04T02:01:29.073Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261203/p52",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d1b39a91b9ab",
+    "slug": "xitoy-modellari-shifrlash-tanlovida-xatolarni-aniqladi-d1b39a",
+    "title": "Xitoy modellari shifrlash tanlovida xatolarni aniqladi",
+    "summary": "Xitoyda o'tkazilgan shifrlash tanlovi davomida mamlakatda yaratilgan modellar yordamida o'nlab kamchiliklar topildi. Sun'iy intellekt tizimlari kod xavfsizligini tekshirishda muhim natija ko'rsatdi.",
+    "tags": [
+      "chiplar",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-03T23:36:57.000Z",
+    "created": "2026-12-04T02:01:29.073Z",
+    "coverage": 1,
+    "source": {
+      "name": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjJoSkNUbmtFcmNCd0JiU2kxUGE2NXprOHF4b3QxOE1aa3EzY1huYWxCY2Nic0Z0VlRYSlNyeWZwc1hSd3p4NHlYdjdIODdheDcxTU9KVlJEWEpqZUtJVXhRY1RVVC1DTUxFYlVCSjFvLWVsOWdyLWJLM0UyM0N0WjdEWHFwVktjQ0h0c2JraklnQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2c0fa0453e1b",
+    "slug": "boglangan-oqimlar-yordamida-namuna-yaratish-tezlashtirildi-2c0fa0",
+    "title": "Bog'langan oqimlar yordamida namuna yaratish tezlashtirildi",
+    "summary": "Tadqiqotchilar oqim moslashuvini tezlashtirish uchun bog'langan oqimlar deb nomlangan yangi usulni taklif qilishdi. Ushbu yondashuv differensial tenglamalarni murakkab hisob-kitob qilmasdan ma'lumotlarni tez va aniq yaratish imkonini beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 3.4,
+    "published": "2026-12-03T05:00:00.000Z",
+    "created": "2026-12-04T02:01:29.073Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.02460",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "36a210309c4f",
     "slug": "instagram-suniy-intellekt-kontentini-belgilashni-kuchaytirmo-36a210",
     "title": "Instagram sun'iy intellekt kontentini belgilashni kuchaytirmoqda",
