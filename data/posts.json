@@ -1,5 +1,91 @@
 [
   {
+    "id": "1a4459ec982e",
+    "slug": "anthropic-mantiqiy-xatolarni-topish-usulini-elon-qildi-1a4459",
+    "title": "Anthropic mantiqiy xatolarni topish usulini e'lon qildi",
+    "summary": "Anthropic kompaniyasi umumiy test vositalarisiz mantiqiy xatolarni aniqlash usulini taqdim etdi. Ushbu yondashuv dasturiy koddagi kamchiliklarni izlashga qaratilgan.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15.7,
+    "published": "2026-12-02T20:52:56.000Z",
+    "created": "2026-12-04T13:01:59.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1730fb5cb9b4",
+    "slug": "mayk-dell-elon-musk-eng-talabchan-mijoz-ekanini-aytdi-1730fb",
+    "title": "Mayk Dell Elon Musk eng talabchan mijoz ekanini aytdi",
+    "summary": "Mayk Dell podkastda Elon Musk u ishlagan eng talabchan mijoz ekanini ma'lum qildi. U xAI kompaniyasining Colossus superkompyuteri ustida olib borilgan ishlarni so'zlab berdi.",
+    "tags": [
+      "xAI",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-04T12:36:47.000Z",
+    "created": "2026-12-04T13:01:59.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/michael-dell-elon-musk-most-demanding-client-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ab16f56bcdd8",
+    "slug": "rossiyada-ai-sohasi-tartibga-solinmoqda-ab16f5",
+    "title": "Rossiyada AI sohasi tartibga solinmoqda",
+    "summary": "MWS AI vakili Kirill Dyakov Rossiyada sun'iy intellektni huquqiy tartibga solish bosqichlari haqida gapirdi. Hozirda katta fundamental modellar uchun dastlabki norma va qoidalar ishlab chiqilmoqda.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-04T11:32:45.000Z",
+    "created": "2026-12-04T13:01:59.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1115894",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e09604a3fe19",
+    "slug": "ai-agentlari-uchun-topshiriqlar-kartotekasi-yaratildi-e09604",
+    "title": "AI agentlari uchun topshiriqlar kartotekasi yaratildi",
+    "summary": "Dasturchi AI agenti topshiriqlarni unutmasligi uchun markdown formatidagi maxsus tizim yaratdi. Natijada agent topshiriqni bajarishda so'rovlar sonini 14 tadan 5 tagacha kamaytirdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-04T11:01:25.000Z",
+    "created": "2026-12-04T13:01:59.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1115888",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c417ef9e8eb5",
     "slug": "samsung-smartfonlarida-yangi-ai-funksiyasi-kutilmoqda-c417ef",
     "title": "Samsung smartfonlarida yangi AI funksiyasi kutilmoqda",
