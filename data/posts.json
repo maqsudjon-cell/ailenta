@@ -1,5 +1,112 @@
 [
   {
+    "id": "3242feb90004",
+    "slug": "xitoy-bilan-aloqador-xakerlar-aqsh-idoralariga-hujum-qildi-3242fe",
+    "title": "Xitoy bilan aloqador xakerlar AQSh idoralariga hujum qildi",
+    "summary": "New York Times nashrining xabar qilishicha, Xitoy bilan aloqador xakerlar AQSh davlat idoralariga kirdi. Ushbu kiberxurujda sun'iy intellekt texnologiyalaridan foydalanilgan.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 27,
+    "published": "2026-12-04T21:34:46.000Z",
+    "created": "2026-12-04T22:02:20.306Z",
+    "coverage": 1,
+    "source": {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "74db21101a2e",
+    "slug": "biznes-rahbarlari-suniy-intellekt-tengsizligidan-ogohlantird-74db21",
+    "title": "Biznes rahbarlari sun'iy intellekt tengsizligidan ogohlantirdi",
+    "summary": "Biznes yetakchilari sun'iy intellekt bume oz ozidan ozgarishlar olib kelishi va ozchilik jamoalarga salbiy ta'sir ko'rsatishidan tashvish bildirdi. Ayniqsa, qora tanli aholi bu jarayondan ortda qolayotgani ta'kidlandi.",
+    "tags": [
+      "biznes",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-04T21:24:04.000Z",
+    "created": "2026-12-04T22:02:20.306Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4cbd0eca12f4",
+    "slug": "kriptografiya-rivojlanayotgan-xavflardan-qanday-himoya-qilad-4cbd0e",
+    "title": "Kriptografiya rivojlanayotgan xavflardan qanday himoya qiladi",
+    "summary": "Kriptografiya va kvant xavfsizligi zamonaviy texnologik tahdidlarga qarshi muhim himoya vositasi hisoblanadi. Mutaxassislar rivojlanayotgan modellar fonida xavfsizlik masalalariga e'tibor qaratmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-04T17:38:35.000Z",
+    "created": "2026-12-04T22:02:20.306Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/04/cryptography-explainer.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9a841c0146e9",
+    "slug": "alisa-ai-tijorat-javoblarining-ishlash-mexanizmi-organildi-9a841c",
+    "title": "Alisa AI tijorat javoblarining ishlash mexanizmi o'rganildi",
+    "summary": "Mutaxassis Alisa AI chatining tijorat javoblari qanday tuzilganini tekshirib ko'rdi. Ma'lum bo'lishicha, tizim turg'un qidiruv natijalari o'rniga ko'p qatlamli yig'ma javoblar, reklama bloklari va avtomatik rejim o'zgarishlaridan foydalanadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-04T16:39:53.000Z",
+    "created": "2026-12-04T22:02:20.306Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116104",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "dcf3ed6cd038",
+    "slug": "aqsh-kongressi-shifrlash-tahdidlarini-organishni-rejalashtir-dcf3ed",
+    "title": "AQSh Kongressi shifrlash tahdidlarini o'rganishni rejalashtirmoqda",
+    "summary": "AQSh Vakillar palatasi texnologiyalar keltirib chiqaradigan shifrlash tahdidlariga mamlakat qanchalik tayyor ekanini tekshiradi. Vakillar bu boradagi xavfsizlik choralarini muhokama qiladi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-04T15:56:20.000Z",
+    "created": "2026-12-04T22:02:20.306Z",
+    "coverage": 1,
+    "source": {
+      "name": "Legis1",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTHdSVXhMcjFBdEhiUkxEUUhGcjFsd3FlWUY2X0tzb25VY3JZSlRaVHl2QnN6MmdLQmE5Z3dIWW9KRjFaQ05VSEdlbGx4b25nQ1lhUWNDcFcwVExXbHNxcUVXN1BfdS1ncXFJNG1iQWhFYnlYWGgtVzBR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "335d874b3024",
     "slug": "milliarderlar-mablagining-katta-qismini-suniy-intellektga-ti-335d87",
     "title": "Milliarderlar mablag'ining katta qismini sun'iy intellektga tikmoqda",
