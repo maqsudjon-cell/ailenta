@@ -1,5 +1,48 @@
 [
   {
+    "id": "cf8bf490dcef",
+    "slug": "banklar-osiyodagi-ai-markazlarini-tekshirmoqda-cf8bf4",
+    "title": "Banklar Osiyodagi AI markazlarini tekshirmoqda",
+    "summary": "AQSh chiplar bo'yicha yangi cheklovlarni joriy etdi. Shu sababli banklar Osiyodagi AI ma'lumotlar markazlarini moliyalashtirish bo'yicha tekshiruvlarni qattiqlashtirdi.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-04T10:41:01.000Z",
+    "created": "2026-12-04T12:02:07.833Z",
+    "coverage": 1,
+    "source": {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f6b7c3234ef8",
+    "slug": "ai-matematik-natijalarini-olchash-usuli-taklif-etildi-f6b7c3",
+    "title": "AI matematik natijalarini o'lchash usuli taklif etildi",
+    "summary": "Tadqiqotchilar AI agentlari yaratgan matematik natijalarni siqish va qayta foydalanish darajasini o'lchash usulini taklif etdi. Tahlil rasmiy matematika kutubxonalaridagi teoremalar va ularning bog'liqliklari asosida o'tkaziladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-04T05:00:00.000Z",
+    "created": "2026-12-04T12:02:07.833Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1a6c771930ea",
     "slug": "ai-matematik-yechimlarini-tekshiruvchi-tizim-yaratildi-1a6c77",
     "title": "AI matematik yechimlarini tekshiruvchi tizim yaratildi",
