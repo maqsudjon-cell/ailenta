@@ -1,5 +1,158 @@
 [
   {
+    "id": "335d874b3024",
+    "slug": "milliarderlar-mablagining-katta-qismini-suniy-intellektga-ti-335d87",
+    "title": "Milliarderlar mablag'ining katta qismini sun'iy intellektga tikmoqda",
+    "summary": "Uzoq umr ko'rish va kosmosni tadqiq etish bilan shug'ullanuvchi milliarderlar kapitalining muhim qismini sun'iy intellekt loyihalariga yo'naltirmoqda. Ularning boyligi boshqa milliarderlarga qaraganda ikki barobar tezroq o'smoqda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-04T18:01:02.000Z",
+    "created": "2026-12-04T21:36:25.721Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/04/moonshot-billionaires-live-forever-longevity-ai-ubs",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f9fad833fee9",
+    "slug": "doordash-foydalanuvchi-malumotlari-xavf-ostida-qoldi-f9fad8",
+    "title": "DoorDash foydalanuvchi ma'lumotlari xavf ostida qoldi",
+    "summary": "DoorDash platformasida foydalanuvchilar ma'lumotlari xavfsizligi buzildi. Yetkazib berish xizmati bu turdagi xurujlarga qarshi kurashish uchun texnologiyalardan foydalanishini ma'lum qildi.",
+    "tags": [
+      "maxfiylik",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-04T14:46:00.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a92d1981e349",
+    "slug": "iqtisodiy-hamkorlik-tashkiloti-global-osish-prognozini-oshir-a92d19",
+    "title": "Iqtisodiy hamkorlik tashkiloti global o'sish prognozini oshirdi",
+    "summary": "Iqtisodiy hamkorlik va taraqqiyot tashkiloti global o'sish prognozini oshirdi. Shu bilan birga, tashkilot inflyatsiya va moliyaviy bozorlardagi xavflar iqtisodiyotga salbiy ta'sir ko'rsatishi mumkinligidan ogohlantirdi.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-04T13:57:27.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "eb945482e531",
+    "slug": "scale-ai-oz-jamoasidagi-xodimlarni-qisqartirdi-eb9454",
+    "title": "Scale AI o'z jamoasidagi xodimlarni qisqartirdi",
+    "summary": "Scale AI kompaniyasi ma'lumotlar jamoasidagi o'nlab xodimlarni ishdan bo'shatdi. Kompaniya o'z faoliyatini korxonalar uchun maxsus yechimlar yaratishga qaratmoqda.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-04T21:18:10.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ba5308bf6a73",
+    "slug": "bill-geyts-suniy-intellekt-boyicha-xavflardan-ogohlantirdi-ba5308",
+    "title": "Bill Geyts sun'iy intellekt bo'yicha xavflardan ogohlantirdi",
+    "summary": "Bill Geyts Kongressga yo'llagan ochiq xatida sun'iy intellekt keng ko'lamli bioterrorizm hujumlarini keltirib chiqarishi mumkinligini ta'kidladi. U qonunchilar uchun o'zining maxsus dasturini taqdim etdi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-04T16:53:52.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "092b5e550d6f",
+    "slug": "senat-eshituvida-kompaniya-nomlari-notogri-talaffuz-qilindi-092b5e",
+    "title": "Senat eshituvida kompaniya nomlari noto'g'ri talaffuz qilindi",
+    "summary": "Senatorlar Nvidia nomini xato aytishdi. Shuningdek, senator Elizabeth Warren Xitoyning Alibaba elektron tijorat kompaniyasini Ali-abba deb atadi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-04T15:15:28.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/jensen-huang-nvidia-senate-hearing-filled-mispronounced-names-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1301016c4de6",
+    "slug": "inkling-2-modeli-yordamida-dekodlash-tezligi-oshirildi-130101",
+    "title": "Inkling 2 modeli yordamida dekodlash tezligi oshirildi",
+    "summary": "Inkling 2 modeli yordamida dekodlash jarayoni tezlashtirildi. Tadqiqotchilar tashqi router yordamida energiya sarfini kamaytirib, yuqori sifat ko'rsatkichiga erishdi.",
+    "tags": [
+      "Nvidia",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-04T15:41:08.000Z",
+    "created": "2026-12-04T21:36:25.722Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116070",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "28b623dd60bf",
     "slug": "suniy-intellekt-kriptografik-hujumni-qaytadan-kashf-etgani-m-28b623",
     "title": "Sun'iy intellekt kriptografik hujumni qaytadan kashf etgani muhokama qilinmoqda",
