@@ -1,5 +1,71 @@
 [
   {
+    "id": "f755b461eea1",
+    "slug": "hpe-bulut-bolinmasi-ai-byudjetini-bir-oyda-sarfladi-f755b4",
+    "title": "HPE bulut bo'linmasi AI byudjetini bir oyda sarfladi",
+    "summary": "HPE Hybrid Cloud bo'linmasi choraklik sun'iy intellekt byudjetini bir oy ichida ishlatib bo'ldi. Kompaniya Uber va Walmart kabi tokenomika bilan to'qnash kelgan yirik korxonalar safiga qo'shildi.",
+    "tags": [
+      "bulut",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-04T09:30:00.000Z",
+    "created": "2026-12-04T09:36:39.733Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d207955c1624",
+    "slug": "doordash-ai-hujumi-sabab-malumotlar-yoqolganini-tasdiqladi-d20795",
+    "title": "DoorDash AI hujumi sabab ma'lumotlar yo'qolganini tasdiqladi",
+    "summary": "DoorDash kompaniyasi sun'iy intellekt yordamida amalga oshirilgan xakerlik hujumi natijasida foydalanuvchilar ma'lumotlari yo'qolganini tasdiqladi. Tashkilot AI orqali ma'lumotlarini boy bergan navbatdagi yirik kompaniya bo'ldi.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-04T09:20:18.000Z",
+    "created": "2026-12-04T09:36:39.733Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5d4c2a173b20",
+    "slug": "ai-xavfsizlik-ogohlantirishi-kripto-bozorida-sarosima-uygotd-5d4c2a",
+    "title": "AI xavfsizlik ogohlantirishi kripto bozorida sarosima uyg'otdi",
+    "summary": "Sun'iy intellekt kiberxavfsizligi bo'yicha berilgan ogohlantirish kriptovalyuta bozorida sarosimaga sabab bo'ldi.",
+    "tags": [
+      "xavfsizlik",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-04T06:01:00.000Z",
+    "created": "2026-12-04T09:36:39.733Z",
+    "coverage": 1,
+    "source": {
+      "name": "Morning Brew",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkVOSHQ0ZTJ5a0N4bFdrVXdUQ0g1NVdkcTlNRDdoVzdQOEtqMWtEQ3huWEhPUGhkd29McW1maHpQLU11TFJFUlRwZzFSSkhnNzB1emlxWlZOTkQ4UXB2ZGljX0xscUJ1ZmQtTnpsd1NWSFh3MnpwcWxSYURPdXQ5N296dURCVkU",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bc649158ad7b",
     "slug": "palantir-ai-joriy-etishdagi-xavflardan-ogohlantirdi-bc6491",
     "title": "Palantir AI joriy etishdagi xavflardan ogohlantirdi",
