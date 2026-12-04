@@ -1,5 +1,71 @@
 [
   {
+    "id": "869547ccbf8f",
+    "slug": "avstraliyada-suniy-intellekt-qonunlari-ortga-surildi-869547",
+    "title": "Avstraliyada sun'iy intellekt qonunlari ortga surildi",
+    "summary": "Avstraliya hukumati ma'lumotlar markazlari, mualliflik huquqi va maxfiylikni qamrab oluvchi qonun loyihalarini bu yil taqdim etmaydi. Koalitsiya yirik sun'iy intellekt kompaniyalari mualliflik huquqi qonunini o'zgartirish uchun yetarli asos keltirmaganini ma'lum qildi.",
+    "tags": [
+      "qonun",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 22.2,
+    "published": "2026-12-03T14:00:18.000Z",
+    "created": "2026-12-04T04:01:42.699Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d89e72fb138a",
+    "slug": "suniy-intellekt-bemorlarning-muhim-xabarlarini-aniqlay-oladi-d89e72",
+    "title": "Sun'iy intellekt bemorlarning muhim xabarlarini aniqlay oladi",
+    "summary": "Tadqiqot natijalariga ko'ra, sun'iy intellekt modellari bemorlardan kelgan murojaatlar orasidan shoshilinch xabarlarni muvaffaqiyatli ajratib ola oladi. Bu tibbiy xizmat ko'rsatish tezligini oshirishga yordam beradi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-04T03:46:31.000Z",
+    "created": "2026-12-04T04:01:42.699Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ydzVEQ19qT0REeC1YdTNUQzZ4R21SbU9ZeVZxdVJESE01dmRkc3UyRGN5aHZBV0Zfd01wNXlxenFWM1BnX1dhUHBBYXVJaHZudTRNdklhZ2FodFZYS1dKV3NpOEtRMWRkWGc",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "042ccf54d812",
+    "slug": "amerika-suniy-intellektini-himoya-qilish-uchun-cheklovlar-ye-042ccf",
+    "title": "Amerika sun'iy intellektini himoya qilish uchun cheklovlar yetarli emas",
+    "summary": "Tahliliy maqolaga ko'ra, Amerika sun'iy intellekt xavfsizligini ta'minlash faqatgina chip eksportini cheklash bilan cheklanib qolmasligi kerak. Sohani har tomonlama himoya qilish uchun kengroq yondashuv talab etiladi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-03T20:38:03.000Z",
+    "created": "2026-12-04T04:01:42.699Z",
+    "coverage": 1,
+    "source": {
+      "name": "The National Interest",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXl6TlZTWm1wT1FHalNTdHgwbFlqQ2FmX0V3S1d0MVpMV2VlZTNkakg0MW5YY3E4cFB2Mmo3YWpkdFVoWU1YMG9UQ2Nwb3RhcUFLSkVaU09LY01Mc3RFekZqVUNqRV9RUDJXdEJ6SzdMd1R0ZEdNWXlWdXU3b3FtVnU2am4zSFRTWmF6YlNiMHlfQkp3b21idGEzckJCVGlLWjBPTWNvcw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2521fd0822cf",
     "slug": "obyektlarni-dronlar-yordamida-qoriqlash-yolga-qoyiladi-2521fd",
     "title": "Obyektlarni dronlar yordamida qo'riqlash yo'lga qo'yiladi",
