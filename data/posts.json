@@ -1,5 +1,48 @@
 [
   {
+    "id": "3267369d6539",
+    "slug": "model-imkoniyatlarini-olchash-usuli-326736",
+    "title": "Model imkoniyatlarini o'lchash usuli",
+    "summary": "Hacker News platformasida sun'iy intellekt modellarining imkoniyatlarini o'lchash va ularning rivojlanish sur'atini baholash usullari muhokama qilindi. Mutaxassislar sinov natijalarini tahlil qilishdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 21.4,
+    "published": "2026-12-04T19:32:35.000Z",
+    "created": "2026-12-05T06:03:22.424Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "542e89021378",
+    "slug": "aqsh-rasmiylari-suniy-intellekt-bitimi-imzolovchilari-bilan--542e89",
+    "title": "AQSh rasmiylari sun'iy intellekt bitimi imzolovchilari bilan uchrashdi",
+    "summary": "Business Recorder xabariga ko'ra, payshanba kuni AQSh ma'muriyati rasmiylari sun'iy intellekt bo'yicha tuzilgan kelishuvni imzolagan shaxslar bilan uchrashuv o'tkazdi.",
+    "tags": [
+      "siyosat",
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 1.1,
+    "published": "2026-12-04T03:13:12.000Z",
+    "created": "2026-12-05T06:03:22.424Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQzFiRDVObldhVWJZNUVpR3NRWXRFQlF6MzN1Ui1QeXhUUU0xdjJYdkJpemlwUTVaUUFmOXFPUnZWLVYxaF9oWWdVZWNRakliNE1BMjBB0gFWQVVfeXFMT3FDMWJENU5uV2FVYlk1RWlHc1FZdEVCUXozM3VSLVB5eFRRTTF2Mlh2Qml6aXBRNVpRQWY5cU9SdlYtVjFoX2hZZ1VlY1FqSWI0TUEyMEE",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "fad8b46dde3b",
     "slug": "ozbekistonda-davlat-xaridlariga-ai-joriy-etiladi-fad8b4",
     "title": "O'zbekistonda davlat xaridlariga AI joriy etiladi",
