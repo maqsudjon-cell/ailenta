@@ -1,5 +1,114 @@
 [
   {
+    "id": "6c7d117aaa8b",
+    "slug": "sierra-codex-yordamida-ichki-platformani-tezlashtirdi-6c7d11",
+    "title": "Sierra Codex yordamida ichki platformani tezlashtirdi",
+    "summary": "Sierra kompaniyasi xodimlarga yordam beruvchi ichki platformani yaratish va kengaytirish uchun Codex modelidan foydalandi. Natijada uch oylik ish ikki kun ichida bajarildi.",
+    "tags": [
+      "OpenAI",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 28.2,
+    "published": "2026-12-04T00:00:00.000Z",
+    "created": "2026-12-05T00:01:56.790Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fe23ffbaa5a7",
+    "slug": "nvidia-sobiq-rahbarining-maxfiylik-ruxsatnomasi-bekor-qilind-fe23ff",
+    "title": "Nvidia sobiq rahbarining maxfiylik ruxsatnomasi bekor qilindi",
+    "summary": "Energetika vazirligi qoshidagi Milliy yadro xavfsizligi agentligi Jensen Huang bosh direktor lavozimidan ketganidan keyin uning maxfiylik ruxsatnomasini bekor qildi. Bu haqda manbalarga tayanib xabar berildi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-04T22:15:00.000Z",
+    "created": "2026-12-05T00:01:56.790Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261204/p37",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c960f0927858",
+    "slug": "tsmc-aqshdagi-zavodi-uchun-katta-sarmoya-kiritishini-elon-qi-c960f0",
+    "title": "TSMC AQShdagi zavodi uchun katta sarmoya kiritishini e'lon qildi",
+    "summary": "TSMC Feniksdagi kampusining beshinchi bosqichi qurilish marosimida qo'shimcha 100 milliard dollar sarmoya kiritishini bildirdi. Mazkur zavodda 2024-yildan boshlab sun'iy intellekt uchun chiplar ishlab chiqarila boshlagan.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-04T20:35:56.000Z",
+    "created": "2026-12-05T00:01:56.790Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261204/p32",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "776b23593e97",
+    "slug": "suniy-intellekt-agentlari-maxfiylikni-buzishi-mumkinligi-ani-776b23",
+    "title": "Sun'iy intellekt agentlari maxfiylikni buzishi mumkinligi aniqlandi",
+    "summary": "Tadqiqotlar sun'iy intellekt agentlari odamlar haqida detektiv darajasidagi batafsil ma'lumotlarni arzon narxda yig'a olishini ko'rsatdi. Bunday harakatlar foydalanuvchilar maxfiyligiga jiddiy xavf tug'dirmoqda.",
+    "tags": [
+      "maxfiylik",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-04T16:35:20.000Z",
+    "created": "2026-12-05T00:01:56.790Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/bothub/articles/1116060",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1791ecc9e727",
+    "slug": "olmaota-forumida-mahalliy-tillardagi-suniy-intellekt-muhokam-1791ec",
+    "title": "Olmaota forumida mahalliy tillardagi sun'iy intellekt muhokama qilindi",
+    "summary": "Olmaotadagi forumda texnologiya rahbarlari sun'iy intellektni mahalliy tillarda rivojlantirish muhimligini ta'kidladi. Mutaxassislar hududiy tillarni qo'llab-quvvatlash masalalarini ko'rib chiqdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 6.9,
+    "published": "2026-12-04T11:43:35.000Z",
+    "created": "2026-12-05T00:01:56.790Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Times Of Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PT09fNVh0UFVjMTZCU0wzX2dZa3ptc1B6VElNLW5oWDhLeVJWMVg2M3dVTTNnc2xBSHQxRXdfSXd4X0lzXzUwbU1sbnhSVFFDLWJpa0gwM2loNDJEOVZtVFV5T21YUQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3f3629ae2293",
     "slug": "prokurorlar-chatbotlarning-qurolli-zoravonlikka-yordam-beris-3f3629",
     "title": "Prokurorlar chatbotlarning qurolli zo'ravonlikka yordam berishini taqiqlashni so'radi",
