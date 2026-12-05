@@ -1,5 +1,48 @@
 [
   {
+    "id": "e17bb709796b",
+    "slug": "neft-va-gaz-sohasida-ai-hamda-robotlar-qollanilmoqda-e17bb7",
+    "title": "Neft va gaz sohasida AI hamda robotlar qo'llanilmoqda",
+    "summary": "Nikita Dubinya o'z ma'ruzalarida og'ir sharoitlarda neft konlarini qidirishda robotlar va dronlar yordam berishi haqida so'zladi. Avtomatlashtirilgan parmalash qurilmalari va AI datchik ko'rsatkichlarini tahlil qilishda ishlatilmoqda.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-05T08:14:33.000Z",
+    "created": "2026-12-05T08:31:19.526Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/yadro/articles/1115940",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3ed9978c69bf",
+    "slug": "mistral-avtohalokatlarni-simulyatsiya-qiluvchi-ai-yaratdi-3ed997",
+    "title": "Mistral avtohalokatlarni simulyatsiya qiluvchi AI yaratdi",
+    "summary": "Mistral kompaniyasi avtomobil halokatlarini simulyatsiya qilishga mo'ljallangan yangi AI modelini taqdim etdi. Model to'qnashuv jarayonlarini raqamli ravishda aks ettirish uchun xizmat qiladi.",
+    "tags": [
+      "Mistral"
+    ],
+    "importance": 3,
+    "score": -2.2,
+    "published": "2026-12-03T14:00:15.000Z",
+    "created": "2026-12-05T08:31:19.526Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNET",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0xTYURIYmdaSmYzX1dpbGVvTHpka19OQXJMWDlxenVPZXlUUVVpU29vRDhDRHJZOFViUEFtLWZDcHAwd2NuVFNyOGFaYU1CdkpHWW5tM1BMUGhYUmlrejdjNVY5RmstRVNFWC1pTmd5d1JlcGhtZXNPVlVvWV9tS1MtaVlaMWtxeVM5YnhDcw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7c0fe1546a74",
     "slug": "ozbekistonda-ai-boyicha-bepul-kurs-yolga-qoyiladi-7c0fe1",
     "title": "O'zbekistonda AI bo'yicha bepul kurs yo'lga qo'yiladi",
