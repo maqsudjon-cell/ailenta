@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 05 Dec 2026 20:14:48 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 21:15:07 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>AI insonlarda soxta ishonch paydo qilishi mumkin</title>
@@ -56,6 +56,16 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/vyetnamda-ai-matnlarini-aniqlash-uchun-dataset-yaratildi-f8f69a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/vyetnamda-ai-matnlarini-aniqlash-uchun-dataset-yaratildi-f8f69a.jpg"/>
+  </item>
+  <item>
+    <title>Apple matn va tasvirlarni tushunuvchi CoRe modelini yaratdi</title>
+    <link>https://ailenta.uz/x/apple-matn-va-tasvirlarni-tushunuvchi-core-modelini-yaratdi-ab6efc/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/apple-matn-va-tasvirlarni-tushunuvchi-core-modelini-yaratdi-ab6efc/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Apple matn va tasvirlarni tushunish hamda yaratish uchun mo'ljallangan CoRe modelini taqdim etdi. Model 383 million parametrga ega bo'lib,oldindan o'qitilgan til modellarisiz yaxshi natijalarni ko'rsatdi.</description>
+    <category>Apple</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/apple-matn-va-tasvirlarni-tushunuvchi-core-modelini-yaratdi-ab6efc.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/apple-matn-va-tasvirlarni-tushunuvchi-core-modelini-yaratdi-ab6efc.jpg"/>
   </item>
   <item>
     <title>AI javoblarining o'zgaruvchanligi o'rganildi</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0.jpg"/>
-  </item>
-  <item>
-    <title>O'yin videochipi ob-havoni bashorat qilishni o'zgartirdi</title>
-    <link>https://ailenta.uz/x/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234/</guid>
-    <pubDate>Thu, 03 Dec 2026 06:23:58 GMT</pubDate>
-    <description>Meteorologiya sohasida so'nggi 3 yilda o'yin videochipi yordamida sezilarli o'zgarishlar yuz berdi. Ilgari bu ish uchun superkompyuter talab qilingan bo'lsa, hozirda oddiy videochipi yetarli bo'lmoqda.</description>
-    <category>chiplar</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg"/>
   </item>
 </channel>
 </rss>

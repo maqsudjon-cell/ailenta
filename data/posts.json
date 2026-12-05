@@ -1,5 +1,49 @@
 [
   {
+    "id": "ab6efc768724",
+    "slug": "apple-matn-va-tasvirlarni-tushunuvchi-core-modelini-yaratdi-ab6efc",
+    "title": "Apple matn va tasvirlarni tushunuvchi CoRe modelini yaratdi",
+    "summary": "Apple matn va tasvirlarni tushunish hamda yaratish uchun mo'ljallangan CoRe modelini taqdim etdi. Model 383 million parametrga ega bo'lib,oldindan o'qitilgan til modellarisiz yaxshi natijalarni ko'rsatdi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 32.4,
+    "published": "2026-12-05T00:00:00.000Z",
+    "created": "2026-12-05T21:01:35.219Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5f6c6819e220",
+    "slug": "raspberry-pi-5-narxi-uch-baravarga-oshdi-5f6c68",
+    "title": "Raspberry Pi 5 narxi uch baravarga oshdi",
+    "summary": "Engadget xabar qilishicha, 16GB Raspberry Pi 5 narxi o'tgan bir yil ichida uch baravardan ziyod qimmatlashdi. Bunga sun'iy intellekt tarmoqlari keltirib chiqargan xotira taqchilligi sabab bo'ldi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-05T20:45:00.000Z",
+    "created": "2026-12-05T21:01:35.219Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2332116/raspberry-pi-5-price-increase",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "817d02069a64",
     "slug": "kanada-hukumatiga-kiberhujum-uyushtirildi-817d02",
     "title": "Kanada hukumatiga kiberhujum uyushtirildi",
