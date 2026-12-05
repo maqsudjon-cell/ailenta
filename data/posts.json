@@ -1,5 +1,91 @@
 [
   {
+    "id": "73f3123abac8",
+    "slug": "wall-street-ai-investitsiyalaridan-chekinmoqda-73f312",
+    "title": "Wall Street AI investitsiyalaridan chekinmoqda",
+    "summary": "Investorlar sun'iy intellekt sohasidan chiqib, iste'mol tovarlariga sarmoya kiritmoqda. Uoll-stritda ushbu vaziyat \"tish pastasi rallisi\" deb ataldi. Warren Buffett ilgari shunday holat yuz berganda investorlarni ogohlantirgan edi.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-04T20:59:10.000Z",
+    "created": "2026-12-05T03:36:09.945Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3d32e5f15799",
+    "slug": "ai-javoblarining-ozgaruvchanligi-organildi-3d32e5",
+    "title": "AI javoblarining o'zgaruvchanligi o'rganildi",
+    "summary": "Vektor tasvir sinov to'plami shuni ko'rsatdiki, modelni shaxsiy serverda joylashtirish natijalar takrorlanishini kafolatlamaydi. Tadqiqotchilar sun'iy intellekt javoblari qanchalik o'zgaruvchan ekanini aniqlashga urinmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-04T20:46:21.000Z",
+    "created": "2026-12-05T03:36:09.945Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "be8b426ef792",
+    "slug": "yetti-huquqiy-yordam-tashkiloti-aini-sinamoqda-be8b42",
+    "title": "Yetti huquqiy yordam tashkiloti AIni sinamoqda",
+    "summary": "Yetti ta huquqiy yordam guruhi ko'proq odamlarga xizmat ko'rsatish uchun sun'iy intellektni sinovdan o'tkazmoqda. Ular ushbu texnologiya yordamida mijozlar qamrovini oshirish imkoniyatini o'rganmoqda.",
+    "tags": [
+      "Microsoft"
+    ],
+    "importance": 2,
+    "score": 17.2,
+    "published": "2026-12-03T00:10:00.000Z",
+    "created": "2026-12-05T03:36:09.945Z",
+    "coverage": 1,
+    "source": {
+      "name": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "64977987042c",
+    "slug": "jensen-huang-eshituvda-kop-savollarga-javob-berolmadi-649779",
+    "title": "Jensen Huang eshituvda ko'p savollarga javob berolmadi",
+    "summary": "Nvidia bosh direktori Jensen Huang yopiq eshituvda 138 marta \"eslay olmayman\" va 122 marta \"bilmayman\" deb javob berdi. U ko'rsatuv davomida 200 dan ortiq marta savollarga javob bera olmagan.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-05T00:51:06.000Z",
+    "created": "2026-12-05T03:36:09.945Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261204/p44",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "458e19f38d12",
     "slug": "malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19",
     "title": "Ma'lumotlar xilma-xilligi til modellariga qanday ta'sir qilishi o'rganildi",
