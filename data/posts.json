@@ -1,5 +1,127 @@
 [
   {
+    "id": "48fcab528baf",
+    "slug": "the-new-york-times-suniy-intellekt-vahimasi-haqida-yozdi-48fcab",
+    "title": "The New York Times sun'iy intellekt vahimasi haqida yozdi",
+    "summary": "The New York Times nashri jamiyatda har safar sun'iy intellekt bo'yicha asossiz qo'rquvlar paydo bo'lishi haqida fikr bildirdi. Maqolada bu holatning sabablari tahlil qilindi.",
+    "tags": [],
+    "importance": 1,
+    "score": 27,
+    "published": "2026-12-05T12:00:17.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d08cd67e4946",
+    "slug": "londonda-suniy-intellektni-tartibga-solish-talab-qilindi-d08cd6",
+    "title": "Londonda sun'iy intellektni tartibga solish talab qilindi",
+    "summary": "The Guardian xabariga ko'ra, Londonda minglab namoyishchilar hukumatdan sun'iy intellektni qат'iy tartibga solishni talab qilib yurish o'tkazdi. Faollar ma'lumotlar markazlari va ish o'rinlariga tahdidlardan xavotirda.",
+    "tags": [
+      "qonun",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-05T15:20:27.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a7f244a660d4",
+    "slug": "habr-laravel-marketingida-suniy-intellekt-va-muhokamalar-a7f244",
+    "title": "Habr: Laravel marketingida sun'iy intellekt va muhokamalar",
+    "summary": "Habr nashrida yozilishicha, Laravel Cloud platformasining kengayishi va yangi steklar bo'yicha e'lonlar dasturchilar o'rtasida katta munozaralarga sabab bo'ldi. Bu yondashuv muhim marketing vositasiga aylandi.",
+    "tags": [],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-05T14:01:21.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116326",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "97d8b28b8c4b",
+    "slug": "habr-platformasida-ideal-ai-yordamchisi-goyasi-muhokama-qili-97d8b2",
+    "title": "Habr platformasida ideal AI yordamchisi g'oyasi muhokama qilindi",
+    "summary": "Habr saytida o'z-o'zini rivojlantirish uchun mo'ljallangan sun'iy intellekt repetitori konsepsiyasi taklif etildi. Muallif yirik til modellari uchun tizimli qoidalar va asosiy muammolar yechimlarini keltirib o'tdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-05T11:28:09.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116262",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3eab0080155f",
+    "slug": "aqshning-yirik-kompaniyalari-xavfsizlikni-kuchaytirishga-soz-3eab00",
+    "title": "AQShning yirik kompaniyalari xavfsizlikni kuchaytirishga so'z berdi",
+    "summary": "Vietnam.vn xabariga ko'ra, AQShning yirik sun'iy intellekt kompaniyalari o'z modellarida xavfsizlik nazoratini kuchaytirish majburiyatini oldi. Kompaniyalar bu borada qo'shimcha choralar ko'rishini bildirdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 10,
+    "published": "2026-12-05T11:03:56.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdkMXduUFFaam0tYlJwSDNOc09kSVdTRDUxNDRJbFdmcUFWRGxkN21ib1ZMMWZiR0hZaDkzMUJDNmdhaGItUWxKdmVOU3VacDZrMFZXQ0JHbWtvUkZzVGRuaTBQNWpNTGpoX0JiN0hpTzJRVEllSTFvYUhsYWFsUEhycTZwR3FTdVZEWXNPQXU",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ea5c86ee07e2",
+    "slug": "sifted-yevropaning-yirik-ai-investitsiyalari-muhokama-qilind-ea5c86",
+    "title": "Sifted: Yevropaning yirik AI investitsiyalari muhokama qilindi",
+    "summary": "Sifted nashri Yevropadagi milliard dollarlik sun'iy intellekt investitsiyalari bozor barqarorligiga qanday ta'sir qilishini ko'rib chiqdi. Mutaxassislar ushbu mablag'lar qanchalik uzoqqa yetishini tahlil qildi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 7.5,
+    "published": "2026-12-04T08:45:57.000Z",
+    "created": "2026-12-05T15:36:38.235Z",
+    "coverage": 1,
+    "source": {
+      "name": "Sifted",
+      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "04816ca28502",
     "slug": "ish-joylarida-ai-konspektchilari-huquqiy-xavflarni-oshirmoqd-04816c",
     "title": "Ish joylarida AI konspektchilari huquqiy xavflarni oshirmoqda",
