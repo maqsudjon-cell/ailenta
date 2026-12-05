@@ -1,5 +1,69 @@
 [
   {
+    "id": "b4eca8a9f97d",
+    "slug": "malumotlar-markazlari-qurilishi-ishchi-kuchini-egallamoqda-b4eca8",
+    "title": "Ma'lumotlar markazlari qurilishi ishchi kuchini egallamoqda",
+    "summary": "AQShda ma'lumotlar markazlari qurilayotgan shtatlarda malakali mutaxassislarning ish haqi uy-joy qurilishidagiga qaraganda tezroq o'smoqda. Bu holat uy-joy qurilishi uchun zarur bo'lgan ishchilar yetishmovchiligiga olib kelmoqda.",
+    "tags": [
+      "iqtisod",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-05T10:00:00.000Z",
+    "created": "2026-12-05T12:36:13.022Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/05/housing-data-centers-skilled-workers-shortage",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "66330557505d",
+    "slug": "ai-boshqaruvidagi-qogirchoqlarga-talab-ortib-bormoqda-663305",
+    "title": "AI boshqaruvidagi qo'g'irchoqlarga talab ortib bormoqda",
+    "summary": "Dunyoda ijtimoiy yakkalanish ortib borayotgani sababli sun'iy intellektga ega kattalar qo'g'irchoqlariga murojaat qilayotganlar soni ko'paymoqda. Odamlar jismoniy yaqinlik va emotsional bog'liqlik uchun ushbu texnologiyadan foydalanmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-05T12:05:00.000Z",
+    "created": "2026-12-05T12:36:13.022Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261205/p8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f8f69ae41393",
+    "slug": "vyetnamda-ai-matnlarini-aniqlash-uchun-dataset-yaratildi-f8f69a",
+    "title": "Vyetnamda AI matnlarini aniqlash uchun dataset yaratildi",
+    "summary": "UIT talabalari ijtimoiy tarmoqlardagi sun'iy intellekt yaratgan vyetnamcha matnlarni aniqlash uchun ViAIGS ma'lumotlar to'plamini yaratdi. Mazkur to'plam tarmoqlardagi matnlarni tahlil qilishga yordam beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-05T04:11:10.000Z",
+    "created": "2026-12-05T12:36:13.022Z",
+    "coverage": 1,
+    "source": {
+      "name": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTElLdWdZRjRHSkxWQVh2OWEtYnEzYmdxVXlZQVZxMDR6TUlBTGNSQm0zcEdNT3JPaDVtd1kzOVdvRG5PdXNfVUIwZU50Si01eDhBa0VndnJ1cTFjWFoxTGgwR0MzRUxDN1VtSF9qaFA2X2J3eFhMOEdVbEVoRnVaYVBWaENWLUNYbmtNU3l6MmtPRU1ZN1FuaC1GNHNNTXliYXRFWUdiRm9aMkdvUzZN",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "31107a93e4f7",
     "slug": "ai-maslahatiga-tayanayotgan-sayyohlar-togda-qolmoqda-31107a",
     "title": "AI maslahatiga tayanayotgan sayyohlar tog'da qolmoqda",
