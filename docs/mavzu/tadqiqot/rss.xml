@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:12:06 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:12:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI insonlarda soxta ishonch paydo qilishi mumkin</title>
+    <link>https://ailenta.uz/x/ai-insonlarda-soxta-ishonch-paydo-qilishi-mumkin-3e4d35/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-insonlarda-soxta-ishonch-paydo-qilishi-mumkin-3e4d35/</guid>
+    <pubDate>Sat, 05 Dec 2026 17:42:05 GMT</pubDate>
+    <description>Habr taqdim etgan maqolada buzilgan ma'lumotlar va AI modellari inson psixologiyasiga ta'sir ko'rsatishi aytiladi. Ishonchli ko'ringan tahlil har doim ham to'g'ri qarorni anglatmaydi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ai-insonlarda-soxta-ishonch-paydo-qilishi-mumkin-3e4d35.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-insonlarda-soxta-ishonch-paydo-qilishi-mumkin-3e4d35.jpg"/>
+  </item>
   <item>
     <title>AI boshqaruvidagi qo'g'irchoqlarga talab ortib bormoqda</title>
     <link>https://ailenta.uz/x/ai-boshqaruvidagi-qogirchoqlarga-talab-ortib-bormoqda-663305/</link>
@@ -296,16 +306,6 @@
     <category>chiplar</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/oyin-videochipi-ob-havoni-bashorat-qilishni-ozgartirdi-a01234.jpg"/>
-  </item>
-  <item>
-    <title>PostgreSQL bazasida sun'iy intellekt imkoniyatlari yaratildi</title>
-    <link>https://ailenta.uz/x/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0/</guid>
-    <pubDate>Thu, 03 Dec 2026 06:10:57 GMT</pubDate>
-    <description>PostgreSQL bazasida pgvector va pgai vositalari yordamida vektor qidirish hamda RAG vazifalarini bevosita bajarish mumkin. Bu alohida infratuzilma va qo'shimcha sinxronizatsiyaga bo'lgan ehtiyojni kamaytiradi.</description>
-    <category>bulut</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/postgresql-bazasida-suniy-intellekt-imkoniyatlari-yaratildi-c9b7d0.jpg"/>
   </item>
 </channel>
 </rss>
