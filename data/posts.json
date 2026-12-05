@@ -1,5 +1,48 @@
 [
   {
+    "id": "7c0fe1546a74",
+    "slug": "ozbekistonda-ai-boyicha-bepul-kurs-yolga-qoyiladi-7c0fe1",
+    "title": "O'zbekistonda AI bo'yicha bepul kurs yo'lga qo'yiladi",
+    "summary": "O'zbekistonda Samsung Innovation Campus dasturi doirasida AI bo'yicha bepul kurs yo'lga qo'yiladi. Loyiha Samsung hamda Kambag'allikni qisqartirish va bandlik vazirligi hamkorligida amalga oshiriladi.",
+    "tags": [
+      "O'zbekiston",
+      "ta'lim"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-05T07:00:45.000Z",
+    "created": "2026-12-05T08:02:01.637Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/05/samsung-va-kambagallikni-qisqartirish-va-bandlik-vazirligi-ozbekistonda-ai-boyicha-bepul-talim-olish-imkoniyatlarini-kengaytirmoqda",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9aa2393f5757",
+    "slug": "ai-va-graf-neyron-tarmoqlari-hidlarni-kodlashda-qollanmoqda-9aa239",
+    "title": "AI va graf neyron tarmoqlari hidlarni kodlashda qo'llanmoqda",
+    "summary": "Tadqiqotchilar 396 turdagi hid retseptorlarini o'rganishda graf neyron tarmoqlaridan foydalanmoqda. Modda tuzilishi va hid o'rtasidagi bog'liqlikni aniqlash hali ham murakkab masala bo'lib qolmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-05T07:23:57.000Z",
+    "created": "2026-12-05T08:02:01.637Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116214",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c7f27c3cd858",
     "slug": "simon-willison-oddiy-odamlarning-suniy-intellekt-ishlatishin-c7f27c",
     "title": "Simon Willison oddiy odamlarning sun'iy intellekt ishlatishini himoya qildi",
