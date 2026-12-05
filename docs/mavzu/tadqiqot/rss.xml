@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 05 Dec 2026 00:15:30 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:50:38 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Inkling 2 modeli yordamida dekodlash tezligi oshirildi</title>
@@ -66,6 +66,26 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ai-matematik-yechimlarini-tekshiruvchi-tizim-yaratildi-1a6c77.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-matematik-yechimlarini-tekshiruvchi-tizim-yaratildi-1a6c77.jpg"/>
+  </item>
+  <item>
+    <title>Ma'lumotlar xilma-xilligi til modellariga qanday ta'sir qilishi o'rganildi</title>
+    <link>https://ailenta.uz/x/malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19/</guid>
+    <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+    <description>Luksemburg tili misolida o'tkazilgan tadqiqot turli xil ma'lumotlar aralashmasi til modellarini yanada barqaror qilishini ko'rsatdi. Olimlar standart va norasmiy til shakllarini birgalikda ishlatish muhimligini ta'kidladi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19.jpg"/>
+  </item>
+  <item>
+    <title>Transformer og'irliklariga dasturlarni kiritish usuli taklif etildi</title>
+    <link>https://ailenta.uz/x/transformer-ogirliklariga-dasturlarni-kiritish-usuli-taklif--e8d54c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/transformer-ogirliklariga-dasturlarni-kiritish-usuli-taklif--e8d54c/</guid>
+    <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+    <description>Tadqiqotchilar sun'iy intellekt og'irliklari ichiga to'g'ridan-to'g'ri deterministik dasturlarni kiritish usulini taqdim etdi. Ushbu usul model tuzilishini o'zgartirmasdan qo'shimcha imkoniyatlar beradi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/transformer-ogirliklariga-dasturlarni-kiritish-usuli-taklif--e8d54c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/transformer-ogirliklariga-dasturlarni-kiritish-usuli-taklif--e8d54c.jpg"/>
   </item>
   <item>
     <title>AI matematik natijalarini o'lchash usuli taklif etildi</title>
@@ -286,26 +306,6 @@
     <category>Apple</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/apple-mutaxassislari-yangi-pinpoint-usulini-taqdim-etdi-37c549.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/apple-mutaxassislari-yangi-pinpoint-usulini-taqdim-etdi-37c549.jpg"/>
-  </item>
-  <item>
-    <title>FastFrames: tezkor videolarni yaratish modellari</title>
-    <link>https://ailenta.uz/x/fastframes-tezkor-videolarni-yaratish-modellari-ce5a53/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/fastframes-tezkor-videolarni-yaratish-modellari-ce5a53/</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Apple yangi avtoregressiv video diffuziya modellarini taqdim etdi. FastFrames deb nomlangan oila sifatni yo'qotmagan holda interaktiv kechikishga erishish imkonini beradi. Mutaxassislar VAE dekodlash va kesh yangilash kabi operatsiyalar tezligini o'rganib chiqdi.</description>
-    <category>Apple</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/fastframes-tezkor-videolarni-yaratish-modellari-ce5a53.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/fastframes-tezkor-videolarni-yaratish-modellari-ce5a53.jpg"/>
-  </item>
-  <item>
-    <title>Hacker News platformasida yangi muhokamalar</title>
-    <link>https://ailenta.uz/x/hacker-news-platformasida-yangi-muhokamalar-902bfa/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/hacker-news-platformasida-yangi-muhokamalar-902bfa/</guid>
-    <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
-    <description>Hacker News saytida post-kvant WireGuard, WireGuard v2 va davom etayotgan tadqiqotlar mavzulari muhokama qilindi. Mutaxassislar ushbu yo'nalishlardagi so'nggi o'zgarishlarni ko'rib chiqishdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/hacker-news-platformasida-yangi-muhokamalar-902bfa.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/hacker-news-platformasida-yangi-muhokamalar-902bfa.jpg"/>
   </item>
 </channel>
 </rss>

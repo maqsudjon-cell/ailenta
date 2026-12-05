@@ -1,5 +1,69 @@
 [
   {
+    "id": "458e19f38d12",
+    "slug": "malumotlar-xilma-xilligi-til-modellariga-qanday-tasir-qilish-458e19",
+    "title": "Ma'lumotlar xilma-xilligi til modellariga qanday ta'sir qilishi o'rganildi",
+    "summary": "Luksemburg tili misolida o'tkazilgan tadqiqot turli xil ma'lumotlar aralashmasi til modellarini yanada barqaror qilishini ko'rsatdi. Olimlar standart va norasmiy til shakllarini birgalikda ishlatish muhimligini ta'kidladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 4,
+    "published": "2026-12-04T05:00:00.000Z",
+    "created": "2026-12-05T00:37:01.511Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.04461",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e8d54cf5bed4",
+    "slug": "transformer-ogirliklariga-dasturlarni-kiritish-usuli-taklif--e8d54c",
+    "title": "Transformer og'irliklariga dasturlarni kiritish usuli taklif etildi",
+    "summary": "Tadqiqotchilar sun'iy intellekt og'irliklari ichiga to'g'ridan-to'g'ri deterministik dasturlarni kiritish usulini taqdim etdi. Ushbu usul model tuzilishini o'zgartirmasdan qo'shimcha imkoniyatlar beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 4,
+    "published": "2026-12-04T05:00:00.000Z",
+    "created": "2026-12-05T00:37:01.512Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.04520",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f5fac7bccc84",
+    "slug": "sakkizta-texnologiya-kompaniyasi-kuchliroq-xavfsizlik-choral-f5fac7",
+    "title": "Sakkizta texnologiya kompaniyasi kuchliroq xavfsizlik choralarini talab qildi",
+    "summary": "Sakkizta yirik texnologiya kompaniyasi sun'iy intellekt sohasida xavfsizlik choralarini kuchaytirish zarurligi haqida ogohlantirdi. Ular xatarlarning oldini olish uchun qat'iy standartlar kerakligini ta'kidladi.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": -1.5,
+    "published": "2026-12-03T15:14:51.000Z",
+    "created": "2026-12-05T00:37:01.512Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTlCaDJKQm92THRhOGtMZW9XNW9hc3A1Ml9ycmZkSjlRZzZPekdLZnhmUDRCdjFwbGxyRENydDJTc3p6ODFzVGo4dU8wenRheXlONTlDNkJHYmhzd3pzSG91MUJ2blRyVjVFN2NlRXVuVlVzTTdRYWhpVzZPZUhSMm1Wanp4SUU",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6c7d117aaa8b",
     "slug": "sierra-codex-yordamida-ichki-platformani-tezlashtirdi-6c7d11",
     "title": "Sierra Codex yordamida ichki platformani tezlashtirdi",
