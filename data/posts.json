@@ -1,5 +1,49 @@
 [
   {
+    "id": "04816ca28502",
+    "slug": "ish-joylarida-ai-konspektchilari-huquqiy-xavflarni-oshirmoqd-04816c",
+    "title": "Ish joylarida AI konspektchilari huquqiy xavflarni oshirmoqda",
+    "summary": "Otter, Zoom va Granola kabi AI xizmatlari uchrashuvlarni yozib olish va matnga aylantirishni osonlashtirmoqda. Biroq ulardan foydalanish rozilik, maxfiylik, biometriya va mehnat qonunchiligi bo'yicha xatarlarni keltirib chiqarmoqda.",
+    "tags": [
+      "maxfiylik",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-05T14:00:01.000Z",
+    "created": "2026-12-05T14:37:19.085Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c25f9c5dead1",
+    "slug": "ai-modellarining-qimmat-narxi-savol-ostida-qolmoqda-c25f9c",
+    "title": "AI modellarining qimmat narxi savol ostida qolmoqda",
+    "summary": "Oltita AI modeli 32 ta blokcheyn topshirig'ida sinab ko'rildi. Modellar natijalari o'rtasida atigi to'rt ochkolik farq aniqlangani sababli ularning yuqori narxlanishi savol ostida qolmoqda.",
+    "tags": [
+      "iqtisod",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 1.4,
+    "published": "2026-12-04T12:33:32.000Z",
+    "created": "2026-12-05T14:37:19.085Z",
+    "coverage": 1,
+    "source": {
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OQVNRSFdCMnc3Tk1URDl3TXhXT2hOdndYc3lLX3Zhc3BMWkpDTUZLV2JfbmdocnNTbUczeTJzcW50enBSanphN3RPSnZQYmdGamVLSEJ5M2NRSFJkTzZpdWlkRlFwX1dQS1c3bWZhcHdMS1h4NHhWQTRmYno",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "46dcd412a3bf",
     "slug": "ai-shifrlashni-buzgani-haqidagi-mish-mishlar-rad-etildi-46dcd4",
     "title": "AI shifrlashni buzgani haqidagi mish-mishlar rad etildi",
