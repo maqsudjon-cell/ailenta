@@ -1,5 +1,26 @@
 [
   {
+    "id": "a001ee286bf3",
+    "slug": "pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee",
+    "title": "PyTorch'da fazoviy-vaqtli validatsiya sinovi",
+    "summary": "Habr nashrida yozilishicha, mutaxassislar PyTorch va SciPy yordamida fizikaning teskari masalasini hal qilishdi. Ular ma'lumotlar sizib chiqishining oldini olish uchun fazoviy-vaqtli validatsiyani sozladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-06T04:37:55.000Z",
+    "created": "2026-12-06T05:01:30.136Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116438",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d2af7ea286c0",
     "slug": "kotib-ai-startapi-prezidentga-taqdim-etildi-d2af7e",
     "title": "Kotib AI startapi prezidentga taqdim etildi",

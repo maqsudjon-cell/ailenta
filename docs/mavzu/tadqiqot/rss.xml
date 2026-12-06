@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sun, 06 Dec 2026 04:11:51 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 05:15:28 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>PyTorch'da fazoviy-vaqtli validatsiya sinovi</title>
+    <link>https://ailenta.uz/x/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee/</guid>
+    <pubDate>Sun, 06 Dec 2026 04:37:55 GMT</pubDate>
+    <description>Habr nashrida yozilishicha, mutaxassislar PyTorch va SciPy yordamida fizikaning teskari masalasini hal qilishdi. Ular ma'lumotlar sizib chiqishining oldini olish uchun fazoviy-vaqtli validatsiyani sozladi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee.jpg"/>
+  </item>
   <item>
     <title>AI insonlarda soxta ishonch paydo qilishi mumkin</title>
     <link>https://ailenta.uz/x/ai-insonlarda-soxta-ishonch-paydo-qilishi-mumkin-3e4d35/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/linkedin-postlarining-40-foizi-ai-yordamida-yaratilgan-eb6941.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/linkedin-postlarining-40-foizi-ai-yordamida-yaratilgan-eb6941.jpg"/>
-  </item>
-  <item>
-    <title>Shanghai Innovation Institute yangi modelni chiqardi</title>
-    <link>https://ailenta.uz/x/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0/</guid>
-    <pubDate>Thu, 03 Dec 2026 07:18:25 GMT</pubDate>
-    <description>Shanghai Innovation Institute 265,4 milliard parametrga ega Nex N3-266B-Base modelini taqdim etdi. Rasmiy og'irliklar va texnik hisobot hali e'lon qilinmagani bildirildi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/shanghai-innovation-institute-yangi-modelni-chiqardi-9878e0.jpg"/>
   </item>
 </channel>
 </rss>
