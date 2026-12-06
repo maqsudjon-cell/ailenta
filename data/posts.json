@@ -1,5 +1,49 @@
 [
   {
+    "id": "efc461748eb8",
+    "slug": "suniy-intellekt-yordamidagi-firibgarlik-iqtisodiyoti-kengaym-efc461",
+    "title": "Sun'iy intellekt yordamidagi firibgarlik iqtisodiyoti kengaymoqda",
+    "summary": "Hacker News nashri sun'iy intellekt asosida ishlaydigan firibgarlik iqtisodiyoti va uning iste'molchilarga ta'sirini ko'rib chiqdi. Mutaxassislar ushbu tizimlar odamlarni aldash ko'nikmalarini oshirayotganini ta'kidlamoqda.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19.5,
+    "published": "2026-12-05T14:23:49.000Z",
+    "created": "2026-12-06T03:39:37.372Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7a808c4f9bb1",
+    "slug": "politico-nashri-suniy-intellekt-va-shifrlash-haqida-yozdi-7a808c",
+    "title": "Politico nashri sun'iy intellekt va shifrlash haqida yozdi",
+    "summary": "Politico nashri sun'iy intellekt shifrlash tizimlariga tahdid solishi mumkinligini ma'lum qildi. Biroq mutaxassislar hozircha vahimaga tushishga asos yo'qligini ta'kidlamoqda.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-05T18:58:00.000Z",
+    "created": "2026-12-06T03:39:37.372Z",
+    "coverage": 1,
+    "source": {
+      "name": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSm91Wmo3dHV6SE5TQTBXOERTdFFuLTRPeGxFMjI3THBlWmJzLU00YzMtNXhPLXVIc21hOUFwTEFqWVQyaHBYeDNSV1VoRHpnblZOdER6UEQ0ZTc1WG1fTFNRYW1BRTVMVTJfb0VnRDFXa0FhUjNqR2kyOU9ldjNBNG5n",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bd06e8fe90eb",
     "slug": "banklar-aini-salesforce-tizimidan-ham-tezroq-joriy-etmoqda-bd06e8",
     "title": "Banklar AIni Salesforce tizimidan ham tezroq joriy etmoqda",
