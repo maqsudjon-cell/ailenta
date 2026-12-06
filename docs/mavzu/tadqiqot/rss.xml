@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sun, 06 Dec 2026 18:49:47 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 19:20:12 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Pawn shaxmat modeli Stockfish'ni mag'lub etdi</title>
+    <link>https://ailenta.uz/x/pawn-shaxmat-modeli-stockfishni-maglub-etdi-da20fa/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/pawn-shaxmat-modeli-stockfishni-maglub-etdi-da20fa/</guid>
+    <pubDate>Sun, 06 Dec 2026 16:52:07 GMT</pubDate>
+    <description>Pasquale Pillitteri 2 MB hajmli Pawn shaxmat modelini taqdim etdi. Ushbu model 2500 Elo reytingida Stockfish tizimini mag'lub etdi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/pawn-shaxmat-modeli-stockfishni-maglub-etdi-da20fa.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/pawn-shaxmat-modeli-stockfishni-maglub-etdi-da20fa.jpg"/>
+  </item>
   <item>
     <title>Xodimlar AI yordamida kuniga 30 daqiqa vaqt tejamoqda</title>
     <link>https://ailenta.uz/x/xodimlar-ai-yordamida-kuniga-30-daqiqa-vaqt-tejamoqda-e77b36/</link>
@@ -296,16 +306,6 @@
     <category>tibbiyot</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/suniy-intellekt-bemorlarning-muhim-xabarlarini-aniqlay-oladi-d89e72.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-bemorlarning-muhim-xabarlarini-aniqlay-oladi-d89e72.jpg"/>
-  </item>
-  <item>
-    <title>Mutaxassis neyrotarmoqlardan foydalanish tajribasi bilan o'rtoqlashdi</title>
-    <link>https://ailenta.uz/x/mutaxassis-neyrotarmoqlardan-foydalanish-tajribasi-bilan-ort-e6f8ca/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/mutaxassis-neyrotarmoqlardan-foydalanish-tajribasi-bilan-ort-e6f8ca/</guid>
-    <pubDate>Fri, 04 Dec 2026 02:45:38 GMT</pubDate>
-    <description>Habr nashrida e'lon qilingan maqolada muallif neyrotarmoqlar yordamida yaratilgan media loyihalar, o'quv platformalari va podkastlar haqida so'z yuritdi. Shuningdek, tarmoqlarni rus tilida yozishga majburlash usullari keltirib o'tildi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/mutaxassis-neyrotarmoqlardan-foydalanish-tajribasi-bilan-ort-e6f8ca.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/mutaxassis-neyrotarmoqlardan-foydalanish-tajribasi-bilan-ort-e6f8ca.jpg"/>
   </item>
 </channel>
 </rss>
