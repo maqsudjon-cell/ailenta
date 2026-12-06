@@ -1,5 +1,137 @@
 [
   {
+    "id": "3cdb056bf75c",
+    "slug": "suniy-intellektga-ega-oyinchoqlarni-sotib-olish-oson-3cdb05",
+    "title": "Sun'iy intellektga ega o'yinchoqlarni sotib olish oson",
+    "summary": "The New York Times xabar qilishicha, onlayn savdo maydonchalari ularni raqamli rastalaridan olib tashlayotganiga qaramay, sun'iy intellektdan foydalanadigan gapiruvchi o'yinchoqlar tarqalishda davom etmoqda. Bu mahsulotlarni bolalardan himoya qilishga urinishlar qiyinchilik tug'dirmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 30,
+    "published": "2026-12-06T14:47:28.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1d15f5ad5bf4",
+    "slug": "aqsh-va-xitoy-ortasidagi-poyga-boshqalarni-tashvishga-solmoq-1d15f5",
+    "title": "AQSh va Xitoy o'rtasidagi poyga boshqalarni tashvishga solmoqda",
+    "summary": "The New York Times nashrining yozishicha, ikki superdavlat iqtisodiy tartibni qayta shakllantirayotgan bir paytda dunyoning katta qismi chetda qolgan. Ushbu o'zgarishlar dunyoni alohida guruhlarga bo'lib yubormoqda.",
+    "tags": [
+      "siyosat",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 18.2,
+    "published": "2026-12-05T05:01:08.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "28f8c48814ba",
+    "slug": "dasturlash-agentlari-mustaqilligi-va-yopiq-kod-28f8c4",
+    "title": "Dasturlash agentlari mustaqilligi va yopiq kod",
+    "summary": "Habr nashri dasturlash agentlarining mustaqilligi haqidagi maqolalar seriyasining navbatdagi qismini e'lon qildi. Materialda yopiq kod va uni joriy etish jarayonlari ko'rib chiqilgan. Shuningdek, muhandislar duch keladigan cheklovlar eslatib o'tilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-06T13:07:57.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 2,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116558",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Habr",
+        "url": "https://habr.com/ru/articles/1116550"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "f58608bc94ab",
+    "slug": "menegerlarni-suniy-intellektga-almashtirish-vaqti-keldimi-f58608",
+    "title": "Menegerlarni sun'iy intellektga almashtirish vaqti keldimi",
+    "summary": "Hacker News platformasida menegerlarni sun'iy intellekt bilan almashtirish masadga muvofiqligi muhokama qilindi. Mutaxassislar ushbu qadamning afzalliklari va yuzaga kelishi mumkin bo'lgan oqibatlarini tahlil qildi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 1,
+    "score": 16.7,
+    "published": "2026-12-06T03:58:28.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://openexecutive.ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "830a3bc4de5f",
+    "slug": "yangi-all-attention-transformer-arxitekturasi-elon-qilindi-830a3b",
+    "title": "Yangi All-Attention Transformer arxitekturasi e'lon qilindi",
+    "summary": "Hacker News platformasida e'lon qilingan ma'lumotlarga ko'ra, tadqiqotchilar yangi turdagi All-Attention Transformer yondashuvini muhokama qilmoqda. Ushbu arxitektura modellarning ishlash samaradorligini oshirishga qaratilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 14.4,
+    "published": "2026-12-05T20:52:00.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "294380d1fa5d",
+    "slug": "ash-chekka-qurilmalar-uchun-moljallangan-fizika-modeli-294380",
+    "title": "Ash: chekka qurilmalar uchun mo'ljallangan fizika modeli",
+    "summary": "Hugging Face platformasida edge qurilmalar uchun maxsus qurilgan Ash nomli yetakchi fizika modeli taqdim etildi. Model qurilmalarda tezkor xulosa chiqarish imkonini beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 13.8,
+    "published": "2026-12-04T15:30:06.000Z",
+    "created": "2026-12-06T15:13:08.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d6df729da725",
     "slug": "vintage-lisp-dasturlari-ai-yordamida-qayta-tiklanmoqda-d6df72",
     "title": "Vintage Lisp dasturlari AI yordamida qayta tiklanmoqda",
