@@ -1,5 +1,133 @@
 [
   {
+    "id": "41cf7bc86bf1",
+    "slug": "kreml-suhbati-va-nvidia-rahbari-kongressda-savolga-tutildi-41cf7b",
+    "title": "Kreml suhbati va Nvidia rahbari Kongressda savolga tutildi",
+    "summary": "Kun.uz nashrining yozishicha, hafta davomida Kreml Fransiya va Britaniya liderlarining suhbatini muhokama qildi hamda yadroviy urush tahdidi o'rtaga chiqdi. Shuningdek, Trampning elchilari va Nvidia rahbari Kongressda savolga tutildi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-06T15:24:54.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/06/suhbat-soxta-tahdid-haqiqiy-hafta-dayjesti-63724",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "57c60b1289bc",
+    "slug": "ron-konvey-ai-kompaniyalari-va-demokratlarni-yarashtirmoqchi-57c60b",
+    "title": "Ron Konvey AI kompaniyalari va demokratlarni yarashtirmoqchi",
+    "summary": "Techmeme nashrining xabar qilishicha, Ron Konvey sun'iy intellekt kompaniyalari bilan texnologiyalarni cheklashni talab qiluvchi demokratlar partiyasini yarashtirish uchun Project Blueprint tashabbasini boshladi. Ushbu jarayon Nvidia rahbari Jensen Huangning lavozimiga qaytishi davriga to'g'ri keldi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-06T19:35:36.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261206/p11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e5a96e55eb50",
+    "slug": "nintendo-switch-2-ekranini-himoya-qilish-kerakligi-aytildi-e5a96e",
+    "title": "Nintendo Switch 2 ekranini himoya qilish kerakligi aytildi",
+    "summary": "Engadget nashrining yozishicha, yangi Nintendo Switch 2 modeli asl versiyaga qaraganda katta yangilanish hisoblanadi. Shunga qaramay, u ham birinchisiga o'xshab tirnalishlar xavfiga duch kelishi mumkin.",
+    "tags": [],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-06T20:15:00.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "84a4e710d2aa",
+    "slug": "prompt-yozishda-meta-malumotlardan-foydalanish-usuli-84a4e7",
+    "title": "Prompt yozishda meta-ma'lumotlardan foydalanish usuli",
+    "summary": "Habr nashrida yozilishicha, prompt yozish jarayonida meta-ma'lumotlardan foydalanish til modellaridan aniqroq va tayyor javoblar olishga yordam beradi. Muallif bu tushuncha LLM bilan ishlashda eng fundamental tushunchalardan biri ekanini tushuntirdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-06T18:27:38.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116402",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1065c7cffe53",
+    "slug": "investorlar-ikkita-ai-gigantidan-tashqari-aksiyalarni-sotmoq-1065c7",
+    "title": "Investorlar ikkita AI gigantidan tashqari aksiyalarni sotmoqda",
+    "summary": "USA Today nashrining xabar qilishicha, oddiy investorlar so'nggi o'n yillikdagi eng ko'p aksiyalarni sotib yubormoqda. Ulardan faqat ikkita yirik sun'iy intellekt giganti mustasno bo'lib qolmoqda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-06T15:26:00.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44cd083769a5",
+    "slug": "katta-ai-modellari-shifrlash-zaifliklarini-topgani-malum-bol-44cd08",
+    "title": "Katta AI modellari shifrlash zaifliklarini topgani ma'lum bo'ldi",
+    "summary": "Gizmodo nashrining xabar qilishicha, yirik sun'iy intellekt tizimlari kriptografiya va shifrlash tizimlarida mavjud bo'lishi mumkin bo'lgan ba'zi zaifliklarni aniqlagan bo'lishi mumkin.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-06T14:43:35.000Z",
+    "created": "2026-12-06T21:00:13.218Z",
+    "coverage": 1,
+    "source": {
+      "name": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWFUeEJ4VlYyZmFKRjdXTUpxYkNnTEdfVy1qVWpGMXRLbWRJMHJaQUtqQ0E5UmdPWEZ3WnFla3d1LUlzRmdnbWg5ZjgxS2NvaXhOR1luT3lIanJDci1uMVlZS3ZXWXk3NGk0aWtOeVpDck9SSDdjbjJ0eW90UnZOcm5KVWtLNFhRaDBWWHhLS2JfY2VrRWJaX3NIMVJzY0ZuSnAxVkw4bVFLX09kX1hNSFhyY2c0c0E4TllIVDFfNjVacEE",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "da20fa676dfe",
     "slug": "pawn-shaxmat-modeli-stockfishni-maglub-etdi-da20fa",
     "title": "Pawn shaxmat modeli Stockfish'ni mag'lub etdi",
