@@ -1,5 +1,27 @@
 [
   {
+    "id": "e1f23c38da7c",
+    "slug": "moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c",
+    "title": "Moskvadagi tadqiqot radiologik sun'iy intellekt natijalarini ko'rsatdi",
+    "summary": "Bioengineer.org xabar qilishicha, Moskvada o'tkazilgan besh yillik tadqiqot radiologik sun'iy intellekt tizimlari 72 ta vazifadan 11 tasida amalda qo'llashga tayyor ekanini aniqladi. Mutaxassislar tibbiyot sohasidagi natijalarni o'rganmoqda.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-06T04:11:21.000Z",
+    "created": "2026-12-06T06:01:26.827Z",
+    "coverage": 1,
+    "source": {
+      "name": "Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGo1dENjWU0wLU50aTNtWmJnSzByMzRDNWNyclpzZ3RhcFhPN3VoaUw2SlNMU3QtZ1E3NFNWRklRcVNtNnV1SjZnZGFqZ0RWOF9sbUtLQ2R0YVEtUXVpUUdLZkNUaFl2MVh1U3dRYVlrbldUbTJwbVltc3NYNjNOVkI5YTFPNzJHbXJuSTN4ZDFBb3RJUVE",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a001ee286bf3",
     "slug": "pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee",
     "title": "PyTorch'da fazoviy-vaqtli validatsiya sinovi",
