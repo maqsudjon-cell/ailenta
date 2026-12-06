@@ -1,5 +1,47 @@
 [
   {
+    "id": "d6df729da725",
+    "slug": "vintage-lisp-dasturlari-ai-yordamida-qayta-tiklanmoqda-d6df72",
+    "title": "Vintage Lisp dasturlari AI yordamida qayta tiklanmoqda",
+    "summary": "Genera loyihasini rivojlantirish qayta yo'lga qo'yildi. Sun'iy intellekt yordamidagi emulyatorlar vintage Symbolics dasturiy ta'minotiga yangi hayot bag'ishlamoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-06T11:45:00.000Z",
+    "created": "2026-12-06T12:39:12.445Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "20de919849e7",
+    "slug": "ai-modellari-umumiy-bilim-makonini-shakllantirishi-mumkin-20de91",
+    "title": "AI modellari umumiy bilim makonini shakllantirishi mumkin",
+    "summary": "Stenford tadqiqotchilari qayta o'qitmasdan 12 ta til modeli o'rtasida ichki signallarni uzatishga erishdi. Natijalar barcha sinovdan o'tgan modellar universal bilim makoniga ega ekanligini ko'rsatmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-06T11:10:17.000Z",
+    "created": "2026-12-06T12:39:12.445Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "69557e905dee",
     "slug": "tidal-29-million-ai-qoshigini-ochiradi-69557e",
     "title": "Tidal 29 million AI qo'shig'ini o'chiradi",
