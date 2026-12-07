@@ -1,5 +1,53 @@
 [
   {
+    "id": "5552f46a1696",
+    "slug": "surxondaryo-hokimi-elektromobil-olishni-taklif-qildi-5552f4",
+    "title": "Surxondaryo hokimi elektromobil olishni taklif qildi",
+    "summary": "Surxondaryo viloyati hokimi Ulug'bek Qosimov metanga navbatda turgan haydovchilar bilan suhbatlashdi. U gaz ta'minotidagi cheklovlarni tushuntirib, avtomobillarni sotish va imtiyozli kreditga elektromobil olishni taklif qildi.",
+    "tags": [
+      "O'zbekiston",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 51,
+    "published": "2026-12-07T05:46:15.000Z",
+    "created": "2026-12-07T09:04:09.131Z",
+    "coverage": 2,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/07/elektromobilga-otmasak-qiynalib-yuraveramiz-surxondaryo-viloyati-hokimi-63785",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Daryo",
+        "url": "https://daryo.uz/2026/12/07/elektromobilga-otmasak-shunaqa-qiynalib-yuraveramiz-surxondaryo-viloyati-hokimi-metanga-navbatga-turganlar-bilan-gaplashdi"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "452a5d71d440",
+    "slug": "mws-platformasida-tungi-tariflarga-chegirmalar-berildi-452a5d",
+    "title": "MWS platformasida tungi tariflarga chegirmalar berildi",
+    "summary": "MWS bulutli platformasi GPT Model Hub'da 30 foizgacha chegirmalar e'lon qildi. Shuningdek, Clef Flash modeli taqdim etildi va konsol ko'rinishi yangilandi. Platforma qutlov grantlarini ham qaytardi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-07T08:00:45.000Z",
+    "created": "2026-12-07T09:04:09.131Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/mws/articles/1115842",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4f1b33ec867a",
     "slug": "ozbekistonda-1-9-mln-ha-ekin-maydoni-kosmosdan-kuzatilmoqda-4f1b33",
     "title": "O'zbekistonda 1,9 mln ha ekin maydoni kosmosdan kuzatilmoqda",
