@@ -1,5 +1,91 @@
 [
   {
+    "id": "78fc24c1ef3f",
+    "slug": "ai-gateway-va-mattermost-chatidagi-kechikishlar-78fc24",
+    "title": "AI Gateway va Mattermost chatidagi kechikishlar",
+    "summary": "Mattermost chatidagi bot har bir xabar uchun alohida jarayonni ishga tushirgani sababli kechikishlar yuzaga kelgan. Dasturchilar bu muammoni doimiy server jarayoni yordamida hal qilishni sinab ko'rdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-07T09:03:52.000Z",
+    "created": "2026-12-07T09:36:09.041Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/agima/articles/1116118",
+      "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "32737d8bc051",
+    "slug": "rim-papasining-ai-haqidagi-hujjati-elon-qilindi-32737d",
+    "title": "Rim papasining AI haqidagi hujjati e'lon qilindi",
+    "summary": "Rim papasi 'Magnifica Humanitas' deb nomlangan hujjatida sun'iy intellekt bo'yicha o'z qarashlarini bildirdi. Unda texnologiya sohasidagi yetakchilarning AI kelajagi borasidagi fikrlari tilga olingan.",
+    "tags": [
+      "OpenAI",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-07T07:00:18.000Z",
+    "created": "2026-12-07T09:36:14.575Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "33f5685b16ee",
+    "slug": "musiqa-sanoati-ai-uchun-adolatli-haq-talab-qilmoqda-33f568",
+    "title": "Musiqa sanoati AI uchun adolatli haq talab qilmoqda",
+    "summary": "Generativ sun'iy intellekt foydalanuvchilarga ko'plab arzon kontent, film va qo'shiqlarni taqdim etmoqda. Musiqa sanoati AI texnologiyalaridan adolatli to'lov olish sharti bilan foydalanishga rozi bo'lmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-07T09:07:11.000Z",
+    "created": "2026-12-07T09:36:14.575Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/07/music-industry-ai-paid-fairly",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a6be87ff4652",
+    "slug": "tibbiyotda-ai-ishlatilishi-xavotirga-sabab-bolmoqda-a6be87",
+    "title": "Tibbiyotda AI ishlatilishi xavotirga sabab bo'lmoqda",
+    "summary": "Shifokorlar va hamshiralar kasalliklarni tashxislash hamda davolashda sun'iy intellektdan tobora ko'proq foydalanmoqda. Bu holat shifokorlarning mas'uliyati va malakasi pasayishi borasida xavotirlarni keltirib chiqarmoqda.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-07T09:30:01.000Z",
+    "created": "2026-12-07T09:36:14.575Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261207/p23",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5552f46a1696",
     "slug": "elektromobilga-otish-taklif-qilindi-5552f4",
     "title": "Elektromobilga o'tish taklif qilindi",
