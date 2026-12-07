@@ -1,5 +1,52 @@
 [
   {
+    "id": "9f4d02c55133",
+    "slug": "cohere-transkripsiya-modelining-nano-versiyasini-chiqardi-9f4d02",
+    "title": "Cohere transkripsiya modelining nano versiyasini chiqardi",
+    "summary": "Cohere kompaniyasi o'zining ochiq kodli transkripsiya modelini yangiladi va uning nano versiyasini taqdim etdi. Tizimda diktovka uchun mos bo'lgan nutqni tozalash rejimi mavjud.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-07T14:00:00.000Z",
+    "created": "2026-12-07T20:03:44.197Z",
+    "coverage": 2,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Analytics Insight",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDJBclZqa0ZSM0hvaWpybWV3bWlOaVlJNzlleWlHYTlqRzkwX05HSkNjeGFiYzVoYkw3ZHpMWGxLYUJuY2tjb0RkQ24zMy0tU3pDY3VzaGE1MmxPXzNBX1hLRW55NHVBd2tua0QxWEZzYkF2cDJNTVJXb1Itc0VmLTlhOXRub2dKbHd5UXp4WGttRnhZYl9pa1Q5MURFYmw1MjdMUGU4MDlwQ2PSAasBQVVfeXFMTlQyQXJWamtGUjNIb2lqcm1ld21pTmlZSTc5ZXlpR2E5akc5MF9OR0pDY3hhYmM1aGJMN2R6TFhsS2FCbmNrY29EZENuMzMtLVN6Q2N1c2hhNTJsT18zQV9YS0VueTR1QXdrbmtEMVhGc2JBdnAyTU1SV29SLXNFZi05YTl0bm9nSmx3eVF6eFhrbUZ4WWJfaWtUOTFERWJsNTI3TFBlODA5cENj"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "76816fe0b518",
+    "slug": "jamie-dimon-va-bill-gates-kiberxavfsizlik-haqida-ogohlantird-76816f",
+    "title": "Jamie Dimon va Bill Gates kiberxavfsizlik haqida ogohlantirdi",
+    "summary": "Jamie Dimon himoya uchun AIdan foydalanishni o't qo'yuvchidan o'chirgich sotib olishga o'xshatdi. Bill Gates esa yaqin yillarda har hafta yirik kiberhujumlar yuz berishidan ogohlantirdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-07T17:04:44.000Z",
+    "created": "2026-12-07T20:03:44.197Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/07/jamie-dimon-bill-gates-ai-cyber-security-concerns",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "241e48724855",
     "slug": "apple-ochiq-matn-yaratishda-rubrikalardan-foydalandi-241e48",
     "title": "Apple ochiq matn yaratishda rubrikalardan foydalandi",
