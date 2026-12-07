@@ -1,5 +1,93 @@
 [
   {
+    "id": "241e48724855",
+    "slug": "apple-ochiq-matn-yaratishda-rubrikalardan-foydalandi-241e48",
+    "title": "Apple ochiq matn yaratishda rubrikalardan foydalandi",
+    "summary": "Apple tadqiqotchilari ochiq matnlar yaratish uchun On-policy self-distillation usulini kengaytirdi. Modelni o'qitishda baholash mezonlari qo'llanilganda, u distillash uchun boyroq signal berishi aniqlandi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 30.2,
+    "published": "2026-12-07T00:00:00.000Z",
+    "created": "2026-12-07T19:02:50.129Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b13c9990c1a1",
+    "slug": "braziliya-ai-uchun-410-mln-dollar-ajratadi-b13c99",
+    "title": "Braziliya AI uchun 410 mln dollar ajratadi",
+    "summary": "Braziliya o'zining sun'iy intellekt tizimlarini o'qitish hamda hisoblash quvvatlarini kengaytirish uchun 2,3 milliard real ajratadi. Ushbu sarmoya mamlakatning Lotin Amerikasidagi yetakchilik mavqeini yanada mustahkamlaydi.",
+    "tags": [
+      "iqtisod",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-07T14:00:01.000Z",
+    "created": "2026-12-07T19:02:50.130Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d99b836d5434",
+    "slug": "kaliforniyada-ai-oqitilishini-cheklovchi-qonun-loyihasi-d99b83",
+    "title": "Kaliforniyada AI o'qitilishini cheklovchi qonun loyihasi",
+    "summary": "Kaliforniya qonunchilari Assure Act qonun loyihasini taqdim etdi. U AI kompaniyalariga auditorlarni biriktirish hamda rasmiylarga modellarni o'qitishni to'xtatish bo'yicha favqulodda vakolatlar berishni nazarda tutadi.",
+    "tags": [
+      "qonun",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 24,
+    "published": "2026-12-07T18:10:00.000Z",
+    "created": "2026-12-07T19:02:50.130Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261207/p52",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "be17c3db6d48",
+    "slug": "aqshda-bitiruvchilar-ishsizligi-30-foizga-yetishi-mumkin-be17c3",
+    "title": "AQShda bitiruvchilar ishsizligi 30 foizga yetishi mumkin",
+    "summary": "Sun'iy intellekt AQSh mehnat bozoriga ta'sir ko'rsatmoqda, biroq ommaviy qisqartirishlar hali yuz bermadi. Bosh ijrochi direktorlardan birining ta'kidlashicha, kollej bitiruvchilari o'rtasidagi ishsizlik darajasi tez orada 30 foizdan oshishi mumkin.",
+    "tags": [
+      "mehnat bozori",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-07T11:56:32.000Z",
+    "created": "2026-12-07T19:02:50.130Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/07/2026/ai-upends-us-jobs-market-by-splitting-hiring-trends-based-on-experience",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "39e363a92957",
     "slug": "suniy-intellektdan-voz-kechish-ruhiyatga-qanday-tasir-qiladi-39e363",
     "title": "Sun'iy intellektdan voz kechish ruhiyatga qanday ta'sir qiladi",
