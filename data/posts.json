@@ -1,5 +1,26 @@
 [
   {
+    "id": "3be711fd5084",
+    "slug": "shrift-suniy-intellekt-botlarini-chalgitadi-3be711",
+    "title": "Shrift sun'iy intellekt botlarini chalg'itadi",
+    "summary": "Avstraliyaning RMIT universiteti matnlarni sun'iy intellekt botlari uchun tushunarsiz qiladigan Sans AI shriftini yaratdi. Chrome kengaytmasi har bir harf ortidagi kodni tasodifiy o'zgartiradi va ma'lumot yig'uvchilar xato matn oladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-07T20:39:38.000Z",
+    "created": "2026-12-07T23:01:24.075Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e61ff74491bb",
     "slug": "britaniya-razvedkasi-xitoy-bilan-inqirozli-aloqa-ornatmoqchi-e61ff7",
     "title": "Britaniya razvedkasi Xitoy bilan inqirozli aloqa o'rnatmoqchi",
