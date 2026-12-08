@@ -1,5 +1,114 @@
 [
   {
+    "id": "b2d3e6fab1ea",
+    "slug": "fortra-cobalt-strike-litsenziyalarini-bekor-qildi-b2d3e6",
+    "title": "Fortra Cobalt Strike litsenziyalarini bekor qildi",
+    "summary": "Fortra kiberxavfsizlik kompaniyasi taxminiy AI hujumidan so'ng Cobalt Strike litsenziyalarini bekor qildi. Kompaniya mijozlar ma'lumotlari xavfsiz ekanini bildirdi.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-08T16:46:00.000Z",
+    "created": "2026-12-08T18:01:47.627Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d4cd6274717e",
+    "slug": "dehqonchilikda-ai-kameralaridan-foydalanilmoqda-d4cd62",
+    "title": "Dehqonchilikda AI kameralaridan foydalanilmoqda",
+    "summary": "The New York Times jurnalisti Eli Tan Vashington shtatidagi fermaga tashrif buyurdi. U yerda xarajatlarni kamaytirish va samaradorlikni oshirish uchun sun'iy intellekt kameralari qanday qo'llanilayotgani o'rganildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 30,
+    "published": "2026-12-08T17:00:44.000Z",
+    "created": "2026-12-08T18:01:56.322Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b77123f8cb59",
+    "slug": "bolalar-suratlari-ai-botlari-orqali-ozgartirilmoqda-b77123",
+    "title": "Bolalar suratlari AI botlari orqali o'zgartirilmoqda",
+    "summary": "The Guardian surishtiruvi huquqbuzarlar bolalarning oddiy suratlarini AI vositalari bilan ochiq tasvirlarga aylantirayotganini ko'rsatdi. Avstraliyalik sobiq o'qituvchi Telegram botlaridan foydalanib, kamida 23 nafar qizning suratini o'zgartirgan.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-08T14:00:42.000Z",
+    "created": "2026-12-08T18:01:56.322Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "73a763998cd9",
+    "slug": "g42-baa-aqsh-ai-shaharchasi-qurilishida-ilgariladi-73a763",
+    "title": "G42 BAA-AQSh AI shaharchasi qurilishida ilgariladi",
+    "summary": "BAAning G42 kompaniyasi AQSh bilan hamkorlikdagi AI shaharchasi qurilishida muhim bosqichga erishdi. Bu voqea Fors ko'rfazidagi AI sektori Vashington nazorati kuchayishiga tayyorlanayotgan bir paytda yuz berdi.",
+    "tags": [
+      "biznes",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-08T16:06:20.000Z",
+    "created": "2026-12-08T18:01:56.322Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/08/2026/g42s-data-center-arm-khazna-hits-milestone-in-uae-us-ai-campus-buildout",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "693dcc86f96c",
+    "slug": "amerikaliklar-aiga-huquq-berilishiga-qarshi-chiqmoqda-693dcc",
+    "title": "Amerikaliklar AIga huquq berilishiga qarshi chiqmoqda",
+    "summary": "So'rovlarga ko'ra, amerikaliklar anglay oladigan sun'iy intellektga huquqlar berilmasligi kerak deb hisoblaydi. Odamlar AI bilan qancha ko'p muloqot qilsa, unga nisbatan salbiy munosabat shuncha ortmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-08T13:31:38.000Z",
+    "created": "2026-12-08T18:01:56.322Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "782a11c7e636",
     "slug": "inco-ai-optimallashtirish-uchun-45-mln-dollar-yigdi-782a11",
     "title": "Inco AI optimallashtirish uchun 45 mln dollar yig'di",
