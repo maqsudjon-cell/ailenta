@@ -1,5 +1,71 @@
 [
   {
+    "id": "32a73805d662",
+    "slug": "openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738",
+    "title": "OpenAI zaifliklarni aniqlashda Codex'dan foydalanmoqda",
+    "summary": "OpenAI dasturlardagi zaifliklarni aniqlash va xavflarni baholash uchun Codex modelidan foydalanmoqda. Kompaniya tuzatishlar chiqarilishidan oldin himoya tizimlarini sinovdan o'tkazmoqda.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 33,
+    "published": "2026-12-08T18:00:00.000Z",
+    "created": "2026-12-08T21:36:06.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "024091118daf",
+    "slug": "maven-clinic-rahbari-ai-yordamchisini-kengaytirmoqda-024091",
+    "title": "Maven Clinic rahbari AI yordamchisini kengaytirmoqda",
+    "summary": "Maven kompaniyasi rahbari Keyt Rayder bepushtlik bo'yicha sun'iy intellekt yordamchisini kengaytirayotganini bildirdi. Uning ta'kidlashicha, odamlar AI to'qib chiqarishidan haddan tashqari qo'rqadi.",
+    "tags": [
+      "tibbiyot",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-08T19:56:49.000Z",
+    "created": "2026-12-08T21:36:06.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/08/maven-clinic-maeve-ai-fertility-assistant-hallucinations-doctors-kate-ryder",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "838ab5fc19b7",
+    "slug": "boshlangich-dasturchilar-uchun-vakansiyalar-27-foizga-kamayd-838ab5",
+    "title": "Boshlang'ich dasturchilar uchun vakansiyalar 27 foizga kamaydi",
+    "summary": "Burning Glass Institute va Girls Who Code tadqiqotiga ko'ra, oxirgi to'rt yilda boshlang'ich dasturchilar uchun vakansiyalar 27 foizga kamaydi. Shu bilan birga, tajribali dasturchilarning maoshi oshgan.",
+    "tags": [
+      "mehnat bozori",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-08T19:26:06.000Z",
+    "created": "2026-12-08T21:36:06.971Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d5c026b76cde",
     "slug": "salesforcening-claude-tolovi-mijozlarda-norozilik-keltirib-c-d5c026",
     "title": "Salesforce'ning Claude to'lovi mijozlarda norozilik keltirib chiqardi",

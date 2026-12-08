@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/openai/</link>
   <description>&quot;OpenAI&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 08 Dec 2026 21:17:58 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 21:44:48 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/openai/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>OpenAI zaifliklarni aniqlashda Codex'dan foydalanmoqda</title>
+    <link>https://ailenta.uz/x/openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738/</guid>
+    <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+    <description>OpenAI dasturlardagi zaifliklarni aniqlash va xavflarni baholash uchun Codex modelidan foydalanmoqda. Kompaniya tuzatishlar chiqarilishidan oldin himoya tizimlarini sinovdan o'tkazmoqda.</description>
+    <category>OpenAI</category><category>xavfsizlik</category>
+    <media:content url="https://ailenta.uz/og/openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738.jpg"/>
+  </item>
   <item>
     <title>Otishma gumondori ChatGPT taqiqlarini yuzlab marta buzgan</title>
     <link>https://ailenta.uz/x/otishma-gumondori-chatgpt-taqiqlarini-yuzlab-marta-buzgan-a87c96/</link>
@@ -296,16 +306,6 @@
     <category>Microsoft</category><category>OpenAI</category>
     <media:content url="https://ailenta.uz/og/microsoftdagi-nosozlik-74-mamlakatga-tasir-qildi-a6787f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/microsoftdagi-nosozlik-74-mamlakatga-tasir-qildi-a6787f.jpg"/>
-  </item>
-  <item>
-    <title>OpenWebUI'da katta token muammosi agentni ajratishga olib keldi</title>
-    <link>https://ailenta.uz/x/openwebuida-katta-token-muammosi-agentni-ajratishga-olib-kel-f68fe8/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/openwebuida-katta-token-muammosi-agentni-ajratishga-olib-kel-f68fe8/</guid>
-    <pubDate>Thu, 12 Nov 2026 13:56:16 GMT</pubDate>
-    <description>OpenWebUI'da 1,674,813 tokendan iborat so'rov xatosi yuzaga keldi. Foydalanuvchi ichki AI assistentini qayta ishlab, agent ijrosini alohida servisga ko'chirdi.</description>
-    <category>OpenAI</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/openwebuida-katta-token-muammosi-agentni-ajratishga-olib-kel-f68fe8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/openwebuida-katta-token-muammosi-agentni-ajratishga-olib-kel-f68fe8.jpg"/>
   </item>
 </channel>
 </rss>
