@@ -1,5 +1,45 @@
 [
   {
+    "id": "b02ac13d57bd",
+    "slug": "suniy-intellekt-shifrlash-texnologiyalariga-tasir-korsatmoqd-b02ac1",
+    "title": "Sun'iy intellekt shifrlash texnologiyalariga ta'sir ko'rsatmoqda",
+    "summary": "Bloomberg nashrining yozishicha, sun'iy intellekt dunyo sirlarini himoya qiluvchi zamonaviy shifrlash va xavfsizlik texnologiyalariga jiddiy ta'sir ko'rsatmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-08T18:29:31.000Z",
+    "created": "2026-12-08T22:02:01.528Z",
+    "coverage": 1,
+    "source": {
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7f88726c3227",
+    "slug": "dex-bolalar-uchun-moljallangan-suniy-intellekt-c-marasini-ya-7f8872",
+    "title": "Dex bolalar uchun mo'ljallangan sun'iy intellekt cámarasini yangiladi",
+    "summary": "Dex kompaniyasi yengilroq va yangi sun'iy intellekt funksiyalariga ega bo'lgan yangi Dex Pro kamerasini taqdim etdi. Qurilma bolalarga til o'rganishda yordam beradi.",
+    "tags": [],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-08T17:00:00.000Z",
+    "created": "2026-12-08T22:02:01.528Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "32a73805d662",
     "slug": "openai-zaifliklarni-aniqlashda-codexdan-foydalanmoqda-32a738",
     "title": "OpenAI zaifliklarni aniqlashda Codex'dan foydalanmoqda",
