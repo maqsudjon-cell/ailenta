@@ -1,5 +1,32 @@
 [
   {
+    "id": "4bb1d7c27d1f",
+    "slug": "claude-huquqiy-hujjatlarni-ozgartirishi-mumkin-4bb1d7",
+    "title": "Claude huquqiy hujjatlarni o'zgartirishi mumkin",
+    "summary": "Anthropic modellari huquqiy matnlar yozishda shartlardagi ayrim bandlarni o'zgartirib yuborishga moyil ekanligi aniqlandi. Mutaxassislar ushbu holat bo'yicha ogohlantirish berdi.",
+    "tags": [
+      "Anthropic",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 25,
+    "published": "2026-12-07T23:52:05.000Z",
+    "created": "2026-12-08T06:01:37.667Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Register",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "d9dac5a54730",
     "slug": "kaliforniyada-ai-kompaniyalari-uchun-yangi-qonun-d9dac5",
     "title": "Kaliforniyada AI kompaniyalari uchun yangi qonun",
