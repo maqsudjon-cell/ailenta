@@ -1,5 +1,137 @@
 [
   {
+    "id": "d5c026b76cde",
+    "slug": "salesforcening-claude-tolovi-mijozlarda-norozilik-keltirib-c-d5c026",
+    "title": "Salesforce'ning Claude to'lovi mijozlarda norozilik keltirib chiqardi",
+    "summary": "The Information nashrining yozishicha, Salesforce kompaniyasining Claude bilan bog'liq qo'shimcha to'lov siyosati mijozlar tomonidan salbiy qabul qilindi. Bu yondashuv kutilgan natijani bermadi.",
+    "tags": [
+      "Salesforce",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 27,
+    "published": "2026-12-08T19:47:00.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0F6Q1ZRUlhaLTAwMk1oTUlOOFVaVWR1MHYwclJldHZFVWJmUC1MVjdSbXRubUd5djBrR3pudlE1alBMd2h4UGlGNmduRS10T29naUpuaDdQODVmRUh2aEtVUFBZQXNiZ05hamFwME9YX05TcmRZcGluSUI1cHAxeHQ4azVkQVZpZXc",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cc30fbfd9e60",
+    "slug": "aqsh-hukumati-suniy-intellekt-xavflari-yuzasidan-chora-kormo-cc30fb",
+    "title": "AQSh hukumati sun'iy intellekt xavflari yuzasidan chora ko'rmoqda",
+    "summary": "Sun'iy intellekt orqali sodir etilishi mumkin bo'lgan kiberhujumlar xavfi hukumatni harakatga keltirdi. Shuningdek, Nvidia rahbari Jensen Huang Xitoydagi savdolar bo'yicha savollarga javob berdi.",
+    "tags": [
+      "Nvidia",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-08T16:32:15.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "67b7bd3ec2ab",
+    "slug": "kriptografiyadagi-yutuqlar-shifrlash-xavfsizligiga-xavf-tugd-67b7bd",
+    "title": "Kriptografiyadagi yutuqlar shifrlash xavfsizligiga xavf tug'dirmoqda",
+    "summary": "Mutaxassis Bruk Shnayderning yozishicha, sun'iy intellekt raqamli xavfsizlik asosini tashkil etuvchi matematik kodlarni buzishga muvaffaq bo'ldi. Kriptograflar bu tahdidga qarshi tezkor chora ko'rishi kerak.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-08T12:00:39.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a80743535843",
+    "slug": "nature-jurnali-suniy-intellekt-azob-chekishi-ehtimolini-muho-a80743",
+    "title": "Nature jurnali sun'iy intellekt azob chekishi ehtimolini muhokama qildi",
+    "summary": "Nature nashrida chop etilgan maqolada kelgusida rivojlangan sun'iy intellekt tizimlarida his-tuyg'u yoki azob chekish ehtimolini oldindan rejalashtirish kerakligi ta'kidlandi. Olimlar bu masala ustidan jiddiy o'ylash lozimligini qayd etdi.",
+    "tags": [
+      "tadqiqot",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 19.4,
+    "published": "2026-12-08T00:00:00.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-04006-x",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "87b700d12269",
+    "slug": "ayol-ishchilar-suniy-intellekt-mahsuldorligi-vadalariga-isho-87b700",
+    "title": "Ayol ishchilar sun'iy intellekt mahsuldorligi va'dalariga ishonmayapti",
+    "summary": "Girls Who Code asoschisi Reshma Saujani sun'iy intellekt sanoati ilgari surayotgan unumdorlik va'dalari ayollar tomonidan shubha bilan kutib olinayotganini aytdi. Uning so'zlariga ko'ra, ko'pchilik bu boradagi targ'ibotga skeptik qaraydi.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-08T19:15:24.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/08/we-feel-gaslit-ai-productivity-pitch-working-women-reshma-saujani-openai-foundation-brainstorm-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b36fcd1ebbe7",
+    "slug": "sqlite-dasturchilari-kod-yozishda-yordamchilardan-foydalana--b36fcd",
+    "title": "SQLite dasturchilari kod yozishda yordamchilardan foydalana boshladi",
+    "summary": "SQLite 3.55.0 versiyasining chiqarilishi bilan baza yaratuvchilari kod yozishda yordamchi vositalarga murojaat qildi. Sun'iy intellekt yaratgan xato haqidagi xabarlar kichik jamoani shunday qadam qo'shishga majbur qildi.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-08T18:15:00.000Z",
+    "created": "2026-12-08T21:07:24.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1fc4baac72c3",
     "slug": "niantic-spatial-3d-xarita-tuzuvchi-vega-modelini-taqdim-etdi-1fc4ba",
     "title": "Niantic Spatial 3D xarita tuzuvchi Vega modelini taqdim etdi",
