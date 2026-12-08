@@ -1,5 +1,93 @@
 [
   {
+    "id": "605bfb262299",
+    "slug": "dunyoning-eng-yirik-qurolsozlari-daromadi-rekord-ornatdi-605bfb",
+    "title": "Dunyoning eng yirik qurolsozlari daromadi rekord o'rnatdi",
+    "summary": "2025-yilda dunyoning eng yirik qurol ishlab chiqaruvchilari kuniga 2,1 milliard dollarlik savdo qilib, tarixdagi eng yuqori daromadni qayd etdi. Harbiy sanoatda sun'iy intellekt texnologiyalariga ixtisoslashgan kompaniyalarning daromadi ayniqsa jadal o'sdi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-08T07:00:49.000Z",
+    "created": "2026-12-08T09:03:14.817Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/08/jahon-qurol-sanoatining-daromadi-766-milliard-dollarga-etdi-63931",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "98e6d0b651d8",
+    "slug": "britaniyadagi-yangi-politsiya-organi-xavotir-uygotmoqda-98e6d0",
+    "title": "Britaniyadagi yangi politsiya organi xavotir uyg'otmoqda",
+    "summary": "Buyuk Britaniyada tashkil etilishi rejalashtirilgan Milliy politsiya xizmati gumondorlarni aniqlashda AIdan foydalanadi. Inson huquqlari guruhlari ushbu organ axborot erkinligi qonunlaridan tashqarida qolishi mumkinligidan ogohlantirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-08T07:00:53.000Z",
+    "created": "2026-12-08T09:03:14.817Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "be45d79044eb",
+    "slug": "ai-xatolarining-oldini-oluvchi-mutaxassislar-maoshi-oshdi-be45d7",
+    "title": "AI xatolarining oldini oluvchi mutaxassislar maoshi oshdi",
+    "summary": "Kompaniyalar sun'iy intellektning qonun buzishi, ma'lumotlar oshkor bo'lishi va brendga zarar yetkazishining oldini oladigan mutaxassislarga 200 ming dollardan ortiq maosh to'lamoqda. Walmart ushbu lavozim uchun 416 ming dollar taklif qilgan.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-08T08:01:00.000Z",
+    "created": "2026-12-08T09:03:14.817Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/08/job-pays-over-200k-six-figure-salary-to-stop-ai-going-rogue-doing-something-dumb-walmart-ai-ethics-director",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "07b4386d96a7",
+    "slug": "aqsh-ai-malumotlar-markazlari-muqobil-quvvatga-otmoqda-07b438",
+    "title": "AQSh AI ma'lumotlar markazlari muqobil quvvatga o'tmoqda",
+    "summary": "AQShda AI ma'lumotlar markazlarini quruvchilar elektr tarmog'idagi muammolar sababli muqobil manbalarga o'tmoqda. Bu holat loyihalar uchun quvvat ta'minotini kelishishda murakkab muzokaralarni keltirib chiqarmoqda.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-08T07:15:01.000Z",
+    "created": "2026-12-08T09:03:14.817Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261208/p8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4bb1d7c27d1f",
     "slug": "claude-huquqiy-hujjatlarni-ozgartirishi-mumkin-4bb1d7",
     "title": "Claude huquqiy hujjatlarni o'zgartirishi mumkin",
