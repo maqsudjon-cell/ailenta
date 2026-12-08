@@ -1,5 +1,48 @@
 [
   {
+    "id": "1fc4baac72c3",
+    "slug": "niantic-spatial-3d-xarita-tuzuvchi-vega-modelini-taqdim-etdi-1fc4ba",
+    "title": "Niantic Spatial 3D xarita tuzuvchi Vega modelini taqdim etdi",
+    "summary": "Pokémon Go yaratuvchisi bo'lgan Niantic kompaniyasidan ajralib chiqqan Niantic Spatial yangi Vega AI modelini chiqardi. Tizim fotosuratlar va datchik ma'lumotlarini real dunyoning aniq 3D xaritasiga aylantira oladi. Kompaniya ma'lumotiga ko'ra, model mashinalarning real olamda harakatlanishiga yordam beradi.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-08T17:00:00.000Z",
+    "created": "2026-12-08T20:03:24.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3c9b3c94d3e2",
+    "slug": "yadroviy-qurolsizlanish-ekspertlari-ai-boyicha-ogohlantirdi-3c9b3c",
+    "title": "Yadroviy qurolsizlanish ekspertlari AI bo'yicha ogohlantirdi",
+    "summary": "Nobel tinchlik mukofoti sovrindorlari va yadroviy qurolsizlanish bo'yicha ekspertlar AI yaratuvchilarini ogohlantirdi. Ular texnologiyaning xavflarini aniqlash uchun qat'iy qizil chiziqlar o'rnatishga chaqirdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-08T20:00:00.000Z",
+    "created": "2026-12-08T20:03:24.290Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/national-security/2026/12/08/nuclear-arms-control-advocates-have-warning-ai-researchers",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b2d3e6fab1ea",
     "slug": "fortra-cobalt-strike-litsenziyalarini-bekor-qildi-b2d3e6",
     "title": "Fortra Cobalt Strike litsenziyalarini bekor qildi",
