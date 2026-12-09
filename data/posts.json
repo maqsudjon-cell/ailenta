@@ -1,5 +1,76 @@
 [
   {
+    "id": "97119f2d715b",
+    "slug": "nyu-yorkdagi-ai-sammiti-yaqinida-11-kishi-hibsga-olindi-97119f",
+    "title": "Nyu-Yorkdagi AI sammiti yaqinida 11 kishi hibsga olindi",
+    "summary": "Nyu-Yorkdagi AI sammiti binosi kirish qismini to'sib qo'ygan kamida 11 kishi hibsga olindi. Namoyishchilar gubernator Keti Hokuldan AI ma'lumotlar markazlari qurilishini taqiqlovchi qonunni imzolashni talab qilgan.",
+    "tags": [
+      "siyosat",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 29,
+    "published": "2026-12-09T18:04:35.000Z",
+    "created": "2026-12-09T18:36:26.110Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cc281f003915",
+    "slug": "rivian-uber-uchun-eksklyuziv-d2-robotaksisini-taqdim-etdi-cc281f",
+    "title": "Rivian Uber uchun eksklyuziv D2 robotaksisini taqdim etdi",
+    "summary": "Rivian kompaniyasi D2 nomli yangi robotaksi modelini namoyish etdi. Ushbu transport vositasi 2028-yildan boshlab faqat Uber robotaksi tarmog'ida xizmat ko'rsatishi rejalashtirilgan.",
+    "tags": [
+      "biznes",
+      "robototexnika"
+    ],
+    "importance": 4,
+    "score": 21,
+    "published": "2026-12-09T14:00:01.000Z",
+    "created": "2026-12-09T18:36:26.110Z",
+    "coverage": 2,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Engadget",
+        "url": "https://engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "a5450d2bad9f",
+    "slug": "jpmorgan-rahbari-uzilish-kompaniya-xatosi-ekanini-aytdi-a5450d",
+    "title": "JPMorgan rahbari uzilish kompaniya xatosi ekanini aytdi",
+    "summary": "JPMorgan bosh direktori Jeymi Daymon kompaniyadagi uzilish texnik guruhlarning o'z xatosi tufayli yuz berganini bildirdi. Uning so'zlariga ko'ra, xodimlar so'nggi olti oy davomida tizimlarni odatdagidan 10 baravar tezroq o'zgartirgan.",
+    "tags": [
+      "biznes",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-09T17:56:26.000Z",
+    "created": "2026-12-09T18:36:26.110Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/09/jamie-dimon-jpmorgan-outage-mistake-ai-rush-10-errors",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ce1bfcc1fcfd",
     "slug": "kolokatsiya-daromadi-chorakda-20-milliard-dollardan-oshdi-ce1bfc",
     "title": "Kolokatsiya daromadi chorakda 20 milliard dollardan oshdi",
