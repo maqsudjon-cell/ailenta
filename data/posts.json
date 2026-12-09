@@ -1,64 +1,64 @@
 [
   {
-    "id": "ca6455121068",
-    "slug": "ai-oquvchilar-bilimiga-qanday-tasir-qilmoqda-ca6455",
-    "title": "AI o'quvchilar bilimiga qanday ta'sir qilmoqda",
-    "summary": "Sun'iy intellekt o'quvchilarga murakkab topshiriqlarni bajarish va yuqori baholanishga yordam bermoqda. 27 ming nafar xitoylik o'quvchi ishtirokida o'tkazilgan tadqiqot AI bilimlarga salbiy ta'sir ko'rsatishi mumkinligini ko'rsatdi.",
+    "id": "cd71fe08802f",
+    "slug": "yevropa-kompaniyalari-dipfeyk-hujumlaridan-xavfsiramoqda-cd71fe",
+    "title": "Yevropa kompaniyalari dipfeyk hujumlaridan xavfsiramoqda",
+    "summary": "Yevropada soxta tasvir va ovozlar yordamida korporatsiyalar hamda rahbarlarga hujum qilish holatlari ko'paymoqda. Sun'iy intellekt orqali amalga oshirilayotgan bunday kiberhujumlar kompaniyalarga moliyaviy va obro' jihatdan zarar yetkazmoqda. Aksariyat tashkilotlar bularga tayyor emas.",
     "tags": [
-      "tadqiqot",
-      "ta'lim"
+      "xavfsizlik",
+      "biznes"
     ],
     "importance": 3,
-    "score": 48,
-    "published": "2026-12-09T12:30:12.000Z",
-    "created": "2026-12-09T12:49:27.577Z",
+    "score": 19,
+    "published": "2026-12-09T13:11:57.000Z",
+    "created": "2026-12-09T13:20:09.584Z",
     "coverage": 1,
     "source": {
-      "name": "Daryo",
-      "url": "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi",
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/09/deepfakes-coming-for-europe-corporate-reputations-few-companies-are-ready",
       "indirect": false
     },
     "also": [],
     "model": "gemini"
   },
   {
-    "id": "8027cd17a47f",
-    "slug": "sobiq-sevgiliga-yozishni-taqiqlovchi-chatbot-yaratildi-8027cd",
-    "title": "Sobiq sevgiliga yozishni taqiqlovchi chatbot yaratildi",
-    "summary": "Yaratilgan qo'pol chatbot foydalanuvchilarning sobiq sevgilisi bilan bog'lanishiga yo'l qo'ymaslik uchun mo'ljallangan. Tizim insonlarga ajrashishdan keyin o'ziga kelishga yordam berishni maqsad qilgan.",
+    "id": "ab167afedcdb",
+    "slug": "boy-xonadonlar-ai-kiberhujumlari-nishoniga-aylanmoqda-ab167a",
+    "title": "Boy xonadonlar AI kiberhujumlari nishoniga aylanmoqda",
+    "summary": "Sun'iy intellekt kiberhujumlar tezligini oshirayotgani sababli badavlat xonadonlar nishonga olinmoqda. CNBC xabariga ko'ra, ko'pchilik boy oilalarda bunday xavflarga qarshi oddiy himoya vositalari ham yetishmaydi.",
     "tags": [
-      "agentlar"
+      "xavfsizlik"
     ],
-    "importance": 2,
-    "score": 23,
-    "published": "2026-12-09T11:45:00.000Z",
-    "created": "2026-12-09T12:49:27.577Z",
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-09T12:23:48.000Z",
+    "created": "2026-12-09T13:20:09.584Z",
     "coverage": 1,
     "source": {
-      "name": "Wired",
-      "url": "https://wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends",
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
       "indirect": false
     },
     "also": [],
     "model": "gemini"
   },
   {
-    "id": "08d9419c5b6d",
-    "slug": "marketing-sohasida-agentli-tijorat-lavozimlari-paydo-boldi-08d941",
-    "title": "Marketing sohasida agentli tijorat lavozimlari paydo bo'ldi",
-    "summary": "Brendlar mahsulotlarining AI chatbotlari va xarid agentlarida ko'rinishini ta'minlash uchun yangi mutaxassislarni ishga olmoqda. Kompaniyalarda agentli tijorat bo'yicha lavozimlar yaratilmoqda.",
+    "id": "a2b0218301e7",
+    "slug": "aqshda-ai-sanoatini-tartibga-solish-qoidalari-kuchaymoqda-a2b021",
+    "title": "AQShda AI sanoatini tartibga solish qoidalari kuchaymoqda",
+    "summary": "AQSh prezidenti Donald Tramp sun'iy intellekt sohasi rahbarlari bilan uchrashganidan so'ng sohada tartibga solish talablari keskin kuchaydi. Soha vakillarining o'z-o'zini nazorat qilish davri o'z nihoyasiga yetgani ta'kidlanmoqda.",
     "tags": [
-      "mehnat bozori",
-      "agentlar"
+      "siyosat",
+      "qonun"
     ],
-    "importance": 3,
-    "score": 18,
-    "published": "2026-12-09T12:30:01.000Z",
-    "created": "2026-12-09T12:49:27.577Z",
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-09T12:00:02.000Z",
+    "created": "2026-12-09T13:20:09.584Z",
     "coverage": 1,
     "source": {
-      "name": "Business Insider",
-      "url": "https://businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12",
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
       "indirect": false
     },
     "also": [],
@@ -66,16 +66,16 @@
   },
   {
     "id": "c344ceebabc4",
-    "slug": "nyu-york-gubernatori-ai-yordamida-islohotlar-otkazmoqda-c344ce",
-    "title": "Nyu-York gubernatori AI yordamida islohotlar o'tkazmoqda",
-    "summary": "Nyu-York gubernatori Keti Hokul sun'iy intellekt yordamida shtat idoralarida 516 ta me'yoriy o'zgarishlar taklif qilinganini bildirdi. Ushbu loyiha byurokratiyani kamaytirishga qaratilgan.",
+    "slug": "nyu-yorkda-ai-yordamida-516-ta-islohot-loyihasi-tuzildi-c344ce",
+    "title": "Nyu-Yorkda AI yordamida 516 ta islohot loyihasi tuzildi",
+    "summary": "Nyu-York gubernatori Keti Hokul davlat idoralaridagi qog'ozbozlikni kamaytirish uchun sun'iy intellektdan foydalandi. Hukumat AI yordamida 516 ta me'yoriy o'zgartirish loyihasini tayyorladi.",
     "tags": [
       "siyosat"
     ],
-    "importance": 4,
+    "importance": 3,
     "score": 18,
     "published": "2026-12-09T12:00:00.000Z",
-    "created": "2026-12-09T12:49:27.577Z",
+    "created": "2026-12-09T13:20:09.584Z",
     "coverage": 1,
     "source": {
       "name": "The Verge",
