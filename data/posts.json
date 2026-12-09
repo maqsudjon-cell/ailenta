@@ -1,5 +1,89 @@
 [
   {
+    "id": "541f845477ae",
+    "slug": "ai-kelajagi-haqidagi-hisobot-tahlil-qilindi-541f84",
+    "title": "AI kelajagi haqidagi hisobot tahlil qilindi",
+    "summary": "AI Futures Project notijorat guruhi 2027-yilgacha bo'lgan sun'iy intellekt taraqqiyotini bashorat qiluvchi hisobot e'lon qildi. MIT Technology Review ushbu hisobotdagi prognozlar qanchalik to'g'ri kelayotganini tekshirib ko'rdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-09T14:54:05.000Z",
+    "created": "2026-12-09T21:37:38.459Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5f4ac69ba754",
+    "slug": "elizabeth-warren-xavfli-ai-rahbarlarini-qamoqqa-tiqishni-tak-5f4ac6",
+    "title": "Elizabeth Warren xavfli AI rahbarlarini qamoqqa tiqishni taklif qildi",
+    "summary": "Massachusets shtatidan senator Elizabeth Warren texnologiya kompaniyalariga o'zini o'zi tartibga solishga ruxsat berish xavfli ekanini aytdi. U odamlarga xavf soladigan sun'iy intellektni ishga tushirgan rahbarlar jinoiy javobgarlikka tortilishi kerakligini bildirdi.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-09T21:20:38.000Z",
+    "created": "2026-12-09T21:37:38.459Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7a761c81f185",
+    "slug": "tandem-mass-spektrometriya-uchun-neyron-spectral-bashorat-mo-7a761c",
+    "title": "Tandem mass-spektrometriya uchun neyron spectral bashorat modeli",
+    "summary": "Nature jurnali tandem mass-spektrometriya yordamida struktura annotatsiyasini amalga oshiruvchi neyron spectral bashorat usuli haqida ilmiy maqola e'lon qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 19.2,
+    "published": "2026-12-09T00:00:00.000Z",
+    "created": "2026-12-09T21:37:38.459Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41592-026-03376-4",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bbd0e49b6ee3",
+    "slug": "suniy-intellekt-infratuzilmasiga-sarflanayotgan-xarajatlar-p-bbd0e4",
+    "title": "Sun'iy intellekt infratuzilmasiga sarflanayotgan xarajatlar pasayishi mumkin",
+    "summary": "Citadel Securities va Ramp ma'lumotlariga ko'ra, sun'iy intellekt infratuzilmasiga bo'lgan xarajatlar o'sish sur'atini yo'qotmoqda. Yangi tadqiqotlar sohaga qilinayotgan investitsiyalarni oqlash qiyinlashayotganini ko'rsatmoqda.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-09T20:04:30.000Z",
+    "created": "2026-12-09T21:37:38.459Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "855519d3374f",
     "slug": "google-deepmind-yangi-nano-banana-3-modelini-chiqardi-855519",
     "title": "Google DeepMind yangi Nano Banana 3 modelini chiqardi",
