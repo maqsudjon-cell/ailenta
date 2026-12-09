@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:16:11 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:46:54 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Ma'lumotlar markazlari fazodan ko'rinadigan ifloslanish chiqaryapti</title>
@@ -46,6 +46,16 @@
     <category>biznes</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/sqlite-dasturchilari-kod-yozishda-yordamchilardan-foydalana--b36fcd.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/sqlite-dasturchilari-kod-yozishda-yordamchilardan-foydalana--b36fcd.jpg"/>
+  </item>
+  <item>
+    <title>Claude modeli sonlar nazariyasida yutuqlarga yordam bermoqda</title>
+    <link>https://ailenta.uz/x/claude-modeli-sonlar-nazariyasida-yutuqlarga-yordam-bermoqda-bcbc5e/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/claude-modeli-sonlar-nazariyasida-yutuqlarga-yordam-bermoqda-bcbc5e/</guid>
+    <pubDate>Tue, 08 Dec 2026 18:07:19 GMT</pubDate>
+    <description>Scientific American nashrining yozishicha, Claude modeli sonlar nazariyasi sohasidagi potentsial ilmiy yutuqlarga o'z hissasini qo'shmoqda.</description>
+    <category>Anthropic</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/claude-modeli-sonlar-nazariyasida-yutuqlarga-yordam-bermoqda-bcbc5e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/claude-modeli-sonlar-nazariyasida-yutuqlarga-yordam-bermoqda-bcbc5e.jpg"/>
   </item>
   <item>
     <title>Niantic Spatial 3D xarita tuzuvchi Vega modelini taqdim etdi</title>
@@ -296,16 +306,6 @@
     <category>tibbiyot</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c.jpg"/>
-  </item>
-  <item>
-    <title>Yangi All-Attention Transformer arxitekturasi e'lon qilindi</title>
-    <link>https://ailenta.uz/x/yangi-all-attention-transformer-arxitekturasi-elon-qilindi-830a3b/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/yangi-all-attention-transformer-arxitekturasi-elon-qilindi-830a3b/</guid>
-    <pubDate>Sat, 05 Dec 2026 20:52:00 GMT</pubDate>
-    <description>Hacker News platformasida e'lon qilingan ma'lumotlarga ko'ra, tadqiqotchilar yangi turdagi All-Attention Transformer yondashuvini muhokama qilmoqda. Ushbu arxitektura modellarning ishlash samaradorligini oshirishga qaratilgan.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/yangi-all-attention-transformer-arxitekturasi-elon-qilindi-830a3b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/yangi-all-attention-transformer-arxitekturasi-elon-qilindi-830a3b.jpg"/>
   </item>
 </channel>
 </rss>

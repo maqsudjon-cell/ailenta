@@ -1,5 +1,115 @@
 [
   {
+    "id": "bcbc5ef4657e",
+    "slug": "claude-modeli-sonlar-nazariyasida-yutuqlarga-yordam-bermoqda-bcbc5e",
+    "title": "Claude modeli sonlar nazariyasida yutuqlarga yordam bermoqda",
+    "summary": "Scientific American nashrining yozishicha, Claude modeli sonlar nazariyasi sohasidagi potentsial ilmiy yutuqlarga o'z hissasini qo'shmoqda.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 12.8,
+    "published": "2026-12-08T18:07:19.000Z",
+    "created": "2026-12-09T06:35:53.048Z",
+    "coverage": 1,
+    "source": {
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1RPNnpmRmV1bGZ2WU5SWmF2S2dKdGgxM1Z5RlB0V3lwUGd6eFZiV2pEdWg5S0xzRHBiNVhNX08xbjJsc25FdGhPeHRFNENNNV9kMldhMEctV25RN0lTZV94WEI4dnlnZGl6YmNobkJyT3BmbzVJc2pVMEc5M2laZm1Hb3JfVGxKVWxzOVBaNWJ5YmtNYVVkOFZnSzJoOEVoN0E",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "212991de9d29",
+    "slug": "dasturchi-mahalliy-serverda-shaxsiy-tizim-qurdi-212991",
+    "title": "Dasturchi mahalliy serverda shaxsiy tizim qurdi",
+    "summary": "DevOps mutaxassisi bulutli xizmatlardan voz kechib, eski jihozlar yordamida shaxsiy ma'lumotlarni himoya qiluvchi mahalliy tizim yig'di. Tizimda Ollama va boshqa ochiq modellar ishlatildi.",
+    "tags": [
+      "maxfiylik",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-09T06:04:39.000Z",
+    "created": "2026-12-09T06:35:53.048Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1117734",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "38e6203412c0",
+    "slug": "checkmarx-xavfsizlik-tizimiga-claude-mythos-qoshildi-38e620",
+    "title": "Checkmarx xavfsizlik tizimiga Claude Mythos qo'shildi",
+    "summary": "Checkmarx kompaniyasi o'zining xavfsizlik vositalari qatoriga Claude Mythos modelini qo'shganini e'lon qildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 10,
+    "published": "2026-12-08T20:03:27.000Z",
+    "created": "2026-12-09T06:35:53.048Z",
+    "coverage": 1,
+    "source": {
+      "name": "Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUZXLXdZamh1QUlXVm0zVEppanJKRV9GNDIxQTB0VXZQdldHX3lWcUhYVDJfVTBTNlBNS1dreXM0TnZ2NGswWnhTanJRT0V1S1dUbWFrZXFxSGNPbHluMGRnTmRjSDNSeVJBOFV1MTVib1liNFNlREJxRG1QaEVFRkdtOTFYVzU0Z2pEQmxR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c8b873c25427",
+    "slug": "quanta-va-wistron-daromadlari-keskin-oshdi-c8b873",
+    "title": "Quanta va Wistron daromadlari keskin oshdi",
+    "summary": "Chip nazorati kuchayishi kutilayotgan bir paytda, Quanta va Wistron kompaniyalari o'n bir oylik daromadlarini deyarli ikki baravarga oshirdi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-09T01:02:59.000Z",
+    "created": "2026-12-09T06:35:53.048Z",
+    "coverage": 1,
+    "source": {
+      "name": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMUhVQlZfbGxVZEN6aFlkQmFxR0xLcWtmd0xDb295aHgtbzBVQTZBZFdTT19aSVo3dHE0Q1o4SHBBc0Qtb0FOcTdFR0lITmg4dFN2S2lrd3NzU2FxMlBJUXlEeDN4cHJhZlU0VHkwbGY0N2NFNnR6eUpXR1ptQ0w5cU9kTXUyakx3OXRxVmdjOA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d4504f6a345d",
+    "slug": "claude-duet-taqdim-etildi-d4504f",
+    "title": "Claude Duet taqdim etildi",
+    "summary": "Claude Duet xizmati ishga tushirildi. Biroq korporativ mijozlar uchun aniq muddat belgilanmagani sababli xodimlar kutishni istamayotgani xabar qilindi.",
+    "tags": [
+      "Anthropic",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 6.8,
+    "published": "2026-12-08T18:06:13.000Z",
+    "created": "2026-12-09T06:35:53.048Z",
+    "coverage": 1,
+    "source": {
+      "name": "UC Today",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sOEVwS3N0emxaMWk3RjdEdEJZQXFpbUcwTW92eFhfbmJldVc4amE3R1FjejFXS1FGM0w2MHNBRDIwUG5rTlRaQnVGd3M1Y3oyQzR6Y1RIWVJhOVZKcFhiOFc1WnhaQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7acd81edff0b",
     "slug": "sanatshunosning-xatosi-va-uning-oqibatlari-7acd81",
     "title": "San'atshunosning xatosi va uning oqibatlari",
