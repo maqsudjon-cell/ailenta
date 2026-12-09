@@ -1,5 +1,91 @@
 [
   {
+    "id": "2c45d741e498",
+    "slug": "malumotlar-bazasini-birlashtirish-muhimligi-takidlandi-2c45d7",
+    "title": "Ma'lumotlar bazasini birlashtirish muhimligi ta'kidlandi",
+    "summary": "Everpure kompaniyasi ma'lumotlarning alohida saqlanishi sun'iy intellekt loyihalarining muvaffaqiyatiga to'sqinlik qilishini ma'lum qildi. Ma'lumotlarni tartibga solish muammolarni bartaraf etadi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 1,
+    "score": 18.6,
+    "published": "2026-12-09T09:00:00.000Z",
+    "created": "2026-12-09T22:02:35.236Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44d5595f6ef9",
+    "slug": "suniy-intellekt-agentlari-bilan-ishlash-boyicha-tavsiyalar-44d559",
+    "title": "Sun'iy intellekt agentlari bilan ishlash bo'yicha tavsiyalar",
+    "summary": "Mutaxassislar oddiy chat-assistentlardan agent ilovalariga o'tish jarayonida e'tibor qaratish lozim bo'lgan jihatlarni muhokama qildi. Foydalanuvchilarga agentlar bilan ishlash uchun amaliy maslahatlar berildi.",
+    "tags": [
+      "agentlar",
+      "ta'lim"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-09T21:31:56.000Z",
+    "created": "2026-12-09T22:02:35.236Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118160",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4ef2fb673f71",
+    "slug": "ofis-xodimlarining-hujjatlar-bilan-ishlashida-suniy-intellek-4ef2fb",
+    "title": "Ofis xodimlarining hujjatlar bilan ishlashida sun'iy intellekt",
+    "summary": "O'tkazilgan so'rovlarga ko'ra, har ikkinchi ofis xodimi ishda sun'iy intellektni sinab ko'rgan, ammo ularning to'rtdan birigina doimiy foydalanadi. Ko'pchilik xavfsizlik xizmatlari taqiqlari sababli uni to'liq imkoniyatda ishlatmaydi.",
+    "tags": [
+      "mehnat bozori",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-09T17:19:36.000Z",
+    "created": "2026-12-09T22:02:35.236Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/izimask/articles/1118104",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "15da4b847803",
+    "slug": "aqshda-fuqaro-suniy-intellekt-kompaniyasi-oldida-ochlik-elon-15da4b",
+    "title": "AQShda fuqaro sun'iy intellekt kompaniyasi oldida ochlik e'lon qildi",
+    "summary": "Jorjiya shtatida yashovchi shaxs sun'iy intellekt xavfsizligi borasidagi xavotirlar sababli texnologiya kompaniyasining bosh qarorgohi oldida ochlik aksiya boshladi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-09T16:25:29.000Z",
+    "created": "2026-12-09T22:02:35.236Z",
+    "coverage": 1,
+    "source": {
+      "name": "WSB-TV",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1c2TU91RWUtY05hWWZ5emFqbFpzWkxpSFRieTBYWVJyaG01UWtpSkowMVpwV3k0TUJSWnhFVERSUC1weHU4eUFXS3FEa0ZlOGlTVE80MlhnNkZOeG9hVEJRVklTTjBSVEZjR2NyMTlSNGVvSF81bVdiSDFvbkxzMnpmYWVuam15QlRBc1NFMXV6OXhMWWo2N2VyTmh6cHlvdzRKTndBZ01HcDJFVE5UMGw0b3QtRkNkTHRqeURYUmV0dEFPTTFUMkZKb2gyZVVHZnRuM9IB6AFBVV95cUxNbFRKYmk2UDZ4bTZKeWNWVTdpMFF6YW9fbWZuVWFsRFdYbFh0LVpkVHFTRVZOMUhMeTRUSWZsckpDY0pXcTdmal9yczZzMFVYUWZneXIxY2pOdkdad3NGOEFYQWRaMkJPYndkcTBfUzRBUERpUTVmLTNEaElPWGtLS0VZNW9MZ3hadFIxcHZXelR3aFNGdHFUT2VlNVdpSktGT1ZrVGY2M0tIcGZNVzgtZkEzQnppZUxKOG41MVdubWtpMkdmZmd6Z2hrZXlqR2lPaVRBbnNiMGZmT3FTNFN4aXdMaGdmSGFC",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "541f845477ae",
     "slug": "ai-kelajagi-haqidagi-hisobot-tahlil-qilindi-541f84",
     "title": "AI kelajagi haqidagi hisobot tahlil qilindi",
