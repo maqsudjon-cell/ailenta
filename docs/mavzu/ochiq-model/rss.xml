@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 09 Dec 2026 02:13:33 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 02:43:57 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Cohere ochiq Transcribe 2 modellar oilasini taqdim etdi</title>
+    <link>https://ailenta.uz/x/cohere-ochiq-transcribe-2-modellar-oilasini-taqdim-etdi-ebacc5/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/cohere-ochiq-transcribe-2-modellar-oilasini-taqdim-etdi-ebacc5/</guid>
+    <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
+    <description>Cohere kompaniyasi nutqni matnga aylantiruvchi Transcribe 2 modellar turkumini Apache 2.0 litsenziyasi ostida chiqardi. Ushbu oilaga to'liq hajmli va ixcham nano versiyadagi modellar kiritilgan.</description>
+    <category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/cohere-ochiq-transcribe-2-modellar-oilasini-taqdim-etdi-ebacc5.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/cohere-ochiq-transcribe-2-modellar-oilasini-taqdim-etdi-ebacc5.jpg"/>
+  </item>
   <item>
     <title>Cohere transkripsiya modelining nano versiyasini chiqardi</title>
     <link>https://ailenta.uz/x/cohere-transkripsiya-modelining-nano-versiyasini-chiqardi-9f4d02/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/qwen-modeliga-nes-emulyatori-ornatildi-4e2c9c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/qwen-modeliga-nes-emulyatori-ornatildi-4e2c9c.jpg"/>
-  </item>
-  <item>
-    <title>Tencent Hunyuan Hy-Nomas va sinov to'plamini chiqardi</title>
-    <link>https://ailenta.uz/x/tencent-hunyuan-hy-nomas-va-sinov-toplamini-chiqardi-af1a74/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/tencent-hunyuan-hy-nomas-va-sinov-toplamini-chiqardi-af1a74/</guid>
-    <pubDate>Fri, 30 Oct 2026 02:02:38 GMT</pubDate>
-    <description>Tencent Hunyuan Hy-Nomas nomli 8B ochiq interaktiv video dunyo modelining texnik hisobotini e'lon qildi. Shuningdek, u dunyo modellari uchun 280 holatli Hy-Nomas-Bench sinov to'plamini chiqardi.</description>
-    <category>Tencent</category><category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/tencent-hunyuan-hy-nomas-va-sinov-toplamini-chiqardi-af1a74.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/tencent-hunyuan-hy-nomas-va-sinov-toplamini-chiqardi-af1a74.jpg"/>
   </item>
 </channel>
 </rss>
