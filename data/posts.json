@@ -1,5 +1,91 @@
 [
   {
+    "id": "ca6455121068",
+    "slug": "ai-oquvchilar-bilimiga-qanday-tasir-qilmoqda-ca6455",
+    "title": "AI o'quvchilar bilimiga qanday ta'sir qilmoqda",
+    "summary": "Sun'iy intellekt o'quvchilarga murakkab topshiriqlarni bajarish va yuqori baholanishga yordam bermoqda. 27 ming nafar xitoylik o'quvchi ishtirokida o'tkazilgan tadqiqot AI bilimlarga salbiy ta'sir ko'rsatishi mumkinligini ko'rsatdi.",
+    "tags": [
+      "tadqiqot",
+      "ta'lim"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-09T12:30:12.000Z",
+    "created": "2026-12-09T12:49:27.577Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8027cd17a47f",
+    "slug": "sobiq-sevgiliga-yozishni-taqiqlovchi-chatbot-yaratildi-8027cd",
+    "title": "Sobiq sevgiliga yozishni taqiqlovchi chatbot yaratildi",
+    "summary": "Yaratilgan qo'pol chatbot foydalanuvchilarning sobiq sevgilisi bilan bog'lanishiga yo'l qo'ymaslik uchun mo'ljallangan. Tizim insonlarga ajrashishdan keyin o'ziga kelishga yordam berishni maqsad qilgan.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-09T11:45:00.000Z",
+    "created": "2026-12-09T12:49:27.577Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "08d9419c5b6d",
+    "slug": "marketing-sohasida-agentli-tijorat-lavozimlari-paydo-boldi-08d941",
+    "title": "Marketing sohasida agentli tijorat lavozimlari paydo bo'ldi",
+    "summary": "Brendlar mahsulotlarining AI chatbotlari va xarid agentlarida ko'rinishini ta'minlash uchun yangi mutaxassislarni ishga olmoqda. Kompaniyalarda agentli tijorat bo'yicha lavozimlar yaratilmoqda.",
+    "tags": [
+      "mehnat bozori",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-09T12:30:01.000Z",
+    "created": "2026-12-09T12:49:27.577Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c344ceebabc4",
+    "slug": "nyu-york-gubernatori-ai-yordamida-islohotlar-otkazmoqda-c344ce",
+    "title": "Nyu-York gubernatori AI yordamida islohotlar o'tkazmoqda",
+    "summary": "Nyu-York gubernatori Keti Hokul sun'iy intellekt yordamida shtat idoralarida 516 ta me'yoriy o'zgarishlar taklif qilinganini bildirdi. Ushbu loyiha byurokratiyani kamaytirishga qaratilgan.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-09T12:00:00.000Z",
+    "created": "2026-12-09T12:49:27.577Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1ce6e6f5b19e",
     "slug": "hujjatli-filmlarda-ai-qollanishi-keng-tarqaldi-1ce6e6",
     "title": "Hujjatli filmlarda AI qo'llanishi keng tarqaldi",
