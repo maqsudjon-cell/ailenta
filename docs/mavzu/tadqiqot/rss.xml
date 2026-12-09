@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:12:37 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:16:51 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Ma'lumotlar markazlari fazodan ko'rinadigan ifloslanish chiqaryapti</title>
@@ -16,6 +16,26 @@
     <category>bulut</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/malumotlar-markazlari-fazodan-korinadigan-ifloslanish-chiqar-3362af.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/malumotlar-markazlari-fazodan-korinadigan-ifloslanish-chiqar-3362af.jpg"/>
+  </item>
+  <item>
+    <title>Claude Neptun ortidagi obyektni topishga yordam berdi</title>
+    <link>https://ailenta.uz/x/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:56:11 GMT</pubDate>
+    <description>Claude modeli TESS arxividan Neptun ortida joylashgan pakana planeta nomzodini aniqlashda yordam berdi. Olimlar topilmani Subaru tasvirlari yordamida va 25 mingta trayektoriyani tekshirish orqali tasdiqlashdi.</description>
+    <category>Anthropic</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d.jpg"/>
+  </item>
+  <item>
+    <title>OpenRouter platformasida ochiq modellar ulushi oshdi</title>
+    <link>https://ailenta.uz/x/openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:40:00 GMT</pubDate>
+    <description>Wall Street Journal ma'lumotlariga ko'ra, OpenRouter platformasida yopiq modellarga qilingan xarajatlar bir yildagi 90 foizdan 70 foizga tushdi. Tokenlardan foydalanishning 78 foizi esa ochiq og'irlikli modellar hissasiga to'g'ri kelmoqda. Dasturchilar tobora Xitoy modellarini afzal ko'rmoqda.</description>
+    <category>ochiq model</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a.jpg"/>
   </item>
   <item>
     <title>Muhandislar xotirani tejaydigan modellarni ishlab chiqdi</title>
@@ -286,26 +306,6 @@
     <category>biznes</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/migu-music-mgc-music-ai-modelini-taqdim-etdi-7821e9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/migu-music-mgc-music-ai-modelini-taqdim-etdi-7821e9.jpg"/>
-  </item>
-  <item>
-    <title>PyTorch'da fazoviy-vaqtli validatsiya sinovi</title>
-    <link>https://ailenta.uz/x/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee/</guid>
-    <pubDate>Sun, 06 Dec 2026 04:37:55 GMT</pubDate>
-    <description>Habr nashrida yozilishicha, mutaxassislar PyTorch va SciPy yordamida fizikaning teskari masalasini hal qilishdi. Ular ma'lumotlar sizib chiqishining oldini olish uchun fazoviy-vaqtli validatsiyani sozladi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/pytorchda-fazoviy-vaqtli-validatsiya-sinovi-a001ee.jpg"/>
-  </item>
-  <item>
-    <title>Moskvadagi tadqiqot radiologik sun'iy intellekt natijalarini ko'rsatdi</title>
-    <link>https://ailenta.uz/x/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c/</guid>
-    <pubDate>Sun, 06 Dec 2026 04:11:21 GMT</pubDate>
-    <description>Bioengineer.org xabar qilishicha, Moskvada o'tkazilgan besh yillik tadqiqot radiologik sun'iy intellekt tizimlari 72 ta vazifadan 11 tasida amalda qo'llashga tayyor ekanini aniqladi. Mutaxassislar tibbiyot sohasidagi natijalarni o'rganmoqda.</description>
-    <category>tibbiyot</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/moskvadagi-tadqiqot-radiologik-suniy-intellekt-natijalarini--e1f23c.jpg"/>
   </item>
 </channel>
 </rss>

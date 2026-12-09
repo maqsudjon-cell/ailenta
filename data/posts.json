@@ -1,5 +1,93 @@
 [
   {
+    "id": "8ffd1425a260",
+    "slug": "shotlandiyada-malumotlar-markazlari-foydasi-shubha-ostida-8ffd14",
+    "title": "Shotlandiyada ma'lumotlar markazlari foydasi shubha ostida",
+    "summary": "Scottish Enterprise hisobotiga ko'ra, 2040-yilgacha ma'lumotlar markazlariga ajratiladigan 43,8 milliard funt investitsiya bor-yo'g'i 3240 ta ish o'rni yaratadi. Har bir ish o'rni uchun 13 million funt to'g'ri keladi. Bu holat AI infratuzilmasining samaradorligi bo'yicha savollarni keltirib chiqardi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-09T06:00:05.000Z",
+    "created": "2026-12-09T08:02:44.749Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e6dc5aa243ed",
+    "slug": "openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a",
+    "title": "OpenRouter platformasida ochiq modellar ulushi oshdi",
+    "summary": "Wall Street Journal ma'lumotlariga ko'ra, OpenRouter platformasida yopiq modellarga qilingan xarajatlar bir yildagi 90 foizdan 70 foizga tushdi. Tokenlardan foydalanishning 78 foizi esa ochiq og'irlikli modellar hissasiga to'g'ri kelmoqda. Dasturchilar tobora Xitoy modellarini afzal ko'rmoqda.",
+    "tags": [
+      "ochiq model",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-09T07:40:00.000Z",
+    "created": "2026-12-09T08:02:44.749Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261209/p9",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "705cf1168242",
+    "slug": "aqshda-chip-eksportini-cheklovchi-qonunlar-qabul-qilinmoqda-705cf1",
+    "title": "AQShda chip eksportini cheklovchi qonunlar qabul qilinmoqda",
+    "summary": "AQSh Vakillar palatasining yillik mudofaa loyihasiga chiplar va ularni ishlab chiqarish uskunalarini eksport qilishni cheklovchi uchta yangi qonun loyihasi kiritildi. Ushbu hujjatlar texnologiyalar eksporti nazoratini kuchaytirishga qaratilgan.",
+    "tags": [
+      "chiplar",
+      "qonun"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-09T01:25:14.000Z",
+    "created": "2026-12-09T08:02:44.749Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261208/p66",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "79f93d5966ec",
+    "slug": "claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d",
+    "title": "Claude Neptun ortidagi obyektni topishga yordam berdi",
+    "summary": "Claude modeli TESS arxividan Neptun ortida joylashgan pakana planeta nomzodini aniqlashda yordam berdi. Olimlar topilmani Subaru tasvirlari yordamida va 25 mingta trayektoriyani tekshirish orqali tasdiqlashdi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-09T07:56:11.000Z",
+    "created": "2026-12-09T08:02:44.749Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1117802",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "46e4510466d6",
     "slug": "aqshda-uch-kishi-chip-kontrabandasida-ayblandi-46e451",
     "title": "AQShda uch kishi chip kontrabandasida ayblandi",
