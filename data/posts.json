@@ -1,5 +1,95 @@
 [
   {
+    "id": "092a025d545c",
+    "slug": "claude-foydalanuvchining-ayblovini-rad-etdi-092a02",
+    "title": "Claude foydalanuvchining ayblovini rad etdi",
+    "summary": "Bir biotech kompaniyasi rahbari Claude modeli o'z kodiga qasddan zarar yetkazayotganini da'vo qilib, sinov to'plamini tuzdi. Anthropic kompaniyasi bu ayblovni rad etdi.",
+    "tags": [
+      "Anthropic",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 28,
+    "published": "2026-12-08T23:50:58.000Z",
+    "created": "2026-12-09T05:01:56.680Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Register",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUk15bEFzelB3VXpUUkNjU3FHM2huU08wVFYwZVEzdTBrNFk5bE9XeTRSeWdGQzdqeTF3RHdSakdIdXU1b2dacHVKTGotVWY0eWlOSzA3aV9jUFJCek9iZ0E5bDZVSU5fUkFlNGgxTGxDNnUzTVp4U3JzZ2JaOWtiblhNd1dseGpPTVZjZUoxcHA3UFhibDByR0dRaWljakEwdzVQMjhXTDd0RW92RmZCRjAxaTFmMTRv"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "8f7e00f496cd",
+    "slug": "ekspert-ai-kompaniyalarini-tanqid-qildi-8f7e00",
+    "title": "Ekspert AI kompaniyalarini tanqid qildi",
+    "summary": "Yadroviy qurolsizlanish bo'yicha Nobel mukofoti sovrindori Ira Helfand AI kompaniyalari Manhetten loyihasi xatolarini takrorlayotganini aytdi. Uning ta'kidlashicha, jamiyat texnologiya xavflarini yetarlicha baholamayapti.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-08T20:00:32.000Z",
+    "created": "2026-12-09T05:01:56.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "94eb23fa29d9",
+    "slug": "bytedance-rahbari-seed-model-bolimini-boshqaradi-94eb23",
+    "title": "ByteDance rahbari Seed Model bo'limini boshqaradi",
+    "summary": "ByteDance bosh direktori Liang Rubo kompaniyaning Seed Model bo'limiga to'g'ridan-to'g'ri rahbarlik qiladi. Bu o'zgarish asosiy modellar va tavsiya algoritmlarini bir boshqaruv ostiga birlashtirdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-09T04:00:28.000Z",
+    "created": "2026-12-09T05:01:56.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "95a26ae4eb51",
+    "slug": "li-auto-ai-kozoynak-biznesini-ajratishi-mumkin-95a26a",
+    "title": "Li Auto AI ko'zoynak biznesini ajratishi mumkin",
+    "summary": "Li Auto kompaniyasi AI ko'zoynaklar biznesini mustaqil moliyalashtirish uchun alohida tarmoqqa aylantirishni ko'rib chiqmoqda. Birinchi avlod ko'zoynaklari 100 mingdan ortiq nusxada sotilgan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-09T04:07:17.000Z",
+    "created": "2026-12-09T05:01:56.680Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "258a242b0439",
     "slug": "rossiyaning-soya-flotini-aniqlashda-ai-qollanilmoqda-258a24",
     "title": "Rossiyaning soya flotini aniqlashda AI qo'llanilmoqda",
