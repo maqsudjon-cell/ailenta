@@ -1,5 +1,48 @@
 [
   {
+    "id": "1ce6e6f5b19e",
+    "slug": "hujjatli-filmlarda-ai-qollanishi-keng-tarqaldi-1ce6e6",
+    "title": "Hujjatli filmlarda AI qo'llanishi keng tarqaldi",
+    "summary": "Hujjatli filmlarda AI yordamida o'zgartirilgan tasvirlardan foydalanish ko'paydi. Rejissyorlar ushbu vositalar tomoshabinlar bilan chuqurroq aloqa o'rnatishga yordam beradi deb hisoblaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 27,
+    "published": "2026-12-09T10:02:30.000Z",
+    "created": "2026-12-09T11:01:36.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b1833f70796",
+    "slug": "iceberg-modeli-nomalum-molekulalarni-aniqlaydi-5b1833",
+    "title": "ICEBERG modeli noma'lum molekulalarni aniqlaydi",
+    "summary": "Yaratilgan ICEBERG chuqur o'qitish modeli noma'lum molekulalarni aniqlash imkonini beradi. Tizim dori vositalarini yaratish, kasalliklar tashxisi va atrof-muhit monitoringini tezlashtirishi kutilmoqda.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-09T10:00:00.000Z",
+    "created": "2026-12-09T11:01:36.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "07cd4c93325a",
     "slug": "kompaniyalar-ai-kiberxavflaridan-ortda-qolmoqda-07cd4c",
     "title": "Kompaniyalar AI kiberxavflaridan ortda qolmoqda",
