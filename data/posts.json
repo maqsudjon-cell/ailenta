@@ -1,5 +1,157 @@
 [
   {
+    "id": "7acd81edff0b",
+    "slug": "sanatshunosning-xatosi-va-uning-oqibatlari-7acd81",
+    "title": "San'atshunosning xatosi va uning oqibatlari",
+    "summary": "Taniqli san'atshunos o'z vaqtida LS Lowry asarini arzon narxda sotishni maslahat bergani va bu qattiq adashish bo'lgani eslandi. Shuningdek, maqolada turli mavzular qatorida sun'iy intellekt ham esib o'tildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-08T18:04:31.000Z",
+    "created": "2026-12-09T06:01:48.300Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
+      "title": "The art of being wrong but not forgotten",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "df26a98f6d9d",
+    "slug": "sharqiy-va-garbiy-qirgoqning-qarashlari-solishtirildi-df26a9",
+    "title": "Sharqiy va G'arbiy qirg'oqning qarashlari solishtirildi",
+    "summary": "San-Fransisko va Nyu-York shaharlarining texnologiya sohasidagi yondashuvlari taqqoslandi. Mutaxassislar San-Fransiskoda optimizm ustunligini, Nyu-Yorkda esa ko'proq tanqidiy fikrlar mavjudligini qayd etdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-08T23:26:23.000Z",
+    "created": "2026-12-09T06:02:01.190Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/08/east-coast-vs-west-coast-whic-has-it-right-on-ai",
+      "title": "East Coast vs. West Coast: Who has it right on AI?",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b5c44bff1a21",
+    "slug": "muhandislar-xotirani-tejaydigan-modellarni-ishlab-chiqdi-b5c44b",
+    "title": "Muhandislar xotirani tejaydigan modellarni ishlab chiqdi",
+    "summary": "Muhandislar chuqur o'qitish modellarini yaratishda xotira va elektr energiyasi sarfini kamaytiradigan yangi usulni ishlab chiqdi. Ushbu yondashuv o'qitish jarayoniga ketadigan vaqt hamda xarajatlarni qisqartirish imkonini beradi.",
+    "tags": [
+      "tadqiqot",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-09T05:00:00.000Z",
+    "created": "2026-12-09T06:02:18.176Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9381283c9090",
+    "slug": "donald-knutning-claude-maruzasiga-bagishlangan-muhokama-938128",
+    "title": "Donald Knutning Claude ma'ruzasiga bag'ishlangan muhokama",
+    "summary": "Hacker News platformasida Donald Knutning Claude va kompyuter dasturlash san'atiga bag'ishlangan ma'ruza muhokama qilindi. Unda dasturlash va texnologiya sohasidagi yondashuvlar ko'rib chiqildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 21.7,
+    "published": "2026-12-08T14:48:53.000Z",
+    "created": "2026-12-09T06:02:18.176Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9719505c3df3",
+    "slug": "shifrlash-sohasidagi-xavotirlar-aloqa-muammolarini-fosh-etdi-971950",
+    "title": "Shifrlash sohasidagi xavotirlar aloqa muammolarini fosh etdi",
+    "summary": "Shifrlash texnologiyalari atrofidagi so'nggi muhokamalar sohada muloqot muammolari mavjudligini ko'rsatdi. Ma'lumotlarni maxfiy saqlashda qo'llaniladigan usullar mutaxassislar diqqat markazida bo'lib turibdi.",
+    "tags": [
+      "maxfiylik",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 13.6,
+    "published": "2026-12-07T18:28:21.000Z",
+    "created": "2026-12-09T06:02:18.176Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a45f7f830335",
+    "slug": "bosh-vazir-davlat-kompyuterlariga-qilingan-hujum-haqida-xaba-a45f7f",
+    "title": "Bosh vazir davlat kompyuterlariga qilingan hujum haqida xabar berdi",
+    "summary": "Buyuk Britaniya hukumati mudofaa xarajatlarini oshirib, fuqarolarni oziq-ovqat zaxiralashga chaqirmoqda. Shuningdek, bosh vazir hukumat kompyuterlariga hujum uyushtirilganini ma'lum qildi.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 13.2,
+    "published": "2026-12-07T17:30:18.000Z",
+    "created": "2026-12-09T06:02:18.176Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "df179dd53efd",
+    "slug": "claude-modeli-entoni-pomplianoning-savollariga-javob-berdi-df179d",
+    "title": "Claude modeli Entoni Pomplianoning savollariga javob berdi",
+    "summary": "24/7 Wall St. nashrining yozishicha, Claude modeli bitkoinning kvant xavflari haqidagi savollarga javob qaytardi. Muhokamada bozor xavflarni qanchalik to'g'ri baholayotgani so'roq ostiga olindi.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 1,
+    "score": 10,
+    "published": "2026-12-08T20:17:00.000Z",
+    "created": "2026-12-09T06:02:18.176Z",
+    "coverage": 1,
+    "source": {
+      "name": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWDNXd1BkMjAtVkxYY19LeGZVem1RZ3c4dzRQMDlXZk02UUoxem9xZzFaaWNTcl9CcmJuZWF1NXY5OWxUMk5lRDJ5RHpNS19rV0Zrb05obTdOaV9rVklybkh6NWI2YlZHSXNJZWlXeXprdy1VLVQwOFpVNjFJdWRtTjRDV0Ewb1k3aVphRE02VEhyMVZ2QkFhRm9QaXExUEpkQjJHejI3WU9ublppMG5OMmRnMi11OURwT1ZHSFV5ZXpWWWdDcnV1Z2JLWWlJcVREYzRzd0o3RkxvNHMyZ0E",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "092a025d545c",
     "slug": "claude-foydalanuvchining-ayblovini-rad-etdi-092a02",
     "title": "Claude foydalanuvchining ayblovini rad etdi",
