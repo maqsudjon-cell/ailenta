@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:13:58 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:45:14 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>MyLLM 1.0 ochiq kodli neyrotarmoqlar shlyuzi taqdim etildi</title>
+    <link>https://ailenta.uz/x/myllm-1-0-ochiq-kodli-neyrotarmoqlar-shlyuzi-taqdim-etildi-c82b9d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/myllm-1-0-ochiq-kodli-neyrotarmoqlar-shlyuzi-taqdim-etildi-c82b9d/</guid>
+    <pubDate>Wed, 09 Dec 2026 14:34:37 GMT</pubDate>
+    <description>Dasturchilar barcha AI obunalarini bitta serverda jamlaydigan MyLLM 1.0 ochiq kodli loyihasini taqdim etdi. Tizim Claude, Grok, Kimi va Codex kabi xizmatlarni bitta shlyuzga ulash va jamoadagilarning foydalanishini nazorat qilish imkonini beradi.</description>
+    <category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/myllm-1-0-ochiq-kodli-neyrotarmoqlar-shlyuzi-taqdim-etildi-c82b9d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/myllm-1-0-ochiq-kodli-neyrotarmoqlar-shlyuzi-taqdim-etildi-c82b9d.jpg"/>
+  </item>
   <item>
     <title>OpenRouter platformasida ochiq modellar ulushi oshdi</title>
     <link>https://ailenta.uz/x/openrouter-platformasida-ochiq-modellar-ulushi-oshdi-e6dc5a/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/datasette-apps-0-3a0-versiyasi-chiqarildi-42f481.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/datasette-apps-0-3a0-versiyasi-chiqarildi-42f481.jpg"/>
-  </item>
-  <item>
-    <title>TBook formati va uning ekotizimi rivojlanmoqda</title>
-    <link>https://ailenta.uz/x/tbook-formati-va-uning-ekotizimi-rivojlanmoqda-358223/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/tbook-formati-va-uning-ekotizimi-rivojlanmoqda-358223/</guid>
-    <pubDate>Sat, 31 Oct 2026 12:45:21 GMT</pubDate>
-    <description>TBook formati yaratilganidan to'rt oy o'tib, Google Play'da ilova, uchta OS uchun ish stoli o'quvchisi va oflayn lug'atlar paydo bo'ldi. Shuningdek, onlayn konverter va Telegram-bot ham ishga tushirildi.</description>
-    <category>tadqiqot</category><category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/tbook-formati-va-uning-ekotizimi-rivojlanmoqda-358223.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/tbook-formati-va-uning-ekotizimi-rivojlanmoqda-358223.jpg"/>
   </item>
 </channel>
 </rss>

@@ -3,14 +3,14 @@
     "id": "2068d82029e3",
     "slug": "sherzod-asadov-media-markaz-faoliyati-bilan-tanishdi-2068d8",
     "title": "Sherzod Asadov media markaz faoliyati bilan tanishdi",
-    "summary": "Sherzod Asadov O'zbekiston mahallalari uyushmasi media markazida bo'ldi. Markazda aholi bandligi va milliy qadriyatlarga bag'ishlangan loyihalar yo'lga qo'yilgan. Shuningdek, sun'iy intellekt yordamida mahallalar tarixini yoritish bo'yicha izlanishlar olib borilmoqda.",
+    "summary": "Sherzod Asadov O‘zbekiston mahallalari uyushmasi media markazida bo‘ldi. Markazda aholi bandligi va milliy qadriyatlarga bag‘ishlangan loyihalar yo‘lga qo‘yilgan. Shuningdek, sun’iy intellekt yordamida mahallalar tarixini yoritish bo‘yicha ijodiy izlanishlar olib borilmoqda.",
     "tags": [
       "O'zbekiston"
     ],
     "importance": 2,
     "score": 48,
     "published": "2026-12-09T14:53:43.000Z",
-    "created": "2026-12-09T15:02:48.766Z",
+    "created": "2026-12-09T15:16:06.275Z",
     "coverage": 1,
     "source": {
       "name": "Daryo",
@@ -22,21 +22,64 @@
     "model": "gemini"
   },
   {
-    "id": "9892fb2472ef",
-    "slug": "maktablardan-ekranlarni-olib-tashlash-xato-deb-ataldi-9892fb",
-    "title": "Maktablardan ekranlarni olib tashlash xato deb ataldi",
-    "summary": "Efekta Education rahbari Li Shuneman maktablardan ekranlarni chiqarib tashlashni xato deb hisoblaydi. Uning ta'kidlashicha, maktablar qurilmalarga emas, balki kontentga e'tibor qaratishi lozim.",
+    "id": "4be8a34f1393",
+    "slug": "spotify-ai-tufayli-400-ga-yaqin-xodimini-qisqartirmoqda-4be8a3",
+    "title": "Spotify AI tufayli 400 ga yaqin xodimini qisqartirmoqda",
+    "summary": "Spotify musiqa striming kompaniyasi qayta tashkillash doirasida ishchi kuchining 5 foizini, ya'ni taxminan 400 ta ish o'rnini qisqartirmoqda. Bu qaror generativ AI musiqa sanoatida piratlik xavflarini oshirayotgan bir paytda qabul qilindi.",
     "tags": [
-      "ta'lim"
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-09T14:30:17.000Z",
+    "created": "2026-12-09T15:16:07.252Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c82b9dc233d8",
+    "slug": "myllm-1-0-ochiq-kodli-neyrotarmoqlar-shlyuzi-taqdim-etildi-c82b9d",
+    "title": "MyLLM 1.0 ochiq kodli neyrotarmoqlar shlyuzi taqdim etildi",
+    "summary": "Dasturchilar barcha AI obunalarini bitta serverda jamlaydigan MyLLM 1.0 ochiq kodli loyihasini taqdim etdi. Tizim Claude, Grok, Kimi va Codex kabi xizmatlarni bitta shlyuzga ulash va jamoadagilarning foydalanishini nazorat qilish imkonini beradi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 20,
+    "published": "2026-12-09T14:34:37.000Z",
+    "created": "2026-12-09T15:16:07.252Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118036",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "dc539d261c70",
+    "slug": "zavod-rahbarlari-avtomatlashtirish-boyicha-ogohlantirdi-dc539d",
+    "title": "Zavod rahbarlari avtomatlashtirish bo'yicha ogohlantirdi",
+    "summary": "SendCutSend va Senra rahbarlarining ta'kidlashicha, bir martalik qismlar ishlab chiqaradigan zavodlar robotlar va avtomatlashtirishni joriy etishdan oldin standart jarayonlarni yo'lga qo'yishi zarur. Ular avtomatlashtirishni eng oxirgi bosqichda amalga oshirishni maslahat bermoqda.",
+    "tags": [
+      "robototexnika"
     ],
     "importance": 2,
     "score": 19,
-    "published": "2026-12-09T14:07:19.000Z",
-    "created": "2026-12-09T15:02:49.543Z",
+    "published": "2026-12-09T14:46:24.000Z",
+    "created": "2026-12-09T15:16:07.252Z",
     "coverage": 1,
     "source": {
       "name": "Fortune",
-      "url": "https://fortune.com/2026/12/09/phone-bans-big-mistake-efekta",
+      "url": "https://fortune.com/2026/12/09/factory-ceos-automate-last-sendcutsend-senra-brainstorm-ai",
       "indirect": false
     },
     "also": [],
