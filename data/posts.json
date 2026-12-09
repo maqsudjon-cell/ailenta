@@ -1,5 +1,47 @@
 [
   {
+    "id": "3362af64c316",
+    "slug": "malumotlar-markazlari-fazodan-korinadigan-ifloslanish-chiqar-3362af",
+    "title": "Ma'lumotlar markazlari fazodan ko'rinadigan ifloslanish chiqarmoqda",
+    "summary": "MIT muhandislari sun'iy intellekt ma'lumotlar markazlari fazodan aniqlanadigan darajada ifloslanish chiqarishini aniqladi. Tadqiqotda AQShdagi yirik ma'lumotlar markazidan chiqayotgan azot oksidi chiqindilari keskin oshgani qayd etildi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-09T19:20:00.000Z",
+    "created": "2026-12-08T23:48:55.456Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c26397272388",
+    "slug": "porsche-zavodida-suniy-intellekt-nuqsonlarni-aniqlamoqda-c26397",
+    "title": "Porsche zavodida sun'iy intellekt nuqsonlarni aniqlamoqda",
+    "summary": "Porsche zavodi har kuni yuzlab mashinalarni tekshirish uchun sun'iy intellekt tizimidan foydalanmoqda. Texnologiya bo'yoqdagi juda kichik nuqsonlarni topib, ishchilarga xatolarni aniqlashga yordam bermoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-08T22:23:50.000Z",
+    "created": "2026-12-08T23:48:55.456Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/how-porsches-2-billion-factory-paints-600-cars-a-day-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b02ac13d57bd",
     "slug": "suniy-intellekt-shifrlash-texnologiyalariga-tasir-korsatmoqd-b02ac1",
     "title": "Sun'iy intellekt shifrlash texnologiyalariga ta'sir ko'rsatmoqda",
