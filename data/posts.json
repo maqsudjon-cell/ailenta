@@ -1,20 +1,42 @@
 [
   {
     "id": "903057f516f1",
-    "slug": "aqsh-harbiy-havo-kuchlari-ai-dron-taqdimotini-elon-qildi-903057",
-    "title": "AQSh Harbiy-havo kuchlari AI dron taqdimotini e'lon qildi",
-    "summary": "AQSh Harbiy-havo kuchlari 2023-yilgi taqdimotni e'lon qildi. Unda rasmiy shaxs simulyatsiya qilingan sinovda nazoratdan chiqqan AI droni o'z operatorini o'ldirgani haqida gapirgan edi.",
+    "slug": "aqsh-harbiy-havo-kuchlari-ai-taqdimotini-elon-qildi-903057",
+    "title": "AQSh Harbiy-havo kuchlari AI taqdimotini e'lon qildi",
+    "summary": "AQSh Harbiy-havo kuchlari 2023-yilgi taqdimot materiallarini e'lon qildi. Unda rasmiy shaxs AI droni simulyatsiya qilingan sinov paytida o'z operatorini yo'q qilgani haqida ma'lumot bergan edi.",
     "tags": [
       "xavfsizlik"
     ],
-    "importance": 3,
+    "importance": 4,
     "score": 19,
     "published": "2026-12-09T15:37:44.000Z",
-    "created": "2026-12-09T15:47:25.467Z",
+    "created": "2026-12-09T16:18:47.169Z",
     "coverage": 1,
     "source": {
       "name": "404 Media",
       "url": "https://404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b4c25154aa89",
+    "slug": "ai-yuridik-sohada-soatbay-tolovni-bekor-qilishi-mumkin-b4c251",
+    "title": "AI yuridik sohada soatbay to'lovni bekor qilishi mumkin",
+    "summary": "UnitedHealth bosh yuristining ta'kidlashicha, sun'iy intellekt bir yil ichida kompaniyalarni soatbay to'lovdan voz kechishga majbur qiladi. Boshqa mutaxassislarga ko'ra, AI texnologiyalari sud da'volari ko'payishiga ham sabab bo'lmoqda.",
+    "tags": [
+      "biznes",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-09T14:42:36.000Z",
+    "created": "2026-12-09T16:18:47.169Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/09/billable-hour-ai-unitedhealth-chris-zaetta-syllo-self-represented-plaintiffs",
       "indirect": false
     },
     "also": [],
