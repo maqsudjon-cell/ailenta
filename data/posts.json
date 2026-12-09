@@ -1,5 +1,68 @@
 [
   {
+    "id": "19b3640eb4af",
+    "slug": "ai-kiberhujumlar-tezligini-oshirmoqda-19b364",
+    "title": "AI kiberhujumlar tezligini oshirmoqda",
+    "summary": "FTB ogohlantirishicha, AI kiberhujumlarni tezlashtirgani sababli xakerlar uch soatdan kamroq vaqt ichida zarba bera oladi. Tashkilot vakili Jason Bilnoski kiberhimoyani mashina tezligida olib borish lozimligini aytdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-09T08:47:51.000Z",
+    "created": "2026-12-09T09:36:24.438Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b9a725248f38",
+    "slug": "malayziya-ikkita-alohida-ai-tizimini-yaratmoqda-b9a725",
+    "title": "Malayziya ikkita alohida AI tizimini yaratmoqda",
+    "summary": "Bloomberg xabariga ko'ra, Malayziya AQSh va Xitoy texnologiyalariga asoslangan ikkita alohida AI tizimini yaratishga tayyorlanmoqda. Ushbu loyiha AQSh so'rovidan so'ng amalga oshirilmoqda.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-09T09:15:03.000Z",
+    "created": "2026-12-09T09:36:24.438Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261209/p14",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7b8377c06739",
+    "slug": "colossus-2-markazidan-zararli-gazlar-ajralishi-kopaydi-7b8377",
+    "title": "Colossus 2 markazidan zararli gazlar ajralishi ko'paydi",
+    "summary": "New York Times xabariga ko'ra, SpaceXSI kompaniyasining Colossus 2 ma'lumotlar markazini energiya bilan ta'minlaydigan gaz turbinalaridan NOx ajralishi keskin oshgan. Kompaniya toza energiya manbalariga o'tayotganini ma'lum qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-09T07:55:01.000Z",
+    "created": "2026-12-09T09:36:24.438Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261209/p12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "dbbf5b7ec967",
     "slug": "cia-ai-kompaniyalariga-maxfiy-malumot-bermoqda-dbbf5b",
     "title": "CIA AI kompaniyalariga maxfiy ma'lumot bermoqda",
