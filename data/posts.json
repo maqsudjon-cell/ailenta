@@ -1,5 +1,90 @@
 [
   {
+    "id": "85e1aac17271",
+    "slug": "chatgpt-texnik-yordam-chatida-insultni-aniqladi-85e1aa",
+    "title": "ChatGPT texnik yordam chatida insultni aniqladi",
+    "summary": "Foydalanuvchi texnik yordam bo'yicha yozishayotganda ChatGPT uning xabarlarida chalkash so'zlarni payqadi. Shundan so'ng chatbot foydalanuvchiga zudlik bilan tibbiy yordamga murojaat qilishni tavsiya qildi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-10T11:32:50.000Z",
+    "created": "2026-12-10T12:03:26.838Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1eeca6e0621d",
+    "slug": "federal-darajada-ilgor-suniy-intellektni-nazorat-qilish-qonu-1eeca6",
+    "title": "Federal darajada ilg'or sun'iy intellektni nazorat qilish qonuni",
+    "summary": "Hacker News nashrining xabar qilishicha, ilg'or sun'iy intellekt tizimlari ustidan federal nazoratni o'rnatishga qaratilgan qonun loyihasi taqdim etildi. Hujjat texnologiya xavfsizligini ta'minlash chora-tadbirlarini o'z ichiga oladi.",
+    "tags": [
+      "qonun",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-10T04:24:35.000Z",
+    "created": "2026-12-10T12:03:26.839Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fa34d739bd38",
+    "slug": "istemolchilar-suniy-intellekt-uchun-obuna-tolagandan-kora-re-fa34d7",
+    "title": "Iste'molchilar sun'iy intellekt uchun obuna to'lagandan ko'ra reklama ko'rishni afzal ko'radi",
+    "summary": "Fortune nashri o'tkazgan tahlilga ko'ra, oddiy foydalanuvchilar sun'iy intellekt xizmatlari uchun oylik obuna sotib olgandan ko'ra reklama ko'rishni afzal ko'rishini bildirdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-10T10:21:08.000Z",
+    "created": "2026-12-10T12:03:26.839Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/10/consumers-rather-see-ads-than-pay-for-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9346221def51",
+    "slug": "tadqiqot-tillar-modellarida-oiv-bilan-ogrigan-kishilarga-nis-934622",
+    "title": "Tadqiqot tillar modellarida OIV bilan og'rigan kishilarga nisbatan xolis emasligini ko'rsatdi",
+    "summary": "arXiv platformasida e'lon qilingan tadqiqotda yirik tillar modellari OIV tashxisli shaxslarga nisbatan qanday munosabatda bo'lishi o'rganildi. Sinovlar natijasida modellarning javoblarida muayyan ijtimoiy xolisliklar mavjudligi aniqlandi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 16,
+    "published": "2026-12-10T05:00:00.000Z",
+    "created": "2026-12-10T12:03:26.839Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.13754",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3bb61df449db",
     "slug": "tsmcning-noyabr-oyidagi-savdolari-oshdi-3bb61d",
     "title": "TSMC'ning noyabr oyidagi savdolari oshdi",
