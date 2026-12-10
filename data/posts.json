@@ -1,5 +1,49 @@
 [
   {
+    "id": "f21ee4ef23ad",
+    "slug": "openai-va-ligo-molekulyar-tuzilmalar-testini-yaratdi-f21ee4",
+    "title": "OpenAI va Ligo molekulyar tuzilmalar testini yaratdi",
+    "summary": "OpenAI va Ligo Biosciences AI imkoniyatlarini 100 ta krio-EM topshirig'ida tekshirish uchun CryoAnalysisBench platformasini yaratdi. GPT-6.2 Astra ba'zi oddiyroq molekulyar tuzilmalarda mutaxassislar natijalariga tenglashdi.",
+    "tags": [
+      "OpenAI",
+      "tadqiqot"
+    ],
+    "importance": 4,
+    "score": 38.6,
+    "published": "2026-12-10T08:00:00.000Z",
+    "created": "2026-12-10T21:01:54.468Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "19f07b3c74b5",
+    "slug": "aqshda-ochiq-ogirlikli-aiga-qarshi-qonun-loyihalari-19f07b",
+    "title": "AQShda ochiq og'irlikli AIga qarshi qonun loyihalari",
+    "summary": "AQSh Vakillar palatasining ikkita qonun loyihasi ochiq og'irlikli AI modellariga qaratilgan. Hujjatlar KYC tekshiruvlarini va og'irliklarni e'lon qilishni taqiqlashni nazarda tutadi.",
+    "tags": [
+      "qonun",
+      "ochiq model"
+    ],
+    "importance": 4,
+    "score": 20.5,
+    "published": "2026-12-10T18:59:11.000Z",
+    "created": "2026-12-10T21:01:54.469Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4254da34f4b7",
     "slug": "xitoyda-qiyofani-ijaraga-berish-bozori-ommalashmoqda-4254da",
     "title": "Xitoyda qiyofani ijaraga berish bozori ommalashmoqda",
