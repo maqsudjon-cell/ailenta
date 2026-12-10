@@ -1,5 +1,118 @@
 [
   {
+    "id": "1c39461a578b",
+    "slug": "kolumbiya-prezidentiga-dron-bilan-hujum-qilindi-1c3946",
+    "title": "Kolumbiya prezidentiga dron bilan hujum qilindi",
+    "summary": "Kolumbiyada prezident Abelardo de la Espriellaga qarshi dron yordamida suiqasd uyushtirildi. Hodisa oqibatida bir kishi halok bo'ldi, yana bir kishi jarohat oldi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 45,
+    "published": "2026-12-10T05:20:11.000Z",
+    "created": "2026-12-10T06:03:54.222Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/10/kolumbiya-prezidentiga-dron-bilan-suiqasd-qilishga-urinish-boldi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "84e9864490de",
+    "slug": "kinetic-ai-nomli-mahalliylashtirilgan-sport-treneri-yaratild-84e986",
+    "title": "Kinetic AI nomli mahalliylashtirilgan sport treneri yaratildi",
+    "summary": "Dasturchi Om Kute veb-kamera orqali inson mashg'ulotlarini real vaqt rejimida tahlil qiluvchi Kinetic AI tizimini taqdim etdi. Servis harakatlarni kuzatib, mashqlarni bajarish bo'yicha tavsiyalar beradi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-10T05:08:10.000Z",
+    "created": "2026-12-10T06:03:54.222Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118188",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f510c5bc8a90",
+    "slug": "dasturchi-agentlarning-ish-jarayoniga-tasirini-tahlil-qildi-f510c5",
+    "title": "Dasturchi agentlarning ish jarayoniga ta'sirini tahlil qildi",
+    "summary": "Mutaxassis dasturlash jarayonida agentlarning kundalik vazifalarni bajarishdagi o'rni o'zgargani haqida hisobot e'lon qildi. Maqolada so'nggi bir yil ichida jamoa ishida sodir bo'lgan amaliy o'zgarishlar ko'rib chiqildi.",
+    "tags": [
+      "agentlar",
+      "mehnat bozori"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-09T23:22:43.000Z",
+    "created": "2026-12-10T06:03:54.222Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1109998",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b97fae945c9",
+    "slug": "chip-eksporti-ishi-boyicha-rahbar-ayblandi-5b97fa",
+    "title": "Chip eksporti ishi bo'yicha rahbar ayblandi",
+    "summary": "Sud hujjatlariga ko'ra, chip eksportini cheklash qoidalarini buzish bilan bog'liq ish bo'yicha kompaniya bosh direktori jinoiy javobgarlikka tortildi. Mazkur holat bo'yicha tergov harakatlari olib borilmoqda.",
+    "tags": [
+      "chiplar",
+      "sud"
+    ],
+    "importance": 3,
+    "score": 9,
+    "published": "2026-12-09T08:01:00.000Z",
+    "created": "2026-12-10T06:03:54.222Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Arkansas Democrat-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2lKbmhFMjQ2cmhLOE1NUG9vaVdEQTgxNEFWQm1JbThMcU5Td0Viek1XNjFlbWN6RnczSzZOUEV0WWdCWHZuLXpaYjZoVDUtd2FUN3NHSmdQTTl4MUZrTTQwUklCcVZ3dFJ2blpING9KQkllUlo1Y2Yxb252OEc1bVlWUEIzVF9BVlNjSQ",
+      "indirect": true
+    },
+    "also": [
+      {
+        "name": "Northwest Arkansas Democrat-Gazette",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakNGajVjMDNVby0tczhpVFNZOHBPTzRQMGExbXFpVnhSQ09wTUUydHh3b0pnQ0FBMkgwT1JhS1NmLWZMR3VPZkVwMElvdUh3dFU4YTg1V3pIODFrUmRNeWFYUi14cmNBTkg1THJHdlVweDJ0YktoUkNTUXRkMUlVay0zUzBpUQ"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "25635ecf65df",
+    "slug": "broadcom-chip-savdosining-oshganini-malum-qildi-25635e",
+    "title": "Broadcom chip savdosining oshganini ma'lum qildi",
+    "summary": "Broadcom kompaniyasining chip sotuvi hajmi uch baravarga oshgani xabar qilindi. Ushbu ko'rsatkich bozordagi infratuzilma cho'qqisiga yetgani haqidagi nazariyalarga ta'sir ko'rsatdi.",
+    "tags": [
+      "Broadcom",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-10T05:25:22.000Z",
+    "created": "2026-12-10T06:03:54.222Z",
+    "coverage": 1,
+    "source": {
+      "name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkxyZmhLQWFKSHB2WkFaZHdPaVBicTV2R3hfUDlsMWRhQzB0Ml9YNF9MRVVtaGpGbjA1azdsWE1McGlDSXhiVDZ2MjhGOW9ycTBMbmZQLXBQWk15ckVyb2twNm01RUstbE50S0lMQmc4YmFSZVZwNXFzVDdlOFRSWm1odXpUeXd0",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2ecc263faf60",
     "slug": "aqshda-17-ta-shtat-ai-hujumlariga-uchradi-2ecc26",
     "title": "AQShda 17 ta shtat AI hujumlariga uchradi",
