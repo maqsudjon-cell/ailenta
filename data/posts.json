@@ -1,5 +1,92 @@
 [
   {
+    "id": "45e25cfd65a7",
+    "slug": "world-mechanics-laboratoriyasi-30-mln-dollar-investitsiya-ol-45e25c",
+    "title": "World Mechanics laboratoriyasi 30 mln dollar investitsiya oldi",
+    "summary": "Jismoniy AI modellarining tushunarliligiga qaratilgan World Mechanics laboratoriyasi ish boshladi. Kompaniya a16z jamg'armasi boshchiligida 30 million dollar miqdorida sarmoya to'pladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-10T04:15:00.000Z",
+    "created": "2026-12-10T09:03:10.241Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261209/p62",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c25fe7a9a592",
+    "slug": "black-forest-labs-mimic-robotics-startapini-sotib-oldi-c25fe7",
+    "title": "Black Forest Labs Mimic Robotics startapini sotib oldi",
+    "summary": "Black Forest Labs jismoniy sun'iy intellekt yo'nalishidagi mavqeyini mustahkamlash maqsadida Mimic Robotics kompaniyasini xarid qildi. Mimic Robotics ETH universitetidan ajralib chiqqan startap hisoblanadi.",
+    "tags": [
+      "robototexnika",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-10T08:15:03.000Z",
+    "created": "2026-12-10T09:03:10.241Z",
+    "coverage": 1,
+    "source": {
+      "name": "Sifted",
+      "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "97ab3d137e14",
+    "slug": "reflection-robotics-elektronika-uchun-ai-modelini-oqitmoqda-97ab3d",
+    "title": "Reflection Robotics elektronika uchun AI modelini o'qitmoqda",
+    "summary": "Reflection Robotics kompaniyasi iyul oyida 12 million dollar miqdorida investitsiya jalb qildi. Kompaniya elektronika ishlab chiqarishda aniq vazifalarni tezda bajaruvchi chuqur o'qitish modelini yaratishni rejalashtirmoqda.",
+    "tags": [
+      "robototexnika",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 14.4,
+    "published": "2026-12-09T12:00:00.000Z",
+    "created": "2026-12-10T09:03:10.241Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "17f9fa088dfc",
+    "slug": "dario-amodei-pirat-kitoblarni-yuklashga-ruxsat-berganini-ayt-17f9fa",
+    "title": "Dario Amodei pirat kitoblarni yuklashga ruxsat berganini aytdi",
+    "summary": "Anthropic bosh direktori Dario Amodei sudgacha bo'lgan surishtiruvda LibGen kutubxonasidan pirat kitoblarni yuklab olishni ma'qullaganini tasdiqladi. Kompaniya hammuassisi Bendjamin Mann 5 millionta kitobni yuklab olgani aytilmoqda.",
+    "tags": [
+      "Anthropic",
+      "sud"
+    ],
+    "importance": 4,
+    "score": 11,
+    "published": "2026-12-10T08:42:31.000Z",
+    "created": "2026-12-10T09:03:10.241Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118290",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "dabbe906e178",
     "slug": "yei-hr-jarayonlarini-aiga-toliq-topshirishni-cheklamoqchi-dabbe9",
     "title": "YEI HR jarayonlarini AI'ga to'liq topshirishni cheklamoqchi",
