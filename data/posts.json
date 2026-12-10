@@ -1,5 +1,158 @@
 [
   {
+    "id": "b4a2a15eb691",
+    "slug": "pedagoglarga-suniy-intellekt-konikmalari-orgatiladi-b4a2a1",
+    "title": "Pedagoglarga sun'iy intellekt ko'nikmalari o'rgatiladi",
+    "summary": "O'zbekistonda barcha pedagoglarni sun'iy intellektdan foydalanish ko'nikmalarini rivojlantirish dasturlari bilan qamrab olish rejalashtirildi. Shuningdek, «Besh million sun'iy intellekt yetakchilari» loyihasiga 5 million nafar ta'lim oluvchini jalb etish maqsad qilingan.",
+    "tags": [
+      "O'zbekiston",
+      "ta'lim"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-10T13:13:19.000Z",
+    "created": "2026-12-10T18:02:13.522Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/10/barcha-pedagoglarga-suniy-intellektdan-foydalanish-konikmalari-orgatiladi-64245",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1db7d8237c51",
+    "slug": "google-amerika-fermerlarini-qollab-quvvatlaydi-1db7d8",
+    "title": "Google Amerika fermerlarini qo'llab-quvvatlaydi",
+    "summary": "Google Amerika Farm Bureau federatsiyasi bilan hamkorlik qilishini ma'lum qildi. Qishloq hududlaridagi startaplarga ko'maklashish va bepul o'quv kurslarini tashkil etish rejalashtirilgan.",
+    "tags": [
+      "Google"
+    ],
+    "importance": 2,
+    "score": 33,
+    "published": "2026-12-10T16:00:00.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9bc9f09ce299",
+    "slug": "apple-ehtimolliklarni-baholash-uchun-yondashuvni-organmoqda-9bc9f0",
+    "title": "Apple ehtimolliklarni baholash uchun yondashuvni o'rganmoqda",
+    "summary": "Apple tadqiqotchilari noma'lum taqsimotdagi ma'lumotlarga asoslangan hodisalarning ehtimolligini baholashning yagona usulini o'rganishdi. Tadqiqot qidiruv va ma'lumotlar tahlilidagi bir nechta sohalarni qamrab oladi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 30.6,
+    "published": "2026-12-10T00:00:00.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bab23a5d29e6",
+    "slug": "aqsh-senatida-suniy-intellekt-qomitasini-tuzish-taklif-qilin-bab23a",
+    "title": "AQSh Senatida sun'iy intellekt qo'mitasini tuzish taklif qilindi",
+    "summary": "Senat demokratlari sun'iy intellekt bo'yicha qo'shma maxsus qo'mita tuzishni taklif qilishdi. Ikki partiyali ushbu tashabbus federal darajada yangi qoidalarni o'rnatish maqsadini bildiradi.",
+    "tags": [
+      "siyosat",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-10T17:51:12.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b3ecc40d9938",
+    "slug": "2030-yilga-moljallangan-suniy-intellekt-bashorati-elon-qilin-b3ecc4",
+    "title": "2030-yilga mo'ljallangan sun'iy intellekt bashorati e'lon qilindi",
+    "summary": "AI Futures Project 2025-yil aprel oyida kelajakdagi xavflarni bashorat qiluvchi «AI 2027» nomli muhim hisobotni chiqardi. Nashr ushbu tadqiqot natijalari va texnologiya olamidagi so'nggi yangiliklarni ko'rib chiqdi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-10T13:10:00.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "635c3a209ee0",
+    "slug": "klinik-suniy-intellekt-tizimlari-dalillarga-asoslanishi-kera-635c3a",
+    "title": "Klinik sun'iy intellekt tizimlari dalillarga asoslanishi kerak",
+    "summary": "Nature jurnalida chop etilgan materialda ko'p modalli klinik sun'iy intellekt tizimlari tekshirilishi mumkin bo'lgan ishonchli dalillarga tayanishi zarurligi ta'kidlandi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 20.6,
+    "published": "2026-12-10T00:00:00.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41551-026-01848-8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "149a780e74fb",
+    "slug": "yangi-alphafold-modeli-hujayra-sirlarini-xaritaga-tushirdi-149a78",
+    "title": "Yangi AlphaFold modeli hujayra sirlarini xaritaga tushirdi",
+    "summary": "AlphaFold modelining yangi versiyasi hujayralardagi yashirin kimyoviy signallarni aniqlash va xaritaga tushirish imkonini berdi.",
+    "tags": [
+      "Google",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 20.6,
+    "published": "2026-12-10T00:00:00.000Z",
+    "created": "2026-12-10T18:02:13.523Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-04042-7",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bd95d6e072b5",
     "slug": "chatgpt-xavfli-suhbatlarni-toxtatib-bloklay-boshlaydi-bd95d6",
     "title": "ChatGPT xavfli suhbatlarni to'xtatib, bloklay boshlaydi",
