@@ -1,21 +1,43 @@
 [
   {
     "id": "36b4e3add6db",
-    "slug": "aqshda-ai-chiplari-eksportini-cheklash-qonunlari-toxtab-qold-36b4e3",
-    "title": "AQShda AI chiplari eksportini cheklash qonunlari to'xtab qoldi",
-    "summary": "AQSh Kongressi mudofaa qonunini qabul qilishda qiyinchilikka duch kelmoqda. Shu sababli Nvidia va AMD AI chiplarini Xitoyga sotishni taqiqlovchi qonun loyihalari to'xtab qoldi.",
+    "slug": "xitoyga-ai-chip-sotishni-taqiqlash-qonuni-kechikmoqda-36b4e3",
+    "title": "Xitoyga AI chip sotishni taqiqlash qonuni kechikmoqda",
+    "summary": "AQSh Vakillar palatasi mudofaa qonun loyihasini tasdiqlay olmadi. Natijada Nvidia va AMD chiplarini Xitoyga sotishni cheklash bo'yicha hujjatlar ijrosi to'xtab qoldi.",
     "tags": [
-      "Nvidia",
-      "chiplar"
+      "chiplar",
+      "siyosat"
     ],
-    "importance": 4,
+    "importance": 3,
     "score": 22,
     "published": "2026-12-10T21:36:33.000Z",
-    "created": "2026-12-10T23:02:16.858Z",
+    "created": "2026-12-10T23:18:05.088Z",
     "coverage": 1,
     "source": {
       "name": "CNBC",
       "url": "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "42b2aee51e00",
+    "slug": "yevropada-ai-orqali-ishdan-boshatish-taqiqlanishi-mumkin-42b2ae",
+    "title": "Yevropada AI orqali ishdan bo'shatish taqiqlanishi mumkin",
+    "summary": "Yevropada sun'iy intellekt qarorlari bilan xodimlarni ishdan bo'shatish amaliyoti taqiqlanishi ehtimoli muhokama qilinmoqda. Mutaxassislar mashinalar ish joyidagi masalalarda qaror qilmasligi lozimligini ta'kidladi.",
+    "tags": [
+      "mehnat bozori",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-10T13:28:56.000Z",
+    "created": "2026-12-10T23:18:05.088Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
       "indirect": false
     },
     "also": [],
