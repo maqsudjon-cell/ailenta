@@ -1,5 +1,69 @@
 [
   {
+    "id": "a89af57cf2dd",
+    "slug": "google-synthid-detector-yangilandi-va-verify-ai-api-chiqdi-a89af5",
+    "title": "Google SynthID Detector yangilandi va Verify AI API chiqdi",
+    "summary": "Google kompaniyasi C2PA Content Credentials ma'lumotlarini tekshirish uchun SynthID Detector vositasini yangiladi. Shuningdek, kompaniya Verify AI dasturlash interfeysini ishga tushirdi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 33,
+    "published": "2026-12-10T17:00:00.000Z",
+    "created": "2026-12-10T22:01:49.334Z",
+    "coverage": 1,
+    "source": {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4ce0320007b4",
+    "slug": "xitoyning-minimax-rahbari-kompaniya-hisoblash-chekloviga-mos-4ce032",
+    "title": "Xitoyning MiniMax rahbari kompaniya hisoblash chekloviga moslashganini aytdi",
+    "summary": "Xitoylik MiniMax kompaniyasi rahbari mahalliy dasturchilar duch kelayotgan hisoblash quvvati cheklovlarini inobatga olgan holda o'zining yangi modelini ishlab chiqqanini bildirdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-10T11:55:16.000Z",
+    "created": "2026-12-10T22:01:49.335Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/10/2026/chinese-ai-companies-prioritize-efficiency-and-cost-effectiveness-to-compete-with-us-firms",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "003af00994d2",
+    "slug": "kodak-kiberhujumlardan-himoya-qilish-uchun-mikrofilmni-qayta-003af0",
+    "title": "Kodak kiberhujumlardan himoya qilish uchun mikrofilmni qaytardi",
+    "summary": "Kodak maxsus saqlash omborida saqlanadigan mikrofilmlarni taklif qilmoqda. Hakerlar sun'iy intellekt yordamida mazkur muhrlangan filmlardagi hujjatlarga kira olmaydi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-10T18:40:18.000Z",
+    "created": "2026-12-10T22:01:49.335Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "dd94f5553131",
     "slug": "wall-street-indeksi-ai-xavflari-sabab-tushdi-dd94f5",
     "title": "Wall Street indeksi AI xavflari sabab tushdi",
