@@ -1,5 +1,71 @@
 [
   {
+    "id": "3bb61df449db",
+    "slug": "tsmcning-noyabr-oyidagi-savdolari-oshdi-3bb61d",
+    "title": "TSMC'ning noyabr oyidagi savdolari oshdi",
+    "summary": "Dunyo bo'ylab AI chiplariga bo'lgan yuqori talab saqlanib qolmoqda. Shu sababli TSMC kompaniyasining noyabr oyidagi savdo ko'rsatkichlari sezilarli darajada o'sdi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-10T05:56:26.000Z",
+    "created": "2026-12-10T11:02:19.519Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c018656f3a62",
+    "slug": "alixpartners-dasturiy-taminot-kompaniyalarini-ogohlantirdi-c01865",
+    "title": "AlixPartners dasturiy ta'minot kompaniyalarini ogohlantirdi",
+    "summary": "AlixPartners konsalting kompaniyasi dasturiy ta'minot yaratuvchilarini yangi AI xavfidan ogohlantirdi. Kompaniyalarning obuna daromadlari AI agentlari xizmatiga haq to'lashdan ko'ra tezroq kamayib ketishi mumkin.",
+    "tags": [
+      "agentlar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-10T10:00:01.000Z",
+    "created": "2026-12-10T11:02:19.519Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/alixpartners-headless-software-ai-agents-salesforce-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f63a35915abb",
+    "slug": "obama-ai-tartibga-solinishiga-shubha-bildirdi-f63a35",
+    "title": "Obama AI tartibga solinishiga shubha bildirdi",
+    "summary": "AQShning sobiq prezidenti Barak Obama Ezra Klein bilan intervyuda yangi administratsiya sun'iy intellektni samarali tartibga solishiga ishonmasligini aytdi. U yaxshi qoidalar qabul qilinishiga optimistik qaramaydi.",
+    "tags": [
+      "siyosat",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-10T09:26:01.000Z",
+    "created": "2026-12-10T11:02:19.519Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/obama-trump-ai-regulation-federal-inspectors-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c6cb1df0478c",
     "slug": "weride-avtonom-transportlar-uchun-genesis-2-0-yaratdi-c6cb1d",
     "title": "WeRide avtonom transportlar uchun GENESIS 2.0 yaratdi",
