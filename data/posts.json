@@ -1,17 +1,16 @@
 [
   {
     "id": "2ecc263faf60",
-    "slug": "aqshda-ai-hujumlari-sabab-ishsizlik-saytlari-ochirildi-2ecc26",
-    "title": "AQShda AI hujumlari sabab ishsizlik saytlari o'chirildi",
-    "summary": "Sun'iy intellekt orqali amalga oshirilgan hujumlar AQShning kamida 17 shtatidagi ishsizlik tizimlariga ta'sir qildi. Shu sababli kamida yettita shtat o'z saytlarini tarmoqdan uzdi. Hujumlar vafot etgan shaxslar nomidan arizalar ko'payishi bilan kuzatilgan.",
+    "slug": "aqshda-17-ta-shtat-ai-hujumlariga-uchradi-2ecc26",
+    "title": "AQShda 17 ta shtat AI hujumlariga uchradi",
+    "summary": "AQShning kamida 17 ta shtatidagi ishsizlik tizimlariga sun'iy intellekt orqali kiberhujumlar uyushtirildi. Marhumlar nomidan arizalar ko'payishi sababli kamida yettita shtat o'z portallarini vaqtincha tarmoqdan uzishga majbur bo'ldi.",
     "tags": [
-      "xavfsizlik",
-      "mehnat bozori"
+      "xavfsizlik"
     ],
     "importance": 4,
     "score": 32,
     "published": "2026-12-10T02:11:31.000Z",
-    "created": "2026-12-10T03:37:06.494Z",
+    "created": "2026-12-10T03:50:10.223Z",
     "coverage": 2,
     "source": {
       "name": "The Guardian",
@@ -24,54 +23,6 @@
         "url": "https://techmeme.com/261209/p57"
       }
     ],
-    "model": "gemini"
-  },
-  {
-    "id": "ccf0cdfc74e8",
-    "slug": "broadcom-choraklik-ai-chip-daromadini-elon-qildi-ccf0cd",
-    "title": "Broadcom choraklik AI chip daromadini e'lon qildi",
-    "summary": "Broadcom kompaniyasining to'rtinchi chorakdagi umumiy daromadi 97 foizga oshib, 35,4 milliard dollarni tashkil etdi. Sun'iy intellekt chiplaridan olingan daromad esa 245 foizga o'sib, 22,3 milliard dollarga yetdi. Kompaniya birinchi chorak bo'yicha ham yuqori ko'rsatkichlarni taxmin qilmoqda.",
-    "tags": [
-      "chiplar",
-      "biznes"
-    ],
-    "importance": 4,
-    "score": 21,
-    "published": "2026-12-09T21:45:01.000Z",
-    "created": "2026-12-10T03:37:06.494Z",
-    "coverage": 2,
-    "source": {
-      "name": "Techmeme",
-      "url": "https://techmeme.com/261209/p46",
-      "indirect": false
-    },
-    "also": [
-      {
-        "name": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw"
-      }
-    ],
-    "model": "gemini"
-  },
-  {
-    "id": "3add31906ef5",
-    "slug": "galbot-kompaniyasi-astrabrain-tizimini-namoyish-etdi-3add31",
-    "title": "Galbot kompaniyasi AstraBrain tizimini namoyish etdi",
-    "summary": "Galbot kompaniyasi AstraBrain nomli dasturiy majmuasini taqdim etdi. Shuningdek, kompaniya yangi avloddagi odamsimon robotni ko'rsatib o'tdi. Ushbu robotning texnik xususiyatlari va chiqarilish muddati ma'lum qilinmadi.",
-    "tags": [
-      "robototexnika"
-    ],
-    "importance": 3,
-    "score": 15,
-    "published": "2026-12-10T01:39:40.000Z",
-    "created": "2026-12-10T03:37:06.494Z",
-    "coverage": 1,
-    "source": {
-      "name": "Pandaily",
-      "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
-      "indirect": false
-    },
-    "also": [],
     "model": "gemini"
   },
   {
