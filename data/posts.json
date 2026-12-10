@@ -1,5 +1,64 @@
 [
   {
+    "id": "36924baa0be1",
+    "slug": "maxsus-suniy-intellekt-kontenti-tasmasi-taqdim-etildi-36924b",
+    "title": "Maxsus sun'iy intellekt kontenti tasmasi taqdim etildi",
+    "summary": "Perfect kompaniyasi tomosha qilish jarayonida o'zgarib turadigan va shaxsiylashtirilgan sun'iy intellekt kontentining cheksiz aylanma tasmasini e'lon qildi.",
+    "tags": [],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-10T18:25:51.000Z",
+    "created": "2026-12-10T18:36:22.252Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/perfect-intelligent-media",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "656e7d8aa995",
+    "slug": "dasturchi-eski-sun-ish-stansiyasini-qayta-ishga-tushirdi-656e7d",
+    "title": "Dasturchi eski Sun ish stansiyasini qayta ishga tushirdi",
+    "summary": "Sun'iy intellekt yordamida yaratilgan drayverlar eski kompyuterda tezlashtirilgan grafika va Debian tizimini o'rnatish imkonini berdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-10T11:28:00.000Z",
+    "created": "2026-12-10T18:36:22.252Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "97e3b186177b",
+    "slug": "google-kozoynaklari-orqali-suniy-intellekt-yordamchisi-sinal-97e3b1",
+    "title": "Google ko'zoynaklari orqali sun'iy intellekt yordamchisi sinaldi",
+    "summary": "The Verge muxbiri Android XR ko'zoynaklari yordamida Gemini sun'iy intellekt yordamchisi bilan suhbatlashib, uning imkoniyatlarini bir hafta davomida sinab ko'rdi.",
+    "tags": [
+      "Google"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-10T14:00:00.000Z",
+    "created": "2026-12-10T18:36:22.252Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b4a2a15eb691",
     "slug": "pedagoglarga-suniy-intellekt-konikmalari-orgatiladi-b4a2a1",
     "title": "Pedagoglarga sun'iy intellekt ko'nikmalari o'rgatiladi",
