@@ -1,5 +1,114 @@
 [
   {
+    "id": "bd95d6e072b5",
+    "slug": "chatgpt-xavfli-suhbatlarni-toxtatib-bloklay-boshlaydi-bd95d6",
+    "title": "ChatGPT xavfli suhbatlarni to'xtatib, bloklay boshlaydi",
+    "summary": "OpenAI xavfsizlik mexanizmlarini bosqichma-bosqich joriy etmoqda. Unga ko'ra, ChatGPT zuravonlik xavfini aniqlagan hollarda foydalanuvchining suhbatini to'xtatishi va akkauntini vaqtincha bloklashi mumkin.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 51,
+    "published": "2026-12-10T13:34:34.000Z",
+    "created": "2026-12-10T15:37:50.451Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/10/chatgpt-endi-foydalanuvchilarni-ozi-bloklaydi-va-chatlarni-yopib-qoyadi-64250",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "65600e3a59a9",
+    "slug": "talim-kreditlarini-mobil-ilovalar-orqali-olish-taklif-etildi-65600e",
+    "title": "Ta'lim kreditlarini mobil ilovalar orqali olish taklif etildi",
+    "summary": "O'zbekistonda ta'lim kreditlarini banklarning mobil ilovalari orqali rasmiylashtirish taklif qilindi. Kredit mablag'lari faqat ta'lim tashkilotining hisobvarag'iga o'tkaziladi va talabaga naqd pul berilmaydi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 45,
+    "published": "2026-12-10T14:49:38.000Z",
+    "created": "2026-12-10T15:37:50.451Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/10/ozbekistonda-talim-kreditlarini-banklarning-mobil-ilovalari-orqali-rasmiylashtirish-taklif-etildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "94a5e4e46866",
+    "slug": "physdock-oqsil-komplekslarini-bashorat-qilish-modelidir-94a5e4",
+    "title": "PhysDock oqsil komplekslarini bashorat qilish modelidir",
+    "summary": "Tadqiqotchilar oqsil va liganand komplekslarini bashorat qilish uchun fizika qoidalariga asoslangan to'liq atomli diffuziya modelini taqdim etdi.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 24.6,
+    "published": "2026-12-10T00:00:00.000Z",
+    "created": "2026-12-10T15:37:50.451Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41467-026-80211-6",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3b535143f8aa",
+    "slug": "yevropa-ai-idorasi-uchun-hisobot-formati-ishlab-chiqildi-3b5351",
+    "title": "Yevropa AI idorasi uchun hisobot formati ishlab chiqildi",
+    "summary": "Hugging Face Yevropa Ittifoqining sun'iy intellekt idorasi uchun zararli manipulyatsiyalarni baholash bo'yicha ochiq va standartlashtirilgan hisobot berish tartibini e'lon qildi.",
+    "tags": [
+      "Hugging Face",
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 23.6,
+    "published": "2026-12-10T00:00:00.000Z",
+    "created": "2026-12-10T15:37:50.451Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "10e04f178ef0",
+    "slug": "qishloq-xojaligida-suniy-intellekt-va-lazerlar-qollanilmoqda-10e04f",
+    "title": "Qishloq xo'jaligida sun'iy intellekt va lazerlar qo'llanilmoqda",
+    "summary": "Mutaxassislar begona o'tlarga qarshi kurashish uchun sun'iy intellekt va lazer texnologiyalaridan foydalanishmoqda. Ushbu usul fermerlarga zaharli kimyoviy moddalar miqdori va xarajatlarni keskin kamaytirish imkonini bermoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-10T13:00:28.000Z",
+    "created": "2026-12-10T15:37:50.451Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "85e1aac17271",
     "slug": "chatgpt-texnik-yordam-chatida-insultni-aniqladi-85e1aa",
     "title": "ChatGPT texnik yordam chatida insultni aniqladi",
