@@ -1,5 +1,90 @@
 [
   {
+    "id": "122708df48e2",
+    "slug": "axborot-tizimlaridagi-zaifliklar-kiberxavfsizlikni-murakkabl-122708",
+    "title": "Axborot tizimlaridagi zaifliklar kiberxavfsizlikni murakkablashtirmoqda",
+    "summary": "Etik xaker Eaton Zveare jinoyatchilardan oldin zaifliklarni aniqlashga harakat qilmoqda. Biroq sun'iy intellektning rivojlanishi kiberxavfsizlik sohasidagi qoidalarni tubdan o'zgartirmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-11T16:21:44.000Z",
+    "created": "2026-12-11T18:02:51.851Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9139f16a08fc",
+    "slug": "kop-omilli-mashinali-oqitish-modellari-uchun-qollanma-elon-q-9139f1",
+    "title": "Ko'p omilli mashinali o'qitish modellari uchun qo'llanma e'lon qilindi",
+    "summary": "Nature jurnali ko'p omilli ma'lumotlar tahlili uchun mashinali o'qitish modellarini yaratish bo'yicha amaliy tavsiyalarni e'lon qildi. Olimlar tadqiqot jarayonida duch kelinadigan asosiy jihatlarni tushuntirib berdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 20.6,
+    "published": "2026-12-11T00:00:00.000Z",
+    "created": "2026-12-11T18:02:51.851Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s42003-026-11413-3",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2e7939dc3933",
+    "slug": "arizona-okrugi-ilon-maskning-data-markazi-loyihasini-maqulla-2e7939",
+    "title": "Arizona okrugi Ilon Maskning data-markazi loyihasini ma'qulladi",
+    "summary": "Cochise okrugi kengashi to'qqiz soatlik yig'ilishdan so'ng SpaceX data-markazi uchun ruxsatnomani tasdiqladi. Shundan so'ng kengash yig'ilish aks ettirilgan videoni YouTube'dan olib tashladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-11T17:58:09.000Z",
+    "created": "2026-12-11T18:02:51.851Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5c387cd74cdb",
+    "slug": "dario-amodei-suniy-intellekt-tibbiyotdagi-davolashni-tezlash-5c387c",
+    "title": "Dario Amodei sun'iy intellekt tibbiyotdagi davolashni tezlashtirishini aytdi",
+    "summary": "Anthropic rahbari Dario Amodei o'tmishda davolab bo'lmaydigan kasalliklar bugungi kunda yengilayotganini esladi. Uning fikricha, sun'iy intellekt texnologiyalari kelgusida yangi dori va davolash usullarini topishni tezlashtiradi.",
+    "tags": [
+      "Anthropic",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-11T16:11:00.000Z",
+    "created": "2026-12-11T18:02:51.851Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/11/dario-amodei-person-of-the-year-father-cancer-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f4ef1a0555bf",
     "slug": "maskning-data-markazi-havoni-kuchli-ifloslantirmoqda-f4ef1a",
     "title": "Maskning data-markazi havoni kuchli ifloslantirmoqda",
