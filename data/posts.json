@@ -1,5 +1,48 @@
 [
   {
+    "id": "19c612f83ade",
+    "slug": "qemu-dasturlashda-neyrotarmoqlardan-foydalanishni-yumshatdi-19c612",
+    "title": "QEMU dasturlashda neyrotarmoqlardan foydalanishni yumshatdi",
+    "summary": "QEMU ochiq emulyator jamoasi generativ neyrotarmoqlardan foydalanish siyosatini o'zgartirdi. Endilikda kichik xatolarni tuzatish va LLM yordamida patchlar yaratishga ruxsat berildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-10T17:39:01.000Z",
+    "created": "2026-12-11T00:35:50.554Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118600",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ac49dc050002",
+    "slug": "aqshda-ochiq-ogirlikli-modellarga-cheklov-taklif-qilindi-ac49dc",
+    "title": "AQShda ochiq og'irlikli modellarga cheklov taklif qilindi",
+    "summary": "Vakillar palatasining SAFE AI Act qonun loyihasi loyihasiga ko'ra, ochiq og'irlikli ilg'or modellarning chiqarilishini cheklash ko'zda tutilgan. Hujjat texnologiyalar xavfsizligini ta'minlashga qaratilgan.",
+    "tags": [
+      "qonun",
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 7.7,
+    "published": "2026-12-10T06:45:06.000Z",
+    "created": "2026-12-11T00:35:50.554Z",
+    "coverage": 1,
+    "source": {
+      "name": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmN5amdqWHRhVjlJVUsyRmN0XzlpcWFnM1FpdTVsUWQxMHl0dHd3cjd0MW1sd0tlY3N6T1dXOXBPbjRxdUF6R25iclZ1aU1sakh2MXNJN2V6Sms3VmdEZXJyU1NNU3BLNk40SnJRdGRQWVpCWkkxSkw4SDBjQ2NzVzBKN1B1c3Vfdkl5ekFscjhvZGM0V0pqUDh2ZFY0aXFqZlF3WFpn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "57393245b432",
     "slug": "microsoft-gollandiya-baleti-bilan-hamkorlik-qilmoqda-573932",
     "title": "Microsoft Gollandiya baleti bilan hamkorlik qilmoqda",

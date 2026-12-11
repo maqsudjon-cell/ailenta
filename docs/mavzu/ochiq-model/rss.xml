@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Fri, 11 Dec 2026 00:10:20 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:50:07 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>AQShda ochiq og'irlikli AIga qarshi qonun loyihalari</title>
@@ -16,6 +16,16 @@
     <category>qonun</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/aqshda-ochiq-ogirlikli-aiga-qarshi-qonun-loyihalari-19f07b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/aqshda-ochiq-ogirlikli-aiga-qarshi-qonun-loyihalari-19f07b.jpg"/>
+  </item>
+  <item>
+    <title>AQShda ochiq og'irlikli modellarga cheklov taklif qilindi</title>
+    <link>https://ailenta.uz/x/aqshda-ochiq-ogirlikli-modellarga-cheklov-taklif-qilindi-ac49dc/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/aqshda-ochiq-ogirlikli-modellarga-cheklov-taklif-qilindi-ac49dc/</guid>
+    <pubDate>Thu, 10 Dec 2026 06:45:06 GMT</pubDate>
+    <description>Vakillar palatasining SAFE AI Act qonun loyihasi loyihasiga ko'ra, ochiq og'irlikli ilg'or modellarning chiqarilishini cheklash ko'zda tutilgan. Hujjat texnologiyalar xavfsizligini ta'minlashga qaratilgan.</description>
+    <category>qonun</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/aqshda-ochiq-ogirlikli-modellarga-cheklov-taklif-qilindi-ac49dc.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/aqshda-ochiq-ogirlikli-modellarga-cheklov-taklif-qilindi-ac49dc.jpg"/>
   </item>
   <item>
     <title>MyLLM 1.0 ochiq kodli neyrotarmoqlar shlyuzi taqdim etildi</title>
@@ -296,16 +306,6 @@
     <category>chiplar</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/ricursive-chip-dizayni-uchun-ripple-65b-modelini-chiqardi-868ca6.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ricursive-chip-dizayni-uchun-ripple-65b-modelini-chiqardi-868ca6.jpg"/>
-  </item>
-  <item>
-    <title>Model boshqa model og'irliklarini o'qitishsiz tahrirladi</title>
-    <link>https://ailenta.uz/x/model-boshqa-model-ogirliklarini-oqitishsiz-tahrirladi-31a483/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/model-boshqa-model-ogirliklarini-oqitishsiz-tahrirladi-31a483/</guid>
-    <pubDate>Thu, 05 Nov 2026 09:04:44 GMT</pubDate>
-    <description>Tadqiqotda bir model boshqa modelning og'irliklarini o'qitishsiz tahrirlagani muhokama qilinadi. Maqolada Qwen, Gemma, Llama va MoE modellarining og'irliklari joylashuvi hamda bu usulning cheklovlari tahlil qilingan.</description>
-    <category>tadqiqot</category><category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/model-boshqa-model-ogirliklarini-oqitishsiz-tahrirladi-31a483.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/model-boshqa-model-ogirliklarini-oqitishsiz-tahrirladi-31a483.jpg"/>
   </item>
 </channel>
 </rss>
