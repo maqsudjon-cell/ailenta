@@ -1,5 +1,47 @@
 [
   {
+    "id": "5f3bbff17d39",
+    "slug": "ai-yordamida-rezyumelarni-saralash-tahlili-5f3bbf",
+    "title": "AI yordamida rezyumelarni saralash tahlili",
+    "summary": "Tadqiqot generativ sun'iy intellekt yordamida rezyumelarni saralashda kichik dizayn farqlari natijalarga qanday ta'sir qilishini ko'rsatdi. Olimlar jinsiy va irqiy kamsitishlar bo'yicha 40 ta ilmiy ishni tahlil qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-11T05:00:00.000Z",
+    "created": "2026-12-11T06:36:06.703Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8b483920e327",
+    "slug": "kimyoviy-tasniflash-uchun-chebi2logic-yaratildi-8b4839",
+    "title": "Kimyoviy tasniflash uchun ChEBI2Logic yaratildi",
+    "summary": "Tadqiqotchilar kimyoviy sinflarning tabiiy tilda yozilgan ta'riflarini mantiqiy qoidalarga tarjima qiluvchi ChEBI2Logic tizimini taklif qildi. Bu vosita yangi molekulalar uchun ma'lumotlar bazasini kengaytirishga yordam beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-11T05:00:00.000Z",
+    "created": "2026-12-11T06:36:06.703Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0e99b9313940",
     "slug": "rossiyada-jinoyat-jazosini-tavsiya-qiluvchi-ai-yaratildi-0e99b9",
     "title": "Rossiyada jinoyat jazosini tavsiya qiluvchi AI yaratildi",
