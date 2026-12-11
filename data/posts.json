@@ -1,5 +1,193 @@
 [
   {
+    "id": "57393245b432",
+    "slug": "microsoft-gollandiya-baleti-bilan-hamkorlik-qilmoqda-573932",
+    "title": "Microsoft Gollandiya baleti bilan hamkorlik qilmoqda",
+    "summary": "Microsoft Gollandiya milliy operasi va baleti bilan hamkorlik qilib, Oqqush ko'li tomoshasini yanada ko'proq insonlarga yetkazishni maqsad qilgan. Loyihada zamonaviy texnologiyalardan foydalanilmoqda.",
+    "tags": [
+      "Microsoft",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 33,
+    "published": "2026-12-10T14:29:42.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "Microsoft",
+      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c9c9716f3a1e",
+    "slug": "ai-xavflari-haqida-gapirish-uchun-pul-taklif-etilgani-aytild-c9c971",
+    "title": "AI xavflari haqida gapirish uchun pul taklif etilgani aytildi",
+    "summary": "Hacker News ma'lumotiga ko'ra, ayrim shaxslarga sun'iy intellekt insoniyatni yo'q qilishi haqida gapirib berish uchun pul taklif qilingan. Bu kabi holatlar jamoatchilikda turli muhokalalarni keltirib chiqarmoqda.",
+    "tags": [],
+    "importance": 1,
+    "score": 19.6,
+    "published": "2026-12-10T18:03:56.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://youtube.com/watch?v=claxN4oxDuY",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f89e996c45ac",
+    "slug": "missuri-senatoridan-data-markazlar-qurilishiga-moratoriy-f89e99",
+    "title": "Missuri senatoridan data-markazlar qurilishiga moratoriy",
+    "summary": "Missuri senatori yangi AI data-markazlarini qurishga bir yillik moratoriy joriy etishni taklif qildi. Bu respublikachilar tomonidan ilgari surilgan ilk federal cheklov tashabbusidir.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 18.9,
+    "published": "2026-12-09T23:21:50.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 2,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "3fd4404f525e",
+    "slug": "kaliforniyada-data-markazlar-va-energiya-narxlari-3fd440",
+    "title": "Kaliforniyada data-markazlar va energiya narxlari",
+    "summary": "Kaliforniyaning PG&E energetika kompaniyasi yangi data-markazlardan kelayotgan talab bilan ishlamoqda. Ular energiya iste'mol qiluvchi bunday markazlar iste'molchilar uchun narxlarni pasaytirishga yordam berishini ta'kidlamoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-10T16:44:08.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/pge-bets-ai-data-centers-can-cut-california-power-bills-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6355dfab6c8b",
+    "slug": "zaya1-5-8b-diffusion-modeli-sinov-natijalari-6355df",
+    "title": "ZAYA1.5-8B-Diffusion modeli sinov natijalari",
+    "summary": "Yangi ZAYA1.5-8B-Diffusion modeli SWE-bench Verified sinovida 61.1% natija ko'rsatdi. Shuningdek, u dekodlash jarayonini 2.1 barobar tezroq bajarishi ma'lum qilindi.",
+    "tags": [],
+    "importance": 1,
+    "score": 17.6,
+    "published": "2026-12-10T19:39:30.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1bba624f0812",
+    "slug": "niantic-real-dunyoni-aks-ettiruvchi-vega-modelini-chiqardi-1bba62",
+    "title": "Niantic real dunyoni aks ettiruvchi Vega modelini chiqardi",
+    "summary": "Pokémon Go yaratuvchilari fotosuratlar va sensor ma'lumotlarini real dunyo modellariga aylantira oladigan Vega nomli modelni taqdim etdi. Ushbu tizim atrof-muhitni xaritaga tushirish imkonini beradi.",
+    "tags": [],
+    "importance": 2,
+    "score": 16.9,
+    "published": "2026-12-09T13:10:00.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "aa321e60a224",
+    "slug": "elon-maskning-x-platformasida-faollik-oshmoqda-aa321e",
+    "title": "Elon Maskning X platformasida faollik oshmoqda",
+    "summary": "Elon Maskga tegishli X platformasida foydalanuvchilar faolligi sezilarli darajada oshdi. Mutaxassislar buni sun'iy intellekt sohasidagi mutaxassislar uchun kurash bilan izohlamoqda.",
+    "tags": [
+      "Meta",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-10T22:10:59.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/elon-musk-x-comeback-ai-industry-embraces-it-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8474899cf0fe",
+    "slug": "sunflower-ilovasi-elektron-pochtalarni-tartibga-soladi-847489",
+    "title": "Sunflower ilovasi elektron pochtalarni tartibga soladi",
+    "summary": "Sunflower nomli yangi elektron pochta ilovasi 4.2 million dollar miqdorida mablag' to'pladi. Dastur xabarlarni shaxsiylashtirish va foydalanuvchining o'z ovozida javob yozishiga ko'maklashish uchun ishlatiladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-10T15:20:13.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "90cea7795ec4",
+    "slug": "bytedance-videomodeli-yordamida-badiiy-film-yaratildi-90cea7",
+    "title": "ByteDance videomodeli yordamida badiiy film yaratildi",
+    "summary": "Rejissyor ByteDance kompaniyasining videomodeldan foydalanib Liverypul shahridagi jinoyat haqida film suratga oldi. Aktrisa barcha rollarni o'zi ijro etib, ovozlarni o'zgartirish uchun ElevenLabs dasturidan foydalandi.",
+    "tags": [],
+    "importance": 2,
+    "score": 14.2,
+    "published": "2026-12-09T16:33:29.000Z",
+    "created": "2026-12-11T00:01:33.700Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "36b4e3add6db",
     "slug": "xitoyga-ai-chip-sotishni-taqiqlash-qonuni-kechikmoqda-36b4e3",
     "title": "Xitoyga AI chip sotishni taqiqlash qonuni kechikmoqda",
