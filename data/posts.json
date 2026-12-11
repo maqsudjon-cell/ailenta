@@ -1,5 +1,90 @@
 [
   {
+    "id": "0e99b9313940",
+    "slug": "rossiyada-jinoyat-jazosini-tavsiya-qiluvchi-ai-yaratildi-0e99b9",
+    "title": "Rossiyada jinoyat jazosini tavsiya qiluvchi AI yaratildi",
+    "summary": "Tyumen davlat universiteti olimlari guruhi birgalikda sodir etilgan jinoyatlarda har bir ishtirokchining rolini tahlil qiluvchi dastur yaratdi. Dastur minglab sud ishlari orasidan o'xshash holatlarni topib, huquqshunosga jazo tavsiya qiladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-11T05:40:27.000Z",
+    "created": "2026-12-11T06:02:39.123Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/11/rossiyada-jinoyatdagi-rolga-qarab-jazo-tavsiya-qiladigan-suniy-intellekt-yaratildi-64327",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "eccf946fc529",
+    "slug": "aqsh-hukumati-va-ai-laboratoriyalari-ochiq-modellarga-qarshi-eccf94",
+    "title": "AQSh hukumati va AI laboratoriyalari ochiq modellarga qarshi",
+    "summary": "AQSh hukumati va yetakchi sun'iy intellekt laboratoriyalari ochiq og'irlikli AI modellarining tarqalishini tezkorlik bilan cheklash choralarini rejalashtirmoqda.",
+    "tags": [
+      "qonun",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-11T02:39:54.000Z",
+    "created": "2026-12-11T06:02:39.123Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0d2427b5a640",
+    "slug": "yangi-standart-ethernet-tezligini-1-6-terabitga-yetkazdi-0d2427",
+    "title": "Yangi standart Ethernet tezligini 1.6 terabitga yetkazdi",
+    "summary": "P802.3dj standarti Ethernet tarmoqlarini sekundiga 1.6 terabit tezlikka chiqarish imkonini beradi. Bu texnologiya issiqlik va kabellar uzunligi muammosi hal etilsa, sun'iy intellekt va superkompyuterlar uchun qulay bo'ladi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-11T05:57:00.000Z",
+    "created": "2026-12-11T06:02:39.123Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c0f9983982ba",
+    "slug": "ai-vositalari-yordamida-vazifalar-soni-keskin-oshdi-c0f998",
+    "title": "AI vositalari yordamida vazifalar soni keskin oshdi",
+    "summary": "Menedjer va dasturchi AI yordamida vazifalarni bajarishda bir necha barobar tezlashdi. Natijada kompaniya oyiga 50 ta emas, 300 ta vazifani yopishga erishdi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-11T02:44:57.000Z",
+    "created": "2026-12-11T06:02:39.123Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118696",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "315b1944e606",
     "slug": "artex-avtomatlashtirilgan-xavfsizlik-test-tizimi-315b19",
     "title": "Artex avtomatlashtirilgan xavfsizlik test tizimi",
