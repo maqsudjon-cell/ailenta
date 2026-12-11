@@ -1,5 +1,26 @@
 [
   {
+    "id": "ab338dccaee2",
+    "slug": "qwen-jamoasi-qwen-svg-modelini-taqdim-etdi-ab338d",
+    "title": "Qwen jamoasi Qwen-SVG modelini taqdim etdi",
+    "summary": "Alibaba kompaniyasining Qwen jamoasi multfilm sahnalari va tovushlarni kod ko'rinishida yaratuvchi Qwen-SVG modelini namoyish etdi. Tizim SVG va CodeAudio formatlaridan foydalanadi. Model yaratgan barcha elementlarni erkin tahrirlash imkoniyati mavjud.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-11T17:47:29.000Z",
+    "created": "2026-12-11T18:40:40.425Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "122708df48e2",
     "slug": "axborot-tizimlaridagi-zaifliklar-kiberxavfsizlikni-murakkabl-122708",
     "title": "Axborot tizimlaridagi zaifliklar kiberxavfsizlikni murakkablashtirmoqda",
