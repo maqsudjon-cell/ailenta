@@ -1,5 +1,48 @@
 [
   {
+    "id": "01a525209d4d",
+    "slug": "dario-amodei-noqonuniy-fayl-yuklashda-ayblandi-01a525",
+    "title": "Dario Amodei noqonuniy fayl yuklashda ayblandi",
+    "summary": "TIME jurnali \"Yil odami\" deb topgan Dario Amodei noqonuniy fayl ulashishda ayblanmoqda. U OpenAI va Anthropic kompaniyalarida ishlagan davrida millionlab kitob hamda maqolalarni noqonuniy yuklab olishda shaxsan qatnashgani aytildi.",
+    "tags": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "importance": 4,
+    "score": 22,
+    "published": "2026-12-10T18:56:49.000Z",
+    "created": "2026-12-11T07:02:15.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "584169a43c86",
+    "slug": "kvant-kompyuterlari-raqamli-xavfsizlikka-tahdid-solmoqda-584169",
+    "title": "Kvant kompyuterlari raqamli xavfsizlikka tahdid solmoqda",
+    "summary": "Kvant kompyuterlari amaldagi shifrlash tizimlarini buzishi mumkinligi haqida ogohlantirilmoqda. AI sohasidagi kashfiyotlar sababli kompaniyalar o'z raqamli himoya tizimlarini yangilashga majbur bo'lmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-11T06:02:14.000Z",
+    "created": "2026-12-11T07:02:15.432Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5f3bbff17d39",
     "slug": "ai-yordamida-rezyumelarni-saralash-tahlili-5f3bbf",
     "title": "AI yordamida rezyumelarni saralash tahlili",
