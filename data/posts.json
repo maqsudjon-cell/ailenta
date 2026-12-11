@@ -1,5 +1,49 @@
 [
   {
+    "id": "ab96b404c792",
+    "slug": "serverlar-sotuvidan-daromad-deyarli-ikki-baravar-oshdi-ab96b4",
+    "title": "Serverlar sotuvidan daromad deyarli ikki baravar oshdi",
+    "summary": "Uchinchi chorakda xaridorlar serverlar uchun 227.6 milliard dollar sarfladi. Bunda GPU asosida tezlashtirilgan tizimlar hissasiga umumiy xarajatlarning 57 foizi to'g'ri keldi.",
+    "tags": [
+      "iqtisod",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-11T13:26:00.000Z",
+    "created": "2026-12-11T14:01:58.267Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "05eeecd9f2fa",
+    "slug": "gavin-nyusom-ai-xavfsizligi-boyicha-farmon-imzolaydi-05eeec",
+    "title": "Gavin Nyusom AI xavfsizligi bo'yicha farmon imzolaydi",
+    "summary": "Kaliforniya gubernatori Gavin Nyusom shtatning kiberhimoyasini kuchaytirishga qaratilgan ijrochi farmonni imzolamoqchi. Ushbu hujjat sun'iy intellekt bilan bog'liq xavfsizlik choralarini oshirishga qaratilgan.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-11T13:45:40.000Z",
+    "created": "2026-12-11T14:01:58.267Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ed78d7abb01f",
     "slug": "ozbekistonda-elektromobillar-va-quvvatlash-stansiyalari-osha-ed78d7",
     "title": "O'zbekistonda elektromobillar va quvvatlash stansiyalari oshadi",
