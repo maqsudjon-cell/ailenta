@@ -1,5 +1,90 @@
 [
   {
+    "id": "51ad680b7b05",
+    "slug": "ai-kompaniyalari-avstraliyada-qonunlarni-ozgartirmoqchi-51ad68",
+    "title": "AI kompaniyalari Avstraliyada qonunlarni o'zgartirmoqchi",
+    "summary": "Sun'iy intellekt kompaniyalari Avstraliyadan mualliflik huquqi qonunlarini o'zgartirishni so'ramoqda. San'atkorlar esa bu o'zgarishlar mualliflik huquqini zaiflashtirishidan xavotirda.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 22.4,
+    "published": "2026-12-10T19:28:58.000Z",
+    "created": "2026-12-11T09:01:49.318Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a2448eb0eec1",
+    "slug": "jimmi-kimmel-tramp-va-ai-tahdidi-haqida-gapirdi-a2448e",
+    "title": "Jimmi Kimmel Tramp va AI tahdidi haqida gapirdi",
+    "summary": "Kechki shou boshlovchisi Jimmi Kimmel Donald Trampning talablari va AI insonga soladigan tahdidini muhokama qildi. U shuningdek Federal zaxira tizimi haqida to'xtalib o'tdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 21.3,
+    "published": "2026-12-10T16:45:52.000Z",
+    "created": "2026-12-11T09:01:49.318Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c2aaf6c0fd18",
+    "slug": "ai-kod-yozganda-qaysi-dasturchilar-kerak-bolishi-aytildi-c2aaf6",
+    "title": "AI kod yozganda qaysi dasturchilar kerak bo'lishi aytildi",
+    "summary": "Maqola muallifining ta'kidlashicha, sun'iy intellekt kod yozganda ham butun tizimni tushunadigan muhandislar talab qilinadi. Dasturchilar DevTools va bekend orqali murakkab muammolarni hal qiladi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-11T08:32:02.000Z",
+    "created": "2026-12-11T09:01:49.318Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118774",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "34ef29b56b60",
+    "slug": "bosh-miya-signalini-tahlil-qiluvchi-lisa-modeli-yaratildi-34ef29",
+    "title": "Bosh miya signalini tahlil qiluvchi LISA modeli yaratildi",
+    "summary": "AIRI va HSE tadqiqotchilari LISA nomli modelni ishlab chiqdi. Ushbu neyrotarmoq matn eshitayotgan inson miyasi signallari orqali nutqning akustik xususiyatlarini aniqlash imkonini beradi.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-11T08:12:31.000Z",
+    "created": "2026-12-11T09:01:49.318Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/airi/articles/1092522",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "01a525209d4d",
     "slug": "dario-amodei-noqonuniy-fayl-yuklashda-ayblandi-01a525",
     "title": "Dario Amodei noqonuniy fayl yuklashda ayblandi",
