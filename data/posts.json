@@ -1,5 +1,48 @@
 [
   {
+    "id": "93563f46a942",
+    "slug": "yoshlar-sogliqni-saqlash-rejalari-boyicha-suniy-intellektga--93563f",
+    "title": "Yoshlar sog'liqni saqlash rejalari bo'yicha sun'iy intellektga murojaat qilmoqda",
+    "summary": "Ota-onalarining tibbiy sug'urta rejalaridan chiqib ketayotgan Gen Z vakillari tashvishga tushmoqda. Tadqiqotchilarning ta'kidlashicha, ular bu muammoni hal qilish uchun sun'iy intellekt yordamidan foydalanmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-11T08:35:00.000Z",
+    "created": "2026-12-11T11:02:52.425Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/11/gen-z-ai-health-insurance-turning-26",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0bc50c7cb11e",
+    "slug": "stanford-talabalari-dasturchilar-kelajagini-muhokama-qilmoqd-0bc50c",
+    "title": "Stanford talabalari dasturchilar kelajagini muhokama qilmoqda",
+    "summary": "Stanford kompaniya darslarida sun'iy intellekt ko'proq kod yozayotgan bir paytda dasturiy ta'minot muhandislariga qanday vazifalar qolayotgani muhokama qilindi. Talabalar va o'qituvchilar ushbu savolga javob izlamoqda.",
+    "tags": [
+      "ta'lim",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-11T10:01:01.000Z",
+    "created": "2026-12-11T11:02:52.425Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/stanford-computer-science-ai-coding-software-engineers-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "560b7169823c",
     "slug": "chamberlain-ai-oqitish-uchun-malumot-yigishdan-voz-kechdi-560b71",
     "title": "Chamberlain AI o'qitish uchun ma'lumot yig'ishdan voz kechdi",
