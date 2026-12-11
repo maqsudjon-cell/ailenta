@@ -1,5 +1,114 @@
 [
   {
+    "id": "315b1944e606",
+    "slug": "artex-avtomatlashtirilgan-xavfsizlik-test-tizimi-315b19",
+    "title": "Artex avtomatlashtirilgan xavfsizlik test tizimi",
+    "summary": "Artex nomli yangi avtomatlashtirilgan tizim taqdim etildi. Ushbu tizim tarmoqlar va tizimlardagi zaifliklarni mustaqil ravishda aniqlashga mo'ljallangan.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17.6,
+    "published": "2026-12-11T00:31:36.000Z",
+    "created": "2026-12-11T04:01:19.763Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a0dfd278e93d",
+    "slug": "petkit-kompaniyasining-yangi-trace-platformasi-a0dfd2",
+    "title": "PETKIT kompaniyasining yangi TRACE platformasi",
+    "summary": "PETKIT uy hayvonlarini parvarish qilish uchun TRACE nomli platformani ishga tushirdi. U kundalik parvarish ma'lumotlarini veterinariya tajribasi bilan bog'lashga mo'ljallangan.",
+    "tags": [
+      "biznes",
+      "tibbiyot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-11T03:23:22.000Z",
+    "created": "2026-12-11T04:01:19.764Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/11/petkit-wants-to-be-the-dji-of-pet-tech-by-making-pet-care-smarter-with-hard-to-replicate-technology",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "64bbec1c4b8e",
+    "slug": "tencent-kompaniyasining-polygen-3-0-modeli-64bbec",
+    "title": "Tencent kompaniyasining PolyGen 3.0 modeli",
+    "summary": "Tencent tasvirlar va modellardan o'yin aktivlarini yaratuvchi Hy3D PolyGen 3.0 modelini chiqardi. Yangi modelning asosiy va tezkor Flash versiyalari bir vaqtda taqdim etildi.",
+    "tags": [
+      "Tencent"
+    ],
+    "importance": 2,
+    "score": 14.5,
+    "published": "2026-12-10T07:09:28.000Z",
+    "created": "2026-12-11T04:01:19.764Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c33b33e73e25",
+    "slug": "mashinaviy-oqitish-yordamida-zoravonlikni-bashorat-qilish-c33b33",
+    "title": "Mashinaviy o'qitish yordamida zo'ravonlikni bashorat qilish",
+    "summary": "Tadqiqotchilar aholi so'rovnomalari ma'lumotlariga tayanib, oilaviy-maishiy zo'ravonlikni bashorat qilish uchun mashinaviy o'qitish usulini ishlab chiqdi. Ma'lumotlarni qayta ishlashda maxsus statistik usullardan foydalanildi.",
+    "tags": [
+      "tadqiqot",
+      "tibbiyot"
+    ],
+    "importance": 1,
+    "score": 8.6,
+    "published": "2026-12-10T05:00:00.000Z",
+    "created": "2026-12-11T04:01:19.764Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.13757",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8e35a2740ec8",
+    "slug": "shifrlashdagi-zaifliklarni-aniqlash-8e35a2",
+    "title": "Shifrlashdagi zaifliklarni aniqlash",
+    "summary": "NPR nashri xabar qilishicha, shifrlash tizimlaridagi kundalik zaifliklarni aniqlashda zamonaviy usullardan foydalanilmoqda. Mutaxassislar foydalanuvchilarga o'zini qanday himoya qilish kerakligi haqida maslahat berdi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-10T17:56:00.000Z",
+    "created": "2026-12-11T04:01:19.764Z",
+    "coverage": 1,
+    "source": {
+      "name": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc20xcHJYMFpxXzRWVGZYdm9kcUUzNmpMenVKdi1hZ25fUm1HV3V2MURTM0d3dmwwRjhWZFdlUkxqNnlHNXJqSGU0QWN6SkJwWm1RRmI3ajhLZ3pkTnBhY2pabktpWF9GelI5V0pXc2FiU3JSRW5SS0NqLS1GWUZlUzFkdktVanN6T1RNSFRYbUlPQnV2UnFoY0UwWHpaTHRIeVFYaW9Nb2g0X1F2dVN4blg1Qm1vazFZOXZ1Tk1n",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b8d6fdbaaeeb",
     "slug": "colossal-ai-yaratuvchisi-qariyb-1-mlrd-dollarga-baholandi-b8d6fd",
     "title": "Colossal-AI yaratuvchisi qariyb 1 mlrd dollarga baholandi",
