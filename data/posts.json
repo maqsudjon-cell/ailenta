@@ -1,5 +1,47 @@
 [
   {
+    "id": "560b7169823c",
+    "slug": "chamberlain-ai-oqitish-uchun-malumot-yigishdan-voz-kechdi-560b71",
+    "title": "Chamberlain AI o'qitish uchun ma'lumot yig'ishdan voz kechdi",
+    "summary": "Chamberlain kompaniyasi foydalanuvchilar ma'lumotlaridan AI o'qitishda foydalanish huquqini beruvchi qoidalaridan noroziliklardan so'ng voz kechdi. Ushbu shartlar 6-yanvardan kuchga kirishi kerak edi.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-11T09:07:13.000Z",
+    "created": "2026-12-11T09:36:34.843Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "035ae7e30ecc",
+    "slug": "yandex-переводчик-xizmatiga-алиса-ai-chatini-qoshdi-035ae7",
+    "title": "Yandex Переводчик xizmatiga Алиса AI chatini qo'shdi",
+    "summary": "Yandex o'zining Переводчик xizmatini yangilab, matnlarni aniqroq tarjima qiluvchi modellar yaratdi. Shuningdek, ingliz tilini o'rganish uchun Алиса AI chati ishga tushirildi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-11T08:28:38.000Z",
+    "created": "2026-12-11T09:36:34.844Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1118766",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "51ad680b7b05",
     "slug": "ai-kompaniyalari-avstraliyada-qonunlarni-ozgartirmoqchi-51ad68",
     "title": "AI kompaniyalari Avstraliyada qonunlarni o'zgartirmoqchi",
