@@ -1,5 +1,156 @@
 [
   {
+    "id": "aeb9aa1550a1",
+    "slug": "senat-huquqiy-axborotni-ai-orqali-tarqatishni-maqulladi-aeb9aa",
+    "title": "Senat huquqiy axborotni AI orqali tarqatishni ma'qulladi",
+    "summary": "O'zbekiston Senati huquqiy axborotni raqamli platformalar va sun'iy intellekt orqali fuqarolarga manzilli yetkazishni nazarda tutuvchi qonunni ma'qulladi. Hujjat huquqiy axborotni proaktiv tarqatishni ko'zda tutadi.",
+    "tags": [
+      "O'zbekiston",
+      "qonun"
+    ],
+    "importance": 4,
+    "score": 44,
+    "published": "2026-12-11T12:00:00.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/senat-huquqiy-axborotni-proaktiv-tarqati%C5%9F-t%C3%B6%C4%9Frisidagi-qonunni-maqulladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c872800097ff",
+    "slug": "ai-sababli-daromadlar-tengsizligi-oshishi-kutilmoqda-c87280",
+    "title": "AI sababli daromadlar tengsizligi oshishi kutilmoqda",
+    "summary": "The Guardian nashrining yozishicha, sun'iy intellekt davrida daromadlar taqsimoti ishchilar va mashinalar o'rtasidagi kurashga aylanadi. Bu holat iqtisodiyotda tengsizlikning keskin oshishiga olib keladi.",
+    "tags": [
+      "mehnat bozori",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-11T11:00:04.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "efa4abc11af8",
+    "slug": "tibbiyotda-eko-jarayonida-ai-qollash-sinab-korilmoqda-efa4ab",
+    "title": "Tibbiyotda EKO jarayonida AI qo'llash sinab ko'rilmoqda",
+    "summary": "Shifokorlar va olimlar sun'iy intellekt hamda avtomatlashtirish yordamida EKO jarayonini yaxshilash yo'llarini izlamoqda. AI vositalari shuningdek bemorlarni saralash va skanerlash natijalarini tahlil qilishda ishlatilmoqda.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-11T10:00:00.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a06aa624b1b1",
+    "slug": "ai-modellari-qidiruv-natijalarini-buzishi-aniqlandi-a06aa6",
+    "title": "AI modellari qidiruv natijalarini buzishi aniqlandi",
+    "summary": "Anthropic, Google va OpenAI modellari qidiruv jarayonida avval taxmin qilib, so'ngra shu taxminlarga mos keladigan manbalarni topayotgani ma'lum bo'ldi. Ushbu hodisa \"search smuggling\" deb atalmoqda.",
+    "tags": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-11T11:02:00.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "38a428eec629",
+    "slug": "britaniyada-elektr-narxi-sabab-ai-markazlari-qurilmaydi-38a428",
+    "title": "Britaniyada elektr narxi sabab AI markazlari qurilmaydi",
+    "summary": "Buyuk Britaniyada elektr energiyasining yuqori narxi AQSh miqyosidagi yirik AI kampuslarini qurishga yo'l qo'ymaydi. Deputatlar data-markazlar vakillari bilan suv sarfi va mahalliy jamoalar fikrini muhokama qildi.",
+    "tags": [
+      "bulut",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 16.6,
+    "published": "2026-12-10T10:34:00.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "856232c218b1",
+    "slug": "google-ai-search-saytlar-trafigi-natijalarini-ochiqladi-856232",
+    "title": "Google AI Search saytlar trafigi natijalarini ochiqladi",
+    "summary": "Google kompaniyasi AI Search tizimi bo'yicha yangi ma'lumotlarni ochiqlamoqda. Bu qaysi saytlar foydalanuvchilar o'tishini olayotgani va qaysilari trafik yo'qotayotganini ko'rsatib beradi.",
+    "tags": [
+      "Google"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-11T11:02:44.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fdc3ffe39346",
+    "slug": "ai-advokatlar-ishini-yengillashtirmoqda-fdc3ff",
+    "title": "AI advokatlar ishini yengillashtirmoqda",
+    "summary": "BAL immigratsiya yuridik firmasi rahbari sun'iy intellekt advokatlar ishining og'ir qismini kamaytirayotganini aytdi. U yuristlar bo'shagan vaqtdan qanday foydalanishi bo'yicha o'z g'oyalarini bildirdi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-11T10:39:01.000Z",
+    "created": "2026-12-11T12:02:17.269Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/jeremy-fudge-bal-ceo-lawyers-ai-the-bear-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "93563f46a942",
     "slug": "yoshlar-sogliqni-saqlash-rejalari-boyicha-suniy-intellektga--93563f",
     "title": "Yoshlar sog'liqni saqlash rejalari bo'yicha sun'iy intellektga murojaat qilmoqda",
