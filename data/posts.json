@@ -1,5 +1,71 @@
 [
   {
+    "id": "f4ef1a0555bf",
+    "slug": "maskning-data-markazi-havoni-kuchli-ifloslantirmoqda-f4ef1a",
+    "title": "Maskning data-markazi havoni kuchli ifloslantirmoqda",
+    "summary": "MIT va Carbon Mapper tadqiqotchilariga ko'ra, Ilon Maskning Tennessidagi sun'iy intellekt data-markazi koinotdan ko'rinadigan darajada tutun chiqarmoqda. Mazkur majmuani quvvatlayotgan tabiiy gaz turbinalari havoga zararli azot oksidi chiqarayotgani sun'iy yo'ldosh orqali aniqlangan.",
+    "tags": [
+      "xAI",
+      "tadqiqot"
+    ],
+    "importance": 4,
+    "score": 26,
+    "published": "2026-12-11T16:07:57.000Z",
+    "created": "2026-12-11T17:03:55.100Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fd1350157aec",
+    "slug": "aqshda-ai-tadqiqotchilariga-ruxsatnoma-berish-qiyinlashmoqda-fd1350",
+    "title": "AQShda AI tadqiqotchilariga ruxsatnoma berish qiyinlashmoqda",
+    "summary": "AQSh rasmiylari sun'iy intellekt sohasini qisman davlat tasarrufiga olishni ko'rib chiqmoqda. Biroq xorijiy fuqarolik va noan'anaviy turmush tarzi yetakchi AI tadqiqotchilarining maxfiy ma'lumotlarga kirish ruxsatnomasini olishiga to'sqinlik qilishi mumkin.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-11T16:05:06.000Z",
+    "created": "2026-12-11T17:03:55.100Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "88eea01b3ed7",
+    "slug": "uorren-ai-rahbarlarini-jinoiy-jazoga-tortmoqchi-88eea0",
+    "title": "Uorren AI rahbarlarini jinoiy jazoga tortmoqchi",
+    "summary": "Senator Elizabet Uorren AI modellari yetkazgan zararlar uchun kompaniya rahbarlari fuqarolik va jinoiy javobgarlikdan qochib qutulolmasligi kerakligini aytdi. U Senatning bank qo'mitasi rahbari sifatida sohani jilovlash uchun o'z vakolatlaridan foydalanishga tayyor.",
+    "tags": [
+      "qonun",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-11T13:00:00.000Z",
+    "created": "2026-12-11T17:03:55.101Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4d28599a676c",
     "slug": "k-lab-loyihasi-yoshlarni-raqamli-iqtisodiyotga-tayyorlaydi-4d2859",
     "title": "K-Lab loyihasi yoshlarni raqamli iqtisodiyotga tayyorlaydi",
