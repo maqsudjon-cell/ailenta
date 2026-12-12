@@ -1,5 +1,27 @@
 [
   {
+    "id": "15f1b804cfa5",
+    "slug": "tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8",
+    "title": "Tadqiqotchilar AI kiberhujumlarini o'yinlar bilan to'xtatdi",
+    "summary": "Tracebit xavfsizlik firmasi videoo'yinlar kiberhujumlarni amalga oshiruvchi AI agentlarini chalg'itishi mumkinligini ko'rsatdi. Tajriba davomida AWS muhitini tekshirayotgan agentlar yo'liga Tetris va Space Invaders kabi o'yinlar to'siq sifatida qo'yildi.",
+    "tags": [
+      "xavfsizlik",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-12T19:13:02.000Z",
+    "created": "2026-12-12T20:01:25.826Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f812395e87a2",
     "slug": "ozbekistonda-elektromobillarni-kopaytirish-dasturi-qabul-qil-f81239",
     "title": "O'zbekistonda elektromobillarni ko'paytirish dasturi qabul qilinadi",
