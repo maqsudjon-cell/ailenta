@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 12 Dec 2026 02:12:40 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 03:15:51 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>BAAI va Pekin universiteti StreamDLM modelini taqdim etdi</title>
+    <link>https://ailenta.uz/x/baai-va-pekin-universiteti-streamdlm-modelini-taqdim-etdi-de2110/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/baai-va-pekin-universiteti-streamdlm-modelini-taqdim-etdi-de2110/</guid>
+    <pubDate>Sat, 12 Dec 2026 02:04:34 GMT</pubDate>
+    <description>BAAI va Pekin universiteti real vaqt rejimida striming videolarni tushunish uchun StreamDLM modelini chiqardi. Ushbu difuzion-til modelining 4B versiyasida birinchi token kechikishi 97.5 ms ni tashkil etdi.</description>
+    <category>tadqiqot</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/baai-va-pekin-universiteti-streamdlm-modelini-taqdim-etdi-de2110.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/baai-va-pekin-universiteti-streamdlm-modelini-taqdim-etdi-de2110.jpg"/>
+  </item>
   <item>
     <title>Qwen jamoasi Qwen-SVG modelini taqdim etdi</title>
     <link>https://ailenta.uz/x/qwen-jamoasi-qwen-svg-modelini-taqdim-etdi-ab338d/</link>
@@ -296,16 +306,6 @@
     <category>bulut</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/malumotlar-markazlari-fazodan-korinadigan-ifloslanish-chiqar-3362af.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/malumotlar-markazlari-fazodan-korinadigan-ifloslanish-chiqar-3362af.jpg"/>
-  </item>
-  <item>
-    <title>Google DeepMind yangi Nano Banana 3 modelini chiqardi</title>
-    <link>https://ailenta.uz/x/google-deepmind-yangi-nano-banana-3-modelini-chiqardi-855519/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/google-deepmind-yangi-nano-banana-3-modelini-chiqardi-855519/</guid>
-    <pubDate>Wed, 09 Dec 2026 16:04:21 GMT</pubDate>
-    <description>Google DeepMind kompaniyasi o'zining rasm yaratish modelining uchinchi versiyasini taqdim etdi. Yangi model natijani darhol alohida qatlamlarga ajratib berish imkoniyatiga ega.</description>
-    <category>Google</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/google-deepmind-yangi-nano-banana-3-modelini-chiqardi-855519.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/google-deepmind-yangi-nano-banana-3-modelini-chiqardi-855519.jpg"/>
   </item>
 </channel>
 </rss>

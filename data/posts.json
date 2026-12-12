@@ -1,5 +1,70 @@
 [
   {
+    "id": "153ddc5807e5",
+    "slug": "bil-geyts-ai-tarqalishi-bilan-kiberhujumlar-kopayishini-aytd-153ddc",
+    "title": "Bil Geyts AI tarqalishi bilan kiberhujumlar ko'payishini aytdi",
+    "summary": "Microsoft hamasoschisi Bil Geyts sun'iy intellekt keng tarqalishi bilan kiberhujumlar har hafta yuz berishi haqida ogohlantirdi. Uning bu bayonoti texnologiya sohasi yetakchilari AI'ni tartibga solishni taklif qilayotgan bir vaqtda yangradi.",
+    "tags": [
+      "Microsoft",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-11T15:29:07.000Z",
+    "created": "2026-12-12T03:01:39.579Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "de2110be426e",
+    "slug": "baai-va-pekin-universiteti-streamdlm-modelini-taqdim-etdi-de2110",
+    "title": "BAAI va Pekin universiteti StreamDLM modelini taqdim etdi",
+    "summary": "BAAI va Pekin universiteti real vaqt rejimida striming videolarni tushunish uchun StreamDLM modelini chiqardi. Ushbu difuzion-til modelining 4B versiyasida birinchi token kechikishi 97.5 ms ni tashkil etdi.",
+    "tags": [
+      "tadqiqot",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-12T02:04:34.000Z",
+    "created": "2026-12-12T03:01:39.579Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/baai-peking-university-streamdlm-streaming-video-understanding",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b48b8189ed71",
+    "slug": "sensetime-sensenova-realita-modelini-ochiq-kodli-qildi-b48b81",
+    "title": "SenseTime SenseNova Realita modelini ochiq kodli qildi",
+    "summary": "SenseTime kompaniyasi real vaqt rejimida ishlaydigan SenseNova Realita raqamli odam modelini ochiq kodli qildi. Model harakat so'rovlarini har 0.71 soniyada o'zgartira oladi va 24 soatgacha to'xtovsiz ishlaydi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-12T02:04:29.000Z",
+    "created": "2026-12-12T03:01:39.579Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/sensetime-sensenova-realita-real-time-interactive-digital-human",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "244848c45d07",
     "slug": "black-forest-labs-yangi-flung-8b-til-modelini-chiqardi-244848",
     "title": "Black Forest Labs yangi Flung 8B til modelini chiqardi",
