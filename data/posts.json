@@ -1,5 +1,159 @@
 [
   {
+    "id": "0b1769ab7c40",
+    "slug": "toshkentda-756-6-million-somlik-benzin-ogirlandi-0b1769",
+    "title": "Toshkentda 756,6 million so'mlik benzin o'g'irlandi",
+    "summary": "Toshkent shahri Bektemir tumanida korxonaning sobiq operatori 756,6 million so'mlik AI-92 benzinini o'zlashtirganlikda gumon qilinmoqda. Mazkur holat yuzasidan jinoyat ishi qo'zg'atildi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-12T05:10:25.000Z",
+    "created": "2026-12-12T06:15:52.141Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/12/toshkentda-7566-million-somlik-benzin-talon-toroj-qilindi-64501",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4f2a49ba9ce2",
+    "slug": "ozbekneftgazga-nisbatan-isbotlangan-ish-ochildi-4f2a49",
+    "title": "O'zbekneftgazga nisbatan isbotlangan ish ochildi",
+    "summary": "Raqobat qo'mitasi AI-92 benzini savdosida sun'iy taqchillik va narxlarni asossiz oshirganlik alomatlari bo'yicha O'zbekneftgazga nisbatan ish qo'zg'atdi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 44,
+    "published": "2026-12-12T05:55:00.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/benzin-narxi-b%C3%B6yi%C3%A7a-raqobat-q%C3%B6mitasi-i%C5%9F-q%C3%B6z%C4%9Fatdi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "953f43c8d619",
+    "slug": "ozbekistonda-energiya-samaradorligi-platformasi-ochiladi-953f43",
+    "title": "O'zbekistonda energiya samaradorligi platformasi ochiladi",
+    "summary": "O'zbekistonda 2027 yildan boshlab energiya samaradorligi milliy raqamli platformasi bosqichma-bosqich ishga tushiriladi. 2035 yilgacha mamlakatda energiya sig'imini 25 foizga kamaytirish rejalashtirilgan.",
+    "tags": [
+      "O'zbekiston",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 41,
+    "published": "2026-12-12T05:45:00.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/%C3%B6zbekistonda-energiya-samaradorligi-platformasi-i%C5%9Fga-tu%C5%9Firiladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8569a5cb641f",
+    "slug": "avstraliyada-kiberhujumlar-tolqini-yuzaga-keldi-8569a5",
+    "title": "Avstraliyada kiberhujumlar to'lqini yuzaga keldi",
+    "summary": "Supermarketlar va banklar ketma-ket kiberhujumlarga uchradi. Mutaxassislar buning ortida jinoyiy guruhlar qo'lidagi sun'iy intellekt turganini ta'kidlamoqda.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 27.3,
+    "published": "2026-12-11T14:00:10.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "75352565fe29",
+    "slug": "elizabet-uorren-texnologiya-rahbarlarini-tanqid-qildi-753525",
+    "title": "Elizabet Uorren texnologiya rahbarlarini tanqid qildi",
+    "summary": "Senator Elizabet Uorren xavfli texnologiyalarni joriy etayotgan rahbarlar jinoiy javobgarlikka tortilishi kerakligini bildirdi. U Kongressdagi tinglovda ilg'or chiplar Xitoyga qanday o'tib qolganini tushuntirib berolmagan Nvidia rahbarini tanqid qildi.",
+    "tags": [
+      "siyosat",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 23.5,
+    "published": "2026-12-11T12:00:06.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4027ff5fd14d",
+    "slug": "anthropic-suniy-intellekt-imkoniyatlari-haqida-malumot-berdi-4027ff",
+    "title": "Anthropic sun'iy intellekt imkoniyatlari haqida ma'lumot berdi",
+    "summary": "Anthropic kompaniyasi sun'iy intellekt imkoniyatlarining o'sish tezligi va uni tushunish masalalariga bag'ishlangan yangi materialni e'lon qildi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-10T22:05:24.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bbc9da0eb37a",
+    "slug": "shaxsiy-ai-agentlar-va-retrieval-mexanizmi-bbc9da",
+    "title": "Shaxsiy AI-agentlar va retrieval mexanizmi",
+    "summary": "Shaxsiy AI-agentlar zamonaviy frontir modellarda ishlasa-da, kerakli ma'lumotlarni qidirish yoki retrieval mexanizmisiz to'g'ri ishlamasligi mumkin. Foydalanuvchilar ularni sozlashda ba'zi xatoliklarga duch keladi.",
+    "tags": [
+      "agentlar",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-12T02:26:05.000Z",
+    "created": "2026-12-12T06:15:52.142Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119058",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6ceefcca5739",
     "slug": "kino-3-0-modeli-mtt-s5000-chiplarida-oqitildi-6ceefc",
     "title": "Kino 3.0 modeli MTT S5000 chiplarida o'qitildi",
