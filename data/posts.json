@@ -1,5 +1,90 @@
 [
   {
+    "id": "998a536ec3e0",
+    "slug": "orta-darajadagi-grafik-kartalar-qanday-tanlanadi-998a53",
+    "title": "O'rta darajadagi grafik kartalar qanday tanlanadi",
+    "summary": "GPU xususiyatlari va narxlari o'rtasida adashib qolgan foydalanuvchilar uchun o'rta darajadagi grafik kartalarni aniqlovchi asosiy ko'rsatkichlar tushuntirildi. VRAM hajmi va kadrlar chastotasi muhim o'rin tutadi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-12T20:45:00.000Z",
+    "created": "2026-12-12T21:01:29.909Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2338369/mid-range-graphics-card-traits",
+      "title": "What is considered a midrange graphics card?",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "04ca2d043c17",
+    "slug": "airpods-quloqchinlarini-tanlash-boyicha-tavsiyalar-04ca2d",
+    "title": "AirPods quloqchinlarini tanlash bo'yicha tavsiyalar",
+    "summary": "Sovg'a sifatida AirPods sotib olishni rejalashtirayotganlar uchun to'g'ri modelni tanlash yo'llari ko'rsatildi. Tanlov foydalanuvchiga kerakli funksiyalarga asoslanishi kerak.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-12T17:30:00.000Z",
+    "created": "2026-12-12T21:01:41.040Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2344361/airpods-christmas-gift-buying-guide",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5381b93a84d9",
+    "slug": "suniy-intellekt-yordamida-yaratilgan-filmlar-tanqid-qilindi-5381b9",
+    "title": "Sun'iy intellekt yordamida yaratilgan filmlar tanqid qilindi",
+    "summary": "Joriy yilda chiqqan ba'zi yirik sun'iy intellekt filmlari studiya blockbusterdarining nusxasi bo'lib chiqdi. Ular professional darajadagi asarlarning tashqi ko'rinishiga taqlid qilishga urinishgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-12T12:00:00.000Z",
+    "created": "2026-12-12T21:01:41.040Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "08c54bdabf80",
+    "slug": "suniy-intellekt-barchani-qamrab-olayotgan-paytdagi-inson-rol-08c54b",
+    "title": "Sun'iy intellekt barchani qamrab olayotgan paytdagi inson roli",
+    "summary": "Sun'iy intellekt vazifalarni bajarish bilan birga maqsadlar taklif eta boshlagan davrda insonning o'rni muhokama qilindi. Strategiya, ijod va yaxshi savollar berish qobiliyati asosiy masala bo'lib qolmoqda.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-12T15:46:57.000Z",
+    "created": "2026-12-12T21:01:41.040Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119262",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "15f1b804cfa5",
     "slug": "tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8",
     "title": "Tadqiqotchilar AI kiberhujumlarini o'yinlar bilan to'xtatdi",
