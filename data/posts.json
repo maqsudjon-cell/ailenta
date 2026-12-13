@@ -1,5 +1,48 @@
 [
   {
+    "id": "fda329286c8f",
+    "slug": "chatbotlar-tufayli-togda-adashganlar-qutqarilmoqda-fda329",
+    "title": "Chatbotlar tufayli tog'da adashganlar qutqarilmoqda",
+    "summary": "Dunyo bo'ylab qutqaruvchilar chat-botlar yordamida yo'nalish rejalashtirib, tog'larda qolib ketgan odamlarni qutqarmoqda. Iyul va avgust oylarida sayyohlar yetarli tayyorgarliksiz tog'larda qolib ketgani sababli favqulodda xizmatlarga murojaat qilgan.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-13T15:00:07.000Z",
+    "created": "2026-12-13T15:03:59.215Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "edfd6388b6f6",
+    "slug": "radiologlar-maoshi-571-ming-dollarga-yetdi-edfd63",
+    "title": "Radiologlar maoshi 571 ming dollarga yetdi",
+    "summary": "Sun'iy intellekt radiologiya kasbini siqib chiqarishi haqidagi bashoratlarga qaramay, ularga talab va maoshi 571 ming dollargacha oshdi. Iqtisodchining ta'kidlashicha, AI umumiy intellekt darajasiga yetmaguncha ko'pchilik kasblar xavfsiz bo'lib qoladi.",
+    "tags": [
+      "mehnat bozori",
+      "tibbiyot"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-13T14:24:43.000Z",
+    "created": "2026-12-13T15:03:59.216Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/article/godfather-of-ai-geoffrey-hinton-radiologists-job-replacement-tech-future-of-work",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "457d0bc9544a",
     "slug": "zmetkombinat-pekinda-ai-va-robototexnikani-organdi-457d0b",
     "title": "\"Özmetkombinat\" Pekinda AI va robototexnikani o'rgandi",
