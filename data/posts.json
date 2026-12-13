@@ -1,5 +1,89 @@
 [
   {
+    "id": "8522cac5ced9",
+    "slug": "ant-group-gonkongdagi-musobaqani-qollab-quvvatladi-8522ca",
+    "title": "Ant Group Gonkongdagi musobaqani qo'llab-quvvatladi",
+    "summary": "Ant Group Gonkongda o'tkazilayotgan ATEC2026 musobaqasini qo'llab-quvvatlamoqda. Unda tog'li hududlarda harakatlanuvchi robotlar sinovdan o'tkazilmoqda.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-13T02:14:00.000Z",
+    "created": "2026-12-13T03:01:15.477Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/13/ant-group-backs-hong-kongs-ai-ambitions-as-atec2026-takes-robotics-into-the-wild",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d845ed77c56a",
+    "slug": "rossiyaning-radiostansiyasi-shifri-ochildi-d845ed",
+    "title": "Rossiyaning radiostansiyasi shifri ochildi",
+    "summary": "Hacker News xabariga ko'ra, sun'iy intellekt Rossiyaning mashhur raqamli radiostansiyasi shifrlangan signallarini yechishga muvaffaq bo'ldi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 16.8,
+    "published": "2026-12-12T21:12:56.000Z",
+    "created": "2026-12-13T03:01:15.477Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://100toolkit.com/blog/uvb-76",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "715c5f7c8a9b",
+    "slug": "openjiuwen-yangi-arxitekturani-taqdim-etdi-715c5f",
+    "title": "openJiuwen yangi arxitekturani taqdim etdi",
+    "summary": "openJiuwen jamoasi WorkSwarm tizimida MoA usulini ishga tushirdi. Arzonroq model asosiy vazifani bajarib, murakkab bosqichlarda kuchliroq modelni chaqiradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-13T01:56:36.000Z",
+    "created": "2026-12-13T03:01:15.477Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/openjiuwen-workswarm-multi-model-adaptive-orchestration-moa",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "99c9407f3954",
+    "slug": "aqshning-suniy-intellekt-ustunligi-99c940",
+    "title": "AQShning sun'iy intellekt ustunligi",
+    "summary": "The Korea Times nashri Amerikaning sun'iy intellekt sohasidagi ustunligi texnologiyaning o'ziga emas, balki qattiq kuchga tayanishini yozdi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-13T00:50:03.000Z",
+    "created": "2026-12-13T03:01:15.477Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2ZUSGY4RkhvYW5Lb0VqSEI0ZzVYejFoUlRSRHNINUlIdDNxcWJUekRGRlBWYjFZbkw4OEtLV2hCRDAxY2RJQ2d2OFBRMGhzdnJTQzVvVjk1eEQ0SGlOdk1YLVd0NFNtQkt0X013ZWdKOFl6YmpwOEdtS3FjZk42bkwzNURFdjRHajgwRFA4TUtnTDBWc0dTZTNZTzNtVnc3WXJsN01PbDVsTjE30gGsAUFVX3lxTE1nZlRIZjhGSG9hbktvRWpIQjRnNVh6MWhSVFJEc0g1SUh0M3FxYlR6REZGUFZiMVluTDg4S0tXaEJEMDFjZElDZ3Y4UFEwaHN2clNDNW9WOTV4RDRIaU52TVgtV3Q0U21CS3RfTXdlZ0o4WXpianA4R21LcWNmTjZuTDM1REV2NEdqODBEUDhNS2dMMFZzR1NlM1lPM21WdzdZcmw3TU9sNWxOMTc",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "67d985a22eb7",
     "slug": "broadcom-xai-kompaniyasini-oz-mijoziga-aylantirishi-mumkin-67d985",
     "title": "Broadcom xAI kompaniyasini o'z mijoziga aylantirishi mumkin",
