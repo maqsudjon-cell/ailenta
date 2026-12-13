@@ -1,5 +1,69 @@
 [
   {
+    "id": "0c71388dce10",
+    "slug": "habr-nashrida-isitish-tizimlari-boyicha-bahs-0c7138",
+    "title": "Habr nashrida isitish tizimlari bo'yicha bahs",
+    "summary": "Habr foydalanuvchisi tajribali muhandis bilan birgalikda isitish tizimidagi real vazifalarni sun'iy intellekt yordamida hal qilishga urindi. Munozara amaliy masalalarni yechish jarayonida yuzaga keldi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-13T21:01:08.000Z",
+    "created": "2026-12-13T23:01:52.585Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119620",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "efcbb8481793",
+    "slug": "snowflake-kompaniyasi-ustidan-sudga-murojaat-qilindi-efcbb8",
+    "title": "Snowflake kompaniyasi ustidan sudga murojaat qilindi",
+    "summary": "Snowflake kompaniyasi Arctic modeli uchun ruxsatsiz kitoblardan foydalangani sababli sudga berildi. Da'vogarlar mualliflik huquqi buzilganini bildirdi.",
+    "tags": [
+      "sud"
+    ],
+    "importance": 2,
+    "score": 10,
+    "published": "2026-12-13T22:43:32.000Z",
+    "created": "2026-12-13T23:01:52.585Z",
+    "coverage": 1,
+    "source": {
+      "name": "openclassactions.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUhBZnliU1Qzdl84ckR2Y0Z0QWNQQkl4a0FSd1lkV3NXWHpVYm1Ra0cxOVd5RXBDNlMyMnNqY05OZm1BZlhDRHZ6NFJCNTBvMFgzcFJvOXFwMm5uNEpuOG5uanJqS2hJblEyZHhoT0c4M05HeFUxRzVsNGtOeWRCTzBraElVMjU2SEh6MG9CT29tMXJ3R0xF",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bfdd44d78678",
+    "slug": "kompaniya-rahbarlarining-malumotlar-xavfsizligi-bfdd44",
+    "title": "Kompaniya rahbarlarining ma'lumotlar xavfsizligi",
+    "summary": "Rahbarlar xodimlarning sun'iy intellektdan kundalik foydalanishi ma'lumotlar brokerlariga sirli ma'lumotlarni berish bilan teng bo'lib qolishidan xavotirda. Bu holat korporativ maxfiylik muammolarini keltirib chiqarmoqda.",
+    "tags": [
+      "maxfiylik",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 10,
+    "published": "2026-12-12T12:30:19.000Z",
+    "created": "2026-12-13T23:01:52.585Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/11/2026/whos-afraid-of-the-big-bad-labs",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "64d7667f027b",
     "slug": "ozbekiston-transportni-bosqichma-bosqich-elektromobillarga-o-64d766",
     "title": "O'zbekiston transportni bosqichma-bosqich elektromobillarga o'tkazmoqda",
