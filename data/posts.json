@@ -1,5 +1,70 @@
 [
   {
+    "id": "457d0bc9544a",
+    "slug": "zmetkombinat-pekinda-ai-va-robototexnikani-organdi-457d0b",
+    "title": "\"Özmetkombinat\" Pekinda AI va robototexnikani o'rgandi",
+    "summary": "\"Özmetkombinat\" delegatsiyasi Pekinda GEOSOPHON va BOTSING kompaniyalari faoliyati bilan tanishdi. Ular sun'iy intellekt, robototexnika hamda avtomatlashtirish yechimlarini o'rgandi.",
+    "tags": [
+      "O'zbekiston",
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 44,
+    "published": "2026-12-13T13:40:00.000Z",
+    "created": "2026-12-13T14:08:08.287Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/%C3%B6zmetkombinat-xitoyda-suniy-intellekt-va-robototexnika-texnologiyalarini-%C3%B6rgandi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e312fcc5c2ec",
+    "slug": "ai-murakkab-va-ochiq-vazifalarni-tezroq-bajara-olmoqda-e312fc",
+    "title": "AI murakkab va ochiq vazifalarni tezroq bajara olmoqda",
+    "summary": "METR ma'lumotlariga ko'ra, sun'iy intellekt bajaroladigan vazifalar davomiyligi har ikki-besh oyda ikki barobar ortmoqda. AI tizimlari falsafiy mulohaza va huquqiy tahlil kabi murakkab sohalarda ham rivojlanmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-13T13:22:12.000Z",
+    "created": "2026-12-13T14:08:08.288Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "704abe9d6f54",
+    "slug": "sud-character-ai-kompaniyasining-davosini-rad-etdi-704abe",
+    "title": "Sud Character.AI kompaniyasining da'vosini rad etdi",
+    "summary": "Character.AI Floridadagi federal suddan o'smirning o'limi bo'yicha berilgan da'voni bekor qilishni so'ragan edi. Sudya kompaniya keltirgan vajlarni qabul qilmadi.",
+    "tags": [
+      "sud",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 13.2,
+    "published": "2026-12-11T13:06:01.000Z",
+    "created": "2026-12-13T14:08:08.288Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1a2e4fb82c75",
     "slug": "elektromobillar-qishda-energiya-taminotini-yaxshilaydi-1a2e4f",
     "title": "Elektromobillar qishda energiya ta'minotini yaxshilaydi",
