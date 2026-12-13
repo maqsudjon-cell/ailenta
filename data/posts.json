@@ -1,5 +1,132 @@
 [
   {
+    "id": "64d7667f027b",
+    "slug": "ozbekiston-transportni-bosqichma-bosqich-elektromobillarga-o-64d766",
+    "title": "O'zbekiston transportni bosqichma-bosqich elektromobillarga o'tkazmoqda",
+    "summary": "O'zbekistonda metanda harakatlanuvchi avtomobillar sonini kamaytirish rejalashtirilmoqda. Shuningdek, elektromobillar xaridini rag'batlantirish va quvvatlash stansiyalarini ko'paytirish ko'zda tutilgan. Bu haqda UzDaily xabar berdi.",
+    "tags": [
+      "O'zbekiston",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 41,
+    "published": "2026-12-13T12:25:00.000Z",
+    "created": "2026-12-13T22:02:49.134Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/%C3%B6zbekiston-transportni-bosqi%C3%A7ma-bosqi%C3%A7-elektromobillarga-%C3%B6tkazmoq%C3%A7i",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d66bae6a0248",
+    "slug": "axios-ai-poygasining-yakuniy-natijasini-muhokama-qildi-d66bae",
+    "title": "Axios AI poygasining yakuniy natijasini muhokama qildi",
+    "summary": "Axios nashri sun'iy intellekt poygasining yakuniy bosqichi oxir-oqibat bitta kompaniya qo'lida qolishi mumkinligi haqida maqola e'lon qildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-13T13:55:51.000Z",
+    "created": "2026-12-13T22:02:49.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d18316bcb797",
+    "slug": "habr-nashri-suniy-intellekt-yordamida-hujjatlarni-soxtalasht-d18316",
+    "title": "Habr nashri sun'iy intellekt yordamida hujjatlarni soxtalashtirishni sinadi",
+    "summary": "Habr nashrida sun'iy intellekt yordamida real jarayonlar, murakkab tizimlar va ijtimoiy muhandislik usullarini sinovdan o'tkazish haqida maqola e'lon qilindi. Muallif hujjatlarni soxtalashtirish jarayonlarini yozdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-13T18:49:24.000Z",
+    "created": "2026-12-13T22:02:49.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119590",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "afba676b1a98",
+    "slug": "skip-true-afba67",
+    "title": "[{\"skip\": true}]",
+    "summary": "Semafor nashrining xabar qilishicha, hujumchilarga imkoniyat beruvchi texnologiya himoyachilarga ham dasturiy zaifliklarni bartaraf etishda kuchli vositalar taqdim etmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 10.4,
+    "published": "2026-12-12T12:30:02.000Z",
+    "created": "2026-12-13T22:02:49.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/11/2026/how-ai-can-fix-not-only-expose-software-weaknesses",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b3a3b858acb5",
+    "slug": "the-economist-suniy-intellektning-ozini-ozi-yaxshilashini-mu-b3a3b8",
+    "title": "The Economist sun'iy intellektning o'zini o'zi yaxshilashini muhokama qildi",
+    "summary": "The Economist nashri sun'iy intellekt qachondan boshlab o'zini o'zi rekursiv tarzda yaxshilashni boshlashi haqida maqola e'lon qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-13T15:50:43.000Z",
+    "created": "2026-12-13T22:02:49.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f5f56132c11a",
+    "slug": "the-jerusalem-post-suniy-intellekt-va-zaharli-malumotlarni-t-f5f561",
+    "title": "The Jerusalem Post sun'iy intellekt va zaharli ma'lumotlarni tahlil qildi",
+    "summary": "The Jerusalem Post nashri sun'iy intellekt, noto'g'ri ma'lumotlar va ularning kelgusi avlodga ta'siri haqida fikr-mulohazalarni e'lon qildi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": 6.4,
+    "published": "2026-12-13T08:30:08.000Z",
+    "created": "2026-12-13T22:02:49.135Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02U2NaWURZRmMwTHN3MlRmQlFVbXJaOFdYUDZ0eHpyQURXUXZRUnZlQ2ZmcjFiQ2dMelhHMDB0WGJvY1RhQnUyVVNuVGJwbklHWFZWeUNuVjRCTUxlMjVsUlBweDlCMEY5SlFHYw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "804ea377f6cd",
     "slug": "hitachi-va-sakana-ai-hamkorlik-yolga-qoydi-804ea3",
     "title": "Hitachi va Sakana AI hamkorlik yo'lga qo'ydi",
