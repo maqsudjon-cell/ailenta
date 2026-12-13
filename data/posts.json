@@ -1,5 +1,110 @@
 [
   {
+    "id": "ef0ffe566adb",
+    "slug": "suniy-intellekt-yordamida-yaratilgan-vikinlar-videosi-ommala-ef0ffe",
+    "title": "Sun'iy intellekt yordamida yaratilgan vikinlar videosi ommalashdi",
+    "summary": "The Guardian nashrining xabar qilishicha, sun'iy intellekt yordamida yaratilgan vikimlar haqidagi musiqa videosi millionlab tomoshalarni to'pladi. Mazkur videoda jangari ruhdagi otaxon o'g'liga kelajagi haqida qo'shiq kuylaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-13T13:00:06.000Z",
+    "created": "2026-12-13T16:03:32.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c1f51df31a74",
+    "slug": "saylovchilar-suniy-intellekt-infratuzilmasini-qurishga-qarsh-c1f51d",
+    "title": "Saylovchilar sun'iy intellekt infratuzilmasini qurishga qarshi chiqdi",
+    "summary": "Fortune nashri saylovchilar sun'iy intellekt infratuzilmasini kengaytirish rejalarini rad etganini ma'lum qildi. Sanoat tarmoqlari jamiyat bilan ijtimoiy shartnoma tuzish orqaligina qo'llab-quvvatlashga erishishi mumkin.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-13T11:30:00.000Z",
+    "created": "2026-12-13T16:03:32.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/13/data-center-social-contract-voters-ballot-measures-mark-minevich-simon-ninan",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ad4796cce27b",
+    "slug": "restoranlar-bron-qilishda-suniy-intellekt-tashriflarini-aniq-ad4796",
+    "title": "Restoranlar bron qilishda sun'iy intellekt tashriflarini aniqlamoqda",
+    "summary": "Habr nashrining yozishicha, Moskvadagi restoran egasi ChatGPT tavsiyasi bilan kelgan mehmonlar statistikasi to'g'ridan-to'g'ri tashriflar qatoriga yozilib qolganini aniqladi. Mutaxassislar bunday tashriflarni hisoblash usullarini tahlil qilishdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-13T12:47:48.000Z",
+    "created": "2026-12-13T16:03:32.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119512",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "28ec7aa43f90",
+    "slug": "noutbukda-ishlaydigan-katta-hajmli-model-namoyish-etildi-28ec7a",
+    "title": "Noutbukda ishlaydigan katta hajmli model namoyish etildi",
+    "summary": "Hacker News xabariga ko'ra, 1.1 trillion parametrdan iborat Frontier modeli 499 dollarlik noutbukda internetga ulanmagan holda ishga tushirildi. Bu texnologiya imkoniyatlarini kengaytirmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 13.9,
+    "published": "2026-12-12T18:44:52.000Z",
+    "created": "2026-12-13T16:03:32.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "59df51bf2fd0",
+    "slug": "mutaxassislar-murakkab-ishda-neymofsarlikka-duch-kelmoqda-59df51",
+    "title": "Mutaxassislar murakkab ishda neymofsarlikka duch kelmoqda",
+    "summary": "Habr nashrida mutaxassislar ish jarayonida neyrotarmoqlarsiz murakkab vazifalarni bajara olmaslik holatiga duch kelayotgani muhokama qilindi. Ushbu holat yangi ish odatlarini shakllantirmoqda.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-13T14:15:20.000Z",
+    "created": "2026-12-13T16:03:32.578Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119526",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "fda329286c8f",
     "slug": "chatbotlar-tufayli-togda-adashganlar-qutqarilmoqda-fda329",
     "title": "Chatbotlar tufayli tog'da adashganlar qutqarilmoqda",
