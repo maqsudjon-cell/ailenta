@@ -1,5 +1,93 @@
 [
   {
+    "id": "95e1f41bee56",
+    "slug": "nvidia-yuqori-unumdor-chiplarni-ijara-modeliga-otkazmoqda-95e1f4",
+    "title": "Nvidia yuqori unumdor chiplarni ijara modeliga o'tkazmoqda",
+    "summary": "Xalqaro matbuot sharhiga ko'ra, Nvidia kompaniyasi yuqori unumdorlikka ega chiplarni ijaraga berish modeliga o'tmoqda. Shuningdek, Kanada va Hindiston kelishuvi hamda Ozarbayjonning gaz bozoridagi ishtiroki haqida ma'lumot berilgan.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 44,
+    "published": "2026-12-14T12:27:23.000Z",
+    "created": "2026-12-14T20:03:24.951Z",
+    "coverage": 1,
+    "source": {
+      "name": "Review.uz",
+      "url": "https://review.uz/post/jahon-matbuoti-sharhi-15-12-2026",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9ee422fc7526",
+    "slug": "g20-sammitida-ai-xavfsizligi-masalasi-kotarildi-9ee422",
+    "title": "G20 sammitida AI xavfsizligi masalasi ko'tarildi",
+    "summary": "Andy Burnham G20 sammitida sun'iy intellekt bo'yicha xalqaro xavfsizlik standartlarini kelishishga chaqirmoqda. U AQSh va Xitoyni ushbu kelishuvga jalb qilish qiyin bo'lishini ta'kidladi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-14T19:52:58.000Z",
+    "created": "2026-12-14T20:03:24.951Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7f52488a4b75",
+    "slug": "den-xuttenloxer-mit-hisoblash-kolleji-dekanligidan-ketadi-7f5248",
+    "title": "Den Xuttenloxer MIT Hisoblash kolleji dekanligidan ketadi",
+    "summary": "Den Xuttenloxer MIT Schwarzman Hisoblash kollejining birinchi dekani lavozimidan ketmoqda. U kollejda hisoblash va sun'iy intellekt yo'nalishidagi ilmiy va ta'lim dasturlarini boshqargan.",
+    "tags": [
+      "ta'lim",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-14T18:00:00.000Z",
+    "created": "2026-12-14T20:03:24.951Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8361e9728107",
+    "slug": "chatgptda-macni-ovoz-bilan-boshqarish-funksiyasi-chiqdi-8361e9",
+    "title": "ChatGPT'da Mac'ni ovoz bilan boshqarish funksiyasi chiqdi",
+    "summary": "Sam Altman OpenAI ChatGPT uchun Mac kompyuterlarini ovoz orqali boshqarish imkonini beruvchi yangi funksiyani taqdim etayotganini ma'lum qildi. U bu o'zgarishni sichqoncha va klaviaturadan sensorli ekranga o'tishga qiyosladi.",
+    "tags": [
+      "OpenAI",
+      "agentlar"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-14T19:30:01.000Z",
+    "created": "2026-12-14T20:03:24.951Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261214/p46",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "533f6efcb1ee",
     "slug": "kriptografiya-tadqiqotlariga-qoyilgan-cheklovlar-xavfi-533f6e",
     "title": "Kriptografiya tadqiqotlariga qo'yilgan cheklovlar xavfi",
