@@ -1,5 +1,27 @@
 [
   {
+    "id": "7b8df37defb2",
+    "slug": "humanoiddojo-robotlar-uchun-sinov-toplami-chiqdi-7b8df3",
+    "title": "HumanoidDojo robotlar uchun sinov to'plami chiqdi",
+    "summary": "HIT Shenzhen va 14 ta hamkor tashkilot gumanoid robotlar uchun HumanoidDojo sinov to'plamini taqdim etdi. Tizim 56 ta vazifa hamda 2800 ta namoyish epizodini o'z ichiga olgan. U robotlarning harakatlanishi va obyektlarni boshqarishini baholaydi.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-14T02:12:18.000Z",
+    "created": "2026-12-14T03:01:29.718Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2d385708a388",
     "slug": "bmt-aining-bolalarga-zarari-boyicha-hisobot-berdi-2d3857",
     "title": "BMT AI'ning bolalarga zarari bo'yicha hisobot berdi",
