@@ -1,5 +1,112 @@
 [
   {
+    "id": "1bcef0100fd8",
+    "slug": "nissan-skyline-13-yilda-ilk-bor-yangilandi-1bcef0",
+    "title": "Nissan Skyline 13 yilda ilk bor yangilandi",
+    "summary": "Yaponiyaning Nissan kompaniyasi 13 yil ichida ilk bor Skyline avlodini yangiladi. Yangi sedan V6 dvigateli va mexanik uzatmalar qutisiga ega bo'ldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-14T13:53:38.000Z",
+    "created": "2026-12-14T16:06:30.884Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/14/yangi-nissan-skyline-suniy-intellekt-yordamida-ishlab-chiqildi-64788",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "09fee974bd2a",
+    "slug": "birjada-benzin-taklifi-oshdi-va-ai-92-arzonlashdi-09fee9",
+    "title": "Birjada benzin taklifi oshdi va AI-92 arzonlashdi",
+    "summary": "Dekabr oyining ilk yarmida birja savdolarida benzin taklifi 72 foizga ko'paydi. Buning natijasida AI-92 benzinining o'rtacha narxi pasaydi.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 44,
+    "published": "2026-12-14T15:40:00.000Z",
+    "created": "2026-12-14T16:06:30.884Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/birjada-benzin-taklifi-72-foizga-o%C5%9Fdi-ai-92-narxi-pasaydi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "582188102072",
+    "slug": "ishchilarning-yarmi-suniy-intellektni-rahbaridan-adolatli-de-582188",
+    "title": "Ishchilarning yarmi sun'iy intellektni rahbaridan adolatli deb bilmoqda",
+    "summary": "Korxonalarda rahbarlarga yuklama oshib borayotgan bir paytda, xodimlarning deyarli yarmi sun'iy intellekt qarorlarini inson rahbarlarnikiga qaraganda adolatliroq deb hisoblamoqda.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-14T14:05:48.000Z",
+    "created": "2026-12-14T16:06:30.884Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4fa293f1fbf7",
+    "slug": "buxgalteriya-sohasida-suniy-intellekt-va-inson-masuliyati-4fa293",
+    "title": "Buxgalteriya sohasida sun'iy intellekt va inson mas'uliyati",
+    "summary": "AICPA rahbari Mark Koziel sun'iy intellekt raqamlarni tezkor hisoblay olishini, biroq natija uchun faqat inson javobgar bo'lishi kerakligini ta'kidladi. Soha o'zgarib borar ekan, inson nazorati va yangi ko'nikmalar muhimligicha qolmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-14T13:55:24.000Z",
+    "created": "2026-12-14T16:06:30.884Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/14/ai-can-crunch-the-numbers-it-cant-own-the-outcome-cfo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1005ce85e561",
+    "slug": "bmt-bolalar-uchun-suniy-intellekt-xavflari-haqida-hisobot-el-1005ce",
+    "title": "BMT bolalar uchun sun'iy intellekt xavflari haqida hisobot e'lon qildi",
+    "summary": "BMT komissiyasi xavfsizlik qoidalarini ishlab chiqishga ko'maklashish maqsadida maxsus hisobot taqdim etdi. Hujjatda bolalar duch kelishi mumkin bo'lgan 10 ta asosiy xavf sohasi ko'rsatib o'tildi.",
+    "tags": [
+      "xavfsizlik",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-14T11:35:03.000Z",
+    "created": "2026-12-14T16:06:30.884Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261214/p16",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "cf9e7f8b7e08",
     "slug": "deepseek-v4-1-flash-1214-ogirliklari-chiqarildi-cf9e7f",
     "title": "DeepSeek-v4.1-Flash-1214 og'irliklari chiqarildi",
