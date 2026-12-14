@@ -1,65 +1,22 @@
 [
   {
-    "id": "64f3624c0eaf",
-    "slug": "woolworths-kiberhujumlardan-keyin-qolda-boshqaruvga-otdi-64f362",
-    "title": "Woolworths kiberhujumlardan keyin qo'lda boshqaruvga o'tdi",
-    "summary": "The Register nashrining yozishicha, Avstraliyaning Woolworths supermarketar tarmog'i kiberhujumlardan so'ng do'konlarga oziq-ovqat yetkazib berish uchun qo'lda bajariladigan jarayonlardan foydalana boshladi.",
+    "id": "2d385708a388",
+    "slug": "bmt-aining-bolalarga-zarari-boyicha-hisobot-berdi-2d3857",
+    "title": "BMT AI'ning bolalarga zarari bo'yicha hisobot berdi",
+    "summary": "Birlashgan Millatlar Tashkiloti yangi hisobotida sun'iy intellektning bolalarga yetkazishi mumkin bo'lgan zararlarini ko'rsatib o'tdi. Ushbu hujjat bolalar uchun AI xavfsizligi qoidalarini ishlab chiqishda qo'llanadi.",
     "tags": [
-      "biznes"
+      "xavfsizlik",
+      "qonun"
     ],
-    "importance": 2,
-    "score": 19,
-    "published": "2026-12-14T01:08:39.000Z",
-    "created": "2026-12-14T02:02:18.354Z",
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-14T00:00:05.000Z",
+    "created": "2026-12-14T02:15:00.869Z",
     "coverage": 1,
     "source": {
-      "name": "The Register",
-      "url": "https://theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/13/technology/un-ai-children.html",
       "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "5cf0822a3df3",
-    "slug": "amodei-suniy-intellektning-oldindan-aytib-bolmasligini-aytdi-5cf082",
-    "title": "Amodei sun'iy intellektning oldindan aytib bo'lmasligini aytdi",
-    "summary": "BigGo Finance xabar qilishicha, chip va dasturiy ta'minot rahbarlari sun'iy intellektning oldindan aytib bo'lmas xususiyatlarini yetarlicha baholamayapti. Dario Amodei sun'iy intellekt mutlaqo o'zgacha ekanini ogohlantirdi.",
-    "tags": [
-      "biznes",
-      "chiplar"
-    ],
-    "importance": 2,
-    "score": 7,
-    "published": "2026-12-13T23:25:00.000Z",
-    "created": "2026-12-14T02:02:18.355Z",
-    "coverage": 1,
-    "source": {
-      "name": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uNjdqVGxoNnJzNzJEUVRXVHRxcW1CRzBpNkJITmEzWDNNOFhYbFpabDIyMnNxbWw0S3ZSVWlteXpXWGY5R0R4eHQ3RHlRWUNST1FyT0podFBOM1l4dDBlRVFrcTVxTE1ISlliSVJwMGpDQ25BVnc",
-      "indirect": true
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "a316d8feee0f",
-    "slug": "shaxsiy-malumotlarni-himoya-qilish-tizimi-ozgartirilmoqda-a316d8",
-    "title": "Shaxsiy ma'lumotlarni himoya qilish tizimi o'zgartirilmoqda",
-    "summary": "Modern Ghana nashrining yozishicha, sun'iy intellekt xavfsizligi borasidagi xavotirlar shaxsiy ma'lumotlarni himoya qilish usullarini tubdan o'zgartirishga turtki bermoqda.",
-    "tags": [
-      "maxfiylik",
-      "xavfsizlik"
-    ],
-    "importance": 2,
-    "score": 7,
-    "published": "2026-12-13T23:23:00.000Z",
-    "created": "2026-12-14T02:02:18.355Z",
-    "coverage": 1,
-    "source": {
-      "name": "Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1FqOW1EM3Q4ZmN4Q0xWMTNSOFZNZ3dMZGoxTkVrM3RVMWNkWmJBel80SWZJa0dXWmpob2VleEdNalhnSWNKUllWWGZfVzVXMS1ITjd4Z2pzVmd4RVp0UXFmZEI3NHFhRHd5SXJ2aVcteDMyQWNHOXVHSU4wamQ3RWd4bUtWdWZaZXRoSVFvQmd1UjE0aW8xWjBFQlnSAZsBQVVfeXFMTmJKenVTbjBuZURTNUNORmRjMjBjZDM1Wm50bDFBUU1RUXU4SEVORmJQaVp4NW80X3VvQzhSb0l5Y3VJUUtiQlYyWm9RUGtkMF9kR2g1WHFkQVYxTTZ5V2FSek1TVHE3TUNIdVR0Z3J5UkNlcVVnTllmRXR6M3Q0bHVOeHEwUGhLWElzZ2NFWURqT1JPMURGZDc5ckE",
-      "indirect": true
     },
     "also": [],
     "model": "gemini"
