@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 14 Dec 2026 06:41:02 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:41:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Qwen4 modelini 3 baravar tezlashtirish usullari</title>
+    <link>https://ailenta.uz/x/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:16:36 GMT</pubDate>
+    <description>Habr nashrida Qwen4-35B-A3B modelini 8 va 16 GB VRAM video kartalarida ishlashini 3 baravar tezlashtirish tajribalari e'lon qilindi. Maqolada kesh tizimi ta'siri, kvantlash usullari hamda LM Studio va llama.cpp uchun maqbul sozlamalar ko'rib chiqilgan.</description>
+    <category>ochiq model</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9.jpg"/>
+  </item>
   <item>
     <title>Ochiq og'irlikli AI modellarining chip manbasi aniqlandi</title>
     <link>https://ailenta.uz/x/ochiq-ogirlikli-ai-modellarining-chip-manbasi-aniqlandi-607c8c/</link>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/tencent-ai-biyoqurollar-xavfidan-ogohlantirdi-67dd0c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/tencent-ai-biyoqurollar-xavfidan-ogohlantirdi-67dd0c.jpg"/>
-  </item>
-  <item>
-    <title>Xitoy AI modellaridagi targ'ibotni kamaytirish usuli topildi</title>
-    <link>https://ailenta.uz/x/xitoy-ai-modellaridagi-targibotni-kamaytirish-usuli-topildi-3e407a/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/xitoy-ai-modellaridagi-targibotni-kamaytirish-usuli-topildi-3e407a/</guid>
-    <pubDate>Sat, 07 Nov 2026 12:32:45 GMT</pubDate>
-    <description>Nous Research Alibaba kompaniyasining Qwen3.8-27B modelini moslashtirib, Arete-27B modelini yaratdi. Qo'shimcha o'qitish natijasida modeldagi targ'ibot darajasi 22 foizdan bir foizdan kamga tushdi.</description>
-    <category>tadqiqot</category><category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/xitoy-ai-modellaridagi-targibotni-kamaytirish-usuli-topildi-3e407a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/xitoy-ai-modellaridagi-targibotni-kamaytirish-usuli-topildi-3e407a.jpg"/>
   </item>
 </channel>
 </rss>

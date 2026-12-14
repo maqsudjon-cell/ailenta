@@ -1,5 +1,114 @@
 [
   {
+    "id": "b95f8fbaac6a",
+    "slug": "deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f",
+    "title": "DEPTRUM Nova ma'lumot yig'ish tizimini taqdim etdi",
+    "summary": "DEPTRUM kompaniyasi embodied AI modellari uchun Nova kiyiladigan tizimini taqdim etdi. Qurilma bosh uzugi, ikkita bilak uzugi va ryukzakdan iborat bo'lib, RGB hamda harakat trayektoriyasi ma'lumotlarini to'playdi.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-14T07:19:12.000Z",
+    "created": "2026-12-14T07:31:10.442Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/deptrum-nova-egocentric-data-capture-system-embodied-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "46fa73a87ae6",
+    "slug": "bytedance-doubao-ai-smartfonlarida-funksiyani-ochiradi-46fa73",
+    "title": "ByteDance Doubao AI smartfonlarida funksiyani o'chiradi",
+    "summary": "ByteDance kompaniyasining Doubao jamoasi Nubia M153 va NaviX Ultra qurilmalarida AI agent xizmatlarini to'xtatadi. Bu o'zgarish yordamchining ekran interfeysini o'qish hamda ilovalarda foydalanuvchi o'rniga harakatlarni bajarish imkoniyatini bekor qiladi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-14T06:59:40.000Z",
+    "created": "2026-12-14T07:31:10.442Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5da94b5cc8e8",
+    "slug": "ascertain-tibbiyot-ai-loyihasi-uchun-24-mln-dollar-topladi-5da94b",
+    "title": "Ascertain tibbiyot AI loyihasi uchun 24 mln dollar to'pladi",
+    "summary": "Ascertain tibbiyot sohasi uchun AI agentlarini ishlab chiquvchi startap 24 million dollar investitsiya jalb qildi. Moliyalashtirish raundiga Deerfield va Alive VC fondlari boshchilik qildi. Tizim tibbiyot muassasalariga ma'muriy vazifalarda yordam beradi.",
+    "tags": [
+      "tibbiyot",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-14T05:25:00.000Z",
+    "created": "2026-12-14T07:31:10.442Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261214/p1",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "906a044e03e5",
+    "slug": "black-box-aqshda-malumotlar-markazi-uchun-bitim-tuzdi-906a04",
+    "title": "Black Box AQShda ma'lumotlar markazi uchun bitim tuzdi",
+    "summary": "Hindistonning Black Box kompaniyasi AQShdagi yirik ma'lumotlar markazi infratuzilmasi loyihasi uchun 500 million dollardan ortiq qiymatdagi bitim tuzdi. Shartnoma nomi oshkor etilmagan global kompaniya bilan imzolandi.",
+    "tags": [
+      "bulut",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-14T06:30:03.000Z",
+    "created": "2026-12-14T07:31:10.443Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261214/p6",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a4dbd9961cc6",
+    "slug": "qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9",
+    "title": "Qwen4 modelini 3 baravar tezlashtirish usullari",
+    "summary": "Habr nashrida Qwen4-35B-A3B modelini 8 va 16 GB VRAM video kartalarida ishlashini 3 baravar tezlashtirish tajribalari e'lon qilindi. Maqolada kesh tizimi ta'siri, kvantlash usullari hamda LM Studio va llama.cpp uchun maqbul sozlamalar ko'rib chiqilgan.",
+    "tags": [
+      "ochiq model",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-14T07:16:36.000Z",
+    "created": "2026-12-14T07:31:10.443Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119708",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d3803ad07dcf",
     "slug": "xitoyda-uzoq-masofali-elektromobil-yaratildi-d3803a",
     "title": "Xitoyda uzoq masofali elektromobil yaratildi",
