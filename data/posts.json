@@ -1,5 +1,100 @@
 [
   {
+    "id": "cf9e7f8b7e08",
+    "slug": "deepseek-v4-1-flash-1214-ogirliklari-chiqarildi-cf9e7f",
+    "title": "DeepSeek-v4.1-Flash-1214 og'irliklari chiqarildi",
+    "summary": "DeepSeek o'zining yangi DeepSeek-v4.1-Flash-1214 modelining ochiq og'irliklarini e'lon qildi. Ushbu model sinov tariqasida toza WebGL platformasida «Lunoxod-1» dasturini modellashtirish uchun ham qo'llandi.",
+    "tags": [
+      "DeepSeek",
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 35,
+    "published": "2026-12-14T12:40:17.000Z",
+    "created": "2026-12-14T15:04:11.562Z",
+    "coverage": 3,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Hacker News",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      {
+        "name": "Habr",
+        "url": "https://habr.com/ru/articles/1119948"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "a89119c7c37b",
+    "slug": "oracle-daromadlari-openai-osishiga-bogliq-bolib-qolmoqda-a89119",
+    "title": "Oracle daromadlari OpenAI o'sishiga bog'liq bo'lib qolmoqda",
+    "summary": "Oracle kompaniyasining kelgusi kutilayotgan daromadlarining deyarli yarmi OpenAI o'sishi bilan bog'liq. Agar sun'iy intellektga bo'lgan talab kutilganidek bo'lmasa, OpenAI ma'lumotlar markazlariga ehtiyojini qisqartirishi mumkin.",
+    "tags": [
+      "OpenAI",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-14T13:08:41.000Z",
+    "created": "2026-12-14T15:04:11.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/14/2026/oracles-earnings-will-be-another-gut-check-for-the-ai-financing-boom",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b8b5dcb3f5a0",
+    "slug": "merriam-webster-agency-sozini-yil-sozi-deb-elon-qildi-b8b5dc",
+    "title": "Merriam-Webster agency so'zini yil so'zi deb e'lon qildi",
+    "summary": "Merriam-Webster lug'ati sun'iy intellekt xavotirlari fonida «agency» so'zini yil so'zi sifatida tanladi. Mazkur atama insonning o'z harakatlari bilan natijaga erishish va o'z irodasini amalga oshirish erkinligini ifodalaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-14T14:41:21.000Z",
+    "created": "2026-12-14T15:04:11.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4a167d1a680d",
+    "slug": "saudiya-soxta-xabarlarga-qarshi-ai-tizimini-yolga-qoydi-4a167d",
+    "title": "Saudiya soxta xabarlarga qarshi AI tizimini yo'lga qo'ydi",
+    "summary": "Saudiya Arabistoni urush davridagi noto'g'ri ma'lumotlarga qarshi kurashish uchun Yaqeen xizmatini ishga tushirdi. Bu chora mamlakatga berilgan zarbalar haqidagi sun'iy intellekt yaratgan soxta kontentlar tarqalishi ortidan qabul qilindi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-14T14:16:25.000Z",
+    "created": "2026-12-14T15:04:11.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/14/2026/saudi-arabia-rolls-out-fact-checker-to-counter-war-misinformation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1c7c290ceafe",
     "slug": "aqshda-data-markazlar-uchun-ishchi-kuchi-2028-yilgacha-yetar-1c7c29",
     "title": "AQShda data-markazlar uchun ishchi kuchi 2028-yilgacha yetarli",
