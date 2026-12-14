@@ -1,5 +1,153 @@
 [
   {
+    "id": "c57682d5d36b",
+    "slug": "ozbekiston-aqsh-bilan-33-mlrd-dollarlik-loyihalarni-rejalash-c57682",
+    "title": "O'zbekiston AQSh bilan 33 mlrd dollarlik loyihalarni rejalashtirmoqda",
+    "summary": "Mayamidagi biznes forumda Shavkat Mirziyoyev 33 milliard dollarlik yangi tashabbuslar to'plami tayyorlanganini ma'lum qildi. Loyihalar Nvidia bilan дата markazlar qurish va Amazon Leo orqali sun'iy yo'ldosh internetini ishga tushirishni o'z ichiga oladi.",
+    "tags": [
+      "Nvidia",
+      "Amazon"
+    ],
+    "importance": 5,
+    "score": 48,
+    "published": "2026-12-14T03:59:00.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "Gazeta.uz",
+      "url": "https://gazeta.uz/uz/2026/12/14/uzb-usa",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3b4fecbd1044",
+    "slug": "hukumatlar-kiberhujumlarga-qarshi-chora-korishi-shart-3b4fec",
+    "title": "Hukumatlar kiberhujumlarga qarshi chora ko'rishi shart",
+    "summary": "Mutaxassislarning ta'kidlashicha, dekabr oyining birinchi yarmida hukumat va korporativ bazalarni xakerlik hujumlari orqali ma'lumotlarni o'g'irlash holatlari keskin ko'paygan. AQShda Mudofaa vazirligi tizimlari yopilib, o'n yettita shtatda ishsizlik tizimlari zararlangan.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-14T03:39:58.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "aa1b61e8b5e6",
+    "slug": "yosh-tomoshabinlar-suniy-intellekt-kontentiga-qiziqishni-yoq-aa1b61",
+    "title": "Yosh tomoshabinlar sun'iy intellekt kontentiga qiziqishni yo'qotmoqda",
+    "summary": "Hacker News nashrining xabar berishicha, yosh tomoshabinlar orasida sun'iy intellekt yordamida yaratilgan kontentga bo'lgan qiziqish kamayib bormoqda. Mutaxassislar bu tendentsiya kelgusida raqamli media bozoriga qanday ta'sir qilishini muhokama qilmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 20.7,
+    "published": "2026-12-14T01:37:28.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "322b9bc8fff4",
+    "slug": "kaiser-hamshiralari-suniy-intellekt-sababli-ish-tashlamoqda-322b9b",
+    "title": "Kaiser hamshiralari sun'iy intellekt sababli ish tashlamoqda",
+    "summary": "Hacker News xabariga ko'ra, Kaiser hamshiralari sun'iy intellekt texnologiyalarining ish jarayoniga joriy etilishiga qarshi norozilik sifatida ish tashlash uyushtirmoqda. Xodimlar bu o'zgarishlar ularning mehnat sharoitlariga salbiy ta'sir ko'rsatayotganini bildirdi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 16.7,
+    "published": "2026-12-13T22:58:35.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b2f14d60d73d",
+    "slug": "ong-miya-va-suniy-intellekt-ortasidagi-bogliqlik-b2f14d",
+    "title": "Ong, miya va sun'iy intellekt o'rtasidagi bog'liqlik",
+    "summary": "Habr nashri miya faoliyati va sub'ektiv tajriba o'rtasidagi aloqalarni tahlil qildi. Maqolada raqamli sun'iy intellektda ong paydo bo'lishi mumkinligi hamda biologik tizimlarga xos bo'lgan fundamental parametrlar muhokama qilingan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-14T03:43:36.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1116432",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "782dd94093ed",
+    "slug": "nima-uchun-texnologiya-gigantlari-turgunlik-davriga-kirmoqda-782dd9",
+    "title": "Nima uchun texnologiya gigantlari turg'unlik davriga kirmoqda",
+    "summary": "eu.36kr.com nashrining yozishicha, yirik texnologiya kompaniyalari sanoatdagi ichki raqobat va o'sish sikllarining turg'unlashuvi muammosiga duch kelmoqda. Mutaxassislar bu holatning sabablari va oqibatlarini tahlil qildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-14T03:21:07.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XejhLbFBkMnVPYWw0QmQ4bDdRMzZkbmx3Qjh5TEpaVDJSeEx2MEtxcjFZVS12M3MtbVdlV3YwNnhPZGVXZ05jb2RldzR4OHpfRjhn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "eb27be060439",
+    "slug": "raimondo-lutnick-xitoyga-ai-poygasida-imkon-berganini-aytdi-eb27be",
+    "title": "Raimondo Lutnick Xitoyga AI poygasida imkon berganini aytdi",
+    "summary": "ABC News xabariga ko'ra, Gina Raimondo Lutnick Xitoyga sun'iy intellekt poygasida AQShni quvib yetishiga imkoniyat yaratib berganini ma'lum qildi. Bu bayonot ikki mamlakat o'rtasidagi texnologik raqobat fonida yangradi.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-13T17:48:54.000Z",
+    "created": "2026-12-14T04:01:59.368Z",
+    "coverage": 1,
+    "source": {
+      "name": "Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW90SXI5X1VJZGRldmNlbVdTX2lWdDlhSXlUSllHYmIybWFDa0Mzc1JnTUhCMS04TU5Jbjh6XzZBU1RDZG5JcDhYUUx0MXVtWUpCRGRSLXZoemhtSDFXWFVjNWR4b09zTEFQSmFYZEdGb3RzRU5qVmtqX1pid1V5NzFfNkdPX25fd0ZuTUZBa1ZZZUI5VGJ4aUZLMFbSAaIBQVVfeXFMTmV4aWlpelJHZURQYjlmQjVWRFpCSEM1ZTlPaFRmWXBEREw4YWJzWjF3LTlpTklIMU1JMjZBU3RXX2hMN1ZSclZPNV9zOEFuVlhXR25qTUhQOFl1VlAwc3NDRmZqMVpJMDZ3SXdPREN6cmItRjhIeGIzZlJPbFR1QlZBQ1BISFlNYUlPNVg4aF9vSjlvZzNNSGs2eURRRTBGNEt3",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7b8df37defb2",
     "slug": "humanoiddojo-robotlar-uchun-sinov-toplami-chiqdi-7b8df3",
     "title": "HumanoidDojo robotlar uchun sinov to'plami chiqdi",
