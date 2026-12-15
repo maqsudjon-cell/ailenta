@@ -1,5 +1,92 @@
 [
   {
+    "id": "8d47848fd503",
+    "slug": "tarsbot-aini-sanoat-ishlab-chiqarishiga-tatbiq-etmoqda-8d4784",
+    "title": "TARSBOT AI'ni sanoat ishlab chiqarishiga tatbiq etmoqda",
+    "summary": "TARSBOT kompaniyasi jismoniy sun'iy intellektni ishlab chiqarish liniyalariga joriy qilmoqda. Kompaniyaga ko'ra, sanoatda foydalanish uchun faqat robotlarga LLM ulash yetarli emas, balki real dunyo uchun maxsus o'qitilgan modellar zarur.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 28,
+    "published": "2026-12-15T09:00:02.000Z",
+    "created": "2026-12-15T09:08:03.115Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a8179cc29c7a",
+    "slug": "britaniya-davlat-xizmatlariga-ai-joriy-etilishi-kutilmoqda-a8179c",
+    "title": "Britaniya davlat xizmatlariga AI joriy etilishi kutilmoqda",
+    "summary": "Andy Burnham taqdim etgan 10 yillik rejaga ko'ra, AI Buyuk Britaniyaning davlat xizmatlari va iqtisodiyotiga kiritiladi. Texnologiyadan maktablar, tibbiyot va mahalliy kengashlar ishida foydalanish ko'zda tutilgan.",
+    "tags": [
+      "siyosat",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-15T07:33:37.000Z",
+    "created": "2026-12-15T09:08:03.116Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "19c07a2d2465",
+    "slug": "osiyo-zavodlari-jismoniy-ai-sohasida-yetakchi-bolishi-mumkin-19c07a",
+    "title": "Osiyo zavodlari jismoniy AI sohasida yetakchi bo'lishi mumkin",
+    "summary": "AQSh chatbotlar yo'nalishida yetakchilik qilgan bo'lsa-da, Osiyo o'zining rivojlangan ta'minot zanjirlari sababli jismoniy AI sohasida ustunlikni egallashi mumkin. Bunga hududdagi zavodlar yaratadigan real ma'lumotlar yordam beradi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-15T05:30:00.000Z",
+    "created": "2026-12-15T09:08:03.116Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/15/asia-physical-ai-boom-chatbots",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f4d3e14cdd4d",
+    "slug": "ai-tahlilni-tezlashtirsa-ham-inson-qarorini-sekinlashtirmoqd-f4d3e1",
+    "title": "AI tahlilni tezlashtirsa ham inson qarorini sekinlashtirmoqda",
+    "summary": "Tadqiqotlarga ko'ra, sun'iy intellekt tahlil jarayonlarini tezlashtirgan bo'lsa-da, inson omili qaror qabul qilishni sekinlashtirmoqda. Anthropic hisobotida AI agentlari vaqtining 80 foizida inson javobini kutgani qayd etilgan.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-15T07:31:11.000Z",
+    "created": "2026-12-15T09:08:03.116Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1106992",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "789648c22741",
     "slug": "jeffri-hinton-banklar-faoliyati-izdan-chiqishidan-ogohlantir-789648",
     "title": "Jeffri Hinton banklar faoliyati izdan chiqishidan ogohlantirdi",
