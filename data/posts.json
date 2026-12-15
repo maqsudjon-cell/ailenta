@@ -1,5 +1,75 @@
 [
   {
+    "id": "763f7b94f118",
+    "slug": "openai-superintellektni-inson-nazoratida-saqlash-rejasini-oc-763f7b",
+    "title": "OpenAI superintellektni inson nazoratida saqlash rejasini ochdi",
+    "summary": "OpenAI sun'iy intellekt tadqiqotlarini inson boshqaruvida saqlash rejasini bayon qildi. Tashkilot to'liq rekursiv o'z-o'zini rivojlantirish yo'lidan bormasligini ma'lum qildi.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 35.8,
+    "published": "2026-12-14T12:00:00.000Z",
+    "created": "2026-12-15T00:36:31.282Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5ce07140ec85",
+    "slug": "apple-ios-27-3-tizimida-health-ilovasini-yangiladi-5ce071",
+    "title": "Apple iOS 27.3 tizimida Health ilovasini yangiladi",
+    "summary": "Apple salomatlikka oid ma'lumotlarni tushunishni osonlashtirish uchun sun'iy intellekt tahlillariga ega Health ilovasini taqdim etdi. Mazkur imkoniyat iOS 27.3 yangilanishi orqali chiqarildi.",
+    "tags": [
+      "Apple"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-14T19:00:11.000Z",
+    "created": "2026-12-15T00:36:31.282Z",
+    "coverage": 2,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Verge",
+        "url": "https://theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "dc892b19da2b",
+    "slug": "ai-hujumlari-sabab-mutaxassislar-haftasiga-80-soat-ishlamoqd-dc892b",
+    "title": "AI hujumlari sabab mutaxassislar haftasiga 80 soat ishlamoqda",
+    "summary": "Palo Alto Networks rahbari sun'iy intellekt vositasidagi hujumlar tufayli 300 dan ortiq mutaxassisi haftasiga 80 soat ishlayotganini bildirdi. Uning aytishicha, AI oddiy xakerlarga kam resurs bilan yanada shiddatli harakat qilish imkonini bermoqda.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-14T23:22:46.000Z",
+    "created": "2026-12-15T00:36:31.282Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/14/palo-alto-networks-ceo-nikesh-arora-ai-powered-cyberattacks-hackers-cybersecurity-incident-responders-80-hour-workweeks-genie-out-of-the-bottle",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "26c02a322a42",
     "slug": "talimda-ai-joriy-etish-choralari-tasdiqlandi-26c02a",
     "title": "Ta'limda AI joriy etish choralari tasdiqlandi",
