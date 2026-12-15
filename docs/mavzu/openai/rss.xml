@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/openai/</link>
   <description>&quot;OpenAI&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 15 Dec 2026 19:13:58 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 20:17:04 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/openai/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>OpenAI NGINX zaifligini baholash uchun AI qo'lladi</title>
@@ -26,6 +26,16 @@
     <category>OpenAI</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/chatgpt-qol-harakatidan-yozuvni-aniqladi-0bb12c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/chatgpt-qol-harakatidan-yozuvni-aniqladi-0bb12c.jpg"/>
+  </item>
+  <item>
+    <title>OpenAI texnologiyasi yordamida kodlarni tekshirish tizimi</title>
+    <link>https://ailenta.uz/x/openai-texnologiyasi-yordamida-kodlarni-tekshirish-tizimi-b99873/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/openai-texnologiyasi-yordamida-kodlarni-tekshirish-tizimi-b99873/</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <description>Meesho kompaniyasi GPT-6.1 Sol va Codex SDK asosida kodlarni tekshirish tizimini yaratdi. Ushbu tizim xatolarni aniqlaydi va qo'shimcha tekshiruv talab qiladigan o'zgarishlarni belgilaydi.</description>
+    <category>OpenAI</category>
+    <media:content url="https://ailenta.uz/og/openai-texnologiyasi-yordamida-kodlarni-tekshirish-tizimi-b99873.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/openai-texnologiyasi-yordamida-kodlarni-tekshirish-tizimi-b99873.jpg"/>
   </item>
   <item>
     <title>ChatGPT'da Mac'ni ovoz bilan boshqarish funksiyasi chiqdi</title>
@@ -296,16 +306,6 @@
     <category>OpenAI</category><category>biznes</category>
     <media:content url="https://ailenta.uz/og/openai-sobiq-xodimi-leopold-aschenbrenner-ai-fondi-asoschisi-cce3c0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/openai-sobiq-xodimi-leopold-aschenbrenner-ai-fondi-asoschisi-cce3c0.jpg"/>
-  </item>
-  <item>
-    <title>Leopold Aschenbrennerning AI haqidagi bashoratlari</title>
-    <link>https://ailenta.uz/x/leopold-aschenbrennerning-ai-haqidagi-bashoratlari-88f1db/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/leopold-aschenbrennerning-ai-haqidagi-bashoratlari-88f1db/</guid>
-    <pubDate>Sat, 28 Nov 2026 21:11:15 GMT</pubDate>
-    <description>Sobiq OpenAI tadqiqotchisi Leopold Aschenbrenner sun'iy intellekt kelajagi haqida bir qancha bashoratlarini e'lon qildi. Uning investorlarga yozgan maktubi orqali bu ma'lumotlar oshkor bo'ldi.</description>
-    <category>OpenAI</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/leopold-aschenbrennerning-ai-haqidagi-bashoratlari-88f1db.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/leopold-aschenbrennerning-ai-haqidagi-bashoratlari-88f1db.jpg"/>
   </item>
 </channel>
 </rss>

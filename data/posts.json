@@ -1,5 +1,126 @@
 [
   {
+    "id": "7b39b4319c5f",
+    "slug": "suniy-intellekt-insonni-dangasalikka-olib-kelishi-mumkin-7b39b4",
+    "title": "Sun’iy intellekt insonni dangasalikka olib kelishi mumkin",
+    "summary": "Tadqiqotlarga ko'ra, tayyor ma'lumot va tezkor javoblar olish odati insonning mustaqil fikrlashi, axborotni tahlil qilishi hamda baholash qobiliyatiga salbiy ta'sir ko'rsatishi mumkin.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-15T13:59:07.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/15/cuniy-intellekt-dangasalikka-olib-kelishi-mumkin-tadqiqot-64979",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b998739adf02",
+    "slug": "openai-texnologiyasi-yordamida-kodlarni-tekshirish-tizimi-b99873",
+    "title": "OpenAI texnologiyasi yordamida kodlarni tekshirish tizimi",
+    "summary": "Meesho kompaniyasi GPT-6.1 Sol va Codex SDK asosida kodlarni tekshirish tizimini yaratdi. Ushbu tizim xatolarni aniqlaydi va qo'shimcha tekshiruv talab qiladigan o'zgarishlarni belgilaydi.",
+    "tags": [
+      "OpenAI"
+    ],
+    "importance": 2,
+    "score": 36,
+    "published": "2026-12-15T08:00:00.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a56085a0af40",
+    "slug": "anthropic-rahbari-time-jurnali-talqiniga-kora-yil-odami-bold-a56085",
+    "title": "Anthropic rahbari Time jurnali talqiniga ko'ra yil odami bo'ldi",
+    "summary": "Anthropic kompaniyasi rahbari Dario Amodei Time jurnali tomonidan yil odami deb topildi. U biznes qarorlarini muhokama qilish uchun o'zining uy hayvoni bo'lgan otdan maslahat olishi haqida aytib o'tdi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-15T16:00:52.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d149a06fee2f",
+    "slug": "bbc-news-karan-johar-bilan-intervyu-uyushtirdi-d149a0",
+    "title": "BBC News Karan Johar bilan intervyu uyushtirdi",
+    "summary": "Rejissyor va produser Karan Johar BBC muxbiri bilan suhbatda ijodiy faoliyati, shaxsiy hayoti va sun'iy intellekt mavzulari haqida gapirdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-15T10:00:20.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "73073c010c88",
+    "slug": "donald-tramp-kichikning-rafiqasi-bettina-tramp-haqida-73073c",
+    "title": "Donald Tramp kichikning rafiqasi Bettina Tramp haqida",
+    "summary": "Bettina Tramp badavlat oiladan chiqqan bo'lib, model va influenser sifatida tanilgan. U Donald Tramp kichik bilan turmush qurgan.",
+    "tags": [],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-15T18:49:22.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/who-is-bettina-trump-donald-trump-jr-wife-2026-9",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44c2072e5b1c",
+    "slug": "texnologiya-sohasini-tark-etib-fransiyada-qandolatchilikni-o-44c207",
+    "title": "Texnologiya sohasini tark etib, Fransiyada qandolatchilikni o'rgandi",
+    "summary": "Mutaxassis texnologiya sohasidagi faoliyatini to'xtatib, Fransiya qishlog'iga qandolatchilikni o'rganish uchun ko'chib o'tdi. U avvalgi maoshini sog'inganini, biroq qaroridan afsuslanmasligini aytdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-15T15:59:44.000Z",
+    "created": "2026-12-15T20:02:12.385Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/quit-corporate-america-moved-france-pastry-school-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4474ad40f155",
     "slug": "openai-nginx-zaifligini-baholash-uchun-ai-qolladi-4474ad",
     "title": "OpenAI NGINX zaifligini baholash uchun AI qo'lladi",
