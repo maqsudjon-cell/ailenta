@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://ailenta.uz/x/ai-yuzlab-ilmiy-maqolalardagi-xatolarni-aniqladi-cd6920/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:06:08.000Z</news:publication_date>
+      <news:title>AI yuzlab ilmiy maqolalardagi xatolarni aniqladi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://ailenta.uz/x/nankinda-xitoy-va-markaziy-osiyo-platformasi-ochildi-8ec451/</loc>
     <news:news>
       <news:publication>
@@ -1099,28 +1110,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T18:20:47.000Z</news:publication_date>
       <news:title>Jason White asari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://ailenta.uz/x/raimondo-lutnick-xitoyga-ai-poygasida-imkon-berganini-aytdi-eb27be/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AI Lenta</news:name>
-        <news:language>uz</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:48:54.000Z</news:publication_date>
-      <news:title>Raimondo Lutnick Xitoyga AI poygasida imkon berganini aytdi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://ailenta.uz/x/aqsh-va-xitoy-ortasidagi-ai-muzokaralari-toxtab-qoldi-c29bff/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AI Lenta</news:name>
-        <news:language>uz</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T17:30:01.000Z</news:publication_date>
-      <news:title>AQSh va Xitoy o'rtasidagi AI muzokaralari to'xtab qoldi</news:title>
     </news:news>
   </url>
 </urlset>
