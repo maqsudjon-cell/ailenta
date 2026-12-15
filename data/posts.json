@@ -1,5 +1,115 @@
 [
   {
+    "id": "4474ad40f155",
+    "slug": "openai-nginx-zaifligini-baholash-uchun-ai-qolladi-4474ad",
+    "title": "OpenAI NGINX zaifligini baholash uchun AI qo'lladi",
+    "summary": "OpenAI kompaniyasi NGINX HTTP/2 zaifligini baholash uchun GPT-6 Cyber modellaridan foydalandi. Natijada ba'zi kamchiliklar ilgari o'ylanganidan ko'ra ko'proq xavfli bo'lishi mumkinligi aniqlandi.",
+    "tags": [
+      "OpenAI",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 36,
+    "published": "2026-12-15T18:00:00.000Z",
+    "created": "2026-12-15T19:02:23.341Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ba08dc914edb",
+    "slug": "aqsh-cheklovlari-oracle-daromadiga-tasir-qildi-ba08dc",
+    "title": "AQSh cheklovlari Oracle daromadiga ta'sir qildi",
+    "summary": "AQShning chiplarga qo'ygan cheklovlari sababli Oracle bulutli AI daromadi chorak davomida 26 milliard dollarga kamaydi. Kompaniya bekor qilingan shartnomalar o'rni to'ldirilganini bildirdi.",
+    "tags": [
+      "chiplar",
+      "bulut"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-15T18:38:00.000Z",
+    "created": "2026-12-15T19:02:23.341Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7d33fe5b4ae4",
+    "slug": "ai-sohasidagi-investitsiyalar-retsessiya-xavfini-oshirdi-7d33fe",
+    "title": "AI sohasidagi investitsiyalar retsessiya xavfini oshirdi",
+    "summary": "J.P. Morgan tahlilchisining ogohlantirishicha, tarixdagi 12 ta retsessiyaning 11 tasi sarmoyalar keskin oshganidan so'ng yuz bergan. Goldman Sachs esa retsessiya ehtimolini 20 foizgacha oshirdi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-15T16:53:10.000Z",
+    "created": "2026-12-15T19:02:23.341Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cdcff47c3ccd",
+    "slug": "ai-mehnat-bozorida-yoshlar-imkoniyatini-cheklamoqda-cdcff4",
+    "title": "AI mehnat bozorida yoshlar imkoniyatini cheklamoqda",
+    "summary": "Sun'iy intellekt agentlari rivojlanishi sababli yoshlar mehnat bozoridan siqib chiqarilmoqda. Ekspertlar kelajakda kompaniyalar deyarli xodim yollamasdan ishlashi mumkinligidan xavotirda.",
+    "tags": [
+      "mehnat bozori",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 17.9,
+    "published": "2026-12-14T18:13:09.000Z",
+    "created": "2026-12-15T19:02:23.341Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0bb12ca0249b",
+    "slug": "chatgpt-qol-harakatidan-yozuvni-aniqladi-0bb12c",
+    "title": "ChatGPT qo'l harakatidan yozuvni aniqladi",
+    "summary": "GPT-6.3 Astra modeli matn ko'rinmagan videoda qo'l harakatlari orqali yozilgan so'zni aniqladi. Tahlil jarayoni 10 daqiqadan ortiq vaqt oldi.",
+    "tags": [
+      "OpenAI",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 17,
+    "published": "2026-12-15T16:20:49.000Z",
+    "created": "2026-12-15T19:02:23.341Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1120488",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "cd692091a310",
     "slug": "ai-yuzlab-ilmiy-maqolalardagi-xatolarni-aniqladi-cd6920",
     "title": "AI yuzlab ilmiy maqolalardagi xatolarni aniqladi",
