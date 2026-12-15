@@ -1,5 +1,134 @@
 [
   {
+    "id": "af5543ec5a27",
+    "slug": "migratsiya-agentligi-boomi-construction-bilan-muzokara-otkaz-af5543",
+    "title": "Migratsiya agentligi Boomi Construction bilan muzokara o'tkazdi",
+    "summary": "Migratsiya agentligi Janubiy Koreyaning Boomi Construction kompaniyasi bilan Urganch aeroporti qurilishiga 500 nafargacha ishchini jalb etish masalasini muhokama qildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 44,
+    "published": "2026-12-15T10:30:00.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/migratsiya-agentligi-boomi-construction-bilan-500-nafar-i%C5%9F%C3%A7ini-i%C5%9Fga-jalb-eti%C5%9F-masalasini-muhokama-qildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c6cfe6f22aa0",
+    "slug": "markaziy-bank-click-ilovasida-yangi-tolov-usullarini-sinashg-c6cfe6",
+    "title": "Markaziy bank Click ilovasida yangi to'lov usullarini sinashga ruxsat berdi",
+    "summary": "Markaziy bank Click ilovasida Visa, Mastercard, Apple Pay va Google Pay orqali to'lovlarni sinovdan o'tkazishga ruxsat berdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 41,
+    "published": "2026-12-15T09:40:00.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/markaziy-bank-click-ilovasida-yangi-t%C3%B6lov-usullarini-sina%C5%9Fga-ruxsat-berdi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44b5fa022989",
+    "slug": "googlening-yangi-modeli-suratdagi-kiyimni-yechishga-imkon-be-44b5fa",
+    "title": "Google'ning yangi modeli suratdagi kiyimni yechishga imkon berdi",
+    "summary": "Wired nashrining yozishicha, Google'ning Nano Banana 3 modeli foydalanuvchiga hech qanday so'rov kiritmasdan turib, suratdagi kiyimlarni osongina olib tashlash imkonini berdi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-15T10:00:00.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6d16a4bfb275",
+    "slug": "bosh-vazir-xavfli-suniy-intellekt-hodisasidan-ogohlantirdi-6d16a4",
+    "title": "Bosh vazir xavfli sun'iy intellekt hodisasidan ogohlantirdi",
+    "summary": "Bosh vazir Endi Bernxem Mayamidagi G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng xavfli hodisalar bir necha hafta ichida yuzaga kelishi mumkinligini bildirdi.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-15T10:49:58.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3a4394733c63",
+    "slug": "box-rahbari-ijodiy-sanoatda-yirik-ozgarishlar-bolishini-taxm-3a4394",
+    "title": "Box rahbari ijodiy sanoatda yirik o'zgarishlar bo'lishini taxmin qildi",
+    "summary": "Box bosh direktori Aaron Levie sun'iy intellekt yangi kontent ishlab chiqarish xarajatlarini kamaytirishi sababli ijodiy sohalarda ulkan o'zgarishlar yuz berishini yozdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-15T10:11:01.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/box-ceo-aaron-levie-how-ai-disrupts-creative-industries-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4f24c56bac64",
+    "slug": "cloudflare-rahbari-banklar-xavfsizlik-muammolariga-duch-kela-4f24c5",
+    "title": "Cloudflare rahbari banklar xavfsizlik muammolariga duch kelayotganini aytdi",
+    "summary": "Sun'iy intellekt onlayn xavfsizlik borasida yangi xavotirlarni keltirib chiqarmoqda. Cloudflare bosh direktori banklar xavfsizlik kamchiliklari sababli doimiy qiyinchiliklarga duch kelayotganini bildirdi.",
+    "tags": [
+      "biznes",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-15T06:29:44.000Z",
+    "created": "2026-12-15T11:05:32.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/cloudflare-ceo-matthew-prince-banks-y2k-cybersecurity-ai-safety-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e86d9f56da52",
     "slug": "ai-tizimlari-retro-oyinlar-sabab-chalqishi-aniqlandi-e86d9f",
     "title": "AI tizimlari retro o'yinlar sabab chalqishi aniqlandi",
