@@ -1,5 +1,49 @@
 [
   {
+    "id": "cfde85d19a3d",
+    "slug": "qonunchilar-xitoy-aloqalari-haqida-soradi-cfde85",
+    "title": "Qonunchilar Xitoy aloqalari haqida so'radi",
+    "summary": "AQSh Kongressi vakillari sun'iy intellektni o'qitish ma'lumotlari bilan shug'ullanuvchi kompaniyalarning Xitoydagi mijozlari haqidagi hisobotlar to'g'riligini tekshirishni talab qildi. Qonunchilar ushbu masalaga oydinlik kiritishni so'ramoqda.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-14T17:32:56.000Z",
+    "created": "2026-12-15T03:07:56.488Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/congress-letter-ai-training-data-chinese-companies-gottheimer-fong-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "375bba7ee0e5",
+    "slug": "oracle-2030-yilgacha-mablag-bilan-taminlangan-375bba",
+    "title": "Oracle 2030-yilgacha mablag' bilan ta'minlangan",
+    "summary": "Oracle rahbariyati kompaniya sun'iy intellekt infratuzilmasini kengaytirish uchun 2030-yilgacha to'liq moliyalashtirilganini bildirdi. Shunga qaramay, qolgan majburiyatlar xarajatlar va daromadlar orasidagi farqni ko'rsatmoqda.",
+    "tags": [
+      "biznes",
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-15T00:46:47.000Z",
+    "created": "2026-12-15T03:07:56.488Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "763f7b94f118",
     "slug": "openai-superintellektni-inson-nazoratida-saqlash-rejasini-oc-763f7b",
     "title": "OpenAI superintellektni inson nazoratida saqlash rejasini ochdi",
