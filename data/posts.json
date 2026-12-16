@@ -1,5 +1,49 @@
 [
   {
+    "id": "f1493e6138c5",
+    "slug": "aqshda-ai-markazlari-yangi-gaz-stansiyalarini-talab-qilmoqda-f1493e",
+    "title": "AQShda AI markazlari yangi gaz stansiyalarini talab qilmoqda",
+    "summary": "Yangi tahlilga ko'ra, AQShda AI ma'lumotlar markazlari uchun kamida 130 ta yangi gaz elektr stansiyasi rejalashtirilgan. Ushbu loyihalar yiliga 864 million tonna issiqxona gazlari chiqarishi mumkin.",
+    "tags": [
+      "iqtisod",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 29,
+    "published": "2026-12-16T11:01:36.000Z",
+    "created": "2026-12-16T12:12:43.273Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "58c0577ea05e",
+    "slug": "openai-kompyuterlarni-ovoz-bilan-boshqarishni-yolga-qoydi-58c057",
+    "title": "OpenAI kompyuterlarni ovoz bilan boshqarishni yo'lga qo'ydi",
+    "summary": "OpenAI kompaniyasining Skydive loyihasi foydalanuvchilarga kompyuterlarni ovozli buyruqlar orqali boshqarish imkonini beradi. Ushbu imkoniyat Apple qurilmalari uchun raqobat yaratishi mumkin.",
+    "tags": [
+      "OpenAI",
+      "Apple"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-16T11:43:47.000Z",
+    "created": "2026-12-16T12:12:43.273Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/openai-skydive-iphone-apple-audio-ai-bi-today-newseltter-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bab42aca1526",
     "slug": "deutsche-telekom-qongiroqlar-uchun-ai-tarjimonini-yaratdi-bab42a",
     "title": "Deutsche Telekom qo'ng'iroqlar uchun AI tarjimonini yaratdi",
