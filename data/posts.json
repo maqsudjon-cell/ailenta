@@ -1,5 +1,70 @@
 [
   {
+    "id": "23848e68bd80",
+    "slug": "rossiya-urushga-odamlarni-jalb-qilishda-ai-islatdi-23848e",
+    "title": "Rossiya urushga odamlarni jalb qilishda AI islatdi",
+    "summary": "Rossiya xorijliklarni urushga yollash uchun Claude yordamida mobil ilova yaratdi. Nomzodlar ijtimoiy tarmoqlar orqali qidirilib, ularga soxta ishlar taklif qilindi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-16T05:45:07.000Z",
+    "created": "2026-12-16T06:01:37.509Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8ee5144ad9cf",
+    "slug": "alibaba-ochiq-ogirlikli-qwenpaw-data-2-0-tizimini-chiqardi-8ee514",
+    "title": "Alibaba ochiq og'irlikli QwenPaw-Data 2.0 tizimini chiqardi",
+    "summary": "Alibaba kompaniyasi korporativ tahlil uchun mo'ljallangan QwenPaw-Data 2.0 agentlik ma'lumotlar tizimini taqdim etdi. Yangi dastur so'rovlarni tahlil qilib, hisobotlar tayyorlaydi.",
+    "tags": [
+      "Alibaba",
+      "bulut"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-16T02:02:12.000Z",
+    "created": "2026-12-16T06:01:37.510Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/alibaba-open-sources-qwenpaw-data-2-0-enterprise-analytics-agent",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8a96b497f15c",
+    "slug": "korea-investment-management-fondi-aiga-sarmoya-kiritdi-8a96b4",
+    "title": "Korea Investment Management fondi AI'ga sarmoya kiritdi",
+    "summary": "Korea Investment Management ETF fondi sun'iy intellekt modellari va infratuzilmasiga sarmoya kiritishini e'lon qildi. Kompaniya turli texnologik yo'nalishlarni moliyalashtiradi.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-16T04:57:00.000Z",
+    "created": "2026-12-16T06:01:37.510Z",
+    "coverage": 1,
+    "source": {
+      "name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2o0WHBXblF2UWR6UE83dUtISnlqaFdqcWdJWVpCbmIwaHE2Y3FKNW9JX201bWxTcm1TOU0wOXJ5eGRpTkVFN3BLSEVCSXVKNFpWNmpwbzBnYnZMaWRVdTRsWGtBZE5PdnhIUEZ2OVZ0Q3N6NjNKSndwNHlIUlZRSNIBlAFBVV95cUxPQnVNX2hxWW5MUnhnRmdYMFctc1N5amlzOWN2UXkyS1Jwai13S25tc1RqQnFYUHRZVmFobGY5X2FWa3ZIOF9vUmoxbUZ0cEVuMzhEbnoyVldWNEtXWV9kdHVZSVZBWndReE1wN0VIQjk3WXhCbEJoaDdzUVNwM3BYUUVWdUFQOE9pemx5QnBaMnpVb3NM",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "217c5d76633a",
     "slug": "tramp-xalqaro-ai-cheklovlarini-rad-etdi-217c5d",
     "title": "Tramp xalqaro AI cheklovlarini rad etdi",
