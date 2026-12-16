@@ -1,5 +1,104 @@
 [
   {
+    "id": "217c5d76633a",
+    "slug": "tramp-xalqaro-ai-cheklovlarini-rad-etdi-217c5d",
+    "title": "Tramp xalqaro AI cheklovlarini rad etdi",
+    "summary": "AQSh rasmiylari sun'iy intellekt xavfsizligi bo'yicha xalqaro bitimlarga e'tiroz bildirdi. Shuningdek, Buyuk Britaniya boshchiligidagi bu boradagi kelishuvlar faqat ixtiyoriy bo'lishi ta'kidlandi.",
+    "tags": [],
+    "importance": 4,
+    "score": 23,
+    "published": "2026-12-15T21:42:25.000Z",
+    "created": "2026-12-16T05:02:02.910Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8eede743c885",
+    "slug": "bytedance-yirik-serverlar-xarid-qildi-8eede7",
+    "title": "ByteDance yirik serverlar xarid qildi",
+    "summary": "Xitoyning Inspur kompaniyasi bilan bog'liq tarmoqlar ByteDance'ga kamida 4 milliard dollarlik server texnologiyalarini yetkazib berdi. Ushbu ta'minot Vashington tomonidan taqiqlovchi choralar kiritilgandan keyin amalga oshirildi.",
+    "tags": [
+      "ByteDance"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-16T04:25:00.000Z",
+    "created": "2026-12-16T05:02:02.910Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261215/p57",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "45fba608bde2",
+    "slug": "google-yangi-musiqiy-modelining-tuzilishini-korsatdi-45fba6",
+    "title": "Google yangi musiqiy modelining tuzilishini ko'rsatdi",
+    "summary": "Google o'zining musiqa yaratishga mo'ljallangan Lyria 4 modelini taqdim etdi. Ushbu versiya qo'shiq yaratishdan oldin uning tuzilishini, jumladan, vaqt tamg'alari va cholg'u asboblarini oldindan belgilab beradi.",
+    "tags": [
+      "Google"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-15T18:12:17.000Z",
+    "created": "2026-12-16T05:02:02.910Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2ee2dda6dedb",
+    "slug": "lutnick-xitoyga-ai-chiplari-eksporti-cheklovlarini-yumshatdi-2ee2dd",
+    "title": "Lutnick Xitoyga AI chiplari eksporti cheklovlarini yumshatdi",
+    "summary": "Sobiq amaldor Gina Raimondo xabar qilishicha, Lutnick Xitoyga sun'iy intellekt chiplari eksportiga qarshi o'rnatilgan xavfsizlik choralarini bekor qilgan. Bu holat AQShning texnologik nazoratiga ta'sir ko'rsatishi mumkin.",
+    "tags": [],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-15T23:40:49.000Z",
+    "created": "2026-12-16T05:02:02.910Z",
+    "coverage": 1,
+    "source": {
+      "name": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaS0talIwT1lkaktsdTJNMC1uSDdERXF6ZWFlbTkzWnNDcnBQeHpfYkloa0c1TWJoVVhQS3ZWZFpuZlZuWGJlZFVXSnRzTkdhVDZpTjZmSkM2d0RIUERmTk1XSW5uWGNDeW5CWWpkY3htVEJZaUx0VjBmZmxyUFNyVUg2S2dGV0Y3c2lfT2RMU1VxMHY4bk9qLUFLSHRfYk1WUmRqenY2cTFheTBLcXVRT1ZB",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d0f6dfbece68",
+    "slug": "suniy-intellekt-shifrlash-tizimidan-xato-topdi-d0f6df",
+    "title": "Sun'iy intellekt shifrlash tizimidan xato topdi",
+    "summary": "Sun'iy intellekt ma'lumotlarni shifrlash usulida jiddiy kamchilikni aniqladi. Mutaxassislar ushbu zaiflik o'rnini bosuvchi yangi himoya tizimlarini yaratish ustida ish boshladi.",
+    "tags": [],
+    "importance": 4,
+    "score": 7,
+    "published": "2026-12-15T21:49:25.000Z",
+    "created": "2026-12-16T05:02:02.910Z",
+    "coverage": 1,
+    "source": {
+      "name": "Observer",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0QwWHRtQkt1Rmd2QnV4djFSTm11RWZ2MW9YNkd5T2pNS3VWTjZNV2NFZXVvSW1nd3lsVHdsTVdRZkYxZGtZRXMtckc3bzlDUy1BeFZrUFczR1RKQk5tUllJRHE2YUk1Q1M4VWdvMkg4ZlFDSDRqR2dxQ0FiaS1BVy1HSVJJZTQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "27b7def14c07",
     "slug": "olimlar-ai-modellarining-ijodiy-fikrlashini-sinab-kordi-27b7de",
     "title": "Olimlar AI modellarining ijodiy fikrlashini sinab ko'rdi",
