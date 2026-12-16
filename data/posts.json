@@ -1,5 +1,54 @@
 [
   {
+    "id": "f5e5dda5e5ef",
+    "slug": "allstate-suniy-intellekt-xurujiga-uchraganini-bildirdi-f5e5dd",
+    "title": "Allstate sun'iy intellekt xurujiga uchraganini bildirdi",
+    "summary": "Allstate sug'urta kompaniyasi o'tgan oyda sodir bo'lgan nosozliklar ortidan tizimlarga kirishni to'xtatdi. Kompaniya bu holatni sun'iy intellekt yordamida amalga oshirilgan kiberhujum bilan bog'ladi.",
+    "tags": [
+      "biznes",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-16T13:47:49.000Z",
+    "created": "2026-12-16T16:02:39.384Z",
+    "coverage": 2,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/16/2026/companies-adjust-to-a-reality-of-tech-outages-and-cyberattacks",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Business Insider",
+        "url": "https://businessinsider.com/allstate-insurance-ai-cyberattacks-service-tech-outages-2026-12"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "ce8d9f5f5e45",
+    "slug": "xi-jinping-g20-sammitida-xitoyning-ai-tuzilmasiga-taklif-qil-ce8d9f",
+    "title": "Xi Jinping G20 sammitida Xitoyning AI tuzilmasiga taklif qildi",
+    "summary": "G20 sammitida Si Jinping AQSh ittifoqchilarini Xitoyning sun'iy intellekt tashkilotiga qo'shilishga chaqirdi. Manbalarga ko'ra, Yevropa Ittifoqi va Buyuk Britaniya Xitoy bilan xavfsizlik masalalarida hamkorlik qilishga intilmoqda.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-16T14:19:43.000Z",
+    "created": "2026-12-16T16:02:39.384Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261216/p36",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9c88a1b38dbf",
     "slug": "aqshda-ai-uchun-yangi-nazorat-agentligi-taklif-qilindi-9c88a1",
     "title": "AQShda AI uchun yangi nazorat agentligi taklif qilindi",
