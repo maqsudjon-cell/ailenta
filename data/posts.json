@@ -1,5 +1,27 @@
 [
   {
+    "id": "affd1e53b565",
+    "slug": "commaai-openpilot-1-0-avtopilot-tizimini-chiqardi-affd1e",
+    "title": "CommaAI openpilot 1.0 avtopilot tizimini chiqardi",
+    "summary": "CommaAI haydovchiga yordam beruvchi ochiq openpilot 1.0 tizimini e’lon qildi. Unda harakat traektoriyasi, tezlanish va tormozlanish jarayonlari uchun yagona neyrotarmoq javob beradi. Ushbu reliz tizimning ilk alfa-versiyasi chiqqanidan o‘n yil o‘tib taqdim etildi.",
+    "tags": [
+      "ochiq model",
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-16T02:57:30.000Z",
+    "created": "2026-12-16T03:05:39.160Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1120618",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6e041aacb596",
     "slug": "allstate-sugurta-giganti-kiberhujumga-uchradi-6e041a",
     "title": "Allstate sug'urta giganti kiberhujumga uchradi",

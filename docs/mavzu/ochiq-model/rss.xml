@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 16 Dec 2026 02:10:03 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 03:20:27 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>CommaAI openpilot 1.0 avtopilot tizimini chiqardi</title>
+    <link>https://ailenta.uz/x/commaai-openpilot-1-0-avtopilot-tizimini-chiqardi-affd1e/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/commaai-openpilot-1-0-avtopilot-tizimini-chiqardi-affd1e/</guid>
+    <pubDate>Wed, 16 Dec 2026 02:57:30 GMT</pubDate>
+    <description>CommaAI haydovchiga yordam beruvchi ochiq openpilot 1.0 tizimini e’lon qildi. Unda harakat traektoriyasi, tezlanish va tormozlanish jarayonlari uchun yagona neyrotarmoq javob beradi. Ushbu reliz tizimning ilk alfa-versiyasi chiqqanidan o‘n yil o‘tib taqdim etildi.</description>
+    <category>ochiq model</category><category>robototexnika</category>
+    <media:content url="https://ailenta.uz/og/commaai-openpilot-1-0-avtopilot-tizimini-chiqardi-affd1e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/commaai-openpilot-1-0-avtopilot-tizimini-chiqardi-affd1e.jpg"/>
+  </item>
   <item>
     <title>DeepSeek-v4.1-Flash-1214 og'irliklari chiqarildi</title>
     <link>https://ailenta.uz/x/deepseek-v4-1-flash-1214-ogirliklari-chiqarildi-cf9e7f/</link>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/cheklovsiz-ai-chatbotlar-internetni-toldirmoqda-12db1b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/cheklovsiz-ai-chatbotlar-internetni-toldirmoqda-12db1b.jpg"/>
-  </item>
-  <item>
-    <title>ModelBest smartfonlar uchun 35B MoE modelini taqdim etdi</title>
-    <link>https://ailenta.uz/x/modelbest-smartfonlar-uchun-35b-moe-modelini-taqdim-etdi-2f32e1/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/modelbest-smartfonlar-uchun-35b-moe-modelini-taqdim-etdi-2f32e1/</guid>
-    <pubDate>Tue, 10 Nov 2026 01:57:27 GMT</pubDate>
-    <description>ModelBest kompaniyasi LES usulini e'lon qildi, u smartfonlarda 35B MoE modelini soniyasiga 20 token tezlikda ishga tushirish imkonini beradi. Tizim kodi ochiq manba sifatida taqdim etildi.</description>
-    <category>tadqiqot</category><category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/modelbest-smartfonlar-uchun-35b-moe-modelini-taqdim-etdi-2f32e1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/modelbest-smartfonlar-uchun-35b-moe-modelini-taqdim-etdi-2f32e1.jpg"/>
   </item>
 </channel>
 </rss>
