@@ -1,39 +1,61 @@
 [
   {
-    "id": "f1493e6138c5",
-    "slug": "aqshda-ai-markazlari-yangi-gaz-stansiyalarini-talab-qilmoqda-f1493e",
-    "title": "AQShda AI markazlari yangi gaz stansiyalarini talab qilmoqda",
-    "summary": "Yangi tahlilga ko'ra, AQShda AI ma'lumotlar markazlari uchun kamida 130 ta yangi gaz elektr stansiyasi rejalashtirilgan. Ushbu loyihalar yiliga 864 million tonna issiqxona gazlari chiqarishi mumkin.",
+    "id": "ec9656834597",
+    "slug": "ai-kompyuter-tomografiyasi-hisobotlarida-xatolik-qilmoqda-ec9656",
+    "title": "AI kompyuter tomografiyasi hisobotlarida xatolik qilmoqda",
+    "summary": "Radiologlarni o'qitishni to'xtatish haqidagi chaqiriqlardan 10 yil o'tib, AI to'liq KT hisobotlarining 81-93 foizida xatolikka yo'l qo'ymoqda. U murakkab tibbiy xulosalarni tayyorlashda kutilgan natijani bermayapti.",
     "tags": [
-      "iqtisod",
+      "tibbiyot",
       "tadqiqot"
     ],
     "importance": 3,
-    "score": 29,
-    "published": "2026-12-16T11:01:36.000Z",
-    "created": "2026-12-16T12:12:43.273Z",
+    "score": 26,
+    "published": "2026-12-16T11:02:32.000Z",
+    "created": "2026-12-16T12:40:33.888Z",
     "coverage": 1,
     "source": {
-      "name": "The Guardian",
-      "url": "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "name": "Hacker News",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "indirect": false
     },
     "also": [],
     "model": "gemini"
   },
   {
+    "id": "93b50cab42ec",
+    "slug": "tortta-shtat-prokurori-ai-kompaniyalarini-sudga-berdi-93b50c",
+    "title": "To'rtta shtat prokurori AI kompaniyalarini sudga berdi",
+    "summary": "AQShning to'rtta shtat bosh prokurori yetakchi sun'iy intellekt kompaniyalariga qarshi sud da'vosi qo'zg'atdi. Da'voga texnologiyalarning xavfsizligi bo'yicha paydo bo'lgan xavotirlar sabab bo'lgan.",
+    "tags": [
+      "sud",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-16T12:25:32.000Z",
+    "created": "2026-12-16T12:40:33.888Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "58c0577ea05e",
-    "slug": "openai-kompyuterlarni-ovoz-bilan-boshqarishni-yolga-qoydi-58c057",
-    "title": "OpenAI kompyuterlarni ovoz bilan boshqarishni yo'lga qo'ydi",
-    "summary": "OpenAI kompaniyasining Skydive loyihasi foydalanuvchilarga kompyuterlarni ovozli buyruqlar orqali boshqarish imkonini beradi. Ushbu imkoniyat Apple qurilmalari uchun raqobat yaratishi mumkin.",
+    "slug": "openai-ovoz-bilan-boshqariluvchi-skydiveni-taqdim-etdi-58c057",
+    "title": "OpenAI ovoz bilan boshqariluvchi Skydive'ni taqdim etdi",
+    "summary": "OpenAI kompaniyasi foydalanuvchilarga kompyuterni ovozli buyruqlar orqali boshqarish imkonini beruvchi Skydive vositasini taqdim etdi. Ushbu texnologiya foydalanuvchilarning kompyuter bilan o'zaro ta'sirini o'zgartirishi kutilmoqda.",
     "tags": [
       "OpenAI",
-      "Apple"
+      "agentlar"
     ],
-    "importance": 3,
+    "importance": 4,
     "score": 15,
     "published": "2026-12-16T11:43:47.000Z",
-    "created": "2026-12-16T12:12:43.273Z",
+    "created": "2026-12-16T12:40:33.888Z",
     "coverage": 1,
     "source": {
       "name": "Business Insider",
