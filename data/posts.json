@@ -1,5 +1,90 @@
 [
   {
+    "id": "27b7def14c07",
+    "slug": "olimlar-ai-modellarining-ijodiy-fikrlashini-sinab-kordi-27b7de",
+    "title": "Olimlar AI modellarining ijodiy fikrlashini sinab ko'rdi",
+    "summary": "Tadqiqotchilar sunʼiy intellekt modellarining ijodiy fikrlash qobiliyatini tekshirish uchun ularga toʻqima olamlar haqidagi maʼlumotlarni taqdim etdi. Sinov natijalari modellarning yangi sharoitlarga moslashishini koʻrsatdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 16.7,
+    "published": "2026-12-16T01:02:34.000Z",
+    "created": "2026-12-16T04:01:18.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5762eba7da0e",
+    "slug": "odamlarni-klonlash-ehtimoli-muhokama-qilindi-5762eb",
+    "title": "Odamlarni klonlash ehtimoli muhokama qilindi",
+    "summary": "Mutaxassislar odamlarni nusxalash yoki klonlash texnologiyalari qanchalik yaqin ekanligini muhokama qilishdi. Bu boradagi xavotirlar va texnik imkoniyatlar ilmiy doiralarda qizgʻin bahslarga sabab boʻlmoqda.",
+    "tags": [
+      "tibbiyot",
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 14.2,
+    "published": "2026-12-14T18:07:49.000Z",
+    "created": "2026-12-16T04:01:18.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "80a99c48004f",
+    "slug": "sandflow-3d-obyektlar-yaratuvchi-mahalliy-modellarni-chiqard-80a99c",
+    "title": "Sandflow 3D obyektlar yaratuvchi mahalliy modellarni chiqardi",
+    "summary": "Sandflow dasturchilari Qwen 3.5 asosida ishlovchi Dust modellar oilasini taqdim etdi. Neyrotarmoqlar matnli tavsif yoki rasmlar asosida Python kodi yozib, 3D obyektlarni yigʻadi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-16T03:31:54.000Z",
+    "created": "2026-12-16T04:01:18.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1120620",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "44de9cd53218",
+    "slug": "kompyuterlarni-skanerlovchi-ochiq-loyiha-ish-boshladi-44de9c",
+    "title": "Kompyuterlarni skanerlovchi ochiq loyiha ish boshladi",
+    "summary": "All-uncensored-ai nomli ochiq loyiha shaxsiy kompyuterlarni skanerlab, mos keladigan senzurasiz neyrotarmoqni oʻrnatishni taklif qiladi. Vosita Python tilida yozilgan va MIT litsenziyasi asosida tarqatiladi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-16T02:25:58.000Z",
+    "created": "2026-12-16T04:01:18.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1120244",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "59699476541f",
     "slug": "tramp-mamuriyati-mudofaa-uchun-50-milliard-dollar-soradi-596994",
     "title": "Tramp ma'muriyati mudofaa uchun 50 milliard dollar so'radi",

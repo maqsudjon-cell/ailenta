@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/chiplar/</link>
   <description>&quot;chiplar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 16 Dec 2026 03:50:30 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 04:12:53 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/chiplar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sandflow 3D obyektlar yaratuvchi mahalliy modellarni chiqardi</title>
+    <link>https://ailenta.uz/x/sandflow-3d-obyektlar-yaratuvchi-mahalliy-modellarni-chiqard-80a99c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/sandflow-3d-obyektlar-yaratuvchi-mahalliy-modellarni-chiqard-80a99c/</guid>
+    <pubDate>Wed, 16 Dec 2026 03:31:54 GMT</pubDate>
+    <description>Sandflow dasturchilari Qwen 3.5 asosida ishlovchi Dust modellar oilasini taqdim etdi. Neyrotarmoqlar matnli tavsif yoki rasmlar asosida Python kodi yozib, 3D obyektlarni yigʻadi.</description>
+    <category>chiplar</category>
+    <media:content url="https://ailenta.uz/og/sandflow-3d-obyektlar-yaratuvchi-mahalliy-modellarni-chiqard-80a99c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/sandflow-3d-obyektlar-yaratuvchi-mahalliy-modellarni-chiqard-80a99c.jpg"/>
+  </item>
   <item>
     <title>AQSh cheklovlari Oracle daromadiga ta'sir qildi</title>
     <link>https://ailenta.uz/x/aqsh-cheklovlari-oracle-daromadiga-tasir-qildi-ba08dc/</link>
@@ -296,16 +306,6 @@
     <category>chiplar</category><category>sud</category>
     <media:content url="https://ailenta.uz/og/aqshda-uch-kishi-chip-kontrabandasida-ayblandi-46e451.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/aqshda-uch-kishi-chip-kontrabandasida-ayblandi-46e451.jpg"/>
-  </item>
-  <item>
-    <title>Sharqiy Osiyo eksporti AI sababli keskin oshdi</title>
-    <link>https://ailenta.uz/x/sharqiy-osiyo-eksporti-ai-sababli-keskin-oshdi-6a7e94/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/sharqiy-osiyo-eksporti-ai-sababli-keskin-oshdi-6a7e94/</guid>
-    <pubDate>Tue, 08 Dec 2026 12:14:34 GMT</pubDate>
-    <description>Xitoyning eksport hajmi o'tgan oyda o'tgan yilga nisbatan deyarli uchdan bir qismga o'sdi. Ushbu ko'tarilishga yarimotkazgichlar va ma'lumotlar markazi serverlarini yetkazib berish sabab bo'ldi.</description>
-    <category>iqtisod</category><category>chiplar</category>
-    <media:content url="https://ailenta.uz/og/sharqiy-osiyo-eksporti-ai-sababli-keskin-oshdi-6a7e94.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/sharqiy-osiyo-eksporti-ai-sababli-keskin-oshdi-6a7e94.jpg"/>
   </item>
 </channel>
 </rss>
