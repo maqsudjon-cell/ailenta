@@ -1,5 +1,71 @@
 [
   {
+    "id": "ea21bc895506",
+    "slug": "plaid-ai-gigantlariga-moliya-malumotlarini-taqdim-etmoqda-ea21bc",
+    "title": "Plaid AI gigantlariga moliya ma'lumotlarini taqdim etmoqda",
+    "summary": "Plaid fintech kompaniyasi OpenAI, Anthropic, Meta va Google kabi AI gigantlari bilan hamkorlik qilmoqda. Kompaniya ularga o'z moliya ma'lumotlari tarmog'idan foydalanish imkonini bermoqda.",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-16T13:43:22.000Z",
+    "created": "2026-12-16T15:09:35.713Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/16/plaid-cfo-financial-data-network-attracting-ai-giants",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "53bcb1ceb1ba",
+    "slug": "pat-gelsinger-ai-modellarini-nazorat-qilish-haqida-gapirdi-53bcb1",
+    "title": "Pat Gelsinger AI modellarini nazorat qilish haqida gapirdi",
+    "summary": "Pat Gelsinger AI kompaniyalari o'z modellarini o'zlari nazorat qilishi kerakligini aytdi. U hukumatning sun'iy intellektni tartibga solish haqidagi talablarini asossiz deb atadi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-16T14:36:55.000Z",
+    "created": "2026-12-16T15:09:35.713Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/16/2026/ai-companies-need-to-start-policing-their-models-pat-gelsinger-says",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9901551e3c04",
+    "slug": "ai-joriy-etilishi-yashirin-kadrlar-qisqarishiga-olib-kelmoqd-990155",
+    "title": "AI joriy etilishi yashirin kadrlar qisqarishiga olib kelmoqda",
+    "summary": "Korxonalarda sun'iy intellektning joriy etilishi bo'sh o'rinlarni to'ldirmaslik va ishga qabulni muzlatishga sabab bo'lmoqda. Natijada AQShda qariyb 2 million kishi 6 oydan ortiq vaqt davomida ishsiz qolmoqda.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-16T14:50:01.000Z",
+    "created": "2026-12-16T15:09:35.713Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261216/p41",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "272218693b9f",
     "slug": "ai-yordamchi-startaplarining-80-foizi-xavf-ostida-272218",
     "title": "AI yordamchi startaplarining 80 foizi xavf ostida",
