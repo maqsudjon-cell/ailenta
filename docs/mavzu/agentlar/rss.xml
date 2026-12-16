@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 16 Dec 2026 03:20:28 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 03:50:30 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Codex asosida cheklovlarsiz ishlovchi tizim rivojlandi</title>
+    <link>https://ailenta.uz/x/codex-asosida-cheklovlarsiz-ishlovchi-tizim-rivojlandi-8175a0/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/codex-asosida-cheklovlarsiz-ishlovchi-tizim-rivojlandi-8175a0/</guid>
+    <pubDate>Tue, 15 Dec 2026 20:58:42 GMT</pubDate>
+    <description>Foydalanuvchilar tomonidan yaratilgan BezHands loyihasi ChatGPT yoki Claude yordamida turli qurilmalardagi fayllarni qidirish va hisob-kitoblarni amalga oshirish imkonini beradi. Tizim serverlar band bo'lganda vazifalarni boshqa qurilmalarga taqsimlaydi.</description>
+    <category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/codex-asosida-cheklovlarsiz-ishlovchi-tizim-rivojlandi-8175a0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/codex-asosida-cheklovlarsiz-ishlovchi-tizim-rivojlandi-8175a0.jpg"/>
+  </item>
   <item>
     <title>Beeline zaifliklarni AI bilan tekshirishni yo'lga qo'ydi</title>
     <link>https://ailenta.uz/x/beeline-zaifliklarni-ai-bilan-tekshirishni-yolga-qoydi-16f32e/</link>
@@ -296,16 +306,6 @@
     <category>OpenAI</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/momentic-dasturiy-taminot-testlarini-taqdim-etdi-f9f78b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/momentic-dasturiy-taminot-testlarini-taqdim-etdi-f9f78b.jpg"/>
-  </item>
-  <item>
-    <title>AI agent uy laboratoriyasini boshqarishga o'rgatildi</title>
-    <link>https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c/</guid>
-    <pubDate>Tue, 01 Dec 2026 18:45:55 GMT</pubDate>
-    <description>Bir foydalanuvchi uy laboratoriyasi infratuzilmasini boshqarishni AI agentiga topshirdi. Bu Kubernetes klasterini joylashtirishdan tortib, disk nosozliklarini diagnostika qilishgacha bo'lgan vazifalarni o'z ichiga oladi.</description>
-    <category>agentlar</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-agent-uy-laboratoriyasini-boshqarishga-orgatildi-f76f6c.jpg"/>
   </item>
 </channel>
 </rss>
