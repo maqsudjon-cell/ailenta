@@ -1,5 +1,49 @@
 [
   {
+    "id": "bab42aca1526",
+    "slug": "deutsche-telekom-qongiroqlar-uchun-ai-tarjimonini-yaratdi-bab42a",
+    "title": "Deutsche Telekom qo'ng'iroqlar uchun AI tarjimonini yaratdi",
+    "summary": "Deutsche Telekom kompaniyasi telefon qo'ng'iroqlarida real vaqt rejimida AI tarjimasini yo'lga qo'yish uchun OpenAI modellari va Codex'dan foydalanmoqda. Ushbu texnologiya muloqotdagi til to'siqlarini bartaraf etishga qaratilgan.",
+    "tags": [
+      "OpenAI",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 36,
+    "published": "2026-12-16T00:00:00.000Z",
+    "created": "2026-12-16T11:01:59.887Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a1bea5032af6",
+    "slug": "g20-deklaratsiyasiga-trampning-ai-atamasi-kiritildi-a1bea5",
+    "title": "G20 deklaratsiyasiga Trampning AI atamasi kiritildi",
+    "summary": "G20 sammitining Doral deklaratsiyasida o'sish va energetika xavfsizligiga ustuvorlik berilib, Donald Trampning AI bo'yicha atamasi qo'llandi. Hujjatda iqlim o'zgarishi va Ukraina urushi tilga olinmadi.",
+    "tags": [
+      "siyosat",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-16T10:21:11.000Z",
+    "created": "2026-12-16T11:01:59.887Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "85791278f3f0",
     "slug": "anyverse-va-iben-robotics-robototexnikada-hamkorlik-qiladi-857912",
     "title": "Anyverse va iBen Robotics robototexnikada hamkorlik qiladi",
