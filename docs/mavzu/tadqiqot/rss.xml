@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 16 Dec 2026 22:26:14 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 23:11:02 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>AI kompyuter tomografiyasi hisobotlarida xatolik qilmoqda</title>
@@ -26,6 +26,16 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/olimlar-ai-modellarining-ijodiy-fikrlashini-sinab-kordi-27b7de.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/olimlar-ai-modellarining-ijodiy-fikrlashini-sinab-kordi-27b7de.jpg"/>
+  </item>
+  <item>
+    <title>Apple PhotoPeel tasvir qatlamlari modelini taqdim etdi</title>
+    <link>https://ailenta.uz/x/apple-photopeel-tasvir-qatlamlari-modelini-taqdim-etdi-3981d5/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/apple-photopeel-tasvir-qatlamlari-modelini-taqdim-etdi-3981d5/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Apple kompaniyasi rasmlarni tahrirlanadigan qatlamlarga va fon tasviriga ajratuvchi PhotoPeel usulini taqdim etdi. Ushbu yondashuv tayyor difuzion transformerni asl RGB-VAE modelini muzlatgan holda ko'p qatlamli ajratishga moslashtiradi.</description>
+    <category>Apple</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/apple-photopeel-tasvir-qatlamlari-modelini-taqdim-etdi-3981d5.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/apple-photopeel-tasvir-qatlamlari-modelini-taqdim-etdi-3981d5.jpg"/>
   </item>
   <item>
     <title>AI yuzlab ilmiy maqolalardagi xatolarni aniqladi</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/suniy-intellekt-yordamida-yaratilgan-vikinlar-videosi-ommala-ef0ffe.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-yordamida-yaratilgan-vikinlar-videosi-ommala-ef0ffe.jpg"/>
-  </item>
-  <item>
-    <title>Montajchi AI yordamida muhandislik kalkulyatorini yaratdi</title>
-    <link>https://ailenta.uz/x/montajchi-ai-yordamida-muhandislik-kalkulyatorini-yaratdi-d36415/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/montajchi-ai-yordamida-muhandislik-kalkulyatorini-yaratdi-d36415/</guid>
-    <pubDate>Sun, 13 Dec 2026 08:59:28 GMT</pubDate>
-    <description>Isitish tizimlari montajchisi dasturlash tajribasisiz LLM yordamida veb-saytda muhandislik vositalari ekotizimini yig'di. U uch kun ichida radiatorlar kalkulyatori va boshqa bog'liq vositalarni ishga tushirdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/montajchi-ai-yordamida-muhandislik-kalkulyatorini-yaratdi-d36415.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/montajchi-ai-yordamida-muhandislik-kalkulyatorini-yaratdi-d36415.jpg"/>
   </item>
 </channel>
 </rss>

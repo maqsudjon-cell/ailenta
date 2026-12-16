@@ -1,5 +1,80 @@
 [
   {
+    "id": "3981d5143fdf",
+    "slug": "apple-photopeel-tasvir-qatlamlari-modelini-taqdim-etdi-3981d5",
+    "title": "Apple PhotoPeel tasvir qatlamlari modelini taqdim etdi",
+    "summary": "Apple kompaniyasi rasmlarni tahrirlanadigan qatlamlarga va fon tasviriga ajratuvchi PhotoPeel usulini taqdim etdi. Ushbu yondashuv tayyor difuzion transformerni asl RGB-VAE modelini muzlatgan holda ko'p qatlamli ajratishga moslashtiradi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 34.6,
+    "published": "2026-12-16T00:00:00.000Z",
+    "created": "2026-12-16T23:02:02.261Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "efac7b2f7d02",
+    "slug": "aqsh-demokratlari-ai-boyicha-huquqlar-billini-elon-qildi-efac7b",
+    "title": "AQSh demokratlari AI bo'yicha huquqlar billini e'lon qildi",
+    "summary": "AQSh Vakillar palatasidagi demokratlar yetakchisi Hakim Jeffris sun'iy intellektni tartibga solish rejalarini aks ettiruvchi huquqlar billini taqdim etdi. Hujjat texnologiyani nazorat qilish bo'yicha 10 ta asosiy yo'nalishni o'z ichiga oladi.",
+    "tags": [
+      "qonun",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 31,
+    "published": "2026-12-16T19:46:38.000Z",
+    "created": "2026-12-16T23:02:02.261Z",
+    "coverage": 3,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Business Insider",
+        "url": "https://businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12"
+      },
+      {
+        "name": "Techmeme",
+        "url": "https://techmeme.com/261216/p58"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "903bcd18d66d",
+    "slug": "kodak-ai-xavfi-sabab-mikrofilm-formatini-qayta-tikladi-903bcd",
+    "title": "Kodak AI xavfi sabab mikrofilm formatini qayta tikladi",
+    "summary": "Kodak kompaniyasi sun'iy intellekt xavflari fonida analog mikrofilm formatini qayta tiklamoqda. Yangi skanerlash texnologiyalari va mashinalar ushbu arxiv ma'lumotlaridan foydalanishni yanada qulaylashtirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-16T14:45:02.000Z",
+    "created": "2026-12-16T23:02:02.261Z",
+    "coverage": 1,
+    "source": {
+      "name": "404 Media",
+      "url": "https://404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c8e5bc1811e8",
     "slug": "cognition-xavfsizlik-yonalishidagi-zellic-startapini-sotib-o-c8e5bc",
     "title": "Cognition xavfsizlik yo'nalishidagi Zellic startapini sotib oldi",
