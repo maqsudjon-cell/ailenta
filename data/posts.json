@@ -1,9 +1,31 @@
 [
   {
-    "id": "4d0c5623a24e",
-    "slug": "o-zbekistonda-yangi-media-platforma-ishga-tushdi-4d0c56",
-    "title": "O‘zbekistonda yangi media-platforma ishga tushdi",
-    "summary": "O‘zbekistonda kino, musiqa va kitoblarni birlashtirgan media-platforma ishga tushirildi. Yangilangan ilovada video kontentdan tashqari podkastlar hamda elektron va audiokitoblar bo‘limlari mavjud.",
+    "id": "72ee6fcc4dd8",
+    "slug": "jensen-huang-xorijlik-ayollar-bilan-aloqalarini-tan-oldi-72ee6f",
+    "title": "Jensen Huang xorijlik ayollar bilan aloqalarini tan oldi",
+    "summary": "Nvidia bosh direktori Jensen Huang AQSH Kongressidagi yopiq eshituvda ikki xorijlik ayol bilan munosabatda bo‘lganini ma’lum qildi. Ulardan biri Tayvandagi ayol ekani aytilgan.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-16T14:52:56.000Z",
+    "created": "2026-12-16T18:52:45.768Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/16/jensen-huang-yana-ikki-nafar-xorijlik-ayol-bilan-ishqiy-munosabatda-bolganini-tan-oldi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c98aeed6e97d",
+    "slug": "sugurta-kompaniyalari-aini-ish-jarayoniga-tatbiq-etmoqda-c98aee",
+    "title": "Sug'urta kompaniyalari AIni ish jarayoniga tatbiq etmoqda",
+    "summary": "Lockton, Acrisure va Liberty Mutual kabi sug'urta firmalari ma'lumotlarni qayta ishlash hamda xavflarni baholash jarayonlarida sun'iy intellektdan foydalanishni kengaytirmoqda. Bu ish unumdorligini oshirishga xizmat qilmoqda.",
     "tags": [
       "O'zbekiston"
     ],
