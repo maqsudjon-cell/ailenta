@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://ailenta.uz/x/sugurta-kompaniyalari-aini-ish-jarayoniga-tatbiq-etmoqda-c98aee/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AI Lenta</news:name>
-        <news:language>uz</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00.000Z</news:publication_date>
-      <news:title>Sug'urta kompaniyalari AIni ish jarayoniga tatbiq etmoqda</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://ailenta.uz/x/ai-joriy-etilishi-yashirin-kadrlar-qisqarishiga-olib-kelmoqd-990155/</loc>
     <news:news>
       <news:publication>
@@ -76,6 +65,17 @@
       </news:publication>
       <news:publication_date>2026-12-16T13:07:01.000Z</news:publication_date>
       <news:title>AI yordamchi startaplarining 80 foizi xavf ostida</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/o-zbekistonda-yangi-media-platforma-ishga-tushdi-4d0c56/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:54.000Z</news:publication_date>
+      <news:title>O‘zbekistonda yangi media-platforma ishga tushdi</news:title>
     </news:news>
   </url>
   <url>
@@ -923,17 +923,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T19:00:11.000Z</news:publication_date>
       <news:title>Apple iOS 27.3 tizimida Health ilovasini yangiladi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://ailenta.uz/x/suniy-intellekt-gumanitar-fanlar-maqolalariga-etibor-qaratmo-d56d88/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AI Lenta</news:name>
-        <news:language>uz</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:25:33.000Z</news:publication_date>
-      <news:title>Sun'iy intellekt gumanitar fanlar maqolalariga e'tibor qaratmoqda</news:title>
     </news:news>
   </url>
 </urlset>
