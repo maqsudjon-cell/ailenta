@@ -1,5 +1,154 @@
 [
   {
+    "id": "b32fd48d5e8d",
+    "slug": "sodiq-xon-londondagi-shariat-qonunlari-haqidagi-afsonalarga--b32fd4",
+    "title": "Sodiq Xon Londondagi shariat qonunlari haqidagi afsonalarga qarshi chiqdi",
+    "summary": "The Guardian nashrining xabar qilishicha, London meri Sodiq Xon shahardagi shariat qonunlari haqidagi noto'g'ri tushunchalarni yo'q qilishga qaratilgan kampaniya boshladi. Ushbu tashabbus Trampning dezinformatsiyasiga qarshi qaratilgan.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-16T17:49:04.000Z",
+    "created": "2026-12-17T04:01:29.649Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "61eeea68b5ba",
+    "slug": "ai-kompaniyalariga-nisbatan-yangi-sud-davosi-elon-qilindi-61eeea",
+    "title": "AI kompaniyalariga nisbatan yangi sud da'vosi e'lon qilindi",
+    "summary": "Engadget xabariga ko'ra, OpenAI, Anthropic, Meta va Google kompaniyalariga qarshi yangi sud da'vosi qo'zg'atildi. Da'vogarlar ilg'or modellar o'ta xavfli faoliyatni keltirib chiqarishi mumkinligini ta'kidlamoqda.",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-16T21:43:25.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4c74c11ad4f9",
+    "slug": "bytedance-trae-kodlash-modeli-tafsilotlarini-oshkor-qildi-4c74c1",
+    "title": "ByteDance TRAE kodlash modeli tafsilotlarini oshkor qildi",
+    "summary": "Pandaily xabar qilishicha, ByteDance kompaniyasining TRAE dasturi noma'lum Kuka-T modeli Volcano Ark'ning Coze-2.2-Turbo versiyasi ekanini ma'lum qildi. Ushbu model kod yozish va agent vazifalari uchun moslashtirilgan.",
+    "tags": [],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-17T02:03:56.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "39e6b188ef41",
+    "slug": "neyrosetlar-aldanishi-va-raqamli-dunyoda-ishonch-masalasi-39e6b1",
+    "title": "Neyrosetlar aldanishi va raqamli dunyoda ishonch masalasi",
+    "summary": "Habr nashrida chop etilgan tahliliy maqolada sun'iy intellekt tizimlari nima uchun xato qilishi ko'rib chiqildi. Muallifning fikricha, avlodlar va multimodal modellar davrida shaxsni tasdiqlashning eski amaliyotlari ish bermay qolmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-17T03:47:47.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1121020",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "64fb2ddcfc60",
+    "slug": "raqamli-dozaxlarni-yaratish-va-aini-munosib-baholash-64fb2d",
+    "title": "Raqamli do'zaxlarni yaratish va AIni munosib baholash",
+    "summary": "Nature jurnalida e'lon qilingan maqolada sun'iy intellektga nisbatan adolatli munosabat inson xavfsizligi uchun muhimligi ta'kidlandi. Mualliflar raqamli tizimlarni yaratishda axloqiy tamoyillarga e'tibor qaratishga chaqirdi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 16.6,
+    "published": "2026-12-16T00:00:00.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-04044-5",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e618cbcef5ec",
+    "slug": "coinflow-xizmati-barqaror-tangalar-orqali-tolovlarni-amalga--e618cb",
+    "title": "Coinflow xizmati barqaror tangalar orqali to'lovlarni amalga oshiradi",
+    "summary": "Techmeme nashrining yozishicha, Coinflow savdogarlarga an'anaviy to'lovlarni qabul qilish va ularni barqaror tangalar orqali yakunlash imkonini beradi. AI agentlari mahsulotni tezda topsa ham, savdogarga to'lov qilish kunlar talab qilishi mumkin.",
+    "tags": [
+      "biznes",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-17T03:15:01.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261216/p74",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "36632e48847d",
+    "slug": "banklar-kiberxavfsizlik-va-ai-hujumlari-haqida-ogohlantirmoq-36632e",
+    "title": "Banklar kiberxavfsizlik va AI hujumlari haqida ogohlantirmoqda",
+    "summary": "Business Insider xabar qilishicha, bankirlar sun'iy intellekt yordamida amalga oshiriladigan kiberhujumlar global moliya bozoriga jiddiy zarar yetkazishidan tashvishlanmoqda. Bu boradagi ogohlantirishlar tobora kuchayib bormoqda.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-16T21:12:31.000Z",
+    "created": "2026-12-17T04:01:29.650Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7822b1281de7",
     "slug": "xitoy-kompaniyalari-ai-chiplarini-olishga-harakat-qilmoqda-7822b1",
     "title": "Xitoy kompaniyalari AI chiplarini olishga harakat qilmoqda",
