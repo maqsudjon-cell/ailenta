@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 17 Dec 2026 20:18:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 20:43:18 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Ben Afflek sun'iy intellektning shuurini inkor etdi</title>
@@ -116,6 +116,16 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/neyrosetlar-aldanishi-va-raqamli-dunyoda-ishonch-masalasi-39e6b1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/neyrosetlar-aldanishi-va-raqamli-dunyoda-ishonch-masalasi-39e6b1.jpg"/>
+  </item>
+  <item>
+    <title>AI baholash ekotizimini xaritalash</title>
+    <link>https://ailenta.uz/x/ai-baholash-ekotizimini-xaritalash-2521ea/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-baholash-ekotizimini-xaritalash-2521ea/</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Hugging Face jamoasi sun'iy intellektni baholash ekotizimidagi tajriba, kirish huquqlari va ochiqlik darajasini o'rganib chiqdi. Mazkur tahlil sohadagi mavjud yondashuvlarni yaxshiroq tushunishga yordam beradi.</description>
+    <category>Hugging Face</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ai-baholash-ekotizimini-xaritalash-2521ea.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-baholash-ekotizimini-xaritalash-2521ea.jpg"/>
   </item>
   <item>
     <title>Yangi xkcd komiksi internet do'stlariga bag'ishlandi</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>biznes</category>
     <media:content url="https://ailenta.uz/og/markaziy-osiyo-it-kompaniyalarining-69-foizi-ai-ishlatadi-3c8d87.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/markaziy-osiyo-it-kompaniyalarining-69-foizi-ai-ishlatadi-3c8d87.jpg"/>
-  </item>
-  <item>
-    <title>Sun'iy intellekt gumanitar fanlar maqolalariga e'tibor qaratmoqda</title>
-    <link>https://ailenta.uz/x/suniy-intellekt-gumanitar-fanlar-maqolalariga-etibor-qaratmo-d56d88/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/suniy-intellekt-gumanitar-fanlar-maqolalariga-etibor-qaratmo-d56d88/</guid>
-    <pubDate>Mon, 14 Dec 2026 18:25:33 GMT</pubDate>
-    <description>Hacker News xabariga ko'ra, sun'iy intellekt endi gumanitar va ijtimoiy fanlar yo'nalishidagi ilmiy maqolalarga ham o'z e'tiborini qaratishni boshlaydi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/suniy-intellekt-gumanitar-fanlar-maqolalariga-etibor-qaratmo-d56d88.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-gumanitar-fanlar-maqolalariga-etibor-qaratmo-d56d88.jpg"/>
   </item>
 </channel>
 </rss>

@@ -1,9 +1,207 @@
 [
   {
-    "id": "f3f147162c6a",
-    "slug": "ai-mutaxassislari-laboratoriyalarni-agentlar-bilan-tekshirmo-f3f147",
-    "title": "AI mutaxassislari laboratoriyalarni agentlar bilan tekshirmoqchi",
-    "summary": "OpenAI va Anthropic xodimlari hamda boshqa mutaxassislar kuchli modellarning faoliyatini nazorat qilish uchun kompaniyalarga ishonchli AI agentlarini joylashtirishni taklif qilmoqda. Bu chora sun'iy intellekt modellarining xavfsiz harakat qilishini ta'minlashga qaratilgan.",
+    "id": "96b9a09221d8",
+    "slug": "sotuvchilar-uchun-kassa-uzilishi-kalkulyatori-96b9a0",
+    "title": "Sotuvchilar uchun kassa uzilishi kalkulyatori",
+    "summary": "Marketpleys to'lovlari kechikishi sababli yuzaga keladigan kassa uzilishini hisoblovchi formula va kalkulyator e'lon qilindi. Shuningdek, ma'lumotlarni AI agenti orqali so'rash uchun MCP-server imkoniyati taqdim etildi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-17T18:49:50.000Z",
+    "created": "2026-12-17T20:20:12.872Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1121640",
+      "title": "Кассовый разрыв селлера: формула за пять минут и калькулятор",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0837dfa6efe6",
+    "slug": "propaganda-va-xorijiy-tasir-operatsiyalari-0837df",
+    "title": "Propaganda va xorijiy ta'sir operatsiyalari",
+    "summary": "Microsoft chop etgan materialda sun'iy intellekt xorijiy ta'sir operatsiyalari va targ'ibot ishlarini qanday o'zgartirayotgani tahlil qilindi. Unda propagandaning yangi shakllari ko'rib chiqilgan.",
+    "tags": [
+      "Microsoft",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 33,
+    "published": "2026-12-17T20:02:21.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d10671d1ff0a",
+    "slug": "kiberhujumlar-va-malumotlar-xavfsizligi-d10671",
+    "title": "Kiberhujumlar va ma'lumotlar xavfsizligi",
+    "summary": "Avstraliyaning chakana savdo va hukumat bazalariga qilingan kiberhujumlar fuqarolarning shaxsiy ma'lumotlarini xavf ostiga qo'ydi. Mutaxassislar ushbu holat raqamli himoya tizimlarini yetarli darajada asray olmasligidan tashvishda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 29,
+    "published": "2026-12-17T14:00:42.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e27862ee194d",
+    "slug": "xitoyning-nodir-yer-elementlari-ustidan-nazorati-e27862",
+    "title": "Xitoyning nodir yer elementlari ustidan nazorati",
+    "summary": "MIT Technology Review nashri Xitoyning nodir yer elementlari ustidan o'rnatgan nazorati dunyo bo'ylab qanday xavotirlar tug'dirayotganini yoritdi. Shuningdek, yil davomida texnologiya sohasida sodir bo'lgan asosiy o'zgarishlar diagrammalarda ko'rsatildi.",
+    "tags": [
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 29,
+    "published": "2026-12-17T13:10:00.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 2,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://technologyreview.com/2026/12/17/1153529/rare-earth-metals-china"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "378ca7fb3309",
+    "slug": "ofisga-qaytish-modelining-yangi-usullari-378ca7",
+    "title": "Ofisga qaytish modelining yangi usullari",
+    "summary": "J.M. Smucker kabi yirik firmalar xodimlardan faqat yilning muayyan vaqtlarida ofisda bo'lishni talab qiluvchi tajribani sinovdan o'tkazmoqda. Bu usul an'anaviy ofis siyosatidagi muammolarni hal qilishga qaratilgan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-17T11:00:01.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/business/2026/12/17/how-one-company-experimented-with-unique-approach-return-to-office",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2521eacaea28",
+    "slug": "ai-baholash-ekotizimini-xaritalash-2521ea",
+    "title": "AI baholash ekotizimini xaritalash",
+    "summary": "Hugging Face jamoasi sun'iy intellektni baholash ekotizimidagi tajriba, kirish huquqlari va ochiqlik darajasini o'rganib chiqdi. Mazkur tahlil sohadagi mavjud yondashuvlarni yaxshiroq tushunishga yordam beradi.",
+    "tags": [
+      "Hugging Face",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 21.7,
+    "published": "2026-12-17T00:00:00.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7719eb2fcb61",
+    "slug": "aqsh-rasmiysi-chip-eksporti-haqida-fikr-bildirdi-7719eb",
+    "title": "AQSh rasmiysi chip eksporti haqida fikr bildirdi",
+    "summary": "AQSh rasmiysi mamlakat eskirgan sun'iy intellekt chiplarini boshqa davlatlarga berishi mumkinligini ta'kidladi. Mazkur bayonot texnologik eksport siyosatiga daxldor.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-17T19:49:13.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVGQ1a0RtY1ZlRGNITWhjbmZsUlluY1ZUWm8yakJuVG5wX3NpdERlQVNuV0o1bTlUQ0ZEeER5UHVCM0RSSDVMR2xZWHlrR3hFaXI0U0gzWkxHRkxWTzV3cVdHdEtOU29fT1VkWFZaZHJDeVI2WVZiM2tJcm9UczU3QzNuWmk2Zk1LZ3g2dHlnbE9HNTN5MlRzX283bF9ESS00cjlLVEdxY3h3RWZmb2pLcFJ4eHVuWFJvd0JnaVNUNjFrZlZLZk56WDhIWGZNdWxfNGxBdHhlNjdydjhxLVVmUDc2b2ItSmUyV0E",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c9ed5adece99",
+    "slug": "aqsh-tashkilotlariga-qaratilgan-kiberhujumlar-c9ed5a",
+    "title": "AQSh tashkilotlariga qaratilgan kiberhujumlar",
+    "summary": "AQShning Allstate sug'urta kompaniyasi va qariyb 80 ta davlat idorasi kiberhujumlar nishoniga aylandi. Hodisa mijozlarga xizmat ko'rsatish tizimlarida uzilishlarga sabab bo'ldi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-17T19:25:53.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8345d8b48e91",
+    "slug": "buyuk-britaniyada-ai-suvereniteti-rejasi-8345d8",
+    "title": "Buyuk Britaniyada AI suvereniteti rejasi",
+    "summary": "Britaniyada e'lon qilingan 10 yillik reutada sun'iy intellekt suverenitetini ta'minlash masalalari ilgari surildi. Reja mamlakatning texnologik mustaqilligini oshirishga qaratilgan.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-17T15:26:30.000Z",
+    "created": "2026-12-17T20:20:13.705Z",
+    "coverage": 1,
+    "source": {
+      "name": "Sifted",
+      "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "122f80a0aa2f",
+    "slug": "latnik-nvidia-chiplari-boyicha-bayonot-berdi-122f80",
+    "title": "Latnik Nvidia chiplari bo'yicha bayonot berdi",
+    "summary": "AQSh rasmiysi Tramp ma'muriyati Nvidia chiplarini Xitoyga sotishni ma'qullaganidan oylar o'tib, mazkur qaror bo'yicha Bayden ma'muriyatini aybladi. Bu haqda The New York Times xabar berdi.",
     "tags": [
       "OpenAI",
       "Anthropic"
