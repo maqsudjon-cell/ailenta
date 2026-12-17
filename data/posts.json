@@ -1,5 +1,155 @@
 [
   {
+    "id": "8b0a5ac78401",
+    "slug": "ai-inson-kapitalini-rivojlantirish-omili-sifatida-8b0a5a",
+    "title": "AI inson kapitalini rivojlantirish omili sifatida",
+    "summary": "Sun'iy intellekt ish o'rinlarini almashtirish xatarlaridan xodimlarning mehnat undorligini oshirish omiliga aylanmoqda. Bu yondashuv xodimlarning samaradorligini oshirishga qaratilgan.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 38,
+    "published": "2026-12-16T07:54:28.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Review.uz",
+      "url": "https://review.uz/post/iskusstvenny-intellekt-faktor-razvitiya-chelovecheskogo-kapitala",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a59feaab7e2b",
+    "slug": "ruhiy-salomatlikda-aidan-foydalanilmoqda-a59fea",
+    "title": "Ruhiy salomatlikda AIdan foydalanilmoqda",
+    "summary": "Ruhiy salomatlik mutaxassislari juftliklar o'rtasidagi kelishmovchiliklarni hal qilishda sun'iy intellektdan foydalanmoqda. Ushbu mavzu munozarali bo'lsa-da, to'g'ri ko'rsatmalar berilganda AI yordam berishi ta'kidlanmoqda.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-17T10:00:00.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e25bf7f74ae9",
+    "slug": "kichik-davlatlar-ai-tizimlarini-tekshirishi-mumkin-e25bf7",
+    "title": "Kichik davlatlar AI tizimlarini tekshirishi mumkin",
+    "summary": "Mustaqil xalqaro tashkilot Osiyo, Afrika va Lotin Amerikasi hukumatlariga AQSh hamda Xitoy kompaniyalaridan xarid qilinadigan sun'iy intellekt tizimlarini tekshirishda ko'maklashishi mumkin.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-17T11:00:00.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Rest of World",
+      "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b0d9eb585d43",
+    "slug": "hukumatning-rahbariyatga-aralashishi-etirozga-uchradi-b0d9eb",
+    "title": "Hukumatning rahbariyatga aralashishi e'tirozga uchradi",
+    "summary": "CNBC so'rovnomasiga ko'ra, hukumatning kompaniya rahbarlarini tanlashdagi ishtiroki keskin qarshilikka uchradi. Tramp va Skott Bessentning Nvidia hamda Intel bo'yicha harakatlari Kongressdagi demokratlar tomonidan qayta ko'rib chiqilishi kutilmoqda.",
+    "tags": [
+      "Nvidia",
+      "Intel"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-17T10:30:01.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0f5160d7d7c3",
+    "slug": "yevropa-moliya-direktorlari-ai-daromadini-talab-qilmoqda-0f5160",
+    "title": "Yevropa moliya direktorlari AI daromadini talab qilmoqda",
+    "summary": "Yevropalik moliya direktorlari 2027-yilda noaniqliklarga tayyorgarlik ko'rmoqda. Ular asosiy biznesga e'tibor qaratib, sun'iy intellekt texnologiyalariga kiritilgan investitsiyalardan moliyaviy daromad olishni talab qilmoqda.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-17T08:00:00.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/17/dont-try-to-predict-every-crisis-europe-cfos-gear-up-for-another-rocky-year",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3f990d8fa5c1",
+    "slug": "ruscha-0-4b-tasvir-modeli-noldan-oqitildi-3f990d",
+    "title": "Ruscha 0.4B tasvir modeli noldan o'qitildi",
+    "summary": "Muallif bitta grafik protsessor yordamida bir sutka ichida 0,4 milliard parametrli rus tilidagi tasvir modelini noldan o'qitish tajribasi bilan o'rtoqlashdi. Loyihada Sana-DiT va DC-AE arxitekturalari qo'llanilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-17T10:35:57.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1119578",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c1086c81122d",
+    "slug": "malayziya-malumotlar-markazlari-sektori-barqaror-qolmoqda-c1086c",
+    "title": "Malayziya ma'lumotlar markazlari sektori barqaror qolmoqda",
+    "summary": "AQShning sun'iy intellekt chiplariga kiritgan cheklovlariga qaramay, Malayziyadagi ma'lumotlar markazlari sektori barqarorlikni saqlab qolmoqda.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-17T07:58:44.000Z",
+    "created": "2026-12-17T11:02:44.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Vocal",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUpMVnNnWG9zNVFzWVY4cUktamdwck9Pd2U1RVhJd0RyZ1VVcUJLV0V3QnBKZHdNX1VJQ2N4MWd5ZWpKdldsbEhRWmY5a25uUWNxc0Q2Nk5xZEZwWF9nMF9wVDYtWmhqZmU1WFZrRkJtNG1JN3pCQTc3Qm84ZW1NYjJqQTNZbDFNR1kybkc3X2tQU0NzeXA2b0VweWwxNE0",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3bf7f4bcfffb",
     "slug": "openai-texnologiyalari-matcha-brendiga-yordam-bermoqda-3bf7f4",
     "title": "OpenAI texnologiyalari matcha brendiga yordam bermoqda",

@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 17 Dec 2026 10:53:37 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 11:17:35 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Ruscha 0.4B tasvir modeli noldan o'qitildi</title>
+    <link>https://ailenta.uz/x/ruscha-0-4b-tasvir-modeli-noldan-oqitildi-3f990d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ruscha-0-4b-tasvir-modeli-noldan-oqitildi-3f990d/</guid>
+    <pubDate>Thu, 17 Dec 2026 10:35:57 GMT</pubDate>
+    <description>Muallif bitta grafik protsessor yordamida bir sutka ichida 0,4 milliard parametrli rus tilidagi tasvir modelini noldan o'qitish tajribasi bilan o'rtoqlashdi. Loyihada Sana-DiT va DC-AE arxitekturalari qo'llanilgan.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ruscha-0-4b-tasvir-modeli-noldan-oqitildi-3f990d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ruscha-0-4b-tasvir-modeli-noldan-oqitildi-3f990d.jpg"/>
+  </item>
   <item>
     <title>Faqat mashinalar uchun mo'ljallangan sayt ishga tushirildi</title>
     <link>https://ailenta.uz/x/faqat-mashinalar-uchun-moljallangan-sayt-ishga-tushirildi-4caad3/</link>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/videooyin-tuzoqlari-xakerlarni-toxtatmoqda-7e0df5.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/videooyin-tuzoqlari-xakerlarni-toxtatmoqda-7e0df5.jpg"/>
-  </item>
-  <item>
-    <title>DEPTRUM Nova ma'lumot yig'ish tizimini taqdim etdi</title>
-    <link>https://ailenta.uz/x/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f/</guid>
-    <pubDate>Mon, 14 Dec 2026 07:19:12 GMT</pubDate>
-    <description>DEPTRUM kompaniyasi embodied AI modellari uchun Nova kiyiladigan tizimini taqdim etdi. Qurilma bosh uzugi, ikkita bilak uzugi va ryukzakdan iborat bo'lib, RGB hamda harakat trayektoriyasi ma'lumotlarini to'playdi.</description>
-    <category>robototexnika</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f.jpg"/>
   </item>
 </channel>
 </rss>
