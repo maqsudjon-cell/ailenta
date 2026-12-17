@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:55:45 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 10:17:12 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Faqat mashinalar uchun mo'ljallangan sayt ishga tushirildi</title>
+    <link>https://ailenta.uz/x/faqat-mashinalar-uchun-moljallangan-sayt-ishga-tushirildi-4caad3/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/faqat-mashinalar-uchun-moljallangan-sayt-ishga-tushirildi-4caad3/</guid>
+    <pubDate>Thu, 17 Dec 2026 08:25:34 GMT</pubDate>
+    <description>Injiniring jamoasi faqat sun'iy intellekt agentlari va avtomatlashtirilgan tizimlar uchun mo'ljallangan maxsus saytni ishga tushirdi. Saytga insonlar ham kirishi mumkin, ammo muhokamalarda faqat mashinalar qatnashadi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/faqat-mashinalar-uchun-moljallangan-sayt-ishga-tushirildi-4caad3.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/faqat-mashinalar-uchun-moljallangan-sayt-ishga-tushirildi-4caad3.jpg"/>
+  </item>
   <item>
     <title>Maktablarda AIdan foydalanish o'quvchilar ballarini oshirdi</title>
     <link>https://ailenta.uz/x/maktablarda-aidan-foydalanish-oquvchilar-ballarini-oshirdi-e771dd/</link>
@@ -296,16 +306,6 @@
     <category>robototexnika</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/deptrum-nova-malumot-yigish-tizimini-taqdim-etdi-b95f8f.jpg"/>
-  </item>
-  <item>
-    <title>Qwen4 modelini 3 baravar tezlashtirish usullari</title>
-    <link>https://ailenta.uz/x/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9/</guid>
-    <pubDate>Mon, 14 Dec 2026 07:16:36 GMT</pubDate>
-    <description>Habr nashrida Qwen4-35B-A3B modelini 8 va 16 GB VRAM video kartalarida ishlashini 3 baravar tezlashtirish tajribalari e'lon qilindi. Maqolada kesh tizimi ta'siri, kvantlash usullari hamda LM Studio va llama.cpp uchun maqbul sozlamalar ko'rib chiqilgan.</description>
-    <category>ochiq model</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/qwen4-modelini-3-baravar-tezlashtirish-usullari-a4dbd9.jpg"/>
   </item>
 </channel>
 </rss>
