@@ -1,5 +1,53 @@
 [
   {
+    "id": "122f80a0aa2f",
+    "slug": "latnik-nvidia-chiplari-boyicha-bayonot-berdi-122f80",
+    "title": "Latnik Nvidia chiplari bo'yicha bayonot berdi",
+    "summary": "AQSh rasmiysi Tramp ma'muriyati Nvidia chiplarini Xitoyga sotishni ma'qullaganidan oylar o'tib, mazkur qaror bo'yicha Bayden ma'muriyatini aybladi. Bu haqda The New York Times xabar berdi.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 27,
+    "published": "2026-12-17T12:51:41.000Z",
+    "created": "2026-12-17T19:45:41.129Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a33253d4e1fe",
+    "slug": "adliya-vazirligiga-kiberhujum-uyushtirildi-a33253",
+    "title": "Adliya vazirligiga kiberhujum uyushtirildi",
+    "summary": "AQSh Adliya vazirligi sun'iy intellekt yordamida amalga oshirilgan kiberhujumlar nishoniga aylandi. Tadqiqotchilar xodimlar telefon raqamlari va xabarlari o'g'irlangani ehtimoli borligini ma'lum qildi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 25,
+    "published": "2026-12-17T15:34:00.000Z",
+    "created": "2026-12-17T19:45:41.129Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Engadget",
+        "url": "https://engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "bef2fb238610",
     "slug": "mark-zuckerberg-dunyoning-uchinchi-eng-boy-odamiga-aylandi-bef2fb",
     "title": "Mark Zuckerberg dunyoning uchinchi eng boy odamiga aylandi",
