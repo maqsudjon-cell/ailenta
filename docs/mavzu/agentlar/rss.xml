@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 17 Dec 2026 18:16:37 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 18:38:34 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agentlariga kirish huquqlarini berish tahlil qilindi</title>
+    <link>https://ailenta.uz/x/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1/</guid>
+    <pubDate>Thu, 17 Dec 2026 18:07:20 GMT</pubDate>
+    <description>AI agentlariga xodimlarning kirish huquqlarini berishda OAuth tokenlari va MCP spetsifikatsiyasidan foydalanish usullari tahlil qilindi. Unda minimal huquqlar berish va avtonomiya darajalarini boshqarish masalalari ko'rib chiqilgan.</description>
+    <category>xavfsizlik</category><category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1.jpg"/>
+  </item>
   <item>
     <title>Coinflow xizmati barqaror tangalar orqali to'lovlarni amalga oshiradi</title>
     <link>https://ailenta.uz/x/coinflow-xizmati-barqaror-tangalar-orqali-tolovlarni-amalga--e618cb/</link>
@@ -296,16 +306,6 @@
     <category>agentlar</category><category>biznes</category>
     <media:content url="https://ailenta.uz/og/sonar-rahbari-ai-agentlariga-inson-yordami-zarurligini-aytdi-046a8d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/sonar-rahbari-ai-agentlariga-inson-yordami-zarurligini-aytdi-046a8d.jpg"/>
-  </item>
-  <item>
-    <title>Ai2 tadqiqotlar uchun DR Tulu 2 modelini chiqardi</title>
-    <link>https://ailenta.uz/x/ai2-tadqiqotlar-uchun-dr-tulu-2-modelini-chiqardi-c49dcb/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai2-tadqiqotlar-uchun-dr-tulu-2-modelini-chiqardi-c49dcb/</guid>
-    <pubDate>Wed, 02 Dec 2026 14:30:58 GMT</pubDate>
-    <description>Allen Institute for AI to'rt milliard parametrga ega DR Tulu 2 tadqiqot agentini taqdim etdi. Yangi model 128 000 tokenlik kontekst oynasini qo'llab-quvvatlaydi.</description>
-    <category>tadqiqot</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/ai2-tadqiqotlar-uchun-dr-tulu-2-modelini-chiqardi-c49dcb.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai2-tadqiqotlar-uchun-dr-tulu-2-modelini-chiqardi-c49dcb.jpg"/>
   </item>
 </channel>
 </rss>

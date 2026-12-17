@@ -1,59 +1,17 @@
 [
   {
-    "id": "6da2918689ed",
-    "slug": "toshkent-chorrahasida-suniy-intellekt-joriy-etildi-6da291",
-    "title": "Toshkent chorrahasida sun’iy intellekt joriy etildi",
-    "summary": "Toshkentdagi “Uch qahramon” chorrahasida svetoforlarni sun’iy intellekt yordamida boshqarish tizimi sinovdan o'tkazildi. Dastlabki natijalarga ko'ra, chorrahadan bir sutkada o'tgan avtomobillar soni 5 foizga oshdi.",
-    "tags": [
-      "O'zbekiston"
-    ],
-    "importance": 3,
-    "score": 48,
-    "published": "2026-12-17T15:56:06.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
-    "coverage": 1,
-    "source": {
-      "name": "Daryo",
-      "url": "https://daryo.uz/2026/12/17/ozbekistonda-ilk-bor-chorrahadagi-svetoforlarni-suniy-intellekt-yordamida-boshqarish-tizimi-joriy-etildi",
-      "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "6b865e022fe6",
-    "slug": "zbekneftgaz-birjada-11-ming-tonna-benzin-sotdi-6b865e",
-    "title": "“Özbekneftgaz” birjada 11 ming tonna benzin sotdi",
-    "summary": "“Özbekneftgaz” 16 dekabr kuni birja savdolarida 11 040 tonna benzin sotdi. Sotilgan mahsulotning asosiy qismini AI-92 rusumli benzin tashkil etdi.",
-    "tags": [
-      "O'zbekiston"
-    ],
-    "importance": 2,
-    "score": 44,
-    "published": "2026-12-17T12:45:00.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
-    "coverage": 1,
-    "source": {
-      "name": "UzDaily",
-      "url": "https://uzdaily.uz/uz/%C3%B6zbekneftgaz-birjada-11-ming-tonna-benzin-sotdi",
-      "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
     "id": "bef2fb238610",
-    "slug": "mark-zukkerberg-dunyoning-uchinchi-eng-boy-odamiga-aylandi-bef2fb",
-    "title": "Mark Zukkerberg dunyoning uchinchi eng boy odamiga aylandi",
-    "summary": "Meta rahbari Mark Zukkerberg Larri Peyjdan o'zib ketib, 232,7 milliard dollar boylik bilan dunyoning uchinchi eng boy odamiga aylandi. Shu bilan birga, Meta kompaniyasining Muse agenti olti hafta ichida 10 million foydalanuvchini to'pladi.",
+    "slug": "mark-zuckerberg-dunyoning-uchinchi-eng-boy-odamiga-aylandi-bef2fb",
+    "title": "Mark Zuckerberg dunyoning uchinchi eng boy odamiga aylandi",
+    "summary": "Mark Zuckerberg boyligi 232,7 milliard dollarga yetib, dunyoning uchinchi eng boy odamiga aylandi. Meta kompaniyasining Muse agenti olti haftada 10 million foydalanuvchini jalb qildi, Alphabet’ning AI xarajatlari esa uning erkin pul oqimini kamaytirdi.",
     "tags": [
       "Meta",
-      "biznes"
+      "iqtisod"
     ],
-    "importance": 3,
+    "importance": 4,
     "score": 22,
     "published": "2026-12-17T16:37:30.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
+    "created": "2026-12-17T18:19:45.376Z",
     "coverage": 1,
     "source": {
       "name": "Fortune",
@@ -64,17 +22,43 @@
     "model": "gemini"
   },
   {
+    "id": "e92d2b6037e9",
+    "slug": "ben-afflek-suniy-intellektning-shuurini-inkor-etdi-e92d2b",
+    "title": "Ben Afflek sun'iy intellektning shuurini inkor etdi",
+    "summary": "Aktyor Ben Afflek sun'iy intellektning shuurga ega ekani haqidagi qarashlarni illuziya deb atadi. Uning ta'kidlashicha, AI tizimlari faqat suzuvchi nuqtali hisob-kitoblardan iborat.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-17T17:05:53.000Z",
+    "created": "2026-12-17T18:19:45.377Z",
+    "coverage": 2,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/ben-affleck-ai-models-consciousness-anthropic-interpositive-netflix-hollywood-2026-12",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3JKeXBwckhzdFpVZVFGcU1qNjlWT292YmVCd0M4U05sUlRDMjhhR1ZQRE9RVzNjOFpKQzBsUHJUS0VtUHN0eFNhUG5aNWg2ekZld2xleV9lY0pVWkR5U1ZVVGc0NjNXbHFSemdjc3pINHpBXy1jWEhTUFgtc3g0dmZzRTRvWDJBcDZsMkFpY0ZXNmVwaXpjdkhSVUU0UmtVMUpzYXlxaVctaGRUVWkwUm8xMTZ5RGp6"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "fdba51e38d25",
-    "slug": "lg-yangi-5k2k-oyin-monitoriga-yordamchi-qoshdi-fdba51",
-    "title": "LG yangi 5K2K o'yin monitoriga yordamchi qo'shdi",
-    "summary": "LG kompaniyasi 45 dyuymli yangi 5K2K OLED o'yin monitorini taqdim etdi. Qurilma foydalanuvchilarga maslahat berish uchun sun'iy intellekt yordamchisiga ega bo'ldi.",
+    "slug": "lg-ai-yordamchisiga-ega-yangi-oled-monitorini-taqdim-etdi-fdba51",
+    "title": "LG AI yordamchisiga ega yangi OLED monitorini taqdim etdi",
+    "summary": "LG kompaniyasi sun'iy intellekt yordamchisiga ega bo'lgan 45 dyuymli 5K2K OLED o'yin monitorini taqdim etdi. Tizim geymerlarga talab bo'yicha AI maslahatlarini berishga mo'ljallangan.",
     "tags": [
       "biznes"
     ],
     "importance": 2,
     "score": 15,
     "published": "2026-12-17T15:52:20.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
+    "created": "2026-12-17T18:19:45.377Z",
     "coverage": 1,
     "source": {
       "name": "Engadget",
@@ -86,17 +70,16 @@
   },
   {
     "id": "dd7959584f00",
-    "slug": "laboratoriyalar-chat-botlarni-xavfsizlik-uchun-ochmayapti-dd7959",
-    "title": "Laboratoriyalar chat-botlarni xavfsizlik uchun ochmayapti",
-    "summary": "Tadqiqotchilarning bildirishicha, yetakchi laboratoriyalar chat-botlarni foydalanuvchilarning ruhiy salomatligi uchun xavfsizligini tekshirishga ruxsat bermayapti. Yetarli kirish imkoniyati berilmagani sababli mutaxassislar xavflarni aniqlay olmayapti.",
+    "slug": "ai-laboratoriyalari-chatbotlarni-sinov-uchun-ochmayapti-dd7959",
+    "title": "AI laboratoriyalari chatbotlarni sinov uchun ochmayapti",
+    "summary": "Sun'iy intellekt xavfsizligi bo'yicha tadqiqotchilar yetakchi laboratoriyalar yetarli kirish huquqini bermayotgani sababli chatbotlarning ruhiy salomatlik uchun xavfsizligini baholay olmayotganini bildirdi.",
     "tags": [
-      "xavfsizlik",
-      "tibbiyot"
+      "xavfsizlik"
     ],
     "importance": 3,
     "score": 15,
     "published": "2026-12-17T15:21:16.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
+    "created": "2026-12-17T18:19:45.377Z",
     "coverage": 1,
     "source": {
       "name": "TechCrunch",
@@ -107,22 +90,22 @@
     "model": "gemini"
   },
   {
-    "id": "37aec233da59",
-    "slug": "xovard-latnik-senat-qomitasida-korsatma-berdi-37aec2",
-    "title": "Xovard Latnik Senat qo'mitasida ko'rsatma berdi",
-    "summary": "Savdo vaziri Xovard Latnik Nvidia mojarosi yuzasidan Senat Bank qo'mitasida so'roq qilindi. Senatorlar vazirlik Megaspeed kompaniyasini qora ro'yxatga kiritishni nega kechiktirgani haqida savollar berdi.",
+    "id": "78cee1935df9",
+    "slug": "ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1",
+    "title": "AI agentlariga kirish huquqlarini berish tahlil qilindi",
+    "summary": "AI agentlariga xodimlarning kirish huquqlarini berishda OAuth tokenlari va MCP spetsifikatsiyasidan foydalanish usullari tahlil qilindi. Unda minimal huquqlar berish va avtonomiya darajalarini boshqarish masalalari ko'rib chiqilgan.",
     "tags": [
-      "Nvidia",
-      "siyosat"
+      "xavfsizlik",
+      "agentlar"
     ],
-    "importance": 4,
-    "score": 15,
-    "published": "2026-12-17T14:30:22.000Z",
-    "created": "2026-12-17T18:01:43.323Z",
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-17T18:07:20.000Z",
+    "created": "2026-12-17T18:19:45.377Z",
     "coverage": 1,
     "source": {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1121624",
       "indirect": false
     },
     "also": [],
