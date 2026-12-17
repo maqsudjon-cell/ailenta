@@ -1,5 +1,48 @@
 [
   {
+    "id": "0c76e263238a",
+    "slug": "apple-moe-va-speculative-decoding-tadqiqotini-elon-qildi-0c76e2",
+    "title": "Apple MoE va Speculative Decoding tadqiqotini e'lon qildi",
+    "summary": "Apple tadqiqotchilari Mixture-of-Experts va Speculative Decoding texnologiyalarini birga qo'llashdagi xotira muammosini tahlil qildi. Tekshirish tokenlari ko'paygani sari DRAM'dan NPU'ga ekspertlarni o'tkazish xarajati oshadi. Bu holat modelning ishlash tezligiga salbiy ta'sir ko'rsatadi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 34.6,
+    "published": "2026-12-17T00:00:00.000Z",
+    "created": "2026-12-17T23:01:57.155Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4f53b7c642df",
+    "slug": "kichik-qurilmalar-uchun-ai-xotirasini-tejash-usuli-topildi-4f53b7",
+    "title": "Kichik qurilmalar uchun AI xotirasini tejash usuli topildi",
+    "summary": "MIT tadqiqotchilari AI modelini kichik qurilmalarga moslashtirishning yangi usulini ishlab chiqdi. Yangi yondashuv o'qitish jarayonida model hisob-kitoblarini qisqartirib xulosa qilishga yordam beradi. Bu cheklangan quvvatga ega qurilmalarda xotirani tejash imkonini beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 25,
+    "published": "2026-12-17T21:00:00.000Z",
+    "created": "2026-12-17T23:01:57.155Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f366f15d40d6",
     "slug": "aqshda-datatsentrlar-sabab-elektr-uzilishi-xavfi-bor-f366f1",
     "title": "AQShda datatsentrlar sabab elektr uzilishi xavfi bor",
