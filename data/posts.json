@@ -1,5 +1,92 @@
 [
   {
+    "id": "0b06d02ddb4f",
+    "slug": "aqsh-savdo-vaziri-ai-chiplari-boyicha-soroq-qilinmoqda-0b06d0",
+    "title": "AQSh savdo vaziri AI chiplari bo'yicha so'roq qilinmoqda",
+    "summary": "AQSh savdo vaziri Xovard Latnik Xitoy ilg'or Nvidia AI chiplariga qanday qilib ega bo'lgani bo'yicha Senat eshituvida savollarga javob bermoqda. Tekshiruv u o'z oilasiga naf keltiradigan qarorlar qabul qilganini ham qamrab olgan.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 26,
+    "published": "2026-12-17T12:29:28.000Z",
+    "created": "2026-12-17T13:05:50.105Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "31fb28c78136",
+    "slug": "klark-geybl-qiyofasi-ai-serialida-ishlatiladi-31fb28",
+    "title": "Klark Geybl qiyofasi AI serialida ishlatiladi",
+    "summary": "Gollivud aktyori Klark Geyblning o'g'li otasining qiyofasidan sun'iy intellekt yordamida yaratiladigan 20 qismli serialda foydalanishga ruxsat berdi. Marhum aktyor tasviri Shortical platformasidagi shouda paydo bo'ladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-17T12:02:40.000Z",
+    "created": "2026-12-17T13:05:50.105Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3120e4d53521",
+    "slug": "yirik-it-kompaniyalari-dizayn-rahbarlarini-yollamoqda-3120e4",
+    "title": "Yirik IT kompaniyalari dizayn rahbarlarini yollamoqda",
+    "summary": "OpenAI, Meta va Microsoft kabi yirik texnologiya kompaniyalari dizayn sohasidagi yetakchi mutaxassislarni o'ziga jalb qilmoqda. Boshqa ko'plab kompaniyalar esa bosh dizayn direktorlari shtatini qisqartirmoqda.",
+    "tags": [
+      "OpenAI",
+      "Meta"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-17T11:00:00.000Z",
+    "created": "2026-12-17T13:05:50.105Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "66ed96789408",
+    "slug": "xitoy-firmalari-yangi-chip-dizaynlarini-yaratmoqda-66ed96",
+    "title": "Xitoy firmalari yangi chip dizaynlarini yaratmoqda",
+    "summary": "Xitoyning sun'iy intellekt va apparat ta'minoti kompaniyalari AQSh texnologiyalariga qaramlikni kamaytirish uchun yangi chip dizaynlarini ishlab chiqmoqda. Bu choralar AQSh tomonidan joriy etilgan cheklovlarga javoban amalga oshirilmoqda.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-17T11:36:16.000Z",
+    "created": "2026-12-17T13:05:50.106Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/17/2026/chinese-technology-firms-adjust-to-tightening-us-restrictions",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "8b0a5ac78401",
     "slug": "ai-inson-kapitalini-rivojlantirish-omili-sifatida-8b0a5a",
     "title": "AI inson kapitalini rivojlantirish omili sifatida",
