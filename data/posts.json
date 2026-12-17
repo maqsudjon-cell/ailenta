@@ -1,5 +1,48 @@
 [
   {
+    "id": "b9065fd04b04",
+    "slug": "hakerlik-guruhlari-kiberhujumlar-uchun-aidan-foydalanmoqda-b9065f",
+    "title": "Hakerlik guruhlari kiberhujumlar uchun AIdan foydalanmoqda",
+    "summary": "New York Times nashrining 21 ta hakerlik guruhi vakillari bilan o'tkazgan suhbatida 14 ta guruh kiberhujumlar uchun sun'iy intellektdan foydalanganini aytdi. AI vazifalarni avtomatlashtirish orqali hujumlar samaradorligini oshirmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-17T07:30:00.000Z",
+    "created": "2026-12-17T09:03:15.193Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261217/p12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8fc82503752f",
+    "slug": "demokratlarning-ai-qonunchiligi-ramkasi-taqdim-etiladi-8fc825",
+    "title": "Demokratlarning AI qonunchiligi ramkasi taqdim etiladi",
+    "summary": "Semafor xabariga ko'ra, Jeffris Demokratlarning sun'iy intellekt bo'yicha qonunchilik ramkasini e'lon qilishga tayyorlanmoqda. AI huquqlari bilali deb atalgan ushbu hujjat amaldagi qonun loyihalarini qo'llab-quvvatlamaydi.",
+    "tags": [
+      "siyosat",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 16.8,
+    "published": "2026-12-16T15:27:59.000Z",
+    "created": "2026-12-17T09:03:15.193Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/16/2026/jeffries-to-release-ai-principles-designed-to-guide-democratic-legislation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d91674b05c7e",
     "slug": "gradium-uchta-yengil-matndan-nutqqa-ogirish-modelini-chiqard-d91674",
     "title": "Gradium uchta yengil matndan nutqqa o'girish modelini chiqardi",
