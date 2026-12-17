@@ -1,5 +1,26 @@
 [
   {
+    "id": "d91674b05c7e",
+    "slug": "gradium-uchta-yengil-matndan-nutqqa-ogirish-modelini-chiqard-d91674",
+    "title": "Gradium uchta yengil matndan nutqqa o'girish modelini chiqardi",
+    "summary": "Gradium kompaniyasi Hugging Face platformasida uchta ochiq ovoz generatsiya modelini taqdim etdi. Ular to'g'ridan-to'g'ri qurilmada internet va serversiz ishlaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-17T07:01:02.000Z",
+    "created": "2026-12-17T07:01:39.856Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/selectel/articles/1120856",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0f6d712d903b",
     "slug": "allstate-ilovalari-ai-kiberhujumlari-ortidan-ochirildi-0f6d71",
     "title": "Allstate ilovalari AI kiberhujumlari ortidan o'chirildi",
