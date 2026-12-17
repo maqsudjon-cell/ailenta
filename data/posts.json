@@ -1,41 +1,42 @@
 [
   {
-    "id": "e78962cb466a",
-    "slug": "suniy-intellekt-oyinlar-bozorini-klonlar-bilan-toldirmoqda-e78962",
-    "title": "Sun'iy intellekt o'yinlar bozorini klonlar bilan to'ldirmoqda",
-    "summary": "Sun'iy intellekt tufayli kompyuter o'yinlarining nusxalari keskin ko'payib bormoqda. Ba'zida bu klonlar hatto original o'yin bozorga chiqishidan oldin paydo bo'lmoqda. Dasturchilar bu jarayonga yetishib ola olmayapti.",
+    "id": "2c57eeb72e34",
+    "slug": "shaxsiy-yozishmalar-ikki-yilda-yoqolishi-mumkin-2c57ee",
+    "title": "Shaxsiy yozishmalar ikki yilda yo'qolishi mumkin",
+    "summary": "Signal fondi prezidenti Meredit Uittaker sun'iy intellekt ikki yil ichida shaxsiy xabarlashuv tizimlariga chek qo'yishi mumkinligidan ogohlantirdi. U texnologiyalar rivoji xavfsiz va shifrlangan muloqot maxfiyligiga tahdid solayotganini bildirdi.",
     "tags": [
-      "biznes"
+      "maxfiylik"
     ],
     "importance": 3,
-    "score": 23,
-    "published": "2026-12-17T14:00:42.000Z",
-    "created": "2026-12-17T15:08:34.353Z",
+    "score": 15,
+    "published": "2026-12-17T15:00:00.000Z",
+    "created": "2026-12-17T15:22:44.090Z",
     "coverage": 1,
     "source": {
-      "name": "The Guardian",
-      "url": "https://theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+      "name": "The Verge",
+      "url": "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "indirect": false
     },
     "also": [],
     "model": "gemini"
   },
   {
-    "id": "1c76b56be7bd",
-    "slug": "mashhurlar-haqida-soxta-ai-xabarlari-tarqatilmoqda-1c76b5",
-    "title": "Mashhurlar haqida soxta AI xabarlari tarqatilmoqda",
-    "summary": "Nigeriyalik kontent yaratuvchilar mashhur kishilar haqida sun'iy intellekt yordamida soxta g'iybatlar tayyorlamoqda. Ushbu hisoblar viral yolg'onlar orqali daromad olishga harakat qilmoqda.",
+    "id": "2e97d818bb3f",
+    "slug": "xitoy-gigantlari-chip-xaridlarini-kamaytirmoqda-2e97d8",
+    "title": "Xitoy gigantlari chip xaridlarini kamaytirmoqda",
+    "summary": "Alibaba, ByteDance va Tencent kompaniyalari Samsung hamda SK Hynix bilan tuzilgan DRAM va NAND shartnomalari hajmini hamda narxlarini pasaytirishga urinmoqda. Bu holat AI serverlari uchun xotira chiplari xaridi qisqarishi mumkinligidan darak bermoqda.",
     "tags": [
-      "xavfsizlik"
+      "chiplar",
+      "biznes"
     ],
-    "importance": 2,
-    "score": 23,
-    "published": "2026-12-17T11:45:00.000Z",
-    "created": "2026-12-17T15:08:34.354Z",
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-17T13:40:53.000Z",
+    "created": "2026-12-17T15:22:44.090Z",
     "coverage": 1,
     "source": {
-      "name": "Wired",
-      "url": "https://wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261217/p31",
       "indirect": false
     },
     "also": [],
