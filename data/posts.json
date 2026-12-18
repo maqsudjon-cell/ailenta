@@ -1,5 +1,69 @@
 [
   {
+    "id": "739a41514c6a",
+    "slug": "tramp-partiyadoshlari-komagidan-mahrum-boldi-739a41",
+    "title": "Tramp partiyadoshlari ko'magidan mahrum bo'ldi",
+    "summary": "Donald Tramp Ukraina va Epşteyn ishi bo'yicha pozitsiyasi hamda savdo vaziri Hovard Latnikning Nvidia chiplari bo'yicha tushuntirishlari ortidan Kongressdagi partiyadoshlarining qo'llab-quvvatlashidan mahrum bo'ldi. Senatorlar va kongressmenlar vaziyatdan norozi ekanini bildirdi.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-18T16:00:24.000Z",
+    "created": "2026-12-18T22:18:24.229Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/18/tramp-ukraina-va-epshteyn-ishi-boyicha-pozitsiyasi-tufayli-kongressdagi-partiyadoshlarining-qollab-quvvatlashidan-mahrum-boldi-65500",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "056f282c45ab",
+    "slug": "aqshda-ai-oyinchoqlar-savdodan-olib-tashlandi-056f28",
+    "title": "AQShda AI o'yinchoqlar savdodan olib tashlandi",
+    "summary": "AQShdagi yirik chakana savdo tarmoqlari o'tkazilgan tekshiruvlardan so'ng AI chat-botiga ega o'yinchoqlarni sotuvdan qaytarib oldi. Bunga iste'molchilar sinovlari davomida aniqlangan muammolar sabab bo'ldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 21.6,
+    "published": "2026-12-18T18:16:57.000Z",
+    "created": "2026-12-18T22:18:24.229Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e9aa80ce53e9",
+    "slug": "aqsh-harbiylari-ai-joriy-etgach-tinch-aholi-olimi-oshgani-an-e9aa80",
+    "title": "AQSh harbiylari AI joriy etgach tinch aholi o'limi oshgani aniqlandi",
+    "summary": "AQSh harbiylari tomonidan sun'iy intellekt tizimlari amaliyotga tatbiq etilgach, fuqarolik qurbonlari soni ko'paygani ma'lum bo'ldi. Bu haqda Hacker News xabar berdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 17.5,
+    "published": "2026-12-18T09:50:47.000Z",
+    "created": "2026-12-18T22:18:24.229Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4e0a6ebe45fb",
     "slug": "sitsiliya-yoshlarga-orolda-qolishi-uchun-pul-tolamoqchi-4e0a6e",
     "title": "Sitsiliya yoshlarga orolda qolishi uchun pul to'lamoqchi",
