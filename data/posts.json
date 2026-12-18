@@ -1,5 +1,92 @@
 [
   {
+    "id": "89f667af778f",
+    "slug": "eksport-nazorati-boyicha-qonun-loyihalari-toxtadi-89f667",
+    "title": "Eksport nazorati bo'yicha qonun loyihalari to'xtadi",
+    "summary": "Chip Security Act, MATCH Act va AI Overwatch Act qonun loyihalari hali qonunga aylanmaydi. Hujjatlar Nvidia chip kontrabandasi mojarosidan so'ng ko'rib chiqila boshlangan edi.",
+    "tags": [
+      "qonun",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-18T09:54:20.000Z",
+    "created": "2026-12-18T11:05:11.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cb3aca4ccdae",
+    "slug": "menejerlar-xodimlarni-ai-ga-moslashtirishi-kerak-cb3aca",
+    "title": "Menejerlar xodimlarni AI ga moslashtirishi kerak",
+    "summary": "Mutaxassislarning ta'kidlashicha, rahbarlar xodimlarga sun'iy intellektni joriy etishda yordamlashishi va ularni o'qitishi lozim. Shuningdek, ular undorlikni o'lchash mezonlarini qayta ko'rib chiqishlari kerak.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-18T05:01:01.000Z",
+    "created": "2026-12-18T11:05:11.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "42d07eb2e543",
+    "slug": "2022-yildan-buyon-211-akademik-ai-firmalariga-otdi-42d07e",
+    "title": "2022-yildan buyon 211 akademik AI firmalariga o'tdi",
+    "summary": "San Francisco Standard ma'lumotlariga ko'ra, 2022-yildan buyon kamida 211 nafar akademik universitetlarni tark etib, AI kompaniyalariga o'tgan. Ularni yuqori maosh hamda hisoblash quvvati jalb qilgan.",
+    "tags": [
+      "tadqiqot",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-18T10:05:28.000Z",
+    "created": "2026-12-18T11:05:11.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261218/p7",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ed2847f19d7d",
+    "slug": "1999-yilgacha-bolgan-malumotlarga-ega-model-yaratildi-ed2847",
+    "title": "1999-yilgacha bo'lgan ma'lumotlarga ega model yaratildi",
+    "summary": "Relic-Y2K deb nomlangan yangi model taqdim etildi. U 1999-yil 31-dekabrgacha bo'lgan bilimlarga tayanib o'qitilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17.5,
+    "published": "2026-12-18T04:32:10.000Z",
+    "created": "2026-12-18T11:05:11.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://gr.inc/releases/relic",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "34418bbdb58b",
     "slug": "tovlamachilar-hujumlar-uchun-ai-karkasidan-foydalanmoqda-34418b",
     "title": "Tovlamachilar hujumlar uchun AI karkasidan foydalanmoqda",
