@@ -1,9 +1,9 @@
 [
   {
     "id": "e23e54573330",
-    "slug": "shifokorlar-ai-modellarini-oqitishda-qatnashmoqda-e23e54",
-    "title": "Shifokorlar AI modellarini o'qitishda qatnashmoqda",
-    "summary": "Shifokorlar KT va MRT tasvirlarini tahlil qilish hamda kasalliklarga tashxis qo'yish uchun AI modellarini o'qitmoqda. Ular texnologiya xavfsizligini ta'minlash va bemorlarga yordam berish maqsadida bunga vaqt ajratmoqda.",
+    "slug": "shifokorlar-xavfga-qaramay-ai-modellarini-oqitmoqda-e23e54",
+    "title": "Shifokorlar xavfga qaramay AI modellarini o'qitmoqda",
+    "summary": "Shifokorlar sun'iy intellekt bemorlarga zarar yetkazishi mumkinligidan xavotirda bo'lsalar ham, ularni o'qitishda qatnashmoqda. Mutaxassislar MRT va tomografiya tasvirlarini tahlil qilish uchun chat-botlarni tayyorlamoqda.",
     "tags": [
       "tibbiyot",
       "tadqiqot"
@@ -11,11 +11,53 @@
     "importance": 3,
     "score": 29,
     "published": "2026-12-18T12:51:48.000Z",
-    "created": "2026-12-18T13:03:59.786Z",
+    "created": "2026-12-18T13:22:48.171Z",
     "coverage": 1,
     "source": {
       "name": "The Guardian",
       "url": "https://theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6cc05946c2fd",
+    "slug": "ideo-vakili-kompaniyalarning-ai-yondashuvini-tanqid-qildi-6cc059",
+    "title": "IDEO vakili kompaniyalarning AI yondashuvini tanqid qildi",
+    "summary": "IDEO vakili Bekka Kerroll kompaniyalar sun'iy intellektdan faqat samaradorlikni 10 foizga oshirish uchun emas, mijozlar mehrini 10 barobar ko'proq qozonish uchun foydalanishi kerakligini bildirdi. U ko'plab firmalar AI imkoniyatlaridan to'g'ri foydalanmayotganini ta'kidladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-18T12:11:50.000Z",
+    "created": "2026-12-18T13:22:48.171Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/18/ideo-becca-carroll-ai-reinvent-work-not-efficiency",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3a3302bb60bd",
+    "slug": "mercor-startapi-tolov-kechikishi-sababli-uzr-soradi-3a3302",
+    "title": "Mercor startapi to'lov kechikishi sababli uzr so'radi",
+    "summary": "Mercor sun'iy intellektni o'qituvchi pudratchilarining maoshlari va bonuslari kechikkani ortidan e'tirozlarga uchradi. Ular Slack tarmoqlarida norozilik bildirgach, AI startapi yuzaga kelgan muammo uchun uzr so'radi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-18T13:17:02.000Z",
+    "created": "2026-12-18T13:22:48.171Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/mercor-gig-worker-pay-issues-google-anthropic-project-pause-hack-2026-12",
       "indirect": false
     },
     "also": [],
