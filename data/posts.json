@@ -1,5 +1,48 @@
 [
   {
+    "id": "3992852ae960",
+    "slug": "coreweave-katta-qarzdorlikka-duch-keldi-399285",
+    "title": "CoreWeave katta qarzdorlikka duch keldi",
+    "summary": "CoreWeave startapi Microsoft, OpenAI va Nvidia kabi kompaniyalarni ma'lumotlar markazlari bilan ta'minlaydi. Hozirda ushbu kompaniya katta miqdordagi qarzlar ostida qolgan.",
+    "tags": [
+      "Nvidia",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 33,
+    "published": "2026-12-18T11:54:01.000Z",
+    "created": "2026-12-18T15:38:34.549Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4447aa9e34e1",
+    "slug": "soliq-xavflarini-aniqlovchi-taxray-platformasi-yaratildi-4447aa",
+    "title": "Soliq xavflarini aniqlovchi TaxRay platformasi yaratildi",
+    "summary": "Xagit Oren TaxRay nomli platforma ishlab chiqdi. Tizim kompaniyalarga bitimlar imzolanishidan avval chegaralararo soliq xavflarini aniqlashga yordam beradi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-18T14:14:11.000Z",
+    "created": "2026-12-18T15:38:34.549Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/18/how-tax-exec-built-ai-platform-spot-risks-before-deals-are-signed-cfo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ce2edaf08183",
     "slug": "qualcomm-alphawave-bolinmasida-xodimlarni-qisqartirmoqda-ce2eda",
     "title": "Qualcomm Alphawave bo'linmasida xodimlarni qisqartirmoqda",
