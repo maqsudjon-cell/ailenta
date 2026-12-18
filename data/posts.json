@@ -1,5 +1,27 @@
 [
   {
+    "id": "d0dae09765d6",
+    "slug": "apple-faqat-ovozli-til-modellari-boyicha-tadqiqot-otkazdi-d0dae0",
+    "title": "Apple faqat ovozli til modellari bo'yicha tadqiqot o'tkazdi",
+    "summary": "Apple tadqiqotchilari 7 million soatlik nutq to'plamida 50 dan ortiq model konfiguratsiyasini o'qitdi. Ish faqat ovozli til modellari hisoblash quvvati oshishi bilan qanday ko'lamlanishini ko'rsatib berdi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 30.4,
+    "published": "2026-12-18T00:00:00.000Z",
+    "created": "2026-12-18T18:36:22.797Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "55350286a945",
     "slug": "claude-genetikaga-oid-kashfiyotlar-elon-qildi-553502",
     "title": "Claude genetikaga oid kashfiyotlar e’lon qildi",
