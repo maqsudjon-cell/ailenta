@@ -1,5 +1,32 @@
 [
   {
+    "id": "2e360d138e17",
+    "slug": "aqsh-ai-chiplarini-masofadan-ochirish-talabini-kormoqda-2e360d",
+    "title": "AQSh AI chiplarini masofadan o'chirish talabini ko'rmoqda",
+    "summary": "AQSh hukumati AI chiplari taqiqlangan hududlarga tushsa, ularni butunlay ishdan chiqarish mexanizmini joriy etishni ko'rib chiqmoqda. Xavfsizlik sohasi mutaxassislari va Nvidia ushbu g'oyaga qarshi chiqmoqda.",
+    "tags": [
+      "chiplar",
+      "Nvidia"
+    ],
+    "importance": 4,
+    "score": 32,
+    "published": "2026-12-18T16:00:00.000Z",
+    "created": "2026-12-18T23:03:34.534Z",
+    "coverage": 2,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "WIRED",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbmI2dVF3eDc0YzFaTzE5VkhOUlBRSUxZNGZ1YURvNnhFUDY5Y1BmRVBZWktlU3M4ODd0VEp2QzdnZnpwWDBQck14dGdkVmdteGpoWGF6OGJ2UnJpTHIyQXR4ZngzQVAxcXpwcXJiWGMxc3lER2o4ck9ydXNiNnpreXNtaEFvQQ"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "739a41514c6a",
     "slug": "tramp-partiyadoshlari-komagidan-mahrum-boldi-739a41",
     "title": "Tramp partiyadoshlari ko'magidan mahrum bo'ldi",
