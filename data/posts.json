@@ -1,5 +1,69 @@
 [
   {
+    "id": "34418bbdb58b",
+    "slug": "tovlamachilar-hujumlar-uchun-ai-karkasidan-foydalanmoqda-34418b",
+    "title": "Tovlamachilar hujumlar uchun AI karkasidan foydalanmoqda",
+    "summary": "Unit 42 mutaxassislari Inception tovlamachilar guruhi tashkilotlarga hujum qilishda AI karkasidan foydalanayotganini aniqladi. Kiberjinoyatchilar ushbu texnologiya yordamida turli tashkilotlarni nishonga olmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-17T22:28:50.000Z",
+    "created": "2026-12-18T09:37:41.915Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a5b6a3904c63",
+    "slug": "anthropic-va-arm-apparat-taminoti-standartini-oshirmoqda-a5b6a3",
+    "title": "Anthropic va Arm apparat ta'minoti standartini oshirmoqda",
+    "summary": "Anthropic kompaniyasi Arm bilan birgalikda modellar uchun apparat ta'minoti standartini rivojlantirayotganini e'lon qildi. Hamkorlik texnik standartlarni oshirishga qaratilgan.",
+    "tags": [
+      "Anthropic",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 18.2,
+    "published": "2026-12-16T15:58:28.000Z",
+    "created": "2026-12-18T09:37:41.916Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "89aaed2c92a5",
+    "slug": "artificial-filmidan-yangi-lavha-namoyish-etildi-89aaed",
+    "title": "\"Artificial\" filmidan yangi lavha namoyish etildi",
+    "summary": "\"Artificial\" loyihasining yangi lavhasida aktyor Endryu Garfild ijro etgan Sam Altman obrazi aks ettirilgan. Unda OpenAI AI poygasida ortda qolishi mumkinligidan xavotirga tushgan Altman ko'rsatilgan.",
+    "tags": [
+      "OpenAI"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-18T06:58:04.000Z",
+    "created": "2026-12-18T09:37:41.916Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/new-clip-andrew-garfield-as-sam-altman-artificial-just-dropped-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "db03fd3d65fa",
     "slug": "britaniya-ai-sinovida-bolalar-rasmlaridan-foydalangan-db03fd",
     "title": "Britaniya AI sinovida bolalar rasmlaridan foydalangan",
