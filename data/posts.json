@@ -1,5 +1,49 @@
 [
   {
+    "id": "f1e0ddd2ecbe",
+    "slug": "aqsh-savdo-vazirligi-qora-royxatni-kengaytirdi-f1e0dd",
+    "title": "AQSh Savdo vazirligi qora ro'yxatni kengaytirdi",
+    "summary": "AQSh Savdo vazirligi Senatdagi tinglovdan so'ng Megaspeed Indonesia va boshqa o'nlab kompaniyalarni qora ro'yxatga kiritdi. Vazirlik ilgari Nvidia chiplarini Xitoyga noqonuniy o'tkazish bo'yicha tanqidlarga uchragan edi.",
+    "tags": [
+      "biznes",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-18T21:38:05.000Z",
+    "created": "2026-12-19T07:01:11.180Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bb7b4cf5454a",
+    "slug": "unitree-ochiq-malumotlar-toplamini-taqdim-etdi-bb7b4c",
+    "title": "Unitree ochiq ma'lumotlar to'plamini taqdim etdi",
+    "summary": "Unitree kompaniyasi gumanoid robotlarni boshqarish uchun 300 soatdan ortiq ma'lumotni o'z ichiga olgan UnifoLM-WBT-Dataset V3.0 to'plamini Hugging Face'da e'lon qildi. Ushbu ma'lumotlar LeRobot formatida taqdim etildi.",
+    "tags": [
+      "robototexnika",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-19T02:06:28.000Z",
+    "created": "2026-12-19T07:01:11.180Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9828f2d89092",
     "slug": "qirg-izistonda-ai-darslarini-joriy-etish-taklif-qilindi-9828f2",
     "title": "Qirg‘izistonda AI darslarini joriy etish taklif qilindi",
