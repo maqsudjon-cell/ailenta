@@ -1,5 +1,95 @@
 [
   {
+    "id": "b3a1a77dc090",
+    "slug": "senatda-nvidia-chiplari-savdosi-boyicha-muhokama-otkazildi-b3a1a7",
+    "title": "Senatda Nvidia chiplari savdosi bo'yicha muhokama o'tkazildi",
+    "summary": "AQSh savdo vaziri Senatdagi tinglovda Megaspeed kompaniyasiga Nvidia chiplarini sotishni to'xtatish bo'yicha ichki choralar hukumat harakati bilan bir xil bo'lganini da'vo qildi. Biroq senatorlar bu fikrga qo'shilmadi.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 21.2,
+    "published": "2026-12-17T22:29:44.000Z",
+    "created": "2026-12-19T01:05:44.976Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d8a3f89650f3",
+    "slug": "carplay-uchun-10-ta-chatbot-ilovasi-chiqdi-d8a3f8",
+    "title": "CarPlay uchun 10 ta chatbot ilovasi chiqdi",
+    "summary": "Apple CarPlay tizimi uchun mo'ljallangan 10 ta chatbot ilovalari taqdim etildi. Yangilanishlar avtomobil ekranida sun'iy intellekt imkoniyatlaridan foydalanishni kengaytiradi.",
+    "tags": [
+      "Apple"
+    ],
+    "importance": 2,
+    "score": 16,
+    "published": "2026-12-18T18:07:00.000Z",
+    "created": "2026-12-19T01:05:44.977Z",
+    "coverage": 2,
+    "source": {
+      "name": "9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ma0t3Z3ZHWVZocnRJNmZvdmdBdjE1c2luN2doWkw3NTZGQjZFS3V2cmgwU2J2WHc3US1lUDd3RHJ6LXBKNWY0Yl8xenBPOEE3Z2JaLUprUGdBSl9EcGp5RU96VG9NR1Vsai1n",
+      "indirect": true
+    },
+    "also": [
+      {
+        "name": "9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREtDNThGS2RManRhdUVFTm9rM0pqRk9ORm96WEM2RzdZWGVraU1fd1N4ai12Q2dYZGJwZ0owejA5eTh5S2lvVlhsS0s2TWM1OHl2TUlUQkJjOWExZ0dkb0trZEM3WG9JQmNpUUtYSkZqUHFCRHh5V3RqZVRUMTFRZkVoQnpLZw"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "d89c8dc36b8b",
+    "slug": "paradox-xodimlari-suniy-intellekt-majburiy-qilinganidan-shik-d89c8d",
+    "title": "Paradox xodimlari sun'iy intellekt majburiy qilinganidan shikoyat qildi",
+    "summary": "Paradox kompaniyasi xodimlari ish jarayonida sun'iy intellektdan foydalanish majburiy etib belgilanganini bildirdi. Ularning so'zlariga ko'ra, rad etganlar uchun salbiy oqibatlar bo'lishi mumkin.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 15.9,
+    "published": "2026-12-18T10:52:02.000Z",
+    "created": "2026-12-19T01:05:44.977Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5d21ce2fab08",
+    "slug": "andreessen-horowitzdan-martin-kasado-kiberxavfsizlikdan-qorq-5d21ce",
+    "title": "Andreessen Horowitz'dan Martin Kasado kiberxavfsizlikdan qo'rqmasligini aytdi",
+    "summary": "Andreessen Horowitz kompaniyasining investitsiya bo'yicha mutaxassisi Martin Kasado sun'iy intellekt bilan bog'liq xavflar haqida gapirdi. Uning ta'kidlashicha, kiberxavfsizlik masalalari uni tashvishga solmaydi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-18T23:43:27.000Z",
+    "created": "2026-12-19T01:05:44.977Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "d0c14dbf5a76",
     "slug": "qodo-kodni-korib-chiqishni-1-5-baravar-tezlashtirdi-d0c14d",
     "title": "Qodo kodni ko'rib chiqishni 1,5 baravar tezlashtirdi",
