@@ -1,17 +1,59 @@
 [
   {
+    "id": "2e0a658a0ee7",
+    "slug": "ishqibozlar-ai-yordamida-gta-vi-oyinini-pcda-ishga-tushirdi-2e0a65",
+    "title": "Ishqibozlar AI yordamida GTA VI o'yinini PCda ishga tushirdi",
+    "summary": "Rasmiy versiya bo'lmagani sababli ishqibozlar sun'iy intellekt yordamida o'yinning konsol variantini kompyuter uchun moslashtirdi. Tahlilchilar bu holat kelajakdagi sotuvlarga sezilarli ta'sir qilmasligini kutmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-19T09:46:52.000Z",
+    "created": "2026-12-19T10:14:20.604Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "71caade3d219",
+    "slug": "stripe-rahbariyati-ai-yozgan-matnni-oziniki-deyishni-xato-de-71caad",
+    "title": "Stripe rahbariyati AI yozgan matnni o'ziniki deyishni xato dedi",
+    "summary": "Stripe hammuassislari Jon Kollison va Patrik Kollison xodimlardan sun'iy intellektdan foydalangan taqdirda ham o'z ishlari uchun mas'ul bo'lishni talab qilmoqda. Ularning fikricha, AI yozgan matnni o'ziniki qilib ko'rsatish ish joyidagi xatodir.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-19T09:57:01.000Z",
+    "created": "2026-12-19T10:14:20.604Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/stripe-cofounders-john-patrick-collison-ai-writing-faux-pas-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "131fbc94e7bf",
-    "slug": "aqsh-prokurorlari-character-ai-malumotlarini-himoyaladi-131fbc",
-    "title": "AQSh prokurorlari Character.AI ma'lumotlarini himoyaladi",
-    "summary": "AQShning barcha 50 shtati va Kolumbiya okrugi bosh prokurorlari Character.AI foydalanuvchilari ma'lumotlarini himoya qilish uchun sud jarayoniga aralashdi. Natijada federal sudya bankrot bo'lgan platforma va yozishmalar sotuviga ma'lumotlarni muhofaza qilish shartlarini belgiladi.",
+    "slug": "aqsh-prokurorlari-character-ai-malumotlarini-himoya-qildi-131fbc",
+    "title": "AQSh prokurorlari Character.AI ma'lumotlarini himoya qildi",
+    "summary": "Character.AI bankrot bo'lgach, 190 million foydalanuvchi hisoblari 32 million dollarga sotuvga qo'yilgan edi. AQSh shtatlari bosh prokurorlari sud orqali ushbu ma'lumotlar uchun qat'iy himoya choralarini belgilashga erishdi.",
     "tags": [
       "maxfiylik",
       "sud"
     ],
-    "importance": 3,
+    "importance": 4,
     "score": 11,
     "published": "2026-12-19T09:22:06.000Z",
-    "created": "2026-12-19T09:51:49.475Z",
+    "created": "2026-12-19T10:14:20.604Z",
     "coverage": 1,
     "source": {
       "name": "Habr",
