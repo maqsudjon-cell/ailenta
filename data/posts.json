@@ -1,5 +1,118 @@
 [
   {
+    "id": "018b7555d999",
+    "slug": "claude-va-boshqa-ai-modellaridan-gozallik-maslahati-olindi-018b75",
+    "title": "Claude va boshqa AI modellaridan go'zallik maslahati olindi",
+    "summary": "Muallif Claude AI tizimiga suratini yuklab, jarrohliksiz yoshroq ko'rinish bo'yicha so'rov yubordi. U Claude, ChatGPT va Gemini kabi modellar beradigan go'zallik maslahatlariga qanchalik ishonish mumkinligini sinab ko'rdi.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 2,
+    "score": 38,
+    "published": "2026-12-19T12:00:38.000Z",
+    "created": "2026-12-19T14:05:38.397Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVJmZ3Jta3JHcF9BcUQ0eE84ZzdkYTJ2cDZwLUlqbzc1Q1RfNXJvT216dnl0QkNaTmpoLWdfVVN0TlBna0lDOG1HWVdTS2JURklRLTZlRVJKdzdER2RKM0N0eDZfeXBpbXU0YUdkbVpVZXJOUWVqdFJ4UW9iOER0aEEyRlZYSmtOeVJkTDVRdm90S1VnLTg4ZWU1cTQ3a0ZaV281cXpueUwwX01VVGVfcE1CLU0"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "1f38fae9d1a0",
+    "slug": "kaliforniyada-dipfeyklarni-belgilash-majburiy-boladi-1f38fa",
+    "title": "Kaliforniyada dipfeyklarni belgilash majburiy bo'ladi",
+    "summary": "Kaliforniyada 2027-yil yanvardan yirik texnologiya kompaniyalariga dipfeyklarni ko'rsatish uchun mediani markirovka qilish majburiyati yuklanadi. Surfshark ma'lumotlariga ko'ra, 2025-yilda dipfeyk firibgarliklari 1,73 milliard dollar zarar keltirgan.",
+    "tags": [
+      "qonun",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-19T14:00:01.000Z",
+    "created": "2026-12-19T14:05:38.397Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fdc486209a1f",
+    "slug": "yevropadagi-startap-asoschilarining-uchdan-biri-kochmoqchi-fdc486",
+    "title": "Yevropadagi startap asoschilarining uchdan biri ko'chmoqchi",
+    "summary": "Yevropadagi 3,6 milliard dollarlik AI infratuzilma kompaniyasi rahbari mintaqadagi firmalar boshqa joyga ko'chib o'tayotganini aytdi. So'rovlarga ko'ra, yevropalik asoschilarning uchdan bir qismi ko'chib o'tishni rejalashtirmoqda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-19T11:30:00.000Z",
+    "created": "2026-12-19T14:05:38.397Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/19/source-ceo-europe-ai-founders-leaving-investment-regulation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "685200821042",
+    "slug": "ai-2035-yilgacha-21-ta-kasbni-egallashi-malum-qilindi-685200",
+    "title": "AI 2035-yilgacha 21 ta kasbni egallashi ma'lum qilindi",
+    "summary": "Avstraliya Milliy sun'iy intellekt tadqiqot markazi 150 mamlakatdan 250 ming kishi o'rtasida o'tkazilgan tadqiqotni yakunladi. Natijalarga ko'ra, sun'iy intellekt 2035-yilgacha 21 ta fundamental kasb o'rnini egallaydi.",
+    "tags": [
+      "mehnat bozori",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-19T13:21:11.000Z",
+    "created": "2026-12-19T14:05:38.397Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122370",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fd58dd452ccf",
+    "slug": "ai-agentlar-yordamida-sorovlarning-yarmi-avtomatlashtirildi-fd58dd",
+    "title": "AI agentlar yordamida so'rovlarning yarmi avtomatlashtirildi",
+    "summary": "Infratuzilma muhandislari AI agentlarini tizimga joriy etib, kelib tushgan so'rovlarning qariyb yarmini avtomatlashtirishga erishdi. Buning uchun platformaga LLM qarorlaridan qat'i nazar ishlaydigan 11 ta himoya mexanizmi kiritildi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-19T13:12:14.000Z",
+    "created": "2026-12-19T14:05:38.398Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1116068",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "57c10bd6fe6b",
     "slug": "tortta-shtat-bosh-prokurori-yirik-ai-laboratoriyalarini-sudd-57c10b",
     "title": "To'rtta shtat bosh prokurori yirik AI laboratoriyalarini sudd",
