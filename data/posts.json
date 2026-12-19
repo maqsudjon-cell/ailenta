@@ -1,5 +1,157 @@
 [
   {
+    "id": "77279c370214",
+    "slug": "wired-nashri-texnologiya-va-fantastika-boyicha-eng-yaxshi-ki-77279c",
+    "title": "Wired nashri texnologiya va fantastika bo'yicha eng yaxshi kitoblarni tanladi",
+    "summary": "Wired muharrirlari texnologiya, sun'iy intellekt va ilmiy fantastika janriga oid eng yaxshi 20 ta kitobni tanlab oldi. Mazkur asarlar o'quvchilarni dunyodagi qudrat ziddiyatlari ustida o'ylashga undaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 22,
+    "published": "2026-12-18T11:00:00.000Z",
+    "created": "2026-12-19T01:30:43.113Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ad4cfd317ac7",
+    "slug": "hovard-latnik-senat-tinglovidan-otdi-biroq-chip-kelishuvlari-ad4cfd",
+    "title": "Hovard Latnik Senat tinglovidan o'tdi, biroq chip kelishuvlari xavf ostida",
+    "summary": "AQSh Savdo vaziri Hovard Latnik Senatdagi tinglovdan o'tdi. Shunga qaramay, Nvidia kabi kompaniyalarning dunyo bo'ylab chip savdosi kelishuvlari o'zgarishi mumkin.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-18T17:04:25.000Z",
+    "created": "2026-12-19T01:30:43.113Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/18/2026/lutnicks-way-of-working-isnt-long-for-this-world",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d5e937c2b34d",
+    "slug": "oq-uy-kongress-etirozlari-fonida-vaziyatni-nazorat-qilishga--d5e937",
+    "title": "Oq uy Kongress e'tirozlari fonida vaziyatni nazorat qilishga harakat qilmoqda",
+    "summary": "AQSh Savdo vaziri Hovard Latnik Senatdagi nutqida Nvidia chiplarini Xitoyga sotish mojarosi uchun boshqa vazirlarni aybladi. Oq uy Kongressdan kelayotgan bosimni jilovlashga urinmoqda.",
+    "tags": [
+      "Nvidia",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 18.3,
+    "published": "2026-12-18T11:46:21.000Z",
+    "created": "2026-12-19T01:30:43.113Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/18/2026/the-trump-administration-struggles-to-control-lutnick-and-epstein-files-fallout",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ff35ebf604e3",
+    "slug": "toqima-darajasidagi-hujayralar-tahlili-uchun-mashinali-oqiti-ff35eb",
+    "title": "To'qima darajasidagi hujayralar tahlili uchun mashinali o'qitish usuli yaratildi",
+    "summary": "Nature jurnali hujayra turlariga xos tuzilmalarni to'qima miqyosida o'rganish uchun mashinali o'qitishga asoslangan fazoviy omika usulini e'lon qildi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 17.6,
+    "published": "2026-12-18T00:00:00.000Z",
+    "created": "2026-12-19T01:30:43.114Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/s41467-026-81144-w",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0b9ff3c41c68",
+    "slug": "ftc-va-doj-xodimlar-hamda-texnologiyani-sotib-olish-bitimlar-0b9ff3",
+    "title": "FTC va DOJ xodimlar hamda texnologiyani sotib olish bitimlarini tekshiradi",
+    "summary": "Federal savdo komissiyasi va Adliya vazirligi yirik texnologiya kompaniyalari startaplarning ham xodimlarini, ham texnologiyasini birga sotib olish amaliyotini antitrust qoidalariga ko'ra tekshirishi kerakligini bildirdi.",
+    "tags": [
+      "biznes",
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-18T22:37:33.000Z",
+    "created": "2026-12-19T01:30:43.114Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b27af8c3200",
+    "slug": "aqsh-armiyasining-maxsus-bolinmasi-dron-texnologiyasini-sino-5b27af",
+    "title": "AQSh armiyasining maxsus bo'linmasi dron texnologiyasini sinovdan o'tkazmoqda",
+    "summary": "AQSh armiyasining maxsus operatsiyalar kuchlari jangovar sharoitda robototexnika va dronlarni joriy etish bo'yicha maxsus mashg'ulotlar o'tkazmoqda.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-18T18:18:49.000Z",
+    "created": "2026-12-19T01:30:43.114Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/inside-us-army-special-operations-drone-training-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9bb210b52f10",
+    "slug": "zte-smartfon-biznesini-alohida-shoba-korxonaga-ajratdi-9bb210",
+    "title": "ZTE smartfon biznesini alohida sho'ba korxonaga ajratdi",
+    "summary": "ZTE o'zining iste'molchi qurilmalari biznesini mustaqil boshqariladigan sho'ba korxonaga o'tkazdi. Shanxayda joylashgan bu tuzilma Xitoyda sun'iy intellekt qurilmalari uchun apparat va dasturiy ta'minot ishlanmalarini nazorat qiladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-18T13:44:05.000Z",
+    "created": "2026-12-19T01:30:43.114Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b3a1a77dc090",
     "slug": "senatda-nvidia-chiplari-savdosi-boyicha-muhokama-otkazildi-b3a1a7",
     "title": "Senatda Nvidia chiplari savdosi bo'yicha muhokama o'tkazildi",
