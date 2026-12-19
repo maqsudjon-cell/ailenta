@@ -1,5 +1,71 @@
 [
   {
+    "id": "cda12d501bd9",
+    "slug": "filadelfiyada-yetkazib-berish-robotlariga-qarshi-norozilik-b-cda12d",
+    "title": "Filadelfiyada yetkazib berish robotlariga qarshi norozilik bo'ldi",
+    "summary": "Filadelfiyada iste'fodagi professor ko'chada yetkazib berish robotiga xalaqit bergani uchun jarimaga tortildi. U insonlar mehnatini texnologiya bilan almashtirayotgan korporatsiyalarga qarshi norozilik bildirmoqda.",
+    "tags": [
+      "robototexnika",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-19T12:00:38.000Z",
+    "created": "2026-12-19T14:36:04.672Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0d4d5863c52d",
+    "slug": "aqsh-ai-laboratoriyalari-inqiroziga-tayyorlanishi-kerak-0d4d58",
+    "title": "AQSh AI laboratoriyalari inqiroziga tayyorlanishi kerak",
+    "summary": "Semafor nashrining yozishicha, milliardlab dollar mablag'ga ega yetakchi AI laboratoriyalari moliyaviy jihatdan zaif bo'lishi mumkin. AQSh rasmiylari bunday kompaniyalarning ehtimoliy moliyaviy inqiroziga qarshi reja ishlab chiqishi lozim.",
+    "tags": [
+      "iqtisod",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-19T14:15:14.000Z",
+    "created": "2026-12-19T14:36:04.672Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "32ac17db6686",
+    "slug": "ai-sababli-sotuv-boyicha-rahbarlarga-talab-ortmoqda-32ac17",
+    "title": "AI sababli sotuv bo'yicha rahbarlarga talab ortmoqda",
+    "summary": "Sun'iy intellekt chakana savdoni bir xillashtirayotgani sababli kompaniyalarda sotuv bo'yicha bosh direktorlarga talab ortmoqda. Xaridorlarga mahsulot tanlashda ma'lumotlar va mantiq bilan birga inson sezgisi ham muhim sanaladi.",
+    "tags": [
+      "biznes",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-19T11:00:00.000Z",
+    "created": "2026-12-19T14:36:04.672Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/19/chief-merchandising-officer-ai-agentic-shopping-target-holiday",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "018b7555d999",
     "slug": "claude-va-boshqa-ai-modellaridan-gozallik-maslahati-olindi-018b75",
     "title": "Claude va boshqa AI modellaridan go'zallik maslahati olindi",
