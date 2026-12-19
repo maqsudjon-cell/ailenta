@@ -1,5 +1,26 @@
 [
   {
+    "id": "d0c14dbf5a76",
+    "slug": "qodo-kodni-korib-chiqishni-1-5-baravar-tezlashtirdi-d0c14d",
+    "title": "Qodo kodni ko'rib chiqishni 1,5 baravar tezlashtirdi",
+    "summary": "Qodo GPT-5.6 modelidan foydalanib, kodni ko'rib chiqishni GPT-5.5 ga nisbatan 1,5 baravar tezlashtirdi va tokenlar sarfini 50 foizga kamaytirdi. GPT-6 esa foydalanuvchilar e'tibor beradigan xatolar ulushini 20 foizga oshirdi.",
+    "tags": [
+      "OpenAI"
+    ],
+    "importance": 3,
+    "score": 28,
+    "published": "2026-12-18T00:00:00.000Z",
+    "created": "2026-12-19T00:37:32.420Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2e360d138e17",
     "slug": "aqsh-ai-chiplarini-masofadan-ochirish-talabini-kormoqda-2e360d",
     "title": "AQSh AI chiplarini masofadan o'chirish talabini ko'rmoqda",
