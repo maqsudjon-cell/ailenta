@@ -1,20 +1,63 @@
 [
   {
     "id": "0ac70ec896a9",
-    "slug": "ozbekistonda-shaxmat-ilovalariga-qiziqish-ortdi-0ac70e",
-    "title": "O'zbekistonda shaxmat ilovalariga qiziqish ortdi",
-    "summary": "Javohir Sindorovning g'alabasidan so'ng O'zbekistonda shaxmat ilovalariga qiziqish keskin oshdi. Bir necha kundan buyon Google Play do'konida eng ko'p yuklab olinayotgan dastur Chess ilovasi bo'lib turibdi.",
+    "slug": "ozbekistonda-shaxmat-ilovalariga-qiziqish-oshdi-0ac70e",
+    "title": "O'zbekistonda shaxmat ilovalariga qiziqish oshdi",
+    "summary": "Shaxmatchi Nodirbek Sindorovning g'alabasidan so'ng O'zbekistonda shaxmat ilovalariga qiziqish keskin oshdi. Daryo nashrining yozishicha, bir necha kundan buyon Google Play do'konida eng ko'p yuklab olinayotgan ilova Chess bo'lib turibdi.",
     "tags": [
       "O'zbekiston"
     ],
-    "importance": 3,
+    "importance": 1,
     "score": 45,
     "published": "2026-12-19T13:27:59.000Z",
-    "created": "2026-12-19T15:05:54.269Z",
+    "created": "2026-12-19T15:22:50.892Z",
     "coverage": 1,
     "source": {
       "name": "Daryo",
       "url": "https://daryo.uz/2026/12/19/sindorovning-galabasidan-keyin-ozbekistonda-shaxmat-ilovalariga-qiziqish-keskin-oshdi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5418f45cee30",
+    "slug": "nature-jurnali-mashinali-oqitish-boyicha-kashfiyotlarni-elon-5418f4",
+    "title": "Nature jurnali mashinali o'qitish bo'yicha kashfiyotlarni e'lon qildi",
+    "summary": "Nature jurnali dunyodagi eng yirik mashinali o'qitish anjumanida taqdim etilgan beshta muhim kashfiyotni e'lon qildi. Mazkur ishlanmalar ilm-fan yo'nalishidagi so'nggi yutuqlarni qamrab olgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15.1,
+    "published": "2026-12-18T00:00:00.000Z",
+    "created": "2026-12-19T15:22:50.892Z",
+    "coverage": 1,
+    "source": {
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-04106-8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d9d11343f756",
+    "slug": "kongress-vakillari-hovard-latnikning-faoliyatini-tanqid-qild-d9d113",
+    "title": "Kongress vakillari Hovard Latnikning faoliyatini tanqid qildi",
+    "summary": "The Verge nashrining xabar berishicha, AQSh Savdo vaziri Hovard Latnik Senatdagi tinglovda senatorlarning keskin e'tirozlariga duch keldi. U ilg'or Nvidia chiplari Xitoyga noqonuniy o'tgani borasidagi savollarga javob berdi.",
+    "tags": [
+      "siyosat",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 3.2,
+    "published": "2026-12-17T21:56:23.000Z",
+    "created": "2026-12-19T15:22:50.893Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "indirect": false
     },
     "also": [],
