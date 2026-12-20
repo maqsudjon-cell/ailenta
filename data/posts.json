@@ -1,21 +1,130 @@
 [
   {
-    "id": "ac17a9ca2147",
-    "slug": "yoshlar-suniy-intellekt-ish-ornini-egallashidan-qorqmoqda-ac17a9",
-    "title": "Yoshlar sun'iy intellekt ish o'rnini egallashidan qo'rqmoqda",
-    "summary": "Yangi ma'lumotlarga ko'ra, yoshlar sun'iy intellekt ularning ish o'rinlarini egallab olishidan xavotirda. Mutaxassislar bu qo'rquvlar asossiz emasligini bildirmoqda.",
+    "id": "701ba91f58b6",
+    "slug": "satya-nadella-kiberhujumlarga-qarshi-kurashish-narxini-kamay-701ba9",
+    "title": "Satya Nadella kiberhujumlarga qarshi kurashish narxini kamaytirishni taklif qildi",
+    "summary": "Business Insider nashrining yozishicha, Microsoft bosh direktori Satya Nadella sun'iy intellekt rivojlanishi bilan kiberhujumlar xavfi oshganini bildirdi. U bu muammoga qarshi kurashish xarajatlarini pasaytirish bo'yicha o'z g'oyasini e'lon qildi.",
     "tags": [
-      "mehnat bozori"
+      "Microsoft",
+      "xavfsizlik"
     ],
-    "importance": 3,
-    "score": 13.6,
-    "published": "2026-12-19T20:04:52.000Z",
-    "created": "2026-12-20T18:47:54.760Z",
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-20T18:40:16.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
     "coverage": 1,
     "source": {
-      "name": "Hacker News",
-      "url": "https://reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
       "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0f6b116ba6da",
+    "slug": "foydalanuvchi-yangi-televizor-tanlashni-neyrotarmokka-ishoni-0f6b11",
+    "title": "Foydalanuvchi yangi televizor tanlashni neyrotarmokka ishonib topshirdi",
+    "summary": "Habr platformasida e'lon qilingan maqolada muallif mehmonxona uchun yangi televizor sotib olish jarayonida sun'iy intellektdan qanday foydalangani haqida yozdi. U zamonaviy bozor sharoitini o'rganish uchun maxsus so'rovlar tuzgan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-20T16:52:03.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1115270",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c56ef5472858",
+    "slug": "aida-apparat-taminotini-loyihalash-uchun-formal-verifikatsiy-c56ef5",
+    "title": "AIda apparat ta'minotini loyihalash uchun formal verifikatsiya kerak",
+    "summary": "Habr nashrining xabar berishicha, apparat ta'minotini loyihalashda sun'iy intellektdan foydalanish formal verifikatsiyani talab qiladi. Bu holat dasturchilar va ishlab chiquvchilar uchun qo'shimcha imkoniyatlar yaratadi.",
+    "tags": [
+      "chiplar",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-20T16:29:51.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122698",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7a76c769c434",
+    "slug": "foydalanuvchi-ikkita-amd-instinct-mi50-tezlatgichini-sinovda-7a76c7",
+    "title": "Foydalanuvchi ikkita AMD Instinct MI50 tezlatgichini sinovdan o'tkazdi",
+    "summary": "Habr nashrining xabar qilishicha, foydalanuvchi ikkita AMD Instinct MI50 server tezlatgichini o'z uy serveriga o'rnatib, MoE modelini muvaffaqiyatli ishga tushirdi. Shundan so'ng mazkur kartalarga bo'lgan qiziqish va narxlar oshgani kuzatildi.",
+    "tags": [
+      "AMD",
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-20T16:20:20.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122692",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "95e690aded78",
+    "slug": "uchta-ai-api-interfeysini-solishtirish-boyicha-qollanma-elon-95e690",
+    "title": "Uchta AI API interfeysini solishtirish bo'yicha qo'llanma e'lon qilindi",
+    "summary": "Shattered.io saytida uchta turli API interfeysini o'n ikki qadamda va sakson daqiqa davomida o'zaro taqqoslash jarayoni keltirilgan. Ushbu taqqoslash modellarning ishlash tezligi va imkoniyatlarini baholashga qaratilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 10,
+    "published": "2026-12-20T18:28:19.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0ZweTlaN0dZSFZZblhmcGNHLVFNb2FPOTZWRTBZMldqeURFZDF5YzF5RXJ6NUEtTHZZakJaVGhRTnA3MHNQNVJPQXFwTmx2eXJ0ZzFXN3AydGRlTFlPNkZiMTNxcUk2dWloR3BRSTJfQzhtRXBFRTgtN1Bia0I3ZWdsZ3VQbERKeWNBY3RB",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5afafd0929ec",
+    "slug": "aqsh-xitoy-texnologiyalarini-cheklash-uchun-ai-algoritmlarig-5afafd",
+    "title": "AQSh Xitoy texnologiyalarini cheklash uchun AI algoritmlariga taqiq qo'ydi",
+    "summary": "Choson Ilbo nashrining xabar berishicha, AQSh Xitoyning texnologik taraqqiyotiga to'sqinlik qilish maqsadida sun'iy intellekt algoritmlarini eksport qilishni chekladi. Ushbu choralar Xitoy kompaniyalarining rivojlanishini sekinlashtirishga qaratilgan.",
+    "tags": [
+      "siyosat",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-20T09:26:38.000Z",
+    "created": "2026-12-20T19:29:54.122Z",
+    "coverage": 1,
+    "source": {
+      "name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTWNTVGNpbVY4eVpoaTlaeFRZYlJEeTNYNGZyckNPaHVqc2Rfdk02ODN0eVI0UHhaczRJRjdvYTVXZEY0YmlTRUVvYmN4aHRkLUNmTlVLQU1Gc3FmVGZCWThOT1Yxd0g4cjBfekE3WFBpbzRlWnYwT29obEpLS0hzMmVLeW5qWVZV",
+      "indirect": true
     },
     "also": [],
     "model": "gemini"
