@@ -1,9 +1,74 @@
 [
   {
-    "id": "6a10b7704618",
-    "slug": "ozbekiston-ihtt-ekologik-ishchi-guruhiga-hamrais-boldi-6a10b7",
-    "title": "O'zbekiston IHTT ekologik ishchi guruhiga hamrais bo'ldi",
-    "summary": "O'zbekiston 2027-2028 yillarda IHTTning Yashil harakatlar bo'yicha ishchi guruhiga hamraislik qiladi. Yig'ilishda asosiy ekologik ustuvor yo'nalishlar muhokama qilindi.",
+    "id": "e4b6f3d03980",
+    "slug": "lokal-ai-modellarini-optimallashtirish-tavsiya-etildi-e4b6f3",
+    "title": "Lokal AI modellarini optimallashtirish tavsiya etildi",
+    "summary": "Habr platformasida ochiq manbali sun'iy intellekt modellarini mahalliy qurilmalarda samarali ishga tushirish bo'yicha tavsiyalar e'lon qilindi. Unda kvantlash darajasi va videoxotira hajmining model unumdorligiga ta'siri tushuntirilgan.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-20T12:38:22.000Z",
+    "created": "2026-12-20T13:43:33.772Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/profi_ru/articles/1122628",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3c8853ad98b8",
+    "slug": "ubs-hisobotida-oy-milliarderlari-atamasi-qollandi-3c8853",
+    "title": "UBS hisobotida \"oy milliarderlari\" atamasi qo'llandi",
+    "summary": "Nobel mukofoti laureati Joel Mokir UBS hisobotida katta mablag'larini riskli texnologik loyihalarga yo'naltirayotgan 440 nafar tadbirkorni \"oy milliarderlari\" deb atadi. Ular orasida sun'iy intellekt hamda uzoq umr ko'rish bo'yicha tadqiqotlar mavjud.",
+    "tags": [
+      "iqtisod",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-20T11:06:27.000Z",
+    "created": "2026-12-20T13:43:33.772Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122600",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "afdd022c8428",
+    "slug": "ai-aniqlagan-tizim-zaifliklari-soni-uch-baravar-oshdi-afdd02",
+    "title": "AI aniqlagan tizim zaifliklari soni uch baravar oshdi",
+    "summary": "Tuskira Research tadqiqotiga ko'ra, sun'iy intellekt tomonidan aniqlangan tizim zaifliklari zaxirasi besh oy ichida deyarli uch baravarga oshgan. Mazkur o'sish kiberxavfsizlik sohasida hal etilmagan muammolar ko'payayotganini ko'rsatadi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-20T10:02:46.000Z",
+    "created": "2026-12-20T13:43:33.772Z",
+    "coverage": 1,
+    "source": {
+      "name": "Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNkl5ZF9aeEZQS2FIRWZSa2RrbGx1TXotZkZiWnBKc1paUmpNOEtxTk5jcUZyYzBKeTlBbW5kYXJvNnh4Y0lRelp2WnV4NVVMUjJnZmZhbkdlMk9XUVRseU00R0EzY2pkY0RXV2dfTDBqYXRLNEdJckVjWjdBSlA2VmpvR3FVMXhBQ0Q4TDBRTjJBMVUtNWRVZXVqQ0RMeTRjYlhaVWFVUXpLT3I1R3pQb21EYUIyRmZqM05Jd0dHLXRKQzVqUmZJ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0da8898ac198",
+    "slug": "aqsh-sudi-character-ai-sotuvini-maqulladi-0da889",
+    "title": "AQSh sudi Character.ai sotuvini ma'qulladi",
+    "summary": "AQSh sudi kasodga uchragan Character Technologies kompaniyasini 32 million dollarga sotish bo'yicha bitimni ma'qulladi. Yangi egalariga platformaning barcha aktivlari, jumladan foydalanuvchilarning intim yozishmalari bazasi ham o'tadi.",
     "tags": [
       "O'zbekiston"
     ],
