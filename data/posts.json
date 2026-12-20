@@ -1,5 +1,48 @@
 [
   {
+    "id": "e6c153e29d1e",
+    "slug": "apple-ios-tizimi-tahrirlangan-suratlarga-maxfiy-belgi-qoshmo-e6c153",
+    "title": "Apple iOS tizimi tahrirlangan suratlarga maxfiy belgi qo'shmoqda",
+    "summary": "Engadget nashrining yozishicha, Apple kompaniyasining sun'iy intellektga asoslangan foto vositalari kichik o'zgarishlar kiritilgandan keyin ham suratlarda ko'rinmas belgi qoldiradi. Bu belgi rasmlarning kelib chiqishini aniqlashga xizmat qiladi.",
+    "tags": [
+      "Apple",
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-20T22:00:00.000Z",
+    "created": "2026-12-20T22:38:36.121Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bb3ff95e9434",
+    "slug": "dyuna-filmi-rejissyori-kinoda-suniy-intellekt-ishlatilmagani-bb3ff9",
+    "title": "'Dyuna' filmi rejissyori kinoda sun'iy intellekt ishlatilmaganini aytdi",
+    "summary": "TechCrunch xabariga ko'ra, 'Dyuna' filmi rejissyori kartinada sun'iy intellekt qo'llanilmaganini ma'lum qildi. Uning fikricha, agar texnologiya inson ijodini almashtirsa, bu jiddiy muammoga aylanadi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-20T21:48:42.000Z",
+    "created": "2026-12-20T22:38:36.121Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1953c9cd967c",
     "slug": "big-tech-kompaniyalaridan-xavfsizlik-mutaxassislari-ketmoqda-1953c9",
     "title": "Big Tech kompaniyalaridan xavfsizlik mutaxassislari ketmoqda",
