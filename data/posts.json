@@ -1,5 +1,68 @@
 [
   {
+    "id": "d4d0e3ed1ca7",
+    "slug": "kiberxavfsizlikda-ai-yaratgan-xatolar-kopaydi-d4d0e3",
+    "title": "Kiberxavfsizlikda AI yaratgan xatolar ko'paydi",
+    "summary": "The Guardian nashrining yozishicha, dasturiy ta'minot bo'yicha mas'ullar sun'iy intellekt sababli soxta zaiflik hisobotlari ko'payganidan tashvishda. Bu holat kiberxavfsizlik sohasini tez o'zgarishiga olib kelmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-20T14:00:07.000Z",
+    "created": "2026-12-20T17:04:12.591Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "42f62d9a9131",
+    "slug": "a16z-hamkori-oz-dunyosini-qurmoqda-42f62d",
+    "title": "a16z hamkori o'z dunyosini qurmoqda",
+    "summary": "TechCrunch xabariga ko'ra, a16z vakili Martin Kasado sun'iy intellekt yo'nalishiga to'liq kirishib, o'z uyini Grokbot boshqaruviga berdi. U ushbu texnologiyalar yordamida o'ziga xos muhit yaratmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-20T16:10:00.000Z",
+    "created": "2026-12-20T17:04:12.592Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ef38cd1c35f9",
+    "slug": "muse-glimmer-1-5-uchun-mac-talablari-va-sinovlar-ef38cd",
+    "title": "Muse Glimmer 1.5 uchun Mac talablari va sinovlar",
+    "summary": "Fello AI nashrining yozishicha, Muse Glimmer 1.5 modeli uchun Mac kompyuterlariga qo'yiladigan talablar va sinov ko'rsatkichlari e'lon qilindi. Foydalanuvchilar uni sozlash bo'yicha ma'lumot olishlari mumkin.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 1.8,
+    "published": "2026-12-19T16:02:27.000Z",
+    "created": "2026-12-20T17:04:12.592Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZEtrcllxSEg2azR4T2V0eUdtVl96aWJYUGZKcVFBM1o5SzQwdk1GMlB6Y3lqSjB3eHZWdHFmQ2VvbFg1S2Y5SXpqMFEzdw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2da3a150f995",
     "slug": "avstraliyada-kiberhujumlar-va-malumot-sizishi-oshdi-2da3a1",
     "title": "Avstraliyada kiberhujumlar va ma'lumot sizishi oshdi",
