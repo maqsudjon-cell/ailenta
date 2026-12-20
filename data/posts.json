@@ -1,9 +1,73 @@
 [
   {
     "id": "701ba91f58b6",
-    "slug": "satya-nadella-kiberhujumlarga-qarshi-kurashish-narxini-kamay-701ba9",
-    "title": "Satya Nadella kiberhujumlarga qarshi kurashish narxini kamaytirishni taklif qildi",
-    "summary": "Business Insider nashrining yozishicha, Microsoft bosh direktori Satya Nadella sun'iy intellekt rivojlanishi bilan kiberhujumlar xavfi oshganini bildirdi. U bu muammoga qarshi kurashish xarajatlarini pasaytirish bo'yicha o'z g'oyasini e'lon qildi.",
+    "slug": "satya-nadella-kiberhujumlarga-qarshi-kurash-xarajatlari-haqi-701ba9",
+    "title": "Satya Nadella kiberhujumlarga qarshi kurash xarajatlari haqida",
+    "summary": "Microsoft rahbari Satya Nadella sun'iy intellekt rivojlanishi bilan kiberhujumlar ko'lami kengayganini ma'lum qildi. U bu turdagi hujumlarga qarshi kurashish xarajatlarini kamaytirish g'oyasini o'rtaga tashladi.",
+    "tags": [
+      "Microsoft",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-20T18:40:16.000Z",
+    "created": "2026-12-20T20:01:29.440Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0f6b116ba6da",
+    "slug": "muallif-yangi-televizor-tanlashni-neyrotarmoqqa-ishonib-tops-0f6b11",
+    "title": "Muallif yangi televizor tanlashni neyrotarmoqqa ishonib topshirdi",
+    "summary": "Mehmonxona uchun televizor sotib olish zarurati tug'ilgan muallif zamonaviy bozorni o'rganish uchun neyrotarmoqdan foydalandi. U sun'iy intellekt yordamida o'ziga mos keladigan qurilmani tanlab oldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-20T16:52:03.000Z",
+    "created": "2026-12-20T20:01:29.441Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1115270",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c56ef5472858",
+    "slug": "apparat-taminotini-loyihalashda-ai-va-formal-verifikatsiya-c56ef5",
+    "title": "Apparat ta'minotini loyihalashda AI va formal verifikatsiya",
+    "summary": "Dasturiy va apparat ta'minotini loyihalashda sun'iy intellektdan foydalanish jarayoni muhokama qilindi. Mutaxassislar bu yondashuv dasturchilar uchun yangi imkoniyatlar ochishini ta'kidladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-20T16:29:51.000Z",
+    "created": "2026-12-20T20:01:29.441Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122698",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ac17a9ca2147",
+    "slug": "yoshlar-suniy-intellekt-ish-ornini-egallashidan-qorqmoqda-ac17a9",
+    "title": "Yoshlar sun'iy intellekt ish o'rnini egallashidan qo'rqmoqda",
+    "summary": "Yangi ma'lumotlarga ko'ra, yoshlar sun'iy intellekt ularning ish o'rinlarini egallab olishidan xavotirda. Mutaxassislar bu qo'rquvlar asossiz emasligini bildirmoqda.",
     "tags": [
       "Microsoft",
       "xavfsizlik"
