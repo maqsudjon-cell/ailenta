@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sun, 20 Dec 2026 21:16:27 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 21:51:01 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agentlarini tekshirish natijalari solishtirildi</title>
+    <link>https://ailenta.uz/x/ai-agentlarini-tekshirish-natijalari-solishtirildi-76cd2c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlarini-tekshirish-natijalari-solishtirildi-76cd2c/</guid>
+    <pubDate>Sun, 20 Dec 2026 20:00:05 GMT</pubDate>
+    <description>Habr platformasida e'lon qilingan maqolada sun'iy intellekt agentlarini sinovdan o'tkazish jarayonidagi farqlar ko'rsatildi. Agent Reliability Benchmark loglarini o'rganish davomida tekshiruv usullari bir xil umumiy natija bergani bilan tafsilotlarda farq qilishi aniqlandi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ai-agentlarini-tekshirish-natijalari-solishtirildi-76cd2c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agentlarini-tekshirish-natijalari-solishtirildi-76cd2c.jpg"/>
+  </item>
   <item>
     <title>Uchta AI API interfeysini solishtirish bo'yicha qo'llanma e'lon qilindi</title>
     <link>https://ailenta.uz/x/uchta-ai-api-interfeysini-solishtirish-boyicha-qollanma-elon-95e690/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/mit-technology-review-2026-yilgi-ai-ozgarishlarini-elon-qild-e27862.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/mit-technology-review-2026-yilgi-ai-ozgarishlarini-elon-qild-e27862.jpg"/>
-  </item>
-  <item>
-    <title>Qonunchilik sun'iy intellekt va mualliflik huquqini himoya qilishi kerak</title>
-    <link>https://ailenta.uz/x/qonunchilik-suniy-intellekt-va-mualliflik-huquqini-himoya-qi-ff7297/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/qonunchilik-suniy-intellekt-va-mualliflik-huquqini-himoya-qi-ff7297/</guid>
-    <pubDate>Thu, 17 Dec 2026 12:00:39 GMT</pubDate>
-    <description>Wikimedia fondining bosh юристконсулining fikricha, sudlar faqat ikki qutbli yondashuvni tanlasa, hamma yutqazadi. Mualliflik huquqi bo'zidan chiqish uchun kontent qanday ishlatilishini aniqlashtiradigan yangi yo'nalish kerak.</description>
-    <category>qonun</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/qonunchilik-suniy-intellekt-va-mualliflik-huquqini-himoya-qi-ff7297.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/qonunchilik-suniy-intellekt-va-mualliflik-huquqini-himoya-qi-ff7297.jpg"/>
   </item>
 </channel>
 </rss>

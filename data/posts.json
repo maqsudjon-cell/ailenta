@@ -1,5 +1,47 @@
 [
   {
+    "id": "76cd2cb3f372",
+    "slug": "ai-agentlarini-tekshirish-natijalari-solishtirildi-76cd2c",
+    "title": "AI agentlarini tekshirish natijalari solishtirildi",
+    "summary": "Habr platformasida e'lon qilingan maqolada sun'iy intellekt agentlarini sinovdan o'tkazish jarayonidagi farqlar ko'rsatildi. Agent Reliability Benchmark loglarini o'rganish davomida tekshiruv usullari bir xil umumiy natija bergani bilan tafsilotlarda farq qilishi aniqlandi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-20T20:00:05.000Z",
+    "created": "2026-12-20T21:35:53.545Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122756",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1efe8bc82afd",
+    "slug": "talabalar-aidan-foydalanishi-diplom-nufuziga-tasir-qilmoqda-1efe8b",
+    "title": "Talabalar AIdan foydalanishi diplom nufuziga ta'sir qilmoqda",
+    "summary": "AFP.com nashrining yozishicha, Buyuk Britaniya talabalarining o'qishda sun'iy intellektga tayanishi diplomlarning ishonchliligi va nufuziga xavf tug'dirmoqda. Mutaxassislar bu holat ta'lim sifatini baholashni qiyinlashtirayotganini ta'kidladi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-20T14:07:20.000Z",
+    "created": "2026-12-20T21:35:53.545Z",
+    "coverage": 1,
+    "source": {
+      "name": "AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VQ0pXQ1pPaS1Ndmx6alJPVldsRUJEMHNKMFJkeDhvblRpek9JZFJPYTNEQ3libWtwdmViSDI4ZEdEYUkydzYzQzJjQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "701ba91f58b6",
     "slug": "satya-nadella-kiberhujumlarga-qarshi-kurash-xarajatlari-haqi-701ba9",
     "title": "Satya Nadella kiberhujumlarga qarshi kurash xarajatlari haqida",
