@@ -1,5 +1,176 @@
 [
   {
+    "id": "b0e1337912f9",
+    "slug": "energetika-vazirligi-metan-shoxobchalari-ish-vaqtini-rad-etd-b0e133",
+    "title": "Energetika vazirligi metan shoxobchalari ish vaqtini rad etdi",
+    "summary": "Energetika vazirligi metan shoxobchalari 22 dekabr kuni soat 10:00 dan 16:00 gacha ishlashi haqida tarqalgan videoxabar eski ekanini ma'lum qildi.",
+    "tags": [
+      "O'zbekiston"
+    ],
+    "importance": 2,
+    "score": 44,
+    "published": "2026-12-20T07:15:00.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/energetika-vazirligi-metan-quyi%C5%9F-%C5%9Foxob%C3%A7alarining-i%C5%9F-vaqti-haqidagi-xabarni-rad-etdi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a23db0bd849a",
+    "slug": "barcha-sorovlarni-rad-etuvchi-claudnt-chat-boti-yaratildi-a23db0",
+    "title": "Barcha so'rovlarni rad etuvchi Claudnt chat-boti yaratildi",
+    "summary": "Hacker News nashrining xabar berishicha, foydalanuvchilarning barcha so'rovlarini bajarishdan qat'iy bosh tortadigan Claudnt nomli chat-bot e'lon qilindi.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2026-12-20T02:16:33.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://daniellitt.com/research-preview",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1b3b7a2028da",
+    "slug": "global-energetika-qurilishi-ai-va-yaqin-sharq-sababli-osmoqd-1b3b7a",
+    "title": "Global energetika qurilishi AI va Yaqin Sharq sababli o'smoqda",
+    "summary": "Fortune nashrining yozishicha, geosiyosiy o'zgarishlar va sun'iy intellektni energiya bilan ta'minlash ehtiyoji fonida global miqyosda energetika obyektlarini qurish ishlari boshlanmoqda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-20T08:13:00.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0369cc11a318",
+    "slug": "xitoyda-jahon-ai-hamkorlik-tashkiloti-oz-ishini-boshladi-0369cc",
+    "title": "Xitoyda Jahon AI hamkorlik tashkiloti o'z ishini boshladi",
+    "summary": "Shanxay shahrida Jahon AI hamkorlik tashkiloti rasman ish boshladi. Tashkilot a'zo davlatlarga modellarni o'qitish va til bazalarini yaratishda ko'maklashishni rejalashtirmoqda.",
+    "tags": [
+      "siyosat",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-20T10:35:53.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b34e890b7dde",
+    "slug": "datasette-loyihasining-ishlash-jarayoni-oshkor-qilindi-b34e89",
+    "title": "Datasette loyihasining ishlash jarayoni oshkor qilindi",
+    "summary": "Datasette platformasi va uning advent taqvimi qanday yaratilgani haqida ma'lumot berildi. Loyihada video transkriptlarini tuzish uchun MacWhisper va Claude Code vositalaridan foydalanilgan.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-19T23:56:01.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4f6bc478807e",
+    "slug": "mutaxassislarning-ai-kod-yozish-yordamchilariga-munosabati-o-4f6bc4",
+    "title": "Mutaxassislarning AI kod yozish yordamchilariga munosabati o'rganildi",
+    "summary": "Maciej Cegłowski yozishicha, sun'iy intellekt yordamida kod yozgan mutaxassislar uning imkoniyatlarini yuqori baholagan. Gumanitar soha vakillari esa texnologiyaga nisbatan skeptik qaramoqda.",
+    "tags": [
+      "tadqiqot",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 14.5,
+    "published": "2026-12-19T21:53:24.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fa2549a6e135",
+    "slug": "esenin-volpin-goyalari-neyrotarmoqlarni-oqitishda-korib-chiq-fa2549",
+    "title": "Esenin-Volpin g'oyalari neyrotarmoqlarni o'qitishda ko'rib chiqildi",
+    "summary": "Habr nashrida chop etilgan maqolada matematik va shoir Aleksandr Esenin-Volpinning chekli hisob-kitoblar haqidagi qarashlari neyrotarmoqlarni o'qitish jarayoni bilan solishtirildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-20T06:48:26.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122564",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "15a867967040",
+    "slug": "ai-va-malumotlar-xavfsizligiga-bagishlangan-multfilm-elon-qi-15a867",
+    "title": "AI va ma'lumotlar xavfsizligiga bag'ishlangan multfilm e'lon qilindi",
+    "summary": "The Guardian nashrida ma'lumotlar va ta'minot zanjirlarining raqamli kelajagiga bag'ishlangan navbatdagi hajviy surat chop etildi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": 9.8,
+    "published": "2026-12-18T14:00:11.000Z",
+    "created": "2026-12-20T11:08:00.773Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7338e09068b1",
     "slug": "ozbekistonda-bog-va-issiqxonalarning-raqamli-egizaklari-7338e0",
     "title": "O'zbekistonda bog' va issiqxonalarning raqamli egizaklari",
