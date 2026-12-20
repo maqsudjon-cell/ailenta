@@ -1,5 +1,158 @@
 [
   {
+    "id": "2da3a150f995",
+    "slug": "avstraliyada-kiberhujumlar-va-malumot-sizishi-oshdi-2da3a1",
+    "title": "Avstraliyada kiberhujumlar va ma'lumot sizishi oshdi",
+    "summary": "The Guardian xabariga ko'ra, Avstraliyada ko'plab korxonalar va millionlab mijozlar kiberhujumlar hamda ma'lumotlar sizishidan jabr ko'rdi. Mutaxassislar sun'iy intellekt yordamida amalga oshiriladigan ma'lumot sizish holatlari davom etishidan ogohlantirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 22.4,
+    "published": "2026-12-20T02:27:23.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4596dd4e46df",
+    "slug": "texnologiya-rahbarlarini-qoriqlash-xarajatlari-oshdi-4596dd",
+    "title": "Texnologiya rahbarlarini qo'riqlash xarajatlari oshdi",
+    "summary": "Fortune nashrining yozishicha, Alphabet, Nvidia, Apple va Tesla kompaniyalari rahbarlarini qo'riqlashga ko'proq mablag' sarflagan. Rahbarlarga qilingan hujumlar ko'paygani va Nvidia'da josuslik mojarosi yuzaga kelgani sababli xarajatlar oshdi.",
+    "tags": [
+      "biznes",
+      "Nvidia"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-20T12:36:00.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/20/tech-ceo-security-costs-zuckerberg-musk-huang",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "12ee28f2ffc3",
+    "slug": "texnologiya-kompaniyalari-aini-mustaqil-sinashni-cheklamoqda-12ee28",
+    "title": "Texnologiya kompaniyalari AIni mustaqil sinashni cheklamoqda",
+    "summary": "The Decoder nashrining yozishicha, Stanford tadqiqotchilari tahliliga ko'ra, kompaniyalar xizmat ko'rsatish shartlari orqali mustaqil sinovlarni cheklashni 70 foizga oshirgan. Bu holat tadqiqotchilarga sun'iy intellekt tizimlari xavfsizligini baholashni qiyinlashtirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-20T15:54:23.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "00601fdf7c7f",
+    "slug": "ai-yordamida-kelajakdagi-farzand-suratini-yaratish-00601f",
+    "title": "AI yordamida kelajakdagi farzand suratini yaratish",
+    "summary": "Business Insider nashrida saraton kasalligidan keyin farzand ko'rish tashvishlari va onasi tomonidan sun'iy intellekt yordamida yaratilgan oilaviy surat haqida hikoya qilindi. Muallif ushbu surat uning his-tuyg'ulariga qanday ta'sir qilganini bo'lishdi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-20T15:07:01.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0317a5db0bd1",
+    "slug": "yevropa-davlatlari-ish-orinlari-avtomatlashishiga-tayyorgarl-0317a5",
+    "title": "Yevropa davlatlari ish o'rinlari avtomatlashishiga tayyorgarlik ko'rishi kerak",
+    "summary": "Financial Times ma'lumotlariga ko'ra, siyosat ekspertlari Yevropa hukumatlarini kelgusida ish o'rinlari avtomatlashganda soliq tushumlarini qoplash yo'llarini o'rganishga chaqirdi. Mutaxassislar bu borada zudlik bilan reja tuzish zarurligini ta'kidladi.",
+    "tags": [
+      "iqtisod",
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-20T15:01:06.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261220/p11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8e62c7269e7d",
+    "slug": "federal-idoralar-ai-tadqiqotchilarining-shaxsiy-hayotini-tek-8e62c7",
+    "title": "Federal idoralar AI tadqiqotchilarining shaxsiy hayotini tekshirmoqda",
+    "summary": "Wired nashrining podkastida xavfsizlik ruxsatnomalarini olishdagi kutilmagan to'siqlar, G20 sammitidagi sun'iy intellekt tashvishlari va rasmiylarning tinglovlari muhokama qilindi.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 1,
+    "score": 1.1,
+    "published": "2026-12-17T21:19:42.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d2b782d8aa08",
+    "slug": "xavfsiz-gibrid-bulutlar-uchun-dasturiy-firewollar-d2b782",
+    "title": "Xavfsiz gibrid bulutlar uchun dasturiy firewollar",
+    "summary": "The Register nashrining yozishicha, zamonaviy dasturiy firewollar xavfsiz gibrid bulutlar va sun'iy intellekt ish yuklarini himoya qilishda yagona muhofazani ta'minlaydi.",
+    "tags": [
+      "bulut",
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": -1.8,
+    "published": "2026-12-18T00:01:00.000Z",
+    "created": "2026-12-20T16:03:41.367Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e4b6f3d03980",
     "slug": "lokal-ai-modellarini-optimallashtirish-tavsiya-etildi-e4b6f3",
     "title": "Lokal AI modellarini optimallashtirish tavsiya etildi",
