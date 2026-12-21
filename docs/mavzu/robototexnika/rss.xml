@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/robototexnika/</link>
   <description>&quot;robototexnika&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 21 Dec 2026 07:08:02 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 07:33:46 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/robototexnika/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Muallif uy sharoitida narsalarni yig'ishtiradigan robot yaratdi</title>
+    <link>https://ailenta.uz/x/muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:59 GMT</pubDate>
+    <description>Muallif UWR Jeweler 1 uy robotining yangi bosqichini taqdim etdi. Raspberry Pi 5 va ESP32-S3 bazasida ishlaydigan robot xonani mustaqil o'rganib, xaritani tuzish va to'siqlarni chetlab o'tish imkoniyatiga ega.</description>
+    <category>robototexnika</category>
+    <media:content url="https://ailenta.uz/og/muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0.jpg"/>
+  </item>
   <item>
     <title>Shvetsiyada daraxtlarni kesuvchi ulkan dron yaratildi</title>
     <link>https://ailenta.uz/x/shvetsiyada-daraxtlarni-kesuvchi-ulkan-dron-yaratildi-db3033/</link>
@@ -296,16 +306,6 @@
     <category>robototexnika</category>
     <media:content url="https://ailenta.uz/og/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158.jpg"/>
-  </item>
-  <item>
-    <title>Ford elektromobillariga yangi avtonom tizim o‘rnatadi</title>
-    <link>https://ailenta.uz/x/ford-elektromobillariga-yangi-avtonom-tizim-o-rnatadi-577c06/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ford-elektromobillariga-yangi-avtonom-tizim-o-rnatadi-577c06/</guid>
-    <pubDate>Thu, 03 Dec 2026 14:40:01 GMT</pubDate>
-    <description>Ford kompaniyasi o‘zining Fathom elektr yuk mashinasiga qo‘llarni boshqaruvdan ozod qiluvchi BlueCruise tizimini qo‘shishni rejalashtirmoqda. Tizim Latitude AI sho‘ba korxonasi tomonidan ishlab chiqilgan bo‘lib, xarajatlarni qisqartirishni maqsad qilgan.</description>
-    <category>biznes</category><category>robototexnika</category>
-    <media:content url="https://ailenta.uz/og/ford-elektromobillariga-yangi-avtonom-tizim-o-rnatadi-577c06.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ford-elektromobillariga-yangi-avtonom-tizim-o-rnatadi-577c06.jpg"/>
   </item>
 </channel>
 </rss>
