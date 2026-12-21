@@ -1,5 +1,48 @@
 [
   {
+    "id": "db3033d7ad05",
+    "slug": "shvetsiyada-daraxtlarni-kesuvchi-ulkan-dron-yaratildi-db3033",
+    "title": "Shvetsiyada daraxtlarni kesuvchi ulkan dron yaratildi",
+    "summary": "Shvetsiyaning AirForestry kompaniyasi daraxtlarni kesib, oʻrmondan havo orqali olib chiqadigan elektr dron yaratdi. Diametri 6,2 metr boʻlgan uchuvchisiz qurilma sunʼiy intellekt yordamida qaysi daraxtlarni kesish kerakligini oʻzi aniqlaydi.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-21T05:50:45.000Z",
+    "created": "2026-12-21T06:01:42.573Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/21/shvetsiyada-daraxtlarni-kesib-olib-ketadigan-ulkan-dron-yaratildi-65751",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b54099c51450",
+    "slug": "hukumatlar-ilg-or-kompyuter-chiplari-harakatini-cheklamoqda-b54099",
+    "title": "Hukumatlar ilgʻor kompyuter chiplari harakatini cheklamoqda",
+    "summary": "Sunʼiy intellekt chiplari geopolitikasi boʻyicha hukumatlar ilgʻor kompyuter chiplarining harakatini cheklash choralarini koʻrmoqda. Bu borada turli davlatlar darajasida yangi tartiblar muhokama qilinmoqda.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-21T04:03:12.000Z",
+    "created": "2026-12-21T06:01:42.573Z",
+    "coverage": 1,
+    "source": {
+      "name": "Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY2kydlFoNGNlcC1PWDBwSllLMmVWYjNlaU5BZHBkNW5UZmVEeWE3bS1uX1dYbEVtY1RWRHJ3LUllUl9HLUZqSTZxemstcG1Ma081NXFNZDA2T2hOdDRCNGVzeVljNHN2VTNmNkVwR0p2Y0NSODJkdUJwWWVzZ1VhUksyb0cxdGoyS3BGRm5vRFRtVENDTzVSYXlaVFlybzdWVjdr",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2f356427e179",
     "slug": "sun-iy-intellekt-asosidagi-yangi-kiberxavfsizlik-tahdidlari-2f3564",
     "title": "Sunʼiy intellekt asosidagi yangi kiberxavfsizlik tahdidlari",
