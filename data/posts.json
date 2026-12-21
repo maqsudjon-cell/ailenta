@@ -3,15 +3,15 @@
     "id": "3eb6e8608d41",
     "slug": "nscale-malumotlar-markazida-konstruksiya-qulab-tushdi-3eb6e8",
     "title": "Nscale ma'lumotlar markazida konstruksiya qulab tushdi",
-    "summary": "Nscale kompaniyasining G'arbiy Virjiniyadagi ma'lumotlar markazida konstruksiya qulashi yuz berdi. Moliyaviy va atrof-muhit bilan bog'liq muammolar tufayli Anthropic uchun qurilayotgan ushbu obyekt ishlari to'xtatilgan.",
+    "summary": "Financial Times nashrining ma'lum qilishicha, G'arbiy Virjiniyadagi Nscale ma'lumotlar markazida konstruksiya qulab tushgan. Bu holat obyektda moliyaviy muammolar sababli qurilish ishlari to'xtatilishidan bir necha kun oldin sodir bo'lgan.",
     "tags": [
       "Anthropic",
-      "biznes"
+      "bulut"
     ],
     "importance": 3,
     "score": 18,
     "published": "2026-12-21T10:05:01.000Z",
-    "created": "2026-12-21T10:30:54.714Z",
+    "created": "2026-12-21T11:05:10.144Z",
     "coverage": 1,
     "source": {
       "name": "Techmeme",
@@ -22,10 +22,97 @@
     "model": "gemini"
   },
   {
-    "id": "38e3bb802965",
-    "slug": "nintendo-fayllarni-ai-bilan-siqish-texnologiyasini-patentlam-38e3bb",
-    "title": "Nintendo fayllarni AI bilan siqish texnologiyasini patentlamoqda",
-    "summary": "Nintendo fayllarni yo'qotishlarsiz siqish bo'yicha yangi patent arizasini topshirdi. Usul har bir fayl uchun kichik til modelini o'qitish orqali kartrijlar hajmini tejash va o'yinlarning yuklanish vaqtini qisqartirishga mo'ljallangan.",
+    "id": "25ade3f5dd07",
+    "slug": "dunyodagi-eng-yosh-mustaqil-ai-milliarderlari-malum-boldi-25ade3",
+    "title": "Dunyodagi eng yosh mustaqil AI milliarderlari ma'lum bo'ldi",
+    "summary": "Business Insider nashrining yozishicha, dunyodagi eng yosh o'z kuchi bilan milliarder bo'lgan shaxslar qatoriga Meta kompaniyasidan Aleksandr Vang va Mercor rahbari Brendan Foody kiritildi. Ular sun'iy intellekt sohasidagi muvaffaqiyatlari tufayli ushbu ro'yxatdan joy olgan.",
+    "tags": [
+      "Meta",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-21T10:14:01.000Z",
+    "created": "2026-12-21T11:05:10.144Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/youngest-self-made-ai-billionaires-alexandr-wang-brendan-foody-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5afb24598cf0",
+    "slug": "mit-sammitida-kiberxavfsizlik-mutaxassislari-ai-haqida-xavot-5afb24",
+    "title": "MIT sammitida kiberxavfsizlik mutaxassislari AI haqida xavotir bildirdi",
+    "summary": "The Boston Globe nashrining xabar qilishicha, MIT sammitida qatnashgan yetakchi kiberxavfsizlik mutaxassislari sun'iy intellekt ularning imkoniyatlaridan o'tib ketganini tan olgan. Mutaxassislar bu holat xavfsizlikka qanday ta'sir qilishini muhokama qilishdi.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-21T10:32:39.000Z",
+    "created": "2026-12-21T11:05:10.144Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Boston Globe",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSy1tUzJxVHJsMlAwN0hKU2VoTFRNRDlpVURIZjZfc3RLdHpHTmNXRTRMaVZMV1cxZ3lmUGhlY3JJa0Y3WjVBNVhPaF90Wnhzc0pEQ0N5WWJ3a215Vy02Y09kNWNZaTRXdGtsUkhDTkV5Q2x4Y19tSm5PWGtaSW9tTQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c636ffa9e245",
+    "slug": "xitoy-aqshning-chip-cheklovlariga-qarshi-qatiy-choralar-kori-c636ff",
+    "title": "Xitoy AQShning chip cheklovlariga qarshi qat'iy choralar ko'rishini aytdi",
+    "summary": "TRT World nashrining xabar qilishicha, Xitoy AQShning sun'iy intellekt chiplari nazoratini kuchaytirish urinishlariga qarshi qat'iy choralar ko'rishidan ogohlantirdi. Pekin Vashingtonning bu harakatlarini keskin qoralab chiqdi.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 7,
+    "published": "2026-12-21T09:54:57.000Z",
+    "created": "2026-12-21T11:05:10.144Z",
+    "coverage": 1,
+    "source": {
+      "name": "TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsTENlMWl3WHNWVkQtcXM5aFJOZmY3dUZwNlVIeURqUnVRcWhHWUg0dHQ2RE9YSGNNVUFhV2VJSEJUSXpQNUlFTE5IRDJoWWlwWnVxYlBqcFc",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "893eb9a437b3",
+    "slug": "til-modellari-yordamida-foydalanuvchilarni-simulyatsiya-qili-893eb9",
+    "title": "Til modellari yordamida foydalanuvchilarni simulyatsiya qilish usuli",
+    "summary": "arXiv cs.AI platformasida e'lon qilingan ilmiy maqolada til modellari yordamida foydalanuvchilarning xulq-atvorini o'rganish usullari ko'rib chiqildi. Unda foydalanuvchi tarixidan kelib chiqqan holda yangi sharoitlardagi xatti-harakatlarni bashorat qilish usuli keltirilgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-21T05:00:00.000Z",
+    "created": "2026-12-21T11:05:10.144Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e7751ada4492",
+    "slug": "mrbeast-xodimlar-bilan-yashashdan-suniy-intellektgacha-bolga-e7751a",
+    "title": "MrBeast xodimlar bilan yashashdan sun'iy intellektgacha bo'lgan yo'lini aytdi",
+    "summary": "Business Insider nashrining yozishicha, MrBeast'ning dastlabki xodimlari u bilan birga yashab, tonggacha suhbatlashish orqali uning fikrlash tarzini o'rgangan. Hozirda esa u xodimlarni o'qitish uchun sun'iy intellektdan foydalanmoqda.",
     "tags": [
       "biznes"
     ],
