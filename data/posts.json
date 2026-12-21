@@ -1,16 +1,17 @@
 [
   {
     "id": "34eeece4b3e5",
-    "slug": "xayriya-mablaglarini-yigish-boyicha-platforma-ochilishi-mumk-34eeec",
-    "title": "Xayriya mablag'larini yig'ish bo'yicha platforma ochilishi mumkin",
-    "summary": "O'zbekistonda 1-yanvardan xayriya mablag'larini yig'ish bo'yicha milliy platforma ishga tushirilishi mumkin. Platforma orqali yig'ilgan pullar maxsus bank hisobvaraqlarida saqlanadi.",
+    "slug": "o-zbekistonda-milliy-xayriya-platformasi-ochilishi-mumkin-34eeec",
+    "title": "O‘zbekistonda milliy xayriya platformasi ochilishi mumkin",
+    "summary": "O‘zbekistonda 1-yanvardan xayriya mablag‘larini yig‘ish bo‘yicha milliy platforma ishga tushirilishi mumkin. Platforma orqali yig‘ilgan mablag‘lar maxsus bank hisobvaraqlarida saqlanadi va homiylar pulini uch ish kuni ichida qaytarib olish huquqiga ega bo‘ladi.",
     "tags": [
-      "O'zbekiston"
+      "O'zbekiston",
+      "biznes"
     ],
-    "importance": 3,
+    "importance": 2,
     "score": 45,
     "published": "2026-12-21T17:00:28.000Z",
-    "created": "2026-12-21T19:54:51.428Z",
+    "created": "2026-12-21T20:08:57.532Z",
     "coverage": 1,
     "source": {
       "name": "Daryo",
@@ -21,17 +22,83 @@
     "model": "gemini"
   },
   {
+    "id": "10f7e4f30134",
+    "slug": "anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4",
+    "title": "Anthropic 250 dan ortiq ilmiy taxminlarni e'lon qildi",
+    "summary": "Anthropic kompaniyasi genom ma'lumotlarini tahlil qilish orqali yaratilgan 250 dan ortiq ilmiy taxminlarni taqdim etdi. Claude modeli akula genlari va avtoimmun kasalliklari bo'yicha ilmiy gipotezalarni shakllantirdi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 29,
+    "published": "2026-12-21T19:26:41.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e4ae9e9d33a8",
+    "slug": "texasda-malumotlar-markazi-dasturchilari-xavotirga-qaramay-i-e4ae9e",
+    "title": "Texasda ma'lumotlar markazi dasturchilari xavotirga qaramay ishlamoqda",
+    "summary": "Kelgusi demokrat gubernator ma'lumotlar markazlarini qurish ruxsatnomalarini vaqtincha to'xtatishga va'da berdi. Shunga qaramay, tartibga solishdagi noaniqliklar ko'plab dasturchilarni to'xtatib qolgani yo'q.",
+    "tags": [
+      "bulut",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 27,
+    "published": "2026-12-21T10:00:38.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bf2d7507ff5b",
+    "slug": "google-deepmind-xavfsizlik-boyicha-rahbari-istefoga-chiqdi-bf2d75",
+    "title": "Google DeepMind xavfsizlik bo'yicha rahbari iste'foga chiqdi",
+    "summary": "Google DeepMind kompaniyasining talqin qilish bo'yicha guruhi rahbari Neel Nanda o'tgan hafta iste'foga chiqdi. Bu holat mashina intellekti imkoniyatlari va inson tushunchasi o'rtasidagi xavfli tafovutni ko'rsatdi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-21T18:25:41.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "40c2d5b2f801",
     "slug": "afrika-foydalanuvchilari-ai-karyera-istiqbollarini-oshirishi-40c2d5",
-    "title": "Afrika foydalanuvchilari AI karyera istiqbollarini oshirishiga ishondi",
-    "summary": "O'tkazilgan so'rovnoma natijalariga ko'ra, sun'iy intellektdan har kuni foydalanadigan afrikalik kattalarning yarmidan ko'pi bu texnologiya ularga ko'proq pul topishga yordam berishiga to'la ishonadi.",
+    "title": "Afrika foydalanuvchilari AI karyera istiqbollarini oshirishiga ishonmoqda",
+    "summary": "So'rovnoma natijalariga ko'ra, har kuni sun'iy intellekt ishlatadigan kattalarning yarmidan ko'pi uning daromadni oshirishiga ishonch bildirgan. Afrikalik foydalanuvchilar texnologiya ularning karyerasiga ijobiy ta'sir ko'rsatishini kutmoqda.",
     "tags": [
-      "mehnat bozori"
+      "biznes"
     ],
     "importance": 2,
     "score": 19,
     "published": "2026-12-21T14:22:56.000Z",
-    "created": "2026-12-21T19:54:51.428Z",
+    "created": "2026-12-21T20:08:57.532Z",
     "coverage": 1,
     "source": {
       "name": "Semafor",
@@ -42,22 +109,84 @@
     "model": "gemini"
   },
   {
-    "id": "10f7e4f30134",
-    "slug": "anthropic-250-dan-ortiq-ilmiy-farazlarni-elon-qildi-10f7e4",
-    "title": "Anthropic 250 dan ortiq ilmiy farazlarni e'lon qildi",
-    "summary": "Anthropic kompaniyasi genom ma'lumotlarini o'rganish asosida 250 dan ortiq ilmiy farazlarni taqdim etdi. Ushbu taxminlar Claude modeli yordamida yaratilgan.",
+    "id": "5e5f07dcdb1a",
+    "slug": "ai-modellari-madaniy-savollarda-yaponiyani-afzal-kormoqda-5e5f07",
+    "title": "AI modellari madaniy savollarda Yaponiyani afzal ko'rmoqda",
+    "summary": "Ochiq madaniy savollar bo'lib sinovdan o'tkazilganda, sun'iy intellekt modellari Yaponiya bilan bog'liq javoblarni afzal ko'rsatgani ma'lum bo'ldi.",
     "tags": [
-      "Anthropic",
       "tadqiqot"
     ],
-    "importance": 3,
-    "score": 29,
-    "published": "2026-12-21T19:26:41.000Z",
-    "created": "2026-12-21T19:54:51.428Z",
+    "importance": 1,
+    "score": 17.4,
+    "published": "2026-12-21T16:49:21.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
     "coverage": 1,
     "source": {
-      "name": "MIT Technology Review",
-      "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "name": "Hacker News",
+      "url": "https://cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "bdeb48d1136b",
+    "slug": "kvant-mexanikasidan-ilhomlangan-yangi-arxitektura-taklif-eti-bdeb48",
+    "title": "Kvant mexanikasidan ilhomlangan yangi arxitektura taklif etildi",
+    "summary": "Katta tilli modellarda ekspertlarning kollaps muammosini hal qilish uchun kvant mexanikasiga asoslangan yangi usul taklif etildi. Ushbu yondashuv o'rganiladigan matritsa eigenqiymatlari bilan boshqariladigan routin mexanizmidan foydalanadi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 8.7,
+    "published": "2026-12-21T05:00:00.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.29460",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6bd3c8031b85",
+    "slug": "dronlar-floti-yetkazib-berish-vaqtini-optimallashtirish-uchu-6bd3c8",
+    "title": "Dronlar floti yetkazib berish vaqtini optimallashtirish uchun o'qitildi",
+    "summary": "Dronlar yordamida yetkazib berish jarayonini boshqarish uchun yarim kuzatiladigan qarorlar modeli ishlab chiqildi. Har bir dron uchun kutish yoki jo'nab ketish vaqtini tanlaydigan ierarxik siyosat taklif etildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 8.7,
+    "published": "2026-12-21T05:00:00.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.29461",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1e03b985b911",
+    "slug": "triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9",
+    "title": "TriAD nomli uch rejimli avtoregresiv-diffuzion model yaratildi",
+    "summary": "Standart avtoregresiv modellar tezlikni cheklovchi tokenlarni birma-bir yaratadi, diffuzion modellar esa parallel ishlaydi. Tadqiqotchilar quyi darajadagi yangilanishlar yordamida muzlatilgan model unumdorligini saqlab qolish imkoniyatlarini o'rganishdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 8.7,
+    "published": "2026-12-21T05:00:00.000Z",
+    "created": "2026-12-21T20:08:57.532Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.29567",
       "indirect": false
     },
     "also": [],

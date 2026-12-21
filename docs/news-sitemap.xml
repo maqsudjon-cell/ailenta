@@ -2,14 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-farazlarni-elon-qildi-10f7e4/</loc>
+    <loc>https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4/</loc>
     <news:news>
       <news:publication>
         <news:name>AI Lenta</news:name>
         <news:language>uz</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T19:26:41.000Z</news:publication_date>
-      <news:title>Anthropic 250 dan ortiq ilmiy farazlarni e'lon qildi</news:title>
+      <news:title>Anthropic 250 dan ortiq ilmiy taxminlarni e'lon qildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/google-deepmind-xavfsizlik-boyicha-rahbari-istefoga-chiqdi-bf2d75/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:25:41.000Z</news:publication_date>
+      <news:title>Google DeepMind xavfsizlik bo'yicha rahbari iste'foga chiqdi</news:title>
     </news:news>
   </url>
   <url>
@@ -35,14 +46,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://ailenta.uz/x/xayriya-mablaglarini-yigish-boyicha-platforma-ochilishi-mumk-34eeec/</loc>
+    <loc>https://ailenta.uz/x/o-zbekistonda-milliy-xayriya-platformasi-ochilishi-mumkin-34eeec/</loc>
     <news:news>
       <news:publication>
         <news:name>AI Lenta</news:name>
         <news:language>uz</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T17:00:28.000Z</news:publication_date>
-      <news:title>Xayriya mablag'larini yig'ish bo'yicha platforma ochilishi mumkin</news:title>
+      <news:title>O‘zbekistonda milliy xayriya platformasi ochilishi mumkin</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/ai-modellari-madaniy-savollarda-yaponiyani-afzal-kormoqda-5e5f07/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:49:21.000Z</news:publication_date>
+      <news:title>AI modellari madaniy savollarda Yaponiyani afzal ko'rmoqda</news:title>
     </news:news>
   </url>
   <url>
@@ -75,7 +97,7 @@
         <news:language>uz</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T14:22:56.000Z</news:publication_date>
-      <news:title>Afrika foydalanuvchilari AI karyera istiqbollarini oshirishiga ishondi</news:title>
+      <news:title>Afrika foydalanuvchilari AI karyera istiqbollarini oshirishiga ishonmoqda</news:title>
     </news:news>
   </url>
   <url>
@@ -153,6 +175,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T10:05:01.000Z</news:publication_date>
       <news:title>Nscale ma'lumotlar markazida konstruksiya qulab tushdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/texasda-malumotlar-markazi-dasturchilari-xavotirga-qaramay-i-e4ae9e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:00:38.000Z</news:publication_date>
+      <news:title>Texasda ma'lumotlar markazi dasturchilari xavotirga qaramay ishlamoqda</news:title>
     </news:news>
   </url>
   <url>
@@ -285,6 +318,39 @@
       </news:publication>
       <news:publication_date>2026-12-21T05:50:45.000Z</news:publication_date>
       <news:title>Shvetsiyada daraxtlarni kesuvchi ulkan dron yaratildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/kvant-mexanikasidan-ilhomlangan-yangi-arxitektura-taklif-eti-bdeb48/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00.000Z</news:publication_date>
+      <news:title>Kvant mexanikasidan ilhomlangan yangi arxitektura taklif etildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/dronlar-floti-yetkazib-berish-vaqtini-optimallashtirish-uchu-6bd3c8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00.000Z</news:publication_date>
+      <news:title>Dronlar floti yetkazib berish vaqtini optimallashtirish uchun o'qitildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AI Lenta</news:name>
+        <news:language>uz</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00.000Z</news:publication_date>
+      <news:title>TriAD nomli uch rejimli avtoregresiv-diffuzion model yaratildi</news:title>
     </news:news>
   </url>
   <url>

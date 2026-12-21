@@ -7,7 +7,13 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-farazlarni-elon-qildi-10f7e4/</loc>
+    <loc>https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/google-deepmind-xavfsizlik-boyicha-rahbari-istefoga-chiqdi-bf2d75/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -25,7 +31,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ailenta.uz/x/xayriya-mablaglarini-yigish-boyicha-platforma-ochilishi-mumk-34eeec/</loc>
+    <loc>https://ailenta.uz/x/o-zbekistonda-milliy-xayriya-platformasi-ochilishi-mumkin-34eeec/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/ai-modellari-madaniy-savollarda-yaponiyani-afzal-kormoqda-5e5f07/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -86,6 +98,12 @@
   </url>
   <url>
     <loc>https://ailenta.uz/x/nscale-malumotlar-markazida-konstruksiya-qulab-tushdi-3eb6e8/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/texasda-malumotlar-markazi-dasturchilari-xavotirga-qaramay-i-e4ae9e/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -158,6 +176,24 @@
   </url>
   <url>
     <loc>https://ailenta.uz/x/shvetsiyada-daraxtlarni-kesuvchi-ulkan-dron-yaratildi-db3033/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/kvant-mexanikasidan-ilhomlangan-yangi-arxitektura-taklif-eti-bdeb48/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/dronlar-floti-yetkazib-berish-vaqtini-optimallashtirish-uchu-6bd3c8/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/x/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -41089,6 +41125,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ailenta.uz/mavzu/google/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/mavzu/xavfsizlik/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ailenta.uz/mavzu/ozbekiston/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -41113,19 +41161,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ailenta.uz/mavzu/mehnat-bozori/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ailenta.uz/mavzu/iqtisod/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ailenta.uz/mavzu/xavfsizlik/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -41138,6 +41174,12 @@
   </url>
   <url>
     <loc>https://ailenta.uz/mavzu/bulut/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ailenta.uz/mavzu/mehnat-bozori/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -41259,12 +41301,6 @@
   <url>
     <loc>https://ailenta.uz/mavzu/alibaba/</loc>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ailenta.uz/mavzu/google/</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
