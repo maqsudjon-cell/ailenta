@@ -1,5 +1,69 @@
 [
   {
+    "id": "9720ba14292c",
+    "slug": "britaniyaliklarga-zaxira-bank-hisobi-ochish-tavsiya-etildi-9720ba",
+    "title": "Britaniyaliklarga zaxira bank hisobi ochish tavsiya etildi",
+    "summary": "Buyuk Britaniyaning AI vaziri Kanishka Narayan va FCA rahbari aholiga kiberhujumlardan saqlanish uchun zaxira bank hisobini ochishni tavsiya qildi. Bu chora asosiy hisob ishlamay qolgan holatlarda moliyaviy xavfsizlikni ta'minlashga qaratilgan.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-21T07:00:28.000Z",
+    "created": "2026-12-21T08:03:51.597Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0bd5b6e3d3ee",
+    "slug": "ey-tadqiqoti-ai-qiymati-yoqolishi-haqida-ogohlantirdi-0bd5b6",
+    "title": "EY tadqiqoti AI qiymati yo'qolishi haqida ogohlantirdi",
+    "summary": "EY tadqiqoti ish jarayonlari qayta ko'rib chiqilmagan joylarda AI qiymati yo'qolishini ko'rsatdi. Tashkilotlar mehnat jarayonini o'zgartirmay sun'iy intellektdan kutilgan samarani ololmaydi.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-21T01:58:31.000Z",
+    "created": "2026-12-21T08:03:51.597Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c2e229fe3c5b",
+    "slug": "dingtalk-asoschisi-ikkita-ai-kompaniyasini-tashkil-etdi-c2e229",
+    "title": "DingTalk asoschisi ikkita AI kompaniyasini tashkil etdi",
+    "summary": "DingTalk platformasi asoschisi Chen Hang bosh direktor lavozimidan ketganidan so'ng Xanchjouda ikkita yangi sun'iy intellekt kompaniyasini ro'yxatdan o'tkazdi. Har ikkala kompaniya Shuicu Fenzi nomi ostida faoliyat yuritadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-21T07:49:11.000Z",
+    "created": "2026-12-21T08:03:51.597Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/21/dingtalk-founder-chen-hang-sets-up-two-ai-companies-after-stepping-down-as-ceo",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5057a0a9a3cd",
     "slug": "muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0",
     "title": "Muallif uy sharoitida narsalarni yig'ishtiradigan robot yaratdi",
