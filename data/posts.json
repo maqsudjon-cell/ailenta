@@ -1,20 +1,62 @@
 [
   {
-    "id": "38e3bb802965",
-    "slug": "nintendo-fayllarni-ai-bilan-siqish-texnologiyasini-patentlam-38e3bb",
-    "title": "Nintendo fayllarni AI bilan siqish texnologiyasini patentlamoqda",
-    "summary": "Nintendo fayllarni yo'qotishlarsiz siqish bo'yicha yangi patent arizasini topshirdi. Usul har bir fayl uchun kichik til modelini o'qitish orqali kartrijlar hajmini tejash va o'yinlarning yuklanish vaqtini qisqartirishga mo'ljallangan.",
+    "id": "e7751ada4492",
+    "slug": "mrbeast-xodimlar-bilan-yashashdan-suniy-intellektgacha-bolga-e7751a",
+    "title": "MrBeast xodimlar bilan yashashdan sun'iy intellektgacha bo'lgan yo'lini aytdi",
+    "summary": "Business Insider nashrining yozishicha, MrBeast'ning dastlabki xodimlari u bilan birga yashab, tonggacha suhbatlashish orqali uning fikrlash tarzini o'rgangan. Hozirda esa u xodimlarni o'qitish uchun sun'iy intellektdan foydalanmoqda.",
     "tags": [
-      "tadqiqot"
+      "biznes"
     ],
-    "importance": 3,
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-21T06:26:46.000Z",
+    "created": "2026-12-21T10:08:03.869Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/mrbeastwants-ai-to-help-train-employees-beast-industries-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "38e3bb802965",
+    "slug": "nintendo-neyrotarmok-yordamida-fayllarni-siqish-uchun-patent-38e3bb",
+    "title": "Nintendo neyrotarmok yordamida fayllarni siqish uchun patent topshirdi",
+    "summary": "Habr nashrining xabar qilishicha, Nintendo har bir fayl uchun kichik til modelini o'rgatish orqali yo'qotishsiz siqish usuli bo'yicha patent arizasini yubordi. Neyrotarmok o'yin kartridjlari va konsollarida ma'lumotlarni saqlash xarajatlarini kamaytirishga yordam beradi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
     "score": 14,
     "published": "2026-12-21T08:44:41.000Z",
-    "created": "2026-12-21T09:43:29.309Z",
+    "created": "2026-12-21T10:08:03.869Z",
     "coverage": 1,
     "source": {
       "name": "Habr",
       "url": "https://habr.com/ru/articles/1122904",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7201594ea181",
+    "slug": "magnitude-dvigateliga-yangi-imkoniyatlar-qoshildi-720159",
+    "title": "Magnitude dvigateliga yangi imkoniyatlar qo'shildi",
+    "summary": "Habr platformasidagi maqolaga ko'ra, muallif Magnitude dvigateliga logprobs, TLS va rasm tokenlari chegarasi kabi imkoniyatlarni qo'shdi. RTX 5060 Ti qurilmasida ushbu dvigatel llama.cpp'ga qaraganda ikki baravar tez ishlaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-21T08:13:00.000Z",
+    "created": "2026-12-21T10:08:03.869Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1122880",
       "indirect": false
     },
     "also": [],
