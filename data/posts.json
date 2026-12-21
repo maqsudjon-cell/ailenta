@@ -1,5 +1,50 @@
 [
   {
+    "id": "42ac8d3c3e6f",
+    "slug": "business-insider-pit-devidson-snl-shousiga-qaytdi-42ac8d",
+    "title": "Business Insider: Pit Devidson SNL shousiga qaytdi",
+    "summary": "Business Insider nashrining yozishicha, Pit Devidson Howard Lutningning chip kontrabandasi bo'yicha ko'rsatmalarini masxara qilish uchun Saturday Night Live shousiga qaytdi. O'tgan hafta Lutning Savdo vazirligi va Nvidia kompaniyasini Senat qo'mitasi oldida himoya qilgandi.",
+    "tags": [
+      "Nvidia",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-20T16:13:46.000Z",
+    "created": "2026-12-21T00:01:49.449Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/snl-saturday-night-live-pete-davidson-howard-lutnick-jensen-huang-2026-12",
+      "title": "Pete Davidson returns to ‘SNL’ to mock Howard Lutnick’s chip smuggling testimony",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c01148ded86b",
+    "slug": "insilico-medicine-rahbari-kasalliklar-tezda-davolanishini-ra-c01148",
+    "title": "Insilico Medicine rahbari kasalliklar tezda davolanishini rad etdi",
+    "summary": "Fortune nashriga ko'ra, Insilico Medicine asoschilaridan biri Aleks Aliper barcha kasalliklarga qarshi davo o'n yil ichida topilishiga shubha bilan qarashini bildirdi. U dori vositalarini topish jarayoni juda murakkab ekanini ta'kidladi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-20T22:00:00.000Z",
+    "created": "2026-12-21T00:01:50.097Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e6c153e29d1e",
     "slug": "apple-ios-tizimi-tahrirlangan-suratlarga-maxfiy-belgi-qoshmo-e6c153",
     "title": "Apple iOS tizimi tahrirlangan suratlarga maxfiy belgi qo'shmoqda",
