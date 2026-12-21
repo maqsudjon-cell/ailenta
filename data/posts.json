@@ -1,5 +1,54 @@
 [
   {
+    "id": "055eecdbb114",
+    "slug": "aksar-amerikaliklar-suniy-intellekt-inqirozidan-qorqmoqda-055eec",
+    "title": "Aksar amerikaliklar sun'iy intellekt inqirozidan qo'rqmoqda",
+    "summary": "The Washington Post nashrining yozishicha, so'rov natijalari aksar amerikaliklar kelgusi yilda sun'iy intellekt sababli jiddiy inqiroz yuzaga kelishidan xavotirda ekanini ko'rsatdi. Libereallar, kam ta'minlanganlar va ayollar bu borada eng ko'p tashvish bildirgan guruhlar qatorida bo'ldi.",
+    "tags": [
+      "siyosat",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 31.1,
+    "published": "2026-12-20T11:00:00.000Z",
+    "created": "2026-12-21T01:13:03.480Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Semafor",
+        "url": "https://semafor.com/article/12/20/2026/most-americans-fear-major-ai-crisis-in-the-next-year-poll-shows"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "9c177e18ebd6",
+    "slug": "singapur-chip-kontrabandasining-asosiy-markazi-emas-9c177e",
+    "title": "Singapur chip kontrabandasining asosiy markazi emas",
+    "summary": "AsiaOne.com nashrining xabar qilishicha, Singapurda Singapur chip kontrabandasining yirik markazi ekanligini tasdiqlovchi dalillar yo'q. Megaspeed kompaniyasi uchun maxsus inspektorlar tayinlanishi ma'lum qilindi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-21T01:00:00.000Z",
+    "created": "2026-12-21T01:13:03.480Z",
+    "coverage": 1,
+    "source": {
+      "name": "AsiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2Y0R0RSckl5Vmo2dmFhczRnRF95UjBSd3FHa3R0c1VQMU5ZOW9ieXk0LUZlVGRLU1lrTGNQOGI2T3RmTjNSYmtpU1ZkNUJ0REhjbWZPd0lmaTUwbEdVTFVmVDJmTDZSeXJaTE11OXJzeWNtY2NKMmhfVzdCdXN2M253WVVzcFJYY25wOUROZmdJcDVPWDNyWlY1Yjlnd3BfMl9zNGZR",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "42ac8d3c3e6f",
     "slug": "business-insider-pit-devidson-snl-shousiga-qaytdi-42ac8d",
     "title": "Business Insider: Pit Devidson SNL shousiga qaytdi",
