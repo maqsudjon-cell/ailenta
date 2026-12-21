@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 21 Dec 2026 11:29:54 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:17:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Habr: DATAREON uchun AI agentlar yordamida integratsiya</title>
+    <link>https://ailenta.uz/x/habr-datareon-uchun-ai-agentlar-yordamida-integratsiya-c03845/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/habr-datareon-uchun-ai-agentlar-yordamida-integratsiya-c03845/</guid>
+    <pubDate>Mon, 21 Dec 2026 11:49:02 GMT</pubDate>
+    <description>Habr platformasidagi maqolaga ko'ra, yopiq konturda ishlaydigan AI agentlari integratsiyalarni ishlab chiqishda mehnat xarajatlarini qisqartiradi. Biroq bunday tizimlar uchun brauzerdagi oddiy modellar yetarli emas.</description>
+    <category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/habr-datareon-uchun-ai-agentlar-yordamida-integratsiya-c03845.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/habr-datareon-uchun-ai-agentlar-yordamida-integratsiya-c03845.jpg"/>
+  </item>
   <item>
     <title>AI agentlar yordamida so'rovlarning yarmi avtomatlashtirildi</title>
     <link>https://ailenta.uz/x/ai-agentlar-yordamida-sorovlarning-yarmi-avtomatlashtirildi-fd58dd/</link>
@@ -296,16 +306,6 @@
     <category>agentlar</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/suniy-intellekt-agentlari-uchun-tashqi-xotira-zarurati-b80ba7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-agentlari-uchun-tashqi-xotira-zarurati-b80ba7.jpg"/>
-  </item>
-  <item>
-    <title>Mutaxassislar uchun ML modelidan agentga o'tish yo'llari</title>
-    <link>https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40/</guid>
-    <pubDate>Thu, 03 Dec 2026 13:52:35 GMT</pubDate>
-    <description>Habr nashri sun'iy intellekt va mashinali o'qitish mutaxassislariga yangi ko'nikmalar haqida ma'lumot berdi. Maqolada oddiy modellardan murakkab yechimlarga o'tishda kerak bo'ladigan bilimlar to'plami haqida so'z boradi.</description>
-    <category>tadqiqot</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/mutaxassislar-uchun-ml-modelidan-agentga-otish-yollari-800e40.jpg"/>
   </item>
 </channel>
 </rss>

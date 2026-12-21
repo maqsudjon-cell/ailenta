@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/robototexnika/</link>
   <description>&quot;robototexnika&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 21 Dec 2026 11:29:54 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:17:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/robototexnika/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Habr: Robotlarni o'qitishdagi qiyinchiliklar va ma'lumotlar</title>
+    <link>https://ailenta.uz/x/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:58:36 GMT</pubDate>
+    <description>Habr platformasida e'lon qilingan tarjima maqolada robotlarni harakatlarga o'qitish jarayoni va kerakli ma'lumotlarni yig'ish muammolari ko'rib chiqildi. Shuningdek, ma'lumotlar hajmi va simulyatsiyadagi qiyinchiliklar tilga olindi.</description>
+    <category>robototexnika</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172.jpg"/>
+  </item>
   <item>
     <title>Muallif uy sharoitida narsalarni yig'ishtiradigan robot yaratdi</title>
     <link>https://ailenta.uz/x/muallif-uy-sharoitida-narsalarni-yigishtiradigan-robot-yarat-5057a0/</link>
@@ -296,16 +306,6 @@
     <category>robototexnika</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/neft-va-gaz-sohasida-ai-hamda-robotlar-qollanilmoqda-e17bb7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/neft-va-gaz-sohasida-ai-hamda-robotlar-qollanilmoqda-e17bb7.jpg"/>
-  </item>
-  <item>
-    <title>Robotaksilar uch yilda keng tarqalishi mumkin</title>
-    <link>https://ailenta.uz/x/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158/</guid>
-    <pubDate>Fri, 04 Dec 2026 10:31:25 GMT</pubDate>
-    <description>Xitoyning DeepRoute.ai robotaksi kompaniyasi vitse-prezidenti Liu Xuan texnologiya yetarlicha tayyor ekanini ma'lum qildi. Uning aytishicha, uch yil ichida o'ziyurar avtomobillar keng miqyosda ommalashadi.</description>
-    <category>robototexnika</category>
-    <media:content url="https://ailenta.uz/og/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/robotaksilar-uch-yilda-keng-tarqalishi-mumkin-d6c158.jpg"/>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,92 @@
 [
   {
+    "id": "816366af271f",
+    "slug": "notijorat-tashkilot-xodimlarga-ishdan-boshash-uchun-pul-berm-816366",
+    "title": "Notijorat tashkilot xodimlarga ishdan bo'shash uchun pul bermoqda",
+    "summary": "Fortune nashrining yozishicha, BlueDot Impact tashkilot xodimlarga sun'iy intellekt xavfsizligini ta'minlash yo'nalishiga o'tishi uchun 5.5 million dollar mablag' ajratdi. Bu mablag' ularning ishdan bo'shab, yangi sohada ishlashiga yordam beradi.",
+    "tags": [
+      "xavfsizlik",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-21T10:00:00.000Z",
+    "created": "2026-12-21T12:02:19.610Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c03845b79cd4",
+    "slug": "habr-datareon-uchun-ai-agentlar-yordamida-integratsiya-c03845",
+    "title": "Habr: DATAREON uchun AI agentlar yordamida integratsiya",
+    "summary": "Habr platformasidagi maqolaga ko'ra, yopiq konturda ishlaydigan AI agentlari integratsiyalarni ishlab chiqishda mehnat xarajatlarini qisqartiradi. Biroq bunday tizimlar uchun brauzerdagi oddiy modellar yetarli emas.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-21T11:49:02.000Z",
+    "created": "2026-12-21T12:02:19.610Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/w_code/articles/1123038",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "59bfde36c6f5",
+    "slug": "anthropic-agentlar-uchun-rattle-dasturlash-tilini-yaratdi-59bfde",
+    "title": "Anthropic agentlar uchun Rattle dasturlash tilini yaratdi",
+    "summary": "Habr nashrining xabar qilishicha, Anthropic kompaniyasi agentlar uchun optimallashtirilgan Rattle dasturlash tilini ishlab chiqdi. Bu til avtomatik tekshiruv tizimiga ega ekani aytildi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-21T11:12:57.000Z",
+    "created": "2026-12-21T12:02:19.610Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/spring_aio/articles/1122640",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2ee1724121e8",
+    "slug": "habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172",
+    "title": "Habr: Robotlarni o'qitishdagi qiyinchiliklar va ma'lumotlar",
+    "summary": "Habr platformasida e'lon qilingan tarjima maqolada robotlarni harakatlarga o'qitish jarayoni va kerakli ma'lumotlarni yig'ish muammolari ko'rib chiqildi. Shuningdek, ma'lumotlar hajmi va simulyatsiyadagi qiyinchiliklar tilga olindi.",
+    "tags": [
+      "robototexnika",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-21T09:58:36.000Z",
+    "created": "2026-12-21T12:02:19.610Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/sibur_official/articles/1122902",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3eb6e8608d41",
     "slug": "nscale-malumotlar-markazida-konstruksiya-qulab-tushdi-3eb6e8",
     "title": "Nscale ma'lumotlar markazida konstruksiya qulab tushdi",
