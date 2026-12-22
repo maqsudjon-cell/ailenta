@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/xavfsizlik/</link>
   <description>&quot;xavfsizlik&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:20:04 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:43:01 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/xavfsizlik/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Claude konstitutsiyasiga yangi qoidalar qo'shildi</title>
+    <link>https://ailenta.uz/x/claude-konstitutsiyasiga-yangi-qoidalar-qoshildi-db86d7/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/claude-konstitutsiyasiga-yangi-qoidalar-qoshildi-db86d7/</guid>
+    <pubDate>Tue, 22 Dec 2026 06:28:20 GMT</pubDate>
+    <description>Anthropic kompaniyasining Claude modeli uchun yangi qoidalar joriy etildi. Unga ko'ra, sun'iy intellekt xavfli botlar haqida xabar berishi va sodiqlik talablaridan voz kechishi kerak.</description>
+    <category>Anthropic</category><category>xavfsizlik</category>
+    <media:content url="https://ailenta.uz/og/claude-konstitutsiyasiga-yangi-qoidalar-qoshildi-db86d7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/claude-konstitutsiyasiga-yangi-qoidalar-qoshildi-db86d7.jpg"/>
+  </item>
   <item>
     <title>IACR kengashining shifrlash tadqiqotlari bayonoti</title>
     <link>https://ailenta.uz/x/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d/</link>
@@ -296,16 +306,6 @@
     <category>xavfsizlik</category>
     <media:content url="https://ailenta.uz/og/aqsh-tashkilotlariga-qaratilgan-kiberhujumlar-c9ed5a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/aqsh-tashkilotlariga-qaratilgan-kiberhujumlar-c9ed5a.jpg"/>
-  </item>
-  <item>
-    <title>AI agentlariga kirish huquqlarini berish tahlil qilindi</title>
-    <link>https://ailenta.uz/x/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1/</guid>
-    <pubDate>Thu, 17 Dec 2026 18:07:20 GMT</pubDate>
-    <description>AI agentlariga xodimlarning kirish huquqlarini berishda OAuth tokenlari va MCP spetsifikatsiyasidan foydalanish usullari tahlil qilindi. Unda minimal huquqlar berish va avtonomiya darajalarini boshqarish masalalari ko'rib chiqilgan.</description>
-    <category>xavfsizlik</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ai-agentlariga-kirish-huquqlarini-berish-tahlil-qilindi-78cee1.jpg"/>
   </item>
 </channel>
 </rss>
