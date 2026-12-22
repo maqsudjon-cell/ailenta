@@ -1,5 +1,69 @@
 [
   {
+    "id": "141a07fa14f8",
+    "slug": "aq-ning-yangi-chip-cheklovlari-tanqidi-141a07",
+    "title": "AQŞning yangi chip cheklovlari tanqidi",
+    "summary": "AQŞ Kongressi sunʼiy intellekt chiplari eksporti ustidan nazoratni kuchaytiruvchi uchta qonun loyihasini maʼqulladi. Yevropa Ittifoqi va Xitoy ushbu tashabbuslarni tanqid qildi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-22T04:30:40.000Z",
+    "created": "2026-12-22T06:01:42.495Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/22/aqshning-suniy-intellekt-chiplariga-oid-yangi-cheklovlari-evropa-va-xitoy-noroziligiga-sabab-boldi-65883",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5f298567cce7",
+    "slug": "ari-emanuelning-sun-iy-intellekt-haqidagi-fikri-5f2985",
+    "title": "Ari Emanuelning sunʼiy intellekt haqidagi fikri",
+    "summary": "Ari Emanuelning ta'kidlashicha, odamlarning ish joyida e'tibordan chetda qoldiradigan ko'nikmalari sun'iy intellekt davrida yanada muhimroq ahamiyat kasb etadi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-22T05:02:01.000Z",
+    "created": "2026-12-22T06:01:42.495Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/hollywood-exec-ari-emanuel-ai-greatest-average-lacks-soft-skills-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e47e38d3cf3e",
+    "slug": "assemblyai-yordamchi-agenti-natijalari-e47e38",
+    "title": "AssemblyAI yordamchi agenti natijalari",
+    "summary": "AssemblyAI o'zining yordamchi agentini ishga tushirdi va u birinchi haftada murojaatlarning 80 foizini yopdi. Biroq botni chetlab o'tib, tirik operatorga ulanish imkoni mavjud emas.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-22T05:30:55.000Z",
+    "created": "2026-12-22T06:01:42.495Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123280",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "440a17805719",
     "slug": "qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17",
     "title": "Qwen2.5-3B modelini protsessorda tezlashtirish sinaldi",
