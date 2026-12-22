@@ -1,5 +1,92 @@
 [
   {
+    "id": "811a5ca8436a",
+    "slug": "anthropic-ochiq-kodli-skaner-boyicha-dastlabki-natijalarni-e-811a5c",
+    "title": "Anthropic ochiq kodli skaner bo'yicha dastlabki natijalarni e'lon qildi",
+    "summary": "Anthropic kompaniyasi ochiq kodli skaner bo'yicha dastlabki natijalar va yangilanishlarni taqdim etdi. Kompaniya mazkur yo'nalishdagi ishlar davom etishini ma'lum qildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 27,
+    "published": "2026-12-22T18:07:16.000Z",
+    "created": "2026-12-22T22:17:12.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0a228fab5cbd",
+    "slug": "aqshning-chip-cheklovlari-yevropa-va-xitoy-etiroziga-sabab-b-0a228f",
+    "title": "AQSHning chip cheklovlari Yevropa va Xitoy e'tiroziga sabab bo'ldi",
+    "summary": "The New York Times nashrining yozishicha, AQSHda ilg'or texnologiyalarni sotib olishni qiyinlashtiruvchi qonun loyihasi Xitoy, Yevropa va Yaponiya e'tiroziga uchradi. Hujjat tasdiqlanishi kutilmoqda.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 27,
+    "published": "2026-12-22T15:54:21.000Z",
+    "created": "2026-12-22T22:17:12.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9e256ba53952",
+    "slug": "comma-ai-asoschisi-suniy-intellekt-kasbiy-qadrni-tushirayotg-9e256b",
+    "title": "Comma.ai asoschisi sun'iy intellekt kasbiy qadrni tushirayotganini aytdi",
+    "summary": "Business Insider xabariga ko'ra, Comma.ai asoschisi Jorj Hotz sun'iy intellekt kasbiy ishlar qiymatini pasaytirayotganini bildirdi. U bu jarayonni kiber-marksizm deb atadi.",
+    "tags": [
+      "mehnat bozori",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-22T17:20:21.000Z",
+    "created": "2026-12-22T22:17:12.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/comma-ai-founder-george-hotz-perpetual-underclass-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "93c4d2c5cd69",
+    "slug": "taqdimotlar-yaratish-uchun-deskeval-slides-benchmarki-taqdim-93c4d2",
+    "title": "Taqdimotlar yaratish uchun DeskEval-Slides benchmarki taqdim etildi",
+    "summary": "arXiv platformasida taqdimotlar yaratish sifatini baholovchi DeskEval-Slides sinov to'plami e'lon qilindi. Yangi benchmark ofis ish jarayonidagi vazifalarni qamrab oladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 10.9,
+    "published": "2026-12-22T05:00:00.000Z",
+    "created": "2026-12-22T22:17:12.754Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5d946535ff75",
     "slug": "suniy-intellektning-iqlimga-salbiy-tasiri-aniqlandi-5d9465",
     "title": "Sun'iy intellektning iqlimga salbiy ta'siri aniqlandi",
