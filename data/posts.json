@@ -1,5 +1,48 @@
 [
   {
+    "id": "b59bd5503832",
+    "slug": "neyron-tarmoqlarda-rekurrentlik-usuliga-qiziqish-ortmoqda-b59bd5",
+    "title": "Neyron tarmoqlarda rekurrentlik usuliga qiziqish ortmoqda",
+    "summary": "2017-yilda yaratilgan transformer arxitekturasi katta til modellarining asosiga aylangan edi. Biroq so'nggi paytlarda ma'lumotlarni ketma-ket qayta ishlovchi rekurrent neyron tarmoqlari usuliga qaytish kuzatilmoqda. Ushbu yondashuv ma'lumotlarni bosqichma-bosqich tahlil qiladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 28,
+    "published": "2026-12-22T14:00:01.000Z",
+    "created": "2026-12-22T19:01:51.743Z",
+    "coverage": 1,
+    "source": {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "677a0401bbbe",
+    "slug": "ai-sababli-boshlangich-mutaxassislarga-talab-ozgarmoqda-677a04",
+    "title": "AI sababli boshlang'ich mutaxassislarga talab o'zgarmoqda",
+    "summary": "Ish beruvchilar sun'iy intellekt odatiy topshiriqlarni bajarayotgani sababli quyi bosqich xodimlaridan yuqori darajadagi ishlarni talab qilmoqda. Dasturchilar bir vaqtning o'zida bir nechta vazifani AI agentlari yordamida bajarishga majbur bo'lmoqda.",
+    "tags": [
+      "mehnat bozori",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2026-12-22T16:00:07.000Z",
+    "created": "2026-12-22T19:01:51.743Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "675e77e0b795",
     "slug": "mistral-mistral-discovery-tadqiqot-guruhini-elon-qildi-675e77",
     "title": "Mistral Mistral Discovery tadqiqot guruhini e'lon qildi",
