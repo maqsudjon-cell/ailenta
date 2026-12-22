@@ -1,5 +1,71 @@
 [
   {
+    "id": "a64fad56fc88",
+    "slug": "aqsh-kongressi-xitoyga-qarshi-chip-qonunini-qabul-qildi-a64fad",
+    "title": "AQSH Kongressi Xitoyga qarshi chip qonunini qabul qildi",
+    "summary": "Wired nashrining xabar qilishicha, AQSH Kongressi Xitoyning ilg'or texnologiyalar va sun'iy intellekt sohasidagi rivojlanishini sekinlashtirishga qaratilgan qattiq choralarni ma'qulladi. Yangi qonun loyihasi chip eksportini cheklashni nazarda tutadi.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 4,
+    "score": 23.9,
+    "published": "2026-12-21T21:52:38.000Z",
+    "created": "2026-12-22T15:02:24.748Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "83afe7d8f4c9",
+    "slug": "ivanti-bulut-xizmatini-suniy-intellekt-hujumidan-song-ochird-83afe7",
+    "title": "Ivanti bulut xizmatini sun'iy intellekt hujumidan so'ng o'chirdi",
+    "summary": "The Register nashrining yozishicha, Ivanti kompaniyasi IT xizmatlarini boshqarish bulut tizimini vaqtincha o'chirdi. Bungadir sabab sifatida o'g'irlangan ma'lumotlar yordamida amalga oshirilgan kiberhujum ko'rsatildi.",
+    "tags": [
+      "Microsoft",
+      "bulut"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-22T11:26:00.000Z",
+    "created": "2026-12-22T15:02:24.748Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5f5dc5a8cecf",
+    "slug": "wall-street-banklari-tahlilchilarni-yollashni-qisqartirmoqda-5f5dc5",
+    "title": "Wall Street banklari tahlilchilarni yollashni qisqartirmoqda",
+    "summary": "Business Insider nashrining xabar berishicha, Wall Street banklari ish jarayoniga sun'iy intellektni faol joriy etmoqda. Shu sababli rahbariyat kelgusida yosh tahlilchilarni ishga olish hajmini kamaytirishni rejalashtirmoqda.",
+    "tags": [
+      "biznes",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-22T14:00:01.000Z",
+    "created": "2026-12-22T15:02:24.748Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/banks-cut-analysts-junior-hiring-ai-wall-street-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "aff9da8a4a7b",
     "slug": "sap-pigment-platformasini-sotib-olmoqda-aff9da",
     "title": "SAP Pigment platformasini sotib olmoqda",
