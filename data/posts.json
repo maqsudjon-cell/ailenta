@@ -1,5 +1,68 @@
 [
   {
+    "id": "c2c81c5a0f91",
+    "slug": "mit-technology-review-metan-muammosi-haqida-yozdi-c2c81c",
+    "title": "MIT Technology Review metan muammosi haqida yozdi",
+    "summary": "MIT Technology Review nashri ma'lumotlar markazlarining jadal rivojlanishi va metan chiqindilari muammosiga e'tibor qaratdi. Shuningdek, nashr yosh innovatorlarni qidirish jarayoni haqida ma'lumot berdi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 2,
+    "score": 25,
+    "published": "2026-12-21T13:10:00.000Z",
+    "created": "2026-12-22T03:36:15.244Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "189447347dfd",
+    "slug": "habr-ai-xizmatlariga-trafik-yonaltiruvchi-relay-189447",
+    "title": "Habr: AI xizmatlariga trafik yo'naltiruvchi relay",
+    "summary": "Habr platformasida sun'iy intellekt xizmatlariga trafik yo'naltiruvchi relay loyihasi haqidagi maqola e'lon qilindi. Muallif Antigravity patchini yaratish tarmoq bilan ishlashga qaraganda osonroq bo'lganini ta'kidladi.",
+    "tags": [
+      "dasturlash"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-22T03:32:54.000Z",
+    "created": "2026-12-22T03:36:15.244Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123350",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "25eda71be966",
+    "slug": "habr-8-ta-tokenizator-testi-natijalari-elon-qilindi-25eda7",
+    "title": "Habr: 8 ta tokenizator testi natijalari e'lon qilindi",
+    "summary": "Habr platformasida rus tilidagi matn, kod va JSON formatlarida 8 ta tokenizatorni sinovdan o'tkazgan tahliliy maqola chop etildi. Mutaxassislar matn hajmi va xarajatlardagi farqlarni hisoblab chiqdi.",
+    "tags": [
+      "dasturlash"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-22T03:13:55.000Z",
+    "created": "2026-12-22T03:36:15.244Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123218",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6c6b0fd58c52",
     "slug": "silikon-vodiysi-modellari-yubileyni-etiborsiz-qoldirdi-6c6b0f",
     "title": "Silikon vodiysi modellari yubileyni e'tiborsiz qoldirdi",
