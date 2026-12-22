@@ -5,8 +5,18 @@
   <link>https://ailenta.uz</link>
   <description>Dunyodagi sun'iy intellekt yangiliklari o'zbek tilida. Har soatda yangilanadi, har bir xabarda asl manbaga havola.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 22 Dec 2026 04:13:21 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 05:16:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Qwen2.5-3B modelini protsessorda tezlashtirish sinaldi</title>
+    <link>https://ailenta.uz/x/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17/</guid>
+    <pubDate>Tue, 22 Dec 2026 04:54:56 GMT</pubDate>
+    <description>Mutaxassislar oddiy protsessorda Qwen2.5-3B modelining ishlash tezligini oshirish usullarini sinovdan o'tkazdi. Speculative Decoding va prompt lookup yondashuvlari yordamida sifatni yo'qotmagan holda tezlikni sezilarli darajada oshirishga erishildi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17.jpg"/>
+  </item>
   <item>
     <title>Habr: AI xizmatlariga trafik yo'naltiruvchi relay</title>
     <link>https://ailenta.uz/x/habr-ai-xizmatlariga-trafik-yonaltiruvchi-relay-189447/</link>
@@ -496,16 +506,6 @@
     <category>chiplar</category><category>siyosat</category>
     <media:content url="https://ailenta.uz/og/hukumatlar-ilg-or-kompyuter-chiplari-harakatini-cheklamoqda-b54099.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/hukumatlar-ilg-or-kompyuter-chiplari-harakatini-cheklamoqda-b54099.jpg"/>
-  </item>
-  <item>
-    <title>EY tadqiqoti AI qiymati yo'qolishi haqida ogohlantirdi</title>
-    <link>https://ailenta.uz/x/ey-tadqiqoti-ai-qiymati-yoqolishi-haqida-ogohlantirdi-0bd5b6/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ey-tadqiqoti-ai-qiymati-yoqolishi-haqida-ogohlantirdi-0bd5b6/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:58:31 GMT</pubDate>
-    <description>EY tadqiqoti ish jarayonlari qayta ko'rib chiqilmagan joylarda AI qiymati yo'qolishini ko'rsatdi. Tashkilotlar mehnat jarayonini o'zgartirmay sun'iy intellektdan kutilgan samarani ololmaydi.</description>
-    <category>biznes</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/ey-tadqiqoti-ai-qiymati-yoqolishi-haqida-ogohlantirdi-0bd5b6.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ey-tadqiqoti-ai-qiymati-yoqolishi-haqida-ogohlantirdi-0bd5b6.jpg"/>
   </item>
 </channel>
 </rss>

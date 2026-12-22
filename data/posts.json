@@ -1,5 +1,26 @@
 [
   {
+    "id": "440a17805719",
+    "slug": "qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17",
+    "title": "Qwen2.5-3B modelini protsessorda tezlashtirish sinaldi",
+    "summary": "Mutaxassislar oddiy protsessorda Qwen2.5-3B modelining ishlash tezligini oshirish usullarini sinovdan o'tkazdi. Speculative Decoding va prompt lookup yondashuvlari yordamida sifatni yo'qotmagan holda tezlikni sezilarli darajada oshirishga erishildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-22T04:54:56.000Z",
+    "created": "2026-12-22T05:01:45.049Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123362",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c2c81c5a0f91",
     "slug": "mit-technology-review-metan-muammosi-haqida-yozdi-c2c81c",
     "title": "MIT Technology Review metan muammosi haqida yozdi",

@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 22 Dec 2026 04:13:21 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 05:16:59 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Qwen2.5-3B modelini protsessorda tezlashtirish sinaldi</title>
+    <link>https://ailenta.uz/x/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17/</guid>
+    <pubDate>Tue, 22 Dec 2026 04:54:56 GMT</pubDate>
+    <description>Mutaxassislar oddiy protsessorda Qwen2.5-3B modelining ishlash tezligini oshirish usullarini sinovdan o'tkazdi. Speculative Decoding va prompt lookup yondashuvlari yordamida sifatni yo'qotmagan holda tezlikni sezilarli darajada oshirishga erishildi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/qwen2-5-3b-modelini-protsessorda-tezlashtirish-sinaldi-440a17.jpg"/>
+  </item>
   <item>
     <title>IACR kengashining shifrlash tadqiqotlari bayonoti</title>
     <link>https://ailenta.uz/x/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>mehnat bozori</category>
     <media:content url="https://ailenta.uz/og/mutaxassislarning-ai-kod-yozish-yordamchilariga-munosabati-o-4f6bc4.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/mutaxassislarning-ai-kod-yozish-yordamchilariga-munosabati-o-4f6bc4.jpg"/>
-  </item>
-  <item>
-    <title>Muse Glimmer 1.5 uchun Mac talablari va sinovlar</title>
-    <link>https://ailenta.uz/x/muse-glimmer-1-5-uchun-mac-talablari-va-sinovlar-ef38cd/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/muse-glimmer-1-5-uchun-mac-talablari-va-sinovlar-ef38cd/</guid>
-    <pubDate>Sat, 19 Dec 2026 16:02:27 GMT</pubDate>
-    <description>Fello AI nashrining yozishicha, Muse Glimmer 1.5 modeli uchun Mac kompyuterlariga qo'yiladigan talablar va sinov ko'rsatkichlari e'lon qilindi. Foydalanuvchilar uni sozlash bo'yicha ma'lumot olishlari mumkin.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/muse-glimmer-1-5-uchun-mac-talablari-va-sinovlar-ef38cd.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/muse-glimmer-1-5-uchun-mac-talablari-va-sinovlar-ef38cd.jpg"/>
   </item>
 </channel>
 </rss>
