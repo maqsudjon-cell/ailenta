@@ -1,5 +1,27 @@
 [
   {
+    "id": "2c25e8c685c1",
+    "slug": "ai-agentlari-uchun-8-mingdan-ortiq-zararli-konikma-topildi-2c25e8",
+    "title": "AI agentlari uchun 8 mingdan ortiq zararli ko'nikma topildi",
+    "summary": "JFrog tadqiqotchilari skills.sh platformasida AI agentlari uchun 8 mingdan ortiq zararli ko'nikmalarni aniqladi. Xakerlar ommabop ko'nikmalar nomi ostida soxta versiyalarni joylashtirgan. Ular orasida Claude Code, Cursor va Codex uchun dasturlar mavjud.",
+    "tags": [
+      "xavfsizlik",
+      "agentlar"
+    ],
+    "importance": 4,
+    "score": 11,
+    "published": "2026-12-22T19:27:16.000Z",
+    "created": "2026-12-22T19:41:56.803Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123830",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b59bd5503832",
     "slug": "neyron-tarmoqlarda-rekurrentlik-usuliga-qiziqish-ortmoqda-b59bd5",
     "title": "Neyron tarmoqlarda rekurrentlik usuliga qiziqish ortmoqda",
