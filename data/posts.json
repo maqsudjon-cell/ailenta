@@ -1,5 +1,48 @@
 [
   {
+    "id": "ea7752c9a76e",
+    "slug": "jim-kreymer-bolalarga-suniy-intellekt-aksiyalarini-olishni-t-ea7752",
+    "title": "Jim Kreymer bolalarga sun'iy intellekt aksiyalarini olishni tavsiya qildi",
+    "summary": "CNBC teleboshlovchisi Jim Kreymer bolalar uchun uzoq muddatga sotib olish mumkin bo'lgan beshta aksiyani tavsiya qildi. Bu ro'yxatga SpaceX bilan bir qatorda Anthropic kompaniyasi ham kiritildi.",
+    "tags": [
+      "Anthropic",
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-22T23:56:51.000Z",
+    "created": "2026-12-23T02:41:23.826Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "69bb04565a49",
+    "slug": "one-ui-9-maxfiylik-xususiyati-ilovalarni-internetdan-uzadi-69bb04",
+    "title": "One UI 9 maxfiylik xususiyati ilovalarni internetdan uzadi",
+    "summary": "One UI 9 tizimidagi AI Network Guard deb nomlangan maxfiylik funksiyasi ilovalarning internetga ulanishini to'liq to'sib qo'yish imkonini beradi. Ushbu imkoniyat foydalanuvchilarga ma'lumotlar xavfsizligini ta'minlashda yordam beradi.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-23T00:00:00.000Z",
+    "created": "2026-12-23T02:41:23.827Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2347938/one-ui-9-best-privacy-feature-buried",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2a37ba5cedea",
     "slug": "grammarly-mualliflar-bilan-sudlashuvni-yakunladi-2a37ba",
     "title": "Grammarly mualliflar bilan sudlashuvni yakunladi",
