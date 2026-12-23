@@ -1,5 +1,91 @@
 [
   {
+    "id": "b99ab2e9590d",
+    "slug": "xitoyda-robotlar-boshqa-robotlarni-yigishni-boshladi-b99ab2",
+    "title": "Xitoyda robotlar boshqa robotlarni yig'ishni boshladi",
+    "summary": "Pekindagi zavodda gumanoid robotlar chiplarni joylashtirish, simlarni ulash va akkumulyatorlarni o'rnatish ishlarini bajarmoqda. Loyiha doirasida yiliga 5 mingta robot ishlab chiqarish rejalashtirilgan.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2026-12-23T03:08:53.000Z",
+    "created": "2026-12-23T03:38:54.051Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/23/xitoyda-robotlar-boshqa-robotlarni-yigishni-boshladi-video",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b7ba8f403d58",
+    "slug": "apple-qidiruv-va-reklamalar-uchun-cogr-tizimini-yaratdi-b7ba8f",
+    "title": "Apple qidiruv va reklamalar uchun CoGR tizimini yaratdi",
+    "summary": "Apple tadqiqotchilari CoGR nomli yangi qidiruv freymvorkini taqdim etdi. Tizim katta til modellariga so'rov va ob'ekt tomonida qidiruv tasvirlarini to'g'ridan-to'g'ri yaratishni o'rgatadi.",
+    "tags": [
+      "Apple",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 26.8,
+    "published": "2026-12-22T00:00:00.000Z",
+    "created": "2026-12-23T03:38:54.051Z",
+    "coverage": 1,
+    "source": {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4c2764256eb7",
+    "slug": "tim-svini-matematik-topshiriqlar-uchun-aidan-foydalanmoqda-4c2764",
+    "title": "Tim Svini matematik topshiriqlar uchun AI'dan foydalanmoqda",
+    "summary": "Epic Games rahbari Tim Svini murakkab matematik muammolarni hal qilish uchun Google Gemini va ChatGPT bilan ishlayotganini aytdi. U ushbu vositalardan navbatdagi loyihasi uchun foydalanmoqda.",
+    "tags": [
+      "Google",
+      "OpenAI"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-23T01:15:29.000Z",
+    "created": "2026-12-23T03:38:54.051Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/epic-ceo-tim-sweeney-christmas-break-vibe-math-ai-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ab94c1a216f0",
+    "slug": "materialshunoslikda-aiga-chidamlilik-organildi-ab94c1",
+    "title": "Materialshunoslikda AI'ga chidamlilik o'rganildi",
+    "summary": "Olimlar materialshunoslik sohasidagi AI-barqarorlik tushunchasini taqdim etdi. Maqolada aytilishicha, sun'iy intellekt tajribaviy fanlarda umumiy fundamental muammolarni to'liq hal eta olmaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 5.8,
+    "published": "2026-12-22T05:00:00.000Z",
+    "created": "2026-12-23T03:38:54.051Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "eabb91c16847",
     "slug": "tarmoqda-suniy-intellekt-korporatsiyalariga-qarshi-norozilik-eabb91",
     "title": "Tarmoqda sun'iy intellekt korporatsiyalariga qarshi norozilik bildirilmoqda",
