@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/anthropic/</link>
   <description>&quot;Anthropic&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:56:50 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 03:16:54 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/anthropic/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Datasette plaginida xavfsizlik xatosi aniqlandi</title>
+    <link>https://ailenta.uz/x/datasette-plaginida-xavfsizlik-xatosi-aniqlandi-2b54b7/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/datasette-plaginida-xavfsizlik-xatosi-aniqlandi-2b54b7/</guid>
+    <pubDate>Tue, 22 Dec 2026 23:57:20 GMT</pubDate>
+    <description>Simon Willison ma'lum qilishicha, datasette-export-database 0.3a3 versiyasida xavfsizlik xatosi bartaraf etildi. Ushbu nosozlik Claude Opus 5.6 modeli yordamida loyihani birlashtirish jarayonida aniqlangan.</description>
+    <category>Anthropic</category>
+    <media:content url="https://ailenta.uz/og/datasette-plaginida-xavfsizlik-xatosi-aniqlandi-2b54b7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/datasette-plaginida-xavfsizlik-xatosi-aniqlandi-2b54b7.jpg"/>
+  </item>
   <item>
     <title>Jim Kreymer bolalarga sun'iy intellekt aksiyalarini olishni tavsiya qildi</title>
     <link>https://ailenta.uz/x/jim-kreymer-bolalarga-suniy-intellekt-aksiyalarini-olishni-t-ea7752/</link>
@@ -296,16 +306,6 @@
     <category>Anthropic</category><category>xavfsizlik</category>
     <media:content url="https://ailenta.uz/og/xitoy-ai-modeli-kiberhujumlarda-aqsh-modeliga-yetib-oldi-89bf8e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/xitoy-ai-modeli-kiberhujumlarda-aqsh-modeliga-yetib-oldi-89bf8e.jpg"/>
-  </item>
-  <item>
-    <title>Claude Neptun ortidagi obyektni topishga yordam berdi</title>
-    <link>https://ailenta.uz/x/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d/</guid>
-    <pubDate>Wed, 09 Dec 2026 07:56:11 GMT</pubDate>
-    <description>Claude modeli TESS arxividan Neptun ortida joylashgan pakana planeta nomzodini aniqlashda yordam berdi. Olimlar topilmani Subaru tasvirlari yordamida va 25 mingta trayektoriyani tekshirish orqali tasdiqlashdi.</description>
-    <category>Anthropic</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/claude-neptun-ortidagi-obyektni-topishga-yordam-berdi-79f93d.jpg"/>
   </item>
 </channel>
 </rss>

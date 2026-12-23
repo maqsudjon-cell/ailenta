@@ -1,5 +1,90 @@
 [
   {
+    "id": "eabb91c16847",
+    "slug": "tarmoqda-suniy-intellekt-korporatsiyalariga-qarshi-norozilik-eabb91",
+    "title": "Tarmoqda sun'iy intellekt korporatsiyalariga qarshi norozilik bildirilmoqda",
+    "summary": "Hacker News platformasida e'lon qilingan fikrlarda foydalanuvchilar yirik korporatsiyalarning raqamli tizimlar orqali boshqaruviga qarshi ekanliklarini bildirdilar. Mualliflar jamiyatda texnologik gigantlar ta'siri ortib borayotganidan xavotirda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-22T19:28:08.000Z",
+    "created": "2026-12-23T03:01:33.586Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f4c805d9862d",
+    "slug": "neyron-tarmoqlarda-malumotlarni-saqlash-usullari-organilmoqd-f4c805",
+    "title": "Neyron tarmoqlarda ma'lumotlarni saqlash usullari o'rganilmoqda",
+    "summary": "Hacker News tarqatgan ma'lumotlarga ko'ra, tadqiqotchilar sun'iy intellekt modellarida bilimlarni kamroq xotira sarflagan holda aniqroq aks ettirish yo'llarini o'rganmoqda. Bu yondashuv resurslarni tejashga yordam beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17.5,
+    "published": "2026-12-22T21:20:14.000Z",
+    "created": "2026-12-23T03:01:33.586Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2b54b79156e8",
+    "slug": "datasette-plaginida-xavfsizlik-xatosi-aniqlandi-2b54b7",
+    "title": "Datasette plaginida xavfsizlik xatosi aniqlandi",
+    "summary": "Simon Willison ma'lum qilishicha, datasette-export-database 0.3a3 versiyasida xavfsizlik xatosi bartaraf etildi. Ushbu nosozlik Claude Opus 5.6 modeli yordamida loyihani birlashtirish jarayonida aniqlangan.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-22T23:57:20.000Z",
+    "created": "2026-12-23T03:01:33.586Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "f180e2080809",
+    "slug": "eksport-nazorati-idorasidagi-kechikishlar-tanqidga-uchradi-f180e2",
+    "title": "Eksport nazorati idorasidagi kechikishlar tanqidga uchradi",
+    "summary": "NPR xabariga ko'ra, AQShdagi yopiq eksport nazorati idorasida qoidalarning kechiktirilishi mamlakatda chip sanoatini tartibga solish tizimida muammolar borligini ko'rsatmoqda. Bu holat bozor ishtirokchilarining noroziligiga sabab bo'lmoqda.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 6.4,
+    "published": "2026-12-22T13:30:00.000Z",
+    "created": "2026-12-23T03:01:33.586Z",
+    "coverage": 1,
+    "source": {
+      "name": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ea7752c9a76e",
     "slug": "jim-kreymer-bolalarga-suniy-intellekt-aksiyalarini-olishni-t-ea7752",
     "title": "Jim Kreymer bolalarga sun'iy intellekt aksiyalarini olishni tavsiya qildi",
