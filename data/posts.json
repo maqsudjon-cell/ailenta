@@ -1,5 +1,69 @@
 [
   {
+    "id": "15493bf7238a",
+    "slug": "tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b",
+    "title": "Tadqiqotchilar DifFRACT vositasini taqdim etdi",
+    "summary": "Mutaxassislar Anthropic yaratgan circuit tracing usulini DiT modellariga moslashtirib, DifFRACT loyihasini ishlab chiqdi. Ushbu vosita FLUX neyron tarmog'i nima uchun oq belgini qizil rangda chizishini tushuntirib beradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 20,
+    "published": "2026-12-23T15:03:51.000Z",
+    "created": "2026-12-23T17:03:16.031Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/airi/articles/1119760",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a09e86188ec7",
+    "slug": "figma-rahbari-ai-keltiradigan-xavflardan-ogohlantirdi-a09e86",
+    "title": "Figma rahbari AI keltiradigan xavflardan ogohlantirdi",
+    "summary": "Figma bosh direktori Dilan Fild sun'iy intellektning rivojlanishi haqida maktub e'lon qildi. U AI texnologiyalari jamiyat miqyosidagi halokatli voqealarga sabab bo'lishi mumkinligini ta'kidladi.",
+    "tags": [
+      "biznes",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-23T16:47:14.000Z",
+    "created": "2026-12-23T17:03:16.031Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "da5b422fef1e",
+    "slug": "friend-ai-kulonining-narxi-oyiga-999-dollarga-yetdi-da5b42",
+    "title": "Friend AI kulonining narxi oyiga 999 dollarga yetdi",
+    "summary": "Friend kompaniyasining AI qurilmasi uchun oylik obuna narxi 999 dollarni tashkil etadi. Bu evaziga foydalanuvchilarga bepul almashtirish va qurilmani yangilash imkoniyati berilishi aytilgan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-23T16:14:04.000Z",
+    "created": "2026-12-23T17:03:16.031Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2daae5acde68",
     "slug": "braziliya-va-keniyada-mahalliy-ai-infratuzilmasi-qurilmoqda-2daae5",
     "title": "Braziliya va Keniyada mahalliy AI infratuzilmasi qurilmoqda",

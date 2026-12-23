@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Wed, 23 Dec 2026 16:22:21 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:18:44 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Tadqiqotchilar DifFRACT vositasini taqdim etdi</title>
+    <link>https://ailenta.uz/x/tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b/</guid>
+    <pubDate>Wed, 23 Dec 2026 15:03:51 GMT</pubDate>
+    <description>Mutaxassislar Anthropic yaratgan circuit tracing usulini DiT modellariga moslashtirib, DifFRACT loyihasini ishlab chiqdi. Ushbu vosita FLUX neyron tarmog'i nima uchun oq belgini qizil rangda chizishini tushuntirib beradi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b.jpg"/>
+  </item>
   <item>
     <title>Stenford tadqiqotchisi Anthropic gipotezasidagi xatolikni aniqladi</title>
     <link>https://ailenta.uz/x/stenford-tadqiqotchisi-anthropic-gipotezasidagi-xatolikni-an-69d812/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/dronlar-floti-yetkazib-berish-vaqtini-optimallashtirish-uchu-6bd3c8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/dronlar-floti-yetkazib-berish-vaqtini-optimallashtirish-uchu-6bd3c8.jpg"/>
-  </item>
-  <item>
-    <title>TriAD nomli uch rejimli avtoregresiv-diffuzion model yaratildi</title>
-    <link>https://ailenta.uz/x/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9/</guid>
-    <pubDate>Mon, 21 Dec 2026 05:00:00 GMT</pubDate>
-    <description>Standart avtoregresiv modellar tezlikni cheklovchi tokenlarni birma-bir yaratadi, diffuzion modellar esa parallel ishlaydi. Tadqiqotchilar quyi darajadagi yangilanishlar yordamida muzlatilgan model unumdorligini saqlab qolish imkoniyatlarini o'rganishdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/triad-nomli-uch-rejimli-avtoregresiv-diffuzion-model-yaratil-1e03b9.jpg"/>
   </item>
 </channel>
 </rss>
