@@ -1,5 +1,92 @@
 [
   {
+    "id": "a7fa92291f70",
+    "slug": "parkinson-kasalligiga-qarshi-dori-fda-maqullashini-oldi-a7fa92",
+    "title": "Parkinson kasalligiga qarshi dori FDA ma'qullashini oldi",
+    "summary": "Pandaily xabar qilishicha, Vestleyk universiteti va Alibaba DAMO Akademiyasi mutaxassislari ishlab chiqqan ALC01 nomli Parkinson kasalligiga qarshi stvol hujayra nomzodi AQShning Oziq-ovqat va farmatsevtika idorasidan ruxsat oldi. Dori sun'iy intellekt modeli yordamida yaratilgan.",
+    "tags": [
+      "Alibaba",
+      "tibbiyot"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2026-12-23T06:57:59.000Z",
+    "created": "2026-12-23T08:02:11.800Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/westlake-university-alibaba-damo-ai-parkinson-stem-cell-candidate-alc01-fda-ind",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ecd41dc85376",
+    "slug": "xitoylik-dasturchilar-huawei-va-alibaba-chiplariga-otmoqda-ecd41d",
+    "title": "Xitoylik dasturchilar Huawei va Alibaba chiplariga o'tmoqda",
+    "summary": "Bloomberg ma'lumotlariga ko'ra, AQShning chip cheklovlari va cheklovlariga javoban Xitoydagi sun'iy intellekt dasturchilari Huawei hamda Alibaba chiplaridan foydalanishga o'tmoqda. Shuningdek, ular real dunyo o'quv ma'lumotlarini izlamoqda.",
+    "tags": [
+      "Alibaba",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-23T04:30:25.000Z",
+    "created": "2026-12-23T08:02:11.801Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261222/p54",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6e7e27660bad",
+    "slug": "deeproute-ai-shenzhenda-yangi-avlod-robotaksilarini-sinamoqd-6e7e27",
+    "title": "DeepRoute.ai Shenzhenda yangi avlod robotaksilarini sinamoqda",
+    "summary": "Pandaily xabar qilishicha, DeepRoute.ai kompaniyasi Shenzhenda yangi avlod avtomatlashtirilgan robotaksilarini sinovdan o'tkazishni boshladi. Ayni paytda kompaniyaning yordamchi haydash tizimlari o'rnatilgan avtomobillar soni 650 000 tadan oshdi.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-23T06:58:05.000Z",
+    "created": "2026-12-23T08:02:11.801Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/deeproute-ai-next-generation-robotaxi-shenzhen-demonstration-operations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "992a69d36b34",
+    "slug": "rosatom-zavodlar-uchun-raqamli-yechimlarni-joriy-etmoqda-992a69",
+    "title": "Rosatom zavodlar uchun raqamli yechimlarni joriy etmoqda",
+    "summary": "Habr nashrining yozishicha, Rosatomning yoqilg'i kompaniyasi ishlab chiqarish jarayonlarini avtomatlashtirish uchun neyron tarmoqlardan foydalanmoqda. Mutaxassislar hujjatlarni skanerlash, materiallar fizikasini hisoblash va prokat uskunalarini boshqarish uchun algoritmlar yaratmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-23T07:57:05.000Z",
+    "created": "2026-12-23T08:02:11.801Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/specials/1123578",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "043633c34486",
     "slug": "gpt-6-3-astra-yordamida-arxiv-videolar-organildi-043633",
     "title": "GPT-6.3 Astra yordamida arxiv videolar o'rganildi",
