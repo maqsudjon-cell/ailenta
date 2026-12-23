@@ -1,5 +1,135 @@
 [
   {
+    "id": "567be754d3f2",
+    "slug": "raqamli-texnologiyalar-vazirligi-chip-xaridi-kechikishini-iz-567be7",
+    "title": "Raqamli texnologiyalar vazirligi chip xaridi kechikishini izohladi",
+    "summary": "Raqamli texnologiyalar vazirligi sun'iy intellekt uchun chiplar xaridi kechiktirilganini izohladi. Qolgan 90 million dollar 2027 yilda ishlatilishi ma'lum qilindi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 44,
+    "published": "2026-12-23T05:45:00.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/raqamli-texnologiyalar-vazirligi-suniy-intellekt-%C3%A7iplarini-xarid-qili%C5%9F-ke%C3%A7iktirilganini-izohladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b188fba83165",
+    "slug": "aqsh-chiplari-eron-dronlaridan-topildi-b188fb",
+    "title": "AQSh chiplari Eron dronlaridan topildi",
+    "summary": "Yaqin Sharqda AQSh kuchlariga hujum qilishda foydalanilgan Eron dronlaridan Nvidia chiplari topildi. Bu holat chip kontrabandasi bo‘yicha xavotirlar kuchaygan vaqtda aniqlandi.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-22T21:00:05.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "89ef39eb0c8b",
+    "slug": "mistral-discovery-taqdim-etildi-89ef39",
+    "title": "Mistral Discovery taqdim etildi",
+    "summary": "Mistral kompaniyasi ilm-fan sohasi mutaxassislari uchun mo‘ljallangan yangi Mistral Discovery tizimini e'lon qildi. Ushbu ishlanma ilmiy tadqiqotlarda ilg‘or imkoniyatlarni taqdim etishga qaratilgan.",
+    "tags": [
+      "Mistral",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 24,
+    "published": "2026-12-22T15:58:09.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "69d81255c437",
+    "slug": "stenford-tadqiqotchisi-anthropic-gipotezasidagi-xatolikni-an-69d812",
+    "title": "Stenford tadqiqotchisi Anthropic gipotezasidagi xatolikni aniqladi",
+    "summary": "Stenford universiteti tadqiqotchisi Anthropic kompaniyasining Claude gipotezasidagi zaif tomonni aniqlash uchun Lean 4 dasturidan foydalandi. U laboratoriya sinovlarisiz faqat hisob-kitoblar yordamida da'voni tekshirib ko‘rdi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-23T08:35:56.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d53921ab2546",
+    "slug": "tibbiy-jihozlar-ishlab-chiqaruvchilar-qiymati-oshdi-d53921",
+    "title": "Tibbiy jihozlar ishlab chiqaruvchilar qiymati oshdi",
+    "summary": "Financial Times tahliliga ko‘ra, 115 ta global hayot haqidagi fanlar va tibbiy jihozlar ishlab chiqaruvchi kompaniyalarning bozor qiymati qariyb 270 milliard dollarga oshdi. Investorlar sun'iy intellekt yordamida dori vositalarini topish yo‘nalishiga sarmoya kiritmoqda.",
+    "tags": [
+      "biznes",
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-23T07:10:02.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261223/p3",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e6a2a309d3c7",
+    "slug": "ecom-tech-mutaxassislari-malumotlar-uchun-ai-yordamchisini-y-e6a2a3",
+    "title": "Ecom.tech mutaxassislari ma'lumotlar uchun AI yordamchisini yaratdi",
+    "summary": "Ecom.tech kompaniyasi ma'lumotlar bilan ishlash uchun mo‘ljallangan AI yordamchisini yaratdi. Loyiha uch oy ichida 350 nafar foydalanuvchiga yetib, RAG arxitekturasidan agentlar tizimiga o‘tkazildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-23T08:56:52.000Z",
+    "created": "2026-12-23T09:02:13.364Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ecom_tech/articles/1123568",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a7fa92291f70",
     "slug": "parkinson-kasalligiga-qarshi-dori-fda-maqullashini-oldi-a7fa92",
     "title": "Parkinson kasalligiga qarshi dori FDA ma'qullashini oldi",
