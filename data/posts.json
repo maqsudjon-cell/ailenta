@@ -1,5 +1,47 @@
 [
   {
+    "id": "043633c34486",
+    "slug": "gpt-6-3-astra-yordamida-arxiv-videolar-organildi-043633",
+    "title": "GPT-6.3 Astra yordamida arxiv videolar o'rganildi",
+    "summary": "Ijtimoiy tarmoq foydalanuvchilari lab harakatlarini o‘qiy oladigan yangi GPT-6.3 Astra yordamida arxiv videolarning bir nechtasini o‘rgandi. Ular Kennedi va Gitlerning arxiv videolari bo'yicha tahlillar olib bordi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-23T05:39:19.000Z",
+    "created": "2026-12-23T06:01:33.635Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/23/kennedi-olimidan-oldingi-daqiqada-xotini-bilan-nimani-muhokama-qilgan-gitler-targibot-videolarida-bolalardan-nimani-soragan",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d16b3cf44b6a",
+    "slug": "qadimgi-hujjatlarni-oqish-uchun-yangi-modellar-sinaldi-d16b3c",
+    "title": "Qadimgi hujjatlarni o'qish uchun yangi modellar sinaldi",
+    "summary": "Mutaxassislar rus tilidagi qadimgi hujjatlarni o'qish bo'yicha yangi modellarni sinovdan o'tkazdi. Claude Opus 5.6 va Gemini 4 Carbon moderalari eng kam xato ko'rsatkichini qayd etdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-22T22:04:13.000Z",
+    "created": "2026-12-23T06:01:33.635Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1123860",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "0dd315ff7082",
     "slug": "suniy-intellekt-haqidagi-borttirilgan-davolar-tanqid-qilindi-0dd315",
     "title": "Sun'iy intellekt haqidagi bo'rttirilgan da'volar tanqid qilindi",
