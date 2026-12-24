@@ -1,40 +1,20 @@
 [
   {
-    "id": "f190e516d314",
-    "slug": "ai-tarjima-qila-olmaydigan-jihatlar-f190e5",
-    "title": "AI tarjima qila olmaydigan jihatlar",
-    "summary": "Nature nashri sun'iy intellekt hali ham matnlarni tarjima qilishda qiyinchilikka uchrayotgan sohalar va mashina tushunmaydigan nozik jihatlarni tahlil qildi.",
-    "tags": [],
-    "importance": 1,
-    "score": 16.8,
-    "published": "2026-12-23T00:00:00.000Z",
-    "created": "2026-12-24T03:33:25.277Z",
-    "coverage": 1,
-    "source": {
-      "name": "Nature",
-      "url": "https://nature.com/articles/d41586-026-04021-y",
-      "title": "Lost in the machine: what AI still can’t translate",
-      "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "53724732cc0c",
-    "slug": "ai-va-kundalik-infratuzilma-xavfsizligi-537247",
-    "title": "AI va kundalik infratuzilma xavfsizligi",
-    "summary": "The New York Times nashrining yozishicha, sun'iy intellekt vositalaridan foydalanadigan hakerlar kundalik infratuzilmalarga hujum qilishini osonlashdi. Mutaxassislar ushbu holat xavfsizlikka jiddiy ta'sir ko'rsatayotganini ta'kidladi.",
+    "id": "30d9ccbdd86e",
+    "slug": "ai-va-talim-muhokamasi-faqat-kochirmachilik-emas-30d9cc",
+    "title": "AI va ta'lim muhokamasi faqat ko'chirmachilik emas",
+    "summary": "Wired nashrining yozishicha, sun'iy intellekt va oliy ta'lim atrofidagi bahslar faqatgina talabalarning ko'chirmachiligiga qaratilmasligi kerak. Muallif bu texnologiyaning ta'limdagi o'rnini kengroq tushunish zarurligini bildirdi.",
     "tags": [
-      "xavfsizlik"
+      "ta'lim"
     ],
-    "importance": 2,
-    "score": 24.8,
-    "published": "2026-12-23T10:01:49.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "importance": 1,
+    "score": 23.9,
+    "published": "2026-12-23T10:30:00.000Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
-      "name": "The New York Times",
-      "url": "https://nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "name": "Wired",
+      "url": "https://wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
       "indirect": false
     },
     "also": [],
@@ -42,14 +22,14 @@
   },
   {
     "id": "2e81f23ff368",
-    "slug": "hacker-news-loyihasida-ai-lablari-tahlili-2e81f2",
-    "title": "Hacker News loyihasida AI lablari tahlili",
-    "summary": "Hacker News foydalanuvchilari sun'iy intellekt laboratoriyalari va ularning modellari haqidagi jamoatchilik kayfiyatini kuzatuvchi yangi sahifani taqdim etdi.",
+    "slug": "ai-laboratoriyalari-va-modellariga-munosabat-kuzatilmoqda-2e81f2",
+    "title": "AI laboratoriyalari va modellariga munosabat kuzatilmoqda",
+    "summary": "Hacker News platformasida sun'iy intellekt laboratoriyalari va ularning modellari haqidagi jamoatchilik kayfiyatini kuzatib boruvchi yangi loyiha taqdim etildi. Ushbu vosita foydalanuvchilarning tarmoqdagi fikrlarini tahlil qiladi.",
     "tags": [],
     "importance": 1,
     "score": 23,
     "published": "2026-12-23T17:46:50.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
       "name": "Hacker News",
@@ -60,21 +40,19 @@
     "model": "gemini"
   },
   {
-    "id": "dadf51b10417",
-    "slug": "ilmiy-tadqiqotlarda-ai-inqirozi-dadf51",
-    "title": "Ilmiy tadqiqotlarda AI inqirozi",
-    "summary": "MIT Technology Review nashrining yozishicha, sun'iy intellekt ilm-fan sohasiga keng kirib borib, ko'plab kashfiyotlarni amalga oshirmoqda. Biroq bu holat ayrim tadqiqotchilar o'rtasida xavotir va mavjudiy inqirozni keltirib chiqarmoqda.",
-    "tags": [
-      "tadqiqot"
-    ],
-    "importance": 2,
-    "score": 22,
-    "published": "2026-12-23T13:10:00.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "id": "d284682679f5",
+    "slug": "hacker-news-ai-atrofidagi-vahima-kuchayishini-yozdi-d28468",
+    "title": "Hacker News AI atrofidagi vahima kuchayishini yozdi",
+    "summary": "Hacker News platformasida e'lon qilingan materialda yaqin orada sun'iy intellekt bilan bog'liq vahima va xavotirlar yanada ortishi aytildi. Mutaxassislar bu holat jamiyatda turli muhokamalarga sabab bo'layotganini qayd etdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 21.6,
+    "published": "2026-12-23T13:24:42.000Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
-      "name": "MIT Technology Review",
-      "url": "https://technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+      "name": "Hacker News",
+      "url": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
       "indirect": false
     },
     "also": [],
@@ -82,16 +60,16 @@
   },
   {
     "id": "68c42ac6920f",
-    "slug": "inkitt-ilovasida-mikro-dramalar-taqdim-etildi-68c42a",
-    "title": "Inkitt ilovasida mikro-dramalar taqdim etildi",
-    "summary": "Semafor nashrining xabar qilishicha, Inkitt kompaniyasi o'zining Ironblood ilovasida loyihalarni boyitish uchun sun'iy intellekt texnologiyalarini qo'llamoqda. Kompaniya rahbari Ali Albazaz bu kabi loyihalar kelajakda yanada kengayishini bildirdi.",
+    "slug": "inkitt-mikrodramalar-loyihalariga-suniy-intellektni-qoshmoqd-68c42a",
+    "title": "Inkitt mikrodramalar loyihalariga sun'iy intellektni qo'shmoqda",
+    "summary": "Semafor nashrining yozishicha, Inkitt kompaniyasi o'zining mikrodramalar loyihalarini qo'llab-quvvatlash uchun sun'iy intellektdan foydalanishni boshladi. Kompaniya rahbari Ali Albazaz bu texnologiya kelajakdagi media industriyani shakllantirishini aytdi.",
     "tags": [
       "biznes"
     ],
     "importance": 1,
     "score": 19,
     "published": "2026-12-23T17:05:32.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
       "name": "Semafor",
@@ -102,38 +80,17 @@
     "model": "gemini"
   },
   {
-    "id": "241f47ee8287",
-    "slug": "frank-gerbertning-dune-romani-va-ai-xavflari-241f47",
-    "title": "Frank Gerbertning Dune romani va AI xavflari",
-    "summary": "Fortune nashrining yozishicha, sanoatda sun'iy intellekt qoidalari mualliflar nazoratisiz yozilmoqda. Frank Gerbertning Dune asari bu kabi yondashuvlarning xavflari haqida ogohlantiradi.",
-    "tags": [
-      "biznes"
-    ],
-    "importance": 1,
-    "score": 19,
-    "published": "2026-12-23T16:52:07.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
-    "coverage": 1,
-    "source": {
-      "name": "Fortune",
-      "url": "https://fortune.com/2026/12/23/dune-part-three-ai-founder-control-anthropic-musk-huang",
-      "indirect": false
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
     "id": "8825afb312e5",
-    "slug": "hacker-news-xavfsizlik-mukofoti-8825af",
-    "title": "Hacker News xavfsizlik mukofoti",
-    "summary": "Hacker News platformasida ma'lum qilinishicha, hozircha hech qanday inson yoki sun'iy intellekt xavfsizlik mukofotini qo'lga kirita olgani yo'q.",
+    "slug": "xavfsizlik-mukofoti-uchun-hech-kim-topshirmadi-8825af",
+    "title": "Xavfsizlik mukofoti uchun hech kim topshirmadi",
+    "summary": "Hacker News platformasida ma'lum qilinishicha, xavfsizlik bo'yicha e'lon qilingan mukofot fondiga hozircha na biror inson, na sun'iy intellekt tomonidan kerakli ma'lumot topshirildi. Qidiruv ishlari davom etmoqda.",
     "tags": [
       "xavfsizlik"
     ],
     "importance": 1,
     "score": 17.5,
     "published": "2026-12-23T18:20:05.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
       "name": "Hacker News",
@@ -144,21 +101,21 @@
     "model": "gemini"
   },
   {
-    "id": "3280fc386486",
-    "slug": "modelni-siqish-va-hisoblash-quvvati-3280fc",
-    "title": "Modelni siqish va hisoblash quvvati",
-    "summary": "Hacker News ma'lumotlariga ko'ra, maqsadli modelni siqish jarayoni hisoblash quvvatini oshirish ko'paytirgichlarini taqdim etadi.",
+    "id": "f190e516d314",
+    "slug": "suniy-intellekt-tarjima-qila-olmaydigan-jihatlar-aniqlandi-f190e5",
+    "title": "Sun'iy intellekt tarjima qila olmaydigan jihatlar aniqlandi",
+    "summary": "Nature nashrining xabar berishicha, zamonaviy sun'iy intellekt modullari hali ham ba'zi matn va tildagi murakkabliklarni to'liq tarjima qila olmayapti. Mashinalar matn ma'nosini tushunishda ma'lum qiyinchiliklarga duch kelmoqda.",
     "tags": [
-      "chiplar"
+      "tadqiqot"
     ],
     "importance": 1,
-    "score": 16.4,
-    "published": "2026-12-23T06:36:28.000Z",
-    "created": "2026-12-24T03:33:27.547Z",
+    "score": 16.7,
+    "published": "2026-12-23T00:00:00.000Z",
+    "created": "2026-12-24T03:50:37.279Z",
     "coverage": 1,
     "source": {
-      "name": "Hacker News",
-      "url": "https://doubleai.com/research/compression-and-mechanistic-intervention",
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-04021-y",
       "indirect": false
     },
     "also": [],
