@@ -1,5 +1,49 @@
 [
   {
+    "id": "902720b30153",
+    "slug": "npu-protsessorlari-uchun-kvantlash-usullari-sinab-korilmoqda-902720",
+    "title": "NPU protsessorlari uchun kvantlash usullari sinab ko'rilmoqda",
+    "summary": "Navio kompaniyasi avtonom transportdagi bort neyron protsessorlari uchun neyrotarmoqlarni optimallashtirmoqda. Jamoa aniqlikni saqlagan holda kutilish vaqtini kamaytirishni maqsad qilgan.",
+    "tags": [
+      "chiplar",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-24T09:49:00.000Z",
+    "created": "2026-12-24T10:03:18.440Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/navio/articles/1124596",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "74a9ff418661",
+    "slug": "ai-miya-faoliyatini-muloqot-vaqtidan-kelib-chiqib-aniqlaydi-74a9ff",
+    "title": "AI miya faoliyatini muloqot vaqtidan kelib chiqib aniqlaydi",
+    "summary": "Yangi tadqiqotga ko'ra, AI miya faoliyatini so'zlashuv vaqtiga qarab bashorat qila oladi. Bu usul nutq va video tahlili kabi aniq natija ko'rsatgan.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": -5.8,
+    "published": "2026-12-22T13:58:50.000Z",
+    "created": "2026-12-24T10:03:18.440Z",
+    "coverage": 1,
+    "source": {
+      "name": "Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUU55U3UwNG5XQ0tiaS16Y1N5emhDelFXbGVjc28xWXBoWnkybTZsdnY5WXAtdE1uU0liSU43U3ZoR1VGel9WcUl1aEtGTFJXQ2JTMFVzYjdBTDFwN19CZ3Y0SlFOSk8yRU5hLWZJaUdvcjZjMVlINjNJTngtcTluNy1XdEh4WkRBU08xVUd5b2lJZ1RPLXlITnloUG5jRDhfT2xXVmo1eDFJdzJlcW9tXzd0Nkg4eWRLd3pES2FxeUNHSFVPZ3FSNzRHbXFIQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4fa24595cc7a",
     "slug": "vashington-ai-chiplari-eksporti-nazoratini-kuchaytirmoqda-4fa245",
     "title": "Vashington AI chiplari eksporti nazoratini kuchaytirmoqda",
