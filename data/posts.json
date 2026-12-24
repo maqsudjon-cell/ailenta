@@ -1,5 +1,54 @@
 [
   {
+    "id": "4fa24595cc7a",
+    "slug": "vashington-ai-chiplari-eksporti-nazoratini-kuchaytirmoqda-4fa245",
+    "title": "Vashington AI chiplari eksporti nazoratini kuchaytirmoqda",
+    "summary": "Vashington sun'iy intellekt chiplari eksporti ustidan nazoratni kuchaytirmoqda. Mutaxassislarning ogohlantirishicha, bunday cheklovlar Xitoyning chip ishlab chiqarishdagi yuksalishini tezlashtirishi hamda AQSh yetakchiligiga tahdid solishi mumkin.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 4,
+    "score": 25,
+    "published": "2026-12-24T08:04:00.000Z",
+    "created": "2026-12-24T09:37:09.172Z",
+    "coverage": 2,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/24/washington-ai-chip-export-controls-china-xi-jinping-donald-trump-geopolitics-trade-tech",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzhCYTFHdm91YXFYOWFvSFFNV3FoQmhPdlFjSGo3UVJsbVpvLWxBODlFLVEtSFJlbGI1WGRFdlVzTHNYbmVuWElBc2NfbHp6X0xVZ0ZhV0FJR09VZzFKbkk1cUxkMzdZc2hIbzg4LUlzT3Y2elhlNjZpa1FSbmZGM0p5R1pLbXNuc1ZTckFkLTNkcnRHUVIzSmlCLWR4NlpleHpYakI1ZE5ERTRSNU5HejFlZnkxR21KeVE0"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "d8fcdb769c74",
+    "slug": "talabalar-talimda-ai-agentlaridan-keng-foydalanmoqda-d8fcdb",
+    "title": "Talabalar ta'limda AI agentlaridan keng foydalanmoqda",
+    "summary": "Habr nashrida e'lon qilingan maqolada ko'plab talabalar sun'iy intellektdan foydalanib imtihon topshirayotgani aytildi. Surishtiruvlarga ko'ra, bu holat ta'lim jarayoniga ta'sir ko'rsatmoqda.",
+    "tags": [
+      "ta'lim",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-24T08:13:16.000Z",
+    "created": "2026-12-24T09:37:09.173Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1124392",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "65f54d62891c",
     "slug": "ai-botlari-uk-madaniy-arxivlariga-tahdid-solmoqda-65f54d",
     "title": "AI botlari UK madaniy arxivlariga tahdid solmoqda",
