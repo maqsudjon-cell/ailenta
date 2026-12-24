@@ -1,16 +1,16 @@
 [
   {
     "id": "67f2dced7a41",
-    "slug": "sorovnomada-88-foiz-odam-inson-musiqasini-afzal-korishini-ay-67f2dc",
-    "title": "So'rovnomada 88 foiz odam inson musiqasini afzal ko'rishini aytdi",
-    "summary": "AQShdagi 194 nafar kattalar o'rtasida o'tkazilgan so'rovda deyarli 88 foiz qatnashchi sun'iy intellekt emas, inson yaratgan musiqani afzal ko'rishini bildirdi. Biroq AI qo'shig'i tinglovchilarni 60 soniyada o'ziga jalb qildi.",
+    "slug": "kopchilik-inson-musiqasini-afzal-korishini-bildirdi-67f2dc",
+    "title": "Ko'pchilik inson musiqasini afzal ko'rishini bildirdi",
+    "summary": "AQShdagi 194 nafar katta yoshli kishi o'rtasida o'tkazilgan so'rovda 88 foizga yaqin respondentlar inson yaratgan musiqani afzal ko'rishini aytgan. Biroq AI yaratgan qo'shiq tinglovchilarni 60 soniyada o'ziga jalb etdi.",
     "tags": [
       "tadqiqot"
     ],
     "importance": 3,
     "score": 19,
     "published": "2026-12-24T10:00:00.000Z",
-    "created": "2026-12-24T11:00:55.440Z",
+    "created": "2026-12-24T11:19:00.202Z",
     "coverage": 1,
     "source": {
       "name": "Fortune",
@@ -21,22 +21,22 @@
     "model": "gemini"
   },
   {
-    "id": "15b84257f8ed",
-    "slug": "claude-mobil-ilovasi-ekranga-yangi-vidjetlarni-qoshdi-15b842",
-    "title": "Claude mobil ilovasi ekranga yangi vidjetlarni qo'shdi",
-    "summary": "Claude mobil ilovasi uchun yangi yangilanish taqdim etildi. Unda ekranni bloklash oynasi va boshqaruv markaziga mo'ljallangan AI vidjetlari paydo bo'ldi.",
+    "id": "f7cafc12e71e",
+    "slug": "ilmiy-ishlarda-yoq-manbalarga-havola-berish-kopaydi-f7cafc",
+    "title": "Ilmiy ishlarda yo'q manbalarga havola berish ko'paydi",
+    "summary": "Nature jurnalining xabar berishicha, ilmiy maqolalarda mavjud bo'lmagan manbalarga havola keltirish holatlari ortib bormoqda. Buning sababi sifatida sun'iy intellektdan foydalanish ko'rsatilgan.",
     "tags": [
-      "Anthropic"
+      "tadqiqot"
     ],
-    "importance": 3,
-    "score": 7,
-    "published": "2026-12-24T04:53:38.000Z",
-    "created": "2026-12-24T11:00:55.440Z",
+    "importance": 4,
+    "score": 13.7,
+    "published": "2026-12-23T00:00:00.000Z",
+    "created": "2026-12-24T11:19:00.202Z",
     "coverage": 1,
     "source": {
-      "name": "Digital Trends",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXp3SFJnRHB4VFlQbnNkZVNuaENLUlUydDk1Y1k2bUJ5TXM0LWZiREVtYUdCajNaM3QyMmZfQ05naTA4Ymptal9uSGExYmdySUc4eldheWFPZURIN2hoaUhleTlsQ25zUkExNF90OTF1VGJ2WVBzajVCZEppbVNLU1RuMHdONUNzRkNpWnpDdW9QZ01ydlk2OUtlWENFcHkxbkdranZKQQ",
-      "indirect": true
+      "name": "Nature",
+      "url": "https://nature.com/articles/d41586-026-03957-5",
+      "indirect": false
     },
     "also": [],
     "model": "gemini"
