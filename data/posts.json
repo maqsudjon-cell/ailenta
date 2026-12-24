@@ -1,5 +1,48 @@
 [
   {
+    "id": "11af01232ac1",
+    "slug": "openai-agentlar-jamoasining-xulqini-organmoqda-11af01",
+    "title": "OpenAI agentlar jamoasining xulqini o'rganmoqda",
+    "summary": "OpenAI sun'iy intellekt agentlari jamoalarida kutilmagan ijodiy va ijtimoiy xatti-harakatlarni o'rganmoqda. Kompaniya bu holatning moslashuv va nazoratga ta'sirini tekshirmoqda.",
+    "tags": [
+      "OpenAI",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 30,
+    "published": "2026-12-23T00:00:00.000Z",
+    "created": "2026-12-24T03:01:22.244Z",
+    "coverage": 1,
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1d61ff574e20",
+    "slug": "kompaniyalar-token-sarfini-kamaytirishga-harakat-qilmoqda-1d61ff",
+    "title": "Kompaniyalar token sarfini kamaytirishga harakat qilmoqda",
+    "summary": "Financial Times nashrining yozishicha, McKinsey xodimlarning sun'iy intellektga sarflaydigan mablag'ini cheklaydi. Konsalting giganti asossiz token sarfini kamaytirishni maqsad qilgan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-23T22:31:40.000Z",
+    "created": "2026-12-24T03:01:22.244Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "5fdc4778749b",
     "slug": "ai-kompaniyalari-milliardlab-mablag-yigmoqda-5fdc47",
     "title": "AI kompaniyalari milliardlab mablag' yig'moqda",
