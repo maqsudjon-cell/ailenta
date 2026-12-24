@@ -1,5 +1,90 @@
 [
   {
+    "id": "82607423c29d",
+    "slug": "1968-yilgi-fotosuratda-yadroviy-sinov-chaqnashi-aniqlandi-826074",
+    "title": "1968-yilgi fotosuratda yadroviy sinov chaqnashi aniqlandi",
+    "summary": "Sun'iy intellekt 1968-yilda kosmosdan olingan fotosuratda yadroviy sinov chaqnashini aniqladi. Bu kashfiyot haqida The New York Times nashri ma'lum qildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-24T10:03:38.000Z",
+    "created": "2026-12-24T20:02:29.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fcfbe020baec",
+    "slug": "iqtisodchilar-aining-ish-orinlariga-tasirini-sezishmadi-fcfbe0",
+    "title": "Iqtisodchilar AIning ish o'rinlariga ta'sirini sezishmadi",
+    "summary": "Gad Levanonning ta'kidlashicha, iqtisodchilar sun'iy intellektning mehnat bozori va unumdorlikka ta'sirini baholashda kechikishdi. Ular ushbu texnologiya imkoniyatlarini hali ham yetarlicha baholamayapti.",
+    "tags": [
+      "mehnat bozori",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-24T17:30:00.000Z",
+    "created": "2026-12-24T20:02:29.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "129b9070cf6e",
+    "slug": "ai-dasturlashni-tezlashtirib-texnik-qarzni-oshirdi-129b90",
+    "title": "AI dasturlashni tezlashtirib texnik qarzni oshirdi",
+    "summary": "Sun'iy intellekt kod yozishni tezlashtirgan bo'lsa-da, dasturchilar o'z kod bazasini tushunishga ulgurmay qolmoqda. Natijada loyihalardagi texnik qarz ilgari ham tezroq o'sishi mumkin.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-24T19:05:00.000Z",
+    "created": "2026-12-24T20:02:29.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/otus/articles/1124514",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1de464079fdf",
+    "slug": "transformerlar-murakkab-vazifalarda-xatoga-yol-qoymoqda-1de464",
+    "title": "Transformerlar murakkab vazifalarda xatoga yo'l qo'ymoqda",
+    "summary": "Tadqiqotda Transformer modellari alohida o'rgatilgan amallarni birga bajarishda qiynalayotgani aniqlandi. Oraliq natija 98,2 foiz holatda to'g'ri tiklansa ham, yakuniy aniqlik atigi 43,5 foizni tashkil etdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 8.8,
+    "published": "2026-12-24T05:00:00.000Z",
+    "created": "2026-12-24T20:02:29.648Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a7aa053b64c0",
     "slug": "ai-tibbiy-maslahatlardan-voz-kechishi-mumkin-a7aa05",
     "title": "AI tibbiy maslahatlardan voz kechishi mumkin",
