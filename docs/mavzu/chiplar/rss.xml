@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/chiplar/</link>
   <description>&quot;chiplar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 24 Dec 2026 18:17:40 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 18:50:15 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/chiplar/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>NPU protsessorlari uchun kvantlash usullari sinab ko'rilmoqda</title>
@@ -158,6 +158,16 @@
     <media:thumbnail url="https://ailenta.uz/og/oq-uy-chip-qonunchiligi-yuzasidan-qaror-qilmadi-0aaac0.jpg"/>
   </item>
   <item>
+    <title>OpenAI korxonalar uchun GPT-Ada modelini taklif qilmoqda</title>
+    <link>https://ailenta.uz/x/openai-korxonalar-uchun-gpt-ada-modelini-taklif-qilmoqda-d3180f/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/openai-korxonalar-uchun-gpt-ada-modelini-taklif-qilmoqda-d3180f/</guid>
+    <pubDate>Mon, 21 Dec 2026 19:22:25 GMT</pubDate>
+    <description>The Register xabariga ko'ra, OpenAI chiplar dizayni, GPU optimizatsiyasi va robototexnika uchun GPT-Ada modelini sinovdan o'tkazmoqda. Yangi ishlanma korxonalarga katta foyda keltirishi aytilmoqda.</description>
+    <category>OpenAI</category><category>chiplar</category>
+    <media:content url="https://ailenta.uz/og/openai-korxonalar-uchun-gpt-ada-modelini-taklif-qilmoqda-d3180f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/openai-korxonalar-uchun-gpt-ada-modelini-taklif-qilmoqda-d3180f.jpg"/>
+  </item>
+  <item>
     <title>Chip sanoati daromadi o'smoqda, biroq kelajak noaniq</title>
     <link>https://ailenta.uz/x/chip-sanoati-daromadi-osmoqda-biroq-kelajak-noaniq-f36152/</link>
     <guid isPermaLink="true">https://ailenta.uz/x/chip-sanoati-daromadi-osmoqda-biroq-kelajak-noaniq-f36152/</guid>
@@ -296,16 +306,6 @@
     <category>Qualcomm</category><category>chiplar</category>
     <media:content url="https://ailenta.uz/og/qualcomm-alphawave-bolinmasida-xodimlarni-qisqartirmoqda-ce2eda.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/qualcomm-alphawave-bolinmasida-xodimlarni-qisqartirmoqda-ce2eda.jpg"/>
-  </item>
-  <item>
-    <title>Eksport nazorati bo'yicha qonun loyihalari to'xtadi</title>
-    <link>https://ailenta.uz/x/eksport-nazorati-boyicha-qonun-loyihalari-toxtadi-89f667/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/eksport-nazorati-boyicha-qonun-loyihalari-toxtadi-89f667/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:54:20 GMT</pubDate>
-    <description>Chip Security Act, MATCH Act va AI Overwatch Act qonun loyihalari hali qonunga aylanmaydi. Hujjatlar Nvidia chip kontrabandasi mojarosidan so'ng ko'rib chiqila boshlangan edi.</description>
-    <category>qonun</category><category>chiplar</category>
-    <media:content url="https://ailenta.uz/og/eksport-nazorati-boyicha-qonun-loyihalari-toxtadi-89f667.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/eksport-nazorati-boyicha-qonun-loyihalari-toxtadi-89f667.jpg"/>
   </item>
 </channel>
 </rss>
