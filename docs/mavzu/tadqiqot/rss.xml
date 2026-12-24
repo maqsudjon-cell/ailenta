@@ -5,8 +5,28 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 24 Dec 2026 06:16:57 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:48:23 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Habr nashrida yangi neyrotarmoqlar va kvantlash usullari ko'rib chiqildi</title>
+    <link>https://ailenta.uz/x/habr-nashrida-yangi-neyrotarmoqlar-va-kvantlash-usullari-kor-be8a30/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/habr-nashrida-yangi-neyrotarmoqlar-va-kvantlash-usullari-kor-be8a30/</guid>
+    <pubDate>Thu, 24 Dec 2026 05:46:01 GMT</pubDate>
+    <description>Mutaxassislar chuqur o'qitish modellaridagi ortiqcha og'irliklar muammosini hal qiluvchi yangi yondashuvni muhokama qildi. Maqolada Kirchhoff tarmoqlari asosidagi o'zgarishlar va ularning imkoniyatlari haqida so'z boradi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/habr-nashrida-yangi-neyrotarmoqlar-va-kvantlash-usullari-kor-be8a30.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/habr-nashrida-yangi-neyrotarmoqlar-va-kvantlash-usullari-kor-be8a30.jpg"/>
+  </item>
+  <item>
+    <title>Rossiyada gaz platformalarini xavfsiz tanlash usuli yaratildi</title>
+    <link>https://ailenta.uz/x/rossiyada-gaz-platformalarini-xavfsiz-tanlash-usuli-yaratild-a76338/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/rossiyada-gaz-platformalarini-xavfsiz-tanlash-usuli-yaratild-a76338/</guid>
+    <pubDate>Thu, 24 Dec 2026 05:30:24 GMT</pubDate>
+    <description>Rossiyaning Gubkin universiteti olimlari dengizdagi gaz-kondensat konlarida burg‘ilash uchun xavfsiz joylarni tanlash imkonini beruvchi matematik usulni ishlab chiqdi. Yangi algoritm dengiz tubiga yaqin gaz qatlamlari bilan bog‘liq xavflarni avtomatik hisobga oladi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/rossiyada-gaz-platformalarini-xavfsiz-tanlash-usuli-yaratild-a76338.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/rossiyada-gaz-platformalarini-xavfsiz-tanlash-usuli-yaratild-a76338.jpg"/>
+  </item>
   <item>
     <title>Tadqiqotchilar DifFRACT vositasini taqdim etdi</title>
     <link>https://ailenta.uz/x/tadqiqotchilar-diffract-vositasini-taqdim-etdi-15493b/</link>
@@ -286,26 +306,6 @@
     <category>robototexnika</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/habr-robotlarni-oqitishdagi-qiyinchiliklar-va-malumotlar-2ee172.jpg"/>
-  </item>
-  <item>
-    <title>Magnitude dvigateliga yangi imkoniyatlar qo'shildi</title>
-    <link>https://ailenta.uz/x/magnitude-dvigateliga-yangi-imkoniyatlar-qoshildi-720159/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/magnitude-dvigateliga-yangi-imkoniyatlar-qoshildi-720159/</guid>
-    <pubDate>Mon, 21 Dec 2026 08:13:00 GMT</pubDate>
-    <description>Habr platformasidagi maqolaga ko'ra, muallif Magnitude dvigateliga logprobs, TLS va rasm tokenlari chegarasi kabi imkoniyatlarni qo'shdi. RTX 5060 Ti qurilmasida ushbu dvigatel llama.cpp'ga qaraganda ikki baravar tez ishlaydi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/magnitude-dvigateliga-yangi-imkoniyatlar-qoshildi-720159.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/magnitude-dvigateliga-yangi-imkoniyatlar-qoshildi-720159.jpg"/>
-  </item>
-  <item>
-    <title>ByteDance Seedance 2.6 API interfeysini ochdi</title>
-    <link>https://ailenta.uz/x/bytedance-seedance-2-6-api-interfeysini-ochdi-1f63f1/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/bytedance-seedance-2-6-api-interfeysini-ochdi-1f63f1/</guid>
-    <pubDate>Mon, 21 Dec 2026 07:48:29 GMT</pubDate>
-    <description>ByteDance kompaniyasi Seedance 2.6 video generatsiya modelining API imkoniyatlarini taqdim etdi. Dasturchilar bitta so'rov yordamida to'rt haftagacha bo'lgan videolarni yaratishi mumkin.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/bytedance-seedance-2-6-api-interfeysini-ochdi-1f63f1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/bytedance-seedance-2-6-api-interfeysini-ochdi-1f63f1.jpg"/>
   </item>
 </channel>
 </rss>
