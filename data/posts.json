@@ -1,5 +1,89 @@
 [
   {
+    "id": "8c9cffb1b2b0",
+    "slug": "catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff",
+    "title": "CatBoost yordamida video qidiruv optimallashtirildi",
+    "summary": "VK kompaniyasining ML muhandisi Arslan Razin neyrotarmoqlarga o'tishdan oldin CatBoost modellarini optimallashtirish haqida gapirdi. Yondashuv relevantlik va foydalanuvchi qiziqishini alohida modellar yordamida baholashga asoslangan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-24T14:33:59.000Z",
+    "created": "2026-12-24T15:36:42.566Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/vk/articles/1124822",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "23ba6832042a",
+    "slug": "34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68",
+    "title": "34M parametrli BERT modeli semantik qidiruvda sinandi",
+    "summary": "Mutaxassislar 34 million parametrli BERT modelini takomillashtirib, semantik qidiruv sifatini 60 foizga oshirdi. Natijada ushbu model ba'zi vazifalarda o'zidan to'rt baravar katta modeldan o'zib ketdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-24T14:19:27.000Z",
+    "created": "2026-12-24T15:36:42.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1124814",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6355151b8042",
+    "slug": "courseos-agenti-15-minutda-oquv-kursini-tayyorladi-635515",
+    "title": "CourseOS agenti 15 minutda o'quv kursini tayyorladi",
+    "summary": "CodeWarriors jamoasi xakatonda CourseOS nomli AI agentini ishlab chiqdi. Ushbu agent 36 soatlik o'quv kursi uchun materiallarni 14 daqiqa-yu 31 soniyada yig'ishga erishdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-24T14:06:23.000Z",
+    "created": "2026-12-24T15:36:42.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1124806",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9119825aa546",
+    "slug": "model-romperjackni-ai-reklamalari-sabab-sudga-berdi-911982",
+    "title": "Model RomperJack'ni AI reklamalari sabab sudga berdi",
+    "summary": "Model RomperJack brendini sun'iy intellekt reklamalari tufayli sudga berdi. Da'vo arizasi 17 sahifadan iborat bo'lib, unda 5 ta e'tiroz ilgari surilgan.",
+    "tags": [
+      "sud"
+    ],
+    "importance": 3,
+    "score": 10,
+    "published": "2026-12-24T14:48:45.000Z",
+    "created": "2026-12-24T15:36:42.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3ByOVl3dzUyT3IzMnFDZElFVEtyT1Z1U3FGbFNmVFNPczBGMFZsUWR6eVp1RFVxOUlfX25KTGlnOXdlQlpVRmNMa2Nvd3pGTXZncDJYeEw3VG5nOU9YMTVYQ1RVWTdESlVZbmlqUUx3N05IN0xoU0VrWGdRUFV3WVJJRTBGa1hPVU5NQjdfUnpaUQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bb471d57c4b7",
     "slug": "ai-92-benzinining-boshlangich-narxiga-cheklov-ornatildi-bb471d",
     "title": "AI-92 benzinining boshlang'ich narxiga cheklov o'rnatildi",

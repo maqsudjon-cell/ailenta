@@ -5,8 +5,28 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 24 Dec 2026 15:17:01 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:52:23 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>CatBoost yordamida video qidiruv optimallashtirildi</title>
+    <link>https://ailenta.uz/x/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff/</guid>
+    <pubDate>Thu, 24 Dec 2026 14:33:59 GMT</pubDate>
+    <description>VK kompaniyasining ML muhandisi Arslan Razin neyrotarmoqlarga o'tishdan oldin CatBoost modellarini optimallashtirish haqida gapirdi. Yondashuv relevantlik va foydalanuvchi qiziqishini alohida modellar yordamida baholashga asoslangan.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff.jpg"/>
+  </item>
+  <item>
+    <title>34M parametrli BERT modeli semantik qidiruvda sinandi</title>
+    <link>https://ailenta.uz/x/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68/</guid>
+    <pubDate>Thu, 24 Dec 2026 14:19:27 GMT</pubDate>
+    <description>Mutaxassislar 34 million parametrli BERT modelini takomillashtirib, semantik qidiruv sifatini 60 foizga oshirdi. Natijada ushbu model ba'zi vazifalarda o'zidan to'rt baravar katta modeldan o'zib ketdi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68.jpg"/>
+  </item>
   <item>
     <title>Rekursiv o'z-o'zini yaxshilash jarayoni muhokama qilinmoqda</title>
     <link>https://ailenta.uz/x/rekursiv-oz-ozini-yaxshilash-jarayoni-muhokama-qilinmoqda-408ee9/</link>
@@ -286,26 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ongning-vazifasi-suniy-intellekt-kelajagini-belgilashi-mumki-219aca.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ongning-vazifasi-suniy-intellekt-kelajagini-belgilashi-mumki-219aca.jpg"/>
-  </item>
-  <item>
-    <title>IACR kengashining shifrlash tadqiqotlari bayonoti</title>
-    <link>https://ailenta.uz/x/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d/</guid>
-    <pubDate>Mon, 21 Dec 2026 22:56:11 GMT</pubDate>
-    <description>Xalqaro kriptologik tadqiqotlar assotsiatsiyasi boshqaruvi sun'iy intellekt va ochiq kriptografik tadqiqotlarning kelajagi bo'yicha o'z bayonotini e'lon qildi. Unda sohaning rivojlanish yo'nalishlari ko'rib chiqilgan.</description>
-    <category>tadqiqot</category><category>xavfsizlik</category>
-    <media:content url="https://ailenta.uz/og/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/iacr-kengashining-shifrlash-tadqiqotlari-bayonoti-df811d.jpg"/>
-  </item>
-  <item>
-    <title>Anthropic 250 dan ortiq ilmiy taxminlarni e'lon qildi</title>
-    <link>https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4/</guid>
-    <pubDate>Mon, 21 Dec 2026 19:26:41 GMT</pubDate>
-    <description>Anthropic kompaniyasi genom ma'lumotlarini tahlil qilish orqali yaratilgan 250 dan ortiq ilmiy taxminlarni taqdim etdi. Claude modeli akula genlari va avtoimmun kasalliklari bo'yicha ilmiy gipotezalarni shakllantirdi.</description>
-    <category>Anthropic</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/anthropic-250-dan-ortiq-ilmiy-taxminlarni-elon-qildi-10f7e4.jpg"/>
   </item>
 </channel>
 </rss>
