@@ -1,5 +1,32 @@
 [
   {
+    "id": "df18985bb17b",
+    "slug": "anthropic-claude-cheklovlari-tadqiqotchilarda-etiroz-uygotdi-df1898",
+    "title": "Anthropic Claude cheklovlari tadqiqotchilarda e'tiroz uyg'otdi",
+    "summary": "Anthropic kompaniyasi Claude chat-boti uchun tadqiqotchilarga yordam berish qoidalarini chekladi. Bu holat mutaxassislar va tadbirkorlar orasida norozilik keltirib chiqardi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 38,
+    "published": "2026-12-24T10:00:00.000Z",
+    "created": "2026-12-24T16:01:49.878Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVhMR2VGeHhxbmpLckRFTVB6TnpKWEFadVNMT1AzVm5NWldZWVpsR0p4VGtuTDhDZy1IY21XZy1jTnI5bHd6emlka1NYbHkyb0pmd2tjOU5ZTGlVYXc3N3Q4OExsQ3BkdFd5UVpIWWptcy1hOTNqUUNYby1rbzhZTUtuY1hfOE5oMlRycUIzMUx0Mms2cnJ2aUFCYW11YUxLelhlY0pUeldHWjdLeGJEVlRtNUgyZVAtcnc"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "8c9cffb1b2b0",
     "slug": "catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff",
     "title": "CatBoost yordamida video qidiruv optimallashtirildi",
