@@ -1,5 +1,110 @@
 [
   {
+    "id": "890dc210a6f0",
+    "slug": "apple-ios-27-tizimida-suniy-intellekt-imkoniyatlarini-kengay-890dc2",
+    "title": "Apple iOS 27 tizimida sun'iy intellekt imkoniyatlarini kengaytirdi",
+    "summary": "Apple kompaniyasi imkoniyati cheklangan shaxslar uchun mo'ljallangan funksiyalarini yangiladi. Yangi iOS 27 versiyasi bu imkoniyatlarni yanada kuchaytirish uchun sun'iy intellektdan foydalanadi.",
+    "tags": [
+      "Apple"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-25T13:15:00.000Z",
+    "created": "2026-12-25T14:08:27.657Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2356414/apple-accessibility-features-updated-with-ios-27",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2d874e8c9d36",
+    "slug": "kremniy-vodiysida-suniy-intellektning-orni-muhokama-qilinmoq-2d874e",
+    "title": "Kremniy vodiysida sun'iy intellektning o'rni muhokama qilinmoqda",
+    "summary": "Kremniy vodiysida sun'iy intellekt insoniyatni boshqarishi kerakmi yoki yo'qmi degan masala qizg'in baholarga sabab bo'lmoqda. Mutaxassislar bu borada turli fikrlarni bildirishmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 14.3,
+    "published": "2026-12-24T18:55:36.000Z",
+    "created": "2026-12-25T14:08:27.657Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "51e56dac23a3",
+    "slug": "suniy-intellekt-tadqiqotchisi-psixoza-uchraganini-aytdi-51e56d",
+    "title": "Sun'iy intellekt tadqiqotchisi psixoza uchraganini aytdi",
+    "summary": "Sun'iy intellekt yo'nalishida tadqiqot olib boruvchi mutaxassis o'z boshidan kechirgan ruhiy holati haqida gapirdi. Uning so'zlariga ko'ra, bu holat sun'iy intellekt bilan ishlash jarayonida yuzaga kelgan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 12.8,
+    "published": "2026-12-24T15:18:54.000Z",
+    "created": "2026-12-25T14:08:27.657Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://thewalrus.ca/ai-psychosis",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ccf33a589f88",
+    "slug": "neft-tarmoqlarini-videokartasiz-ishlashga-orgatishdi-ccf33a",
+    "title": "Neft tarmoqlarini videokartasiz ishlashga o'rgatishdi",
+    "summary": "Mutaxassislar neyrotarmoqlarni asosiy dvigateli bo'lgan matritsalarni ko'paytirish amaliyotisiz ishlashga moslashtirdi. Bunday usul qimmat va quvvatli temir jihozlarga ehtiyojni kamaytiradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-25T12:30:24.000Z",
+    "created": "2026-12-25T14:08:27.657Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/studyai/articles/1125156",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a8e8ff82bf98",
+    "slug": "ben-jenningsning-suniy-intellekt-haqidagi-karikaturasi-chop--a8e8ff",
+    "title": "Ben Jenningsning sun'iy intellekt haqidagi karikaturasi chop etildi",
+    "summary": "The Guardian nashrida rassom Ben Jenningsning sun'iy intellekt yordamida amalga oshiriladigan kibertahdidlarga bag'ishlangan yangi karikaturasi e'lon qilindi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 10.2,
+    "published": "2026-12-23T17:56:11.000Z",
+    "created": "2026-12-25T14:08:27.658Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "697ea29383e4",
     "slug": "openai-haqidagi-filmda-tasvirlangan-shaxslar-oz-fikrini-bild-697ea2",
     "title": "OpenAI haqidagi filmda tasvirlangan shaxslar o'z fikrini bildirdi",
