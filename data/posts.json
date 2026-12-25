@@ -1,5 +1,69 @@
 [
   {
+    "id": "57c9a0660866",
+    "slug": "ai-yordamida-tuzilgan-portfel-yoqotishi-boyicha-javobgarlik-57c9a0",
+    "title": "AI yordamida tuzilgan portfel yo'qotishi bo'yicha javobgarlik",
+    "summary": "AI yordamida tuzilgan investitsiya portfeli 40 foizga tushib ketsa, javobgarlik kimda bo'lishi bo'yicha Coinbase, Robinhood va Ulys turlicha yondashmoqda. Coinbase SEC ro'yxatidan o'tgan maslahatchidan foydalanadi, Robinhood esa bildirishnomaga tayanadi.",
+    "tags": [
+      "iqtisod",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-25T08:46:00.000Z",
+    "created": "2026-12-25T11:04:11.009Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "37e960d7b4e5",
+    "slug": "matematika-magistraturasiga-hujjat-topshiruvchilar-kopaydi-37e960",
+    "title": "Matematika magistraturasiga hujjat topshiruvchilar ko'paydi",
+    "summary": "Sun'iy intellekt sohaga ta'sir qilayotganiga qaramay, ba'zi nufuzli oliygohlarda matematika bo'yicha magistratura dasturlariga qabul soni ortib bormoqda.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-25T10:07:02.000Z",
+    "created": "2026-12-25T11:04:11.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/math-ai-grad-school-enrollment-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "200b601f3293",
+    "slug": "12-yoshli-bola-imessage-uchun-ai-tahlilchisini-yaratdi-200b60",
+    "title": "12 yoshli bola iMessage uchun AI tahlilchisini yaratdi",
+    "summary": "Londonlik 12 yoshli o'smir iMessage orqali ishlaydigan Ecomerate nomli AI aksiyalar bo'yicha investitsiya tahlilchisini yaratdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-25T10:02:01.000Z",
+    "created": "2026-12-25T11:04:11.010Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/gen-alpha-founder-ai-stock-research-analyst-text-message-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1461d1206141",
     "slug": "openai-haqida-artificial-filmi-suratga-olinmoqda-1461d1",
     "title": "OpenAI haqida \"Artificial\" filmi suratga olinmoqda",
