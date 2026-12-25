@@ -1,5 +1,91 @@
 [
   {
+    "id": "ba1b112edca9",
+    "slug": "saratonni-yenggan-tadqiqotchi-suniy-intellekt-boyicha-doktor-ba1b11",
+    "title": "Saratonni yenggan tadqiqotchi sun'iy intellekt bo'yicha doktorlikni tashladi",
+    "summary": "Saraton kasalligidan tuzalib chiqqan Ben Silva o'ziga yoqmagan doktorlik dissertatsiyasini davom ettirmaslikka qaror qildi. U xitoy tilini o'rganish uchun Tayvanga ko'chib o'tdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-25T05:00:02.000Z",
+    "created": "2026-12-25T12:02:25.791Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d074c66a6dbd",
+    "slug": "xitoy-nodir-yer-metallari-eksportini-taqiqlashni-korib-chiqm-d074c6",
+    "title": "Xitoy nodir yer metallari eksportini taqiqlashni ko'rib chiqmoqda",
+    "summary": "AQSHning sun'iy intellekt chiplari bo'yicha cheklovlariga javoban Xitoy nodir yer metallari eksportini taqiqlash masalasini o'rganmoqda. Pekin mazkur cheklovlarni chet elda ishlab chiqarilgan chip uskunalariga ham kengaytirishi mumkin.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 10.7,
+    "published": "2026-12-23T17:14:53.000Z",
+    "created": "2026-12-25T12:02:25.791Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0cc3945dd964",
+    "slug": "xavfsizlik-ekspertlarini-neyrotil-tashvishga-solmoqda-0cc394",
+    "title": "Xavfsizlik ekspertlarini neyrotil tashvishga solmoqda",
+    "summary": "Sun'iy intellekt modellarining o'zaro muloqot qilishda foydalanadigan \"neyrotil\" soha mutaxassislarini xavotirga solmoqda. Ekspertlar ushbu holat texnologiya ustidan nazoratni yo'qotish xavfini tug'dirishidan qo'rqishadi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-25T09:03:13.000Z",
+    "created": "2026-12-25T12:02:25.791Z",
+    "coverage": 1,
+    "source": {
+      "name": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "38efbbdf9346",
+    "slug": "noutbuklar-uchun-ochiq-modellar-yetakchilardan-11-oyga-ortda-38efbb",
+    "title": "Noutbuklar uchun ochiq modellar yetakchilardan 11 oyga ortda qolmoqda",
+    "summary": "Tadqiqot natijalariga ko'ra, noutbuklarda ishlaydigan ochiq sun'iy intellekt modellari eng ilg'or va yirik modellardan o'rtacha 11 oyga ortda qolmoqda. Bu qurilmalarning hisoblash quvvati cheklangani bilan izohlanadi.",
+    "tags": [
+      "tadqiqot",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 5.1,
+    "published": "2026-12-24T19:19:22.000Z",
+    "created": "2026-12-25T12:02:25.791Z",
+    "coverage": 1,
+    "source": {
+      "name": "HiTech.Expert",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IUWI0U2dvT1JlNF8yZ1RySTd0bTl6bXBTT2ZvTzQ5Y1J2ei1id0pONlNkcFFGR0Y0ckRWaUhaRm9jWFgyejhUcmEwb3RCYTVJQmFTSmxJeGwzeGUwMGV2ZVJ1S2MzR3l2WjFiVDhfb0U1c0RQU21RNlVB",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "57c9a0660866",
     "slug": "ai-yaratgan-portfel-boyicha-javobgarlik-muhokama-qilinmoqda-57c9a0",
     "title": "AI yaratgan portfel bo'yicha javobgarlik muhokama qilinmoqda",
