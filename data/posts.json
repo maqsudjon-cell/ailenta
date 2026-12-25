@@ -1,5 +1,75 @@
 [
   {
+    "id": "8935a44ad957",
+    "slug": "donald-tramp-aida-xitoyga-qarshi-cheklovlarni-maqullaydi-8935a4",
+    "title": "Donald Tramp AIda Xitoyga qarshi cheklovlarni ma'qullaydi",
+    "summary": "Donald Tramp AQSHning sun'iy intellekt chiplari eksportiga yangi cheklovlar kirituvchi qonunni imzolashini bildirdi. Hujjat Kongress tomonidan ma'qullangan. Cheklovlar Nvidia rahbari Jensen Huang bilan bog'liq mojarodan so'ng qabul qilindi.",
+    "tags": [
+      "Nvidia",
+      "chiplar"
+    ],
+    "importance": 5,
+    "score": 28,
+    "published": "2026-12-25T00:33:24.000Z",
+    "created": "2026-12-25T14:59:39.860Z",
+    "coverage": 2,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "c4b9abea4764",
+    "slug": "mit-aining-insonga-tasirini-olchash-mezonini-yaratdi-c4b9ab",
+    "title": "MIT AIning insonga ta'sirini o'lchash mezonini yaratdi",
+    "summary": "Massachusets texnologiya instituti tadqiqotchilari sun'iy intellektning insonga ta'sirini baholovchi ImpactBench sinov to'plamini ishlab chiqdi. Ushbu tizim 809 ta parametr bo'yicha ruhiy, jismoniy va ijtimoiy sohalarni baholaydi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-25T12:35:15.000Z",
+    "created": "2026-12-25T14:59:39.860Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1107364",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b5333f9619e4",
+    "slug": "jd-com-dreame-kompaniyasiga-investitsiya-kiritadi-b5333f",
+    "title": "JD.com Dreame kompaniyasiga investitsiya kiritadi",
+    "summary": "JD.com kompaniyasi Dreame robot-changyutgichlar ishlab chiqaruvchisiga investitsiya kiritishini tasdiqladi. Xabarlarga ko'ra, bitim qiymati 285 million dollarni tashkil etadi va kompaniya faoliyatini barqarorlashtirishga qaratilgan.",
+    "tags": [
+      "robototexnika",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": -2,
+    "published": "2026-12-23T08:25:04.000Z",
+    "created": "2026-12-25T14:59:39.860Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/23/jd-com-confirms-investment-in-dreame-reportedly-worth-285-million",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "890dc210a6f0",
     "slug": "apple-ios-27-tizimida-suniy-intellekt-imkoniyatlarini-kengay-890dc2",
     "title": "Apple iOS 27 tizimida sun'iy intellekt imkoniyatlarini kengaytirdi",
