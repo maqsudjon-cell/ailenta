@@ -1,5 +1,68 @@
 [
   {
+    "id": "2214e4cffdfd",
+    "slug": "aqsh-kubaga-ai-poygasi-sabab-hujum-qilishi-taxmin-qilindi-2214e4",
+    "title": "AQSH Kubaga AI poygasi sabab hujum qilishi taxmin qilindi",
+    "summary": "Amerikalik siyosatchi Marjori Teylor Grin prezident Trampning Kubaga qarshi harbiy rejalari sun’iy intellekt poygasi bilan bog‘liqligini taxmin qildi. Uning ta'kidlashicha, ushbu rejalar nikel va kobalt zaxiralarini egallashga qaratilgan bo'lishi mumkin.",
+    "tags": [
+      "siyosat"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-25T08:21:40.000Z",
+    "created": "2026-12-25T09:07:15.647Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/25/aqsh-kubaga-nikel-va-kobalt-zaxiralari-uchun-hujum-qilishi-mumkin-amerikalik-siyosatchi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "209d5c729a9f",
+    "slug": "obsbot-tasvirga-olish-jarayonini-avtomatlashtirmoqchi-209d5c",
+    "title": "OBSBOT tasvirga olish jarayonini avtomatlashtirmoqchi",
+    "summary": "Xitoyning Remo Tech kompaniyasi OBSBOT AI kameralar brendi orqali foydalanuvchilarga avtomatik tasvirga olish imkonini taklif qilmoqda. Kompaniya 2025-yilda 381 million yuan daromad olgan bo'lib, uning Tiny 3 modeli eng yaxshi veb-kamera deb topildi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-25T08:11:15.000Z",
+    "created": "2026-12-25T09:07:15.647Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/25/obsbot-wants-to-turn-you-into-a-one-person-film-crew-can-it",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e1a08df69906",
+    "slug": "yandex-aini-shaxsiy-podkastlar-yaratishga-orgatdi-e1a08d",
+    "title": "Yandex AIni shaxsiy podkastlar yaratishga o'rgatdi",
+    "summary": "Yandex kompaniyasining Deystvuy AI agenti foydalanuvchilar uchun shaxsiy podkastlar yaratish imkoniyatini taqdim etdi. Ushbu agent matnlarni tayyorlaydi, aqlli kolonka esa ularni Alisa ovozida o'qib beradi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-25T08:31:33.000Z",
+    "created": "2026-12-25T09:07:15.647Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1124996",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "85c4ad042b7a",
     "slug": "yoshlar-startapiga-50-million-somgacha-grant-ajratiladi-85c4ad",
     "title": "Yoshlar startapiga 50 million so'mgacha grant ajratiladi",
