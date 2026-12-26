@@ -1,5 +1,49 @@
 [
   {
+    "id": "e4f3a209b592",
+    "slug": "issiqlik-tarmoqlarida-ai-monitoringi-yo-lga-qo-yildi-e4f3a2",
+    "title": "Issiqlik tarmoqlarida AI monitoringi yo‘lga qo‘yildi",
+    "summary": "O‘zbekistonda Yangi yil kunlari issiqlik ta’minotidagi uzilishlarni bartaraf etish uchun 105 ta brigada navbatchilik qiladi. Hududlarda 429 nafar xodim va 116 ta maxsus texnika safarbar etilgan. Issiqlik tarmoqlaridagi nosozliklarni aniqlash uchun sun’iy intellekt monitoringi yo‘lga qo‘yilgan.",
+    "tags": [
+      "O'zbekiston"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-26T07:18:58.000Z",
+    "created": "2026-12-26T08:02:02.562Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/26/ozbekistonda-yangi-yil-bayrami-kunlari-issiqlik-taminotidagi-uzilishlarni-bartaraf-etish-uchun-105-ta-brigada-navbatchilik-qiladi",
+      "title": "O‘zbekistonda Yangi yil bayrami kunlari issiqlik ta’minotidagi uzilishlarni bartaraf etish uchun 105 ta brigada navbatchilik qiladi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7223e1435775",
+    "slug": "alibaba-qwen-modelidan-97-foiz-neyronlar-olib-tashlandi-7223e1",
+    "title": "Alibaba Qwen modelidan 97 foiz neyronlar olib tashlandi",
+    "summary": "Tadqiqotchilar Alibaba kompaniyasining 35 milliard parametrli Qwen modelidan 97 foiz MoE neyronlarini olib tashladi. Shunga qaramay, 3 milliard parametrli mantiqiy yadro saqlanib qolib, mantiqiy masalalarni yechish va vositalardan foydalanish qobiliyatini yo‘qotmadi. Dasturchilar kuchli modellarni noutbuk va smartfonlarda ishlatishni maqsad qilgan.",
+    "tags": [
+      "Alibaba",
+      "tadqiqot"
+    ],
+    "importance": 4,
+    "score": 21,
+    "published": "2026-12-26T08:00:06.000Z",
+    "created": "2026-12-26T08:02:21.350Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "bed0be4f5264",
     "slug": "rossiyada-ai-xatolarini-aniqlovchi-tizim-yaratildi-bed0be",
     "title": "Rossiyada AI xatolarini aniqlovchi tizim yaratildi",
