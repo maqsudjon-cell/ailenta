@@ -1,5 +1,48 @@
 [
   {
+    "id": "3fd423ca29c1",
+    "slug": "smartfonlarni-tez-tez-yangilashga-togri-keladi-3fd423",
+    "title": "Smartfonlarni tez-tez yangilashga to'g'ri keladi",
+    "summary": "Sun'iy intellekt vositalari dasturiy ta'minotdagi kamchiliklarni aniqlashni tezlashtirgani sababli Apple va Google operatsion tizim yangilanishlarini o'zgartirmoqda. Shu sababli foydalanuvchilar qurilmalarini tez-tez yangilab turishlariga to'g'ri keladi.",
+    "tags": [
+      "Apple",
+      "Google"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-26T10:00:00.000Z",
+    "created": "2026-12-26T10:40:47.147Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "53f9b5592176",
+    "slug": "dasturchilar-ai-sabab-kasbini-ozgartirmoqda-53f9b5",
+    "title": "Dasturchilar AI sabab kasbini o'zgartirmoqda",
+    "summary": "Sun'iy intellekt kod yozishni tezlashtirgani bilan ayrim muhandislar fikricha u muammolarni hal qilish jarayonini yo'qotgan. Shu sababli ba'zi dasturchilar san'at va savdo kabi boshqa sohalarga o'tmoqda.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-26T10:00:02.000Z",
+    "created": "2026-12-26T10:40:47.148Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "facc8d4d8adf",
     "slug": "garbliklar-ai-ga-ishonchsizlik-bilan-qaramoqda-facc8d",
     "title": "G'arbliklar AI ga ishonchsizlik bilan qaramoqda",
