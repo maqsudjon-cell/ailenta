@@ -1,5 +1,24 @@
 [
   {
+    "id": "eabb06de4722",
+    "slug": "smartfonlar-uchun-handymem-xotira-tizimi-taqdim-etildi-eabb06",
+    "title": "Smartfonlar uchun HandyMem xotira tizimi taqdim etildi",
+    "summary": "Mutaxassislar mobil qurilmalar uchun HandyMem xotira tizimini ishlab chiqdi. Mazkur tizim yozish jarayonida til modeliga murojaat qilmasdan ishlaydi va barcha amallarni to'g'ridan-to'g'ri qurilmaning o'zida bajaradi.",
+    "tags": [],
+    "importance": 3,
+    "score": 13,
+    "published": "2026-12-26T05:00:00.000Z",
+    "created": "2026-12-26T06:01:33.103Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.39825",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "455078f49226",
     "slug": "openaining-nikoh-togrisidagi-hisoboti-tanqid-qilindi-455078",
     "title": "OpenAI'ning nikoh to'g'risidagi hisoboti tanqid qilindi",
