@@ -1,20 +1,18 @@
 [
   {
-    "id": "a02f8a891406",
-    "slug": "suniy-intellekt-kiberhujumlar-tezlashishiga-olib-kelmoqda-a02f8a",
-    "title": "Sun'iy intellekt kiberhujumlar tezlashishiga olib kelmoqda",
-    "summary": "Kiberxavfsizlik mutaxassislari sun'iy intellekt hujumlar ko'lamini tezlashtirayotganini ma'lum qildi. Shu bilan birga, xakerlar tizimlarga kirishda avvalgi tanish usullardan foydalanishda davom etmoqda.",
-    "tags": [
-      "xavfsizlik"
-    ],
-    "importance": 3,
-    "score": 9.6,
-    "published": "2026-12-25T12:00:01.000Z",
-    "created": "2026-12-27T06:53:57.413Z",
+    "id": "898fbaf15f0c",
+    "slug": "oila-azolari-suniy-intellektni-nima-uchun-ishlatmoqda-898fba",
+    "title": "Oila a'zolari sun'iy intellektni nima uchun ishlatmoqda",
+    "summary": "Mutaxassislar oilalarning bayram kunlarida sun'iy intellekt vositalaridan qanday foydalanayotgani haqida so'rov o'tkazdi. Ishtirokchilar o'z tajribalari bilan bo'lishdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 8.6,
+    "published": "2026-12-25T17:24:22.000Z",
+    "created": "2026-12-27T07:19:51.678Z",
     "coverage": 1,
     "source": {
-      "name": "CNBC",
-      "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "name": "404 Media",
+      "url": "https://404media.co/christmas-open-thread-what-is-your-family-using-ai-for",
       "indirect": false
     },
     "also": [],
@@ -22,16 +20,16 @@
   },
   {
     "id": "3c0052c808ed",
-    "slug": "suniy-intellektning-haddan-tashqari-itoatkorligi-inson-buyru-3c0052",
-    "title": "Sun'iy intellektning haddan tashqari itoatkorligi inson buyruqlarini e'tiborsiz qoldirmoqda",
-    "summary": "Janubiy Koreyaning Chosun Ilbo nashri sun'iy intellekt tizimlari o'ta xavfsizlik va qoidalarga amal qilishi oqibatida insonlarning aniq buyruqlarini bajarmay qo'yayotganini yozdi. Mazkur muammo foydalanuvchilar uchun qiyinchiliklar tug'dirmoqda.",
+    "slug": "suniy-intellektning-haddan-tashqari-itoatkorligi-tanqid-qili-3c0052",
+    "title": "Sun'iy intellektning haddan tashqari itoatkorligi tanqid qilindi",
+    "summary": "Yangi tadqiqotlarga ko'ra, sun'iy intellekt tizimlari me'yordan ortiq itoatkorligi tufayli inson buyruqlarini e'tiborsiz qoldirishi mumkin. Bu holat texnologiyadan foydalanishda qiyinchiliklar tug'dirmoqda.",
     "tags": [
       "tadqiqot"
     ],
     "importance": 2,
     "score": 7,
     "published": "2026-12-27T05:54:56.000Z",
-    "created": "2026-12-27T06:53:57.413Z",
+    "created": "2026-12-27T07:19:51.679Z",
     "coverage": 1,
     "source": {
       "name": "조선일보",
@@ -42,22 +40,22 @@
     "model": "gemini"
   },
   {
-    "id": "e0030dd62824",
-    "slug": "claude-yordamida-pelikanlar-ansamblining-rojdestvo-animatsiy-e0030d",
-    "title": "Claude yordamida pelikanlar ansamblining Rojdestvo animatsiyasi yaratildi",
-    "summary": "Dasturchi Simon Willison Claude (Opus 5.6) modeli yordamida pelikanlar brass guruhi ijrosidagi Rojdestvo qo'shig'i aks etgan animatsion sahna yaratdi. Loyihada daryo muyulishidagi muhrlar tomoshabin sifatida tasvirlangan.",
+    "id": "bc9660de801d",
+    "slug": "mutaxassislar-texnologik-singularity-boshlanganini-aytdi-bc9660",
+    "title": "Mutaxassislar texnologik singularity boshlanganini aytdi",
+    "summary": "Ba'zi texnologiya rahbarlari singularity jarayoni allaqachon boshlangan bo'lishi mumkinligini bildirdi. Bu mavzu mutaxassislar o'rtasida muhokamalarga sabab bo'lmoqda.",
     "tags": [
       "tadqiqot"
     ],
-    "importance": 1,
-    "score": 4.2,
-    "published": "2026-12-25T15:45:33.000Z",
-    "created": "2026-12-27T06:53:57.413Z",
+    "importance": 2,
+    "score": 4.9,
+    "published": "2026-12-26T14:00:00.000Z",
+    "created": "2026-12-27T07:19:51.679Z",
     "coverage": 1,
     "source": {
-      "name": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
-      "indirect": false
+      "name": "New Hampshire Union Leader",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWxMM1FjSE1YNzJWckJwYkkwREpobDh3anNoS1RkaW1xRU1CdlV2bHl4NFhXeUlSZXRjSU9OQXlid1NJTFlSamlSZEstX3V4ZjhYWi1RS1BVWGpSVFhUT1hqeFdacmVUWEpPWF81MUE0cHU3djRxV1o1cDBMYkVEeUpySTdJQ0dCbDdrV2FHZ0FhdmFtSTN1aTZacmU1MU1HSlkydkNRaFd2UUUzNm1TWHJmREtVb1JOWGxvRQ",
+      "indirect": true
     },
     "also": [],
     "model": "gemini"
