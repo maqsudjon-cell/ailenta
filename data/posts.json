@@ -1,5 +1,68 @@
 [
   {
+    "id": "a02f8a891406",
+    "slug": "suniy-intellekt-kiberhujumlar-tezlashishiga-olib-kelmoqda-a02f8a",
+    "title": "Sun'iy intellekt kiberhujumlar tezlashishiga olib kelmoqda",
+    "summary": "Kiberxavfsizlik mutaxassislari sun'iy intellekt hujumlar ko'lamini tezlashtirayotganini ma'lum qildi. Shu bilan birga, xakerlar tizimlarga kirishda avvalgi tanish usullardan foydalanishda davom etmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 9.6,
+    "published": "2026-12-25T12:00:01.000Z",
+    "created": "2026-12-27T06:53:57.413Z",
+    "coverage": 1,
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3c0052c808ed",
+    "slug": "suniy-intellektning-haddan-tashqari-itoatkorligi-inson-buyru-3c0052",
+    "title": "Sun'iy intellektning haddan tashqari itoatkorligi inson buyruqlarini e'tiborsiz qoldirmoqda",
+    "summary": "Janubiy Koreyaning Chosun Ilbo nashri sun'iy intellekt tizimlari o'ta xavfsizlik va qoidalarga amal qilishi oqibatida insonlarning aniq buyruqlarini bajarmay qo'yayotganini yozdi. Mazkur muammo foydalanuvchilar uchun qiyinchiliklar tug'dirmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-27T05:54:56.000Z",
+    "created": "2026-12-27T06:53:57.413Z",
+    "coverage": 1,
+    "source": {
+      "name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2hQMmtkVHYwQkd5UlRWV2dkeHpPaGQ4RDJWLTVRUFBER2Jyd2J2OHJ5VEdHNmJzWDAwVEE0OGRUbW5jVGVEZ2wtMklhemV2MXpreVhJZnJkUzJoRlBiX1pCOU1xRHRyelNhYWhIMUVBcVRZNmlwXzViZ21xc2ZrOUpHaXRuaXBV",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e0030dd62824",
+    "slug": "claude-yordamida-pelikanlar-ansamblining-rojdestvo-animatsiy-e0030d",
+    "title": "Claude yordamida pelikanlar ansamblining Rojdestvo animatsiyasi yaratildi",
+    "summary": "Dasturchi Simon Willison Claude (Opus 5.6) modeli yordamida pelikanlar brass guruhi ijrosidagi Rojdestvo qo'shig'i aks etgan animatsion sahna yaratdi. Loyihada daryo muyulishidagi muhrlar tomoshabin sifatida tasvirlangan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 4.2,
+    "published": "2026-12-25T15:45:33.000Z",
+    "created": "2026-12-27T06:53:57.413Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ecc5c9d88c90",
     "slug": "xitoyda-fazoviy-hisoblash-tizimlari-birlashtiriladi-ecc5c9",
     "title": "Xitoyda fazoviy hisoblash tizimlari birlashtiriladi",
