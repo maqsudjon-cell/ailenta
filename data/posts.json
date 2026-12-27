@@ -1,5 +1,70 @@
 [
   {
+    "id": "ecc5c9d88c90",
+    "slug": "xitoyda-fazoviy-hisoblash-tizimlari-birlashtiriladi-ecc5c9",
+    "title": "Xitoyda fazoviy hisoblash tizimlari birlashtiriladi",
+    "summary": "Xitoy kompaniyalari va tadqiqot markazlari ikkita fazoviy hisoblash tizimini bog'lash bo'yicha kelishuvga erishdi. Ushbu hamkorlik doirasida yangi sun'iy yo'ldoshlar ishlab chiqilishi rejalashtirilmoqda.",
+    "tags": [
+      "biznes",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-27T04:16:14.000Z",
+    "created": "2026-12-27T06:01:32.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "28bc154b42a4",
+    "slug": "agentos-tizimiga-trayektoriyani-tashxislash-funksiyasi-qoshi-28bc15",
+    "title": "AgentOS tizimiga trayektoriyani tashxislash funksiyasi qo'shildi",
+    "summary": "openJiuwen platformasining AgentOS tizimi xatolarni to'rt bosqichda tahlil qiluvchi trayektoriyani tashxislash funksiyasi bilan boyitildi. Yangi tizim agent nosozliklarini aniqlash va tuzatishlarni qayta ishlatish imkonini beradi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-27T04:16:12.000Z",
+    "created": "2026-12-27T06:01:32.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/openjiuwen-agentos-trajectory-diagnosis-root-cause-attribution",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c683ae6b17e6",
+    "slug": "xitoyning-oz-chip-taminot-zanjirini-qurish-reitasi-sinovdan--c683ae",
+    "title": "Xitoyning o'z chip ta'minot zanjirini qurish reitasi sinovdan o'tadi",
+    "summary": "Xitoyning sun'iy intellekt chiplari bo'yicha o'z ta'minot zanjirini yaratish borasidagi harakatlari kelgusi yillarda muhim sinovga duch keladi. Mamlakat bu borada mustaqillikka erishishga intilmoqda.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2026-12-27T01:27:00.000Z",
+    "created": "2026-12-27T06:01:32.089Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3dd129648011",
     "slug": "qirol-charlz-iii-rojdestvo-murojaati-3dd129",
     "title": "Qirol Charlz III Rojdestvo murojaati",
