@@ -1,5 +1,111 @@
 [
   {
+    "id": "9043b650b17f",
+    "slug": "uyda-ai-va-3d-printer-yordamida-buyumlar-yaratilmoqda-9043b6",
+    "title": "Uyda AI va 3D-printer yordamida buyumlar yaratilmoqda",
+    "summary": "Foydalanuvchilar sun'iy intellekt chat-botlari va 3D-printerlardan foydalanib, uyda o'yinchoqlar hamda maishiy buyumlarni ishlab chiqarmoqda. Ushbu yangi harakat mahsulotlar tayyorlash tartibini o'zgartirmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-27T11:00:00.000Z",
+    "created": "2026-12-27T12:03:00.789Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0356183d565b",
+    "slug": "ai-samaradorlikni-oshirsa-ham-ishonch-muammosi-saqlanmoqda-035618",
+    "title": "AI samaradorlikni oshirsa ham ishonch muammosi saqlanmoqda",
+    "summary": "Tadqiqotlarga ko'ra, generativ AI va agentlar xodimlarning mehnat undorligini sezilarli darajada oshirmoqda. Shunga qaramay, texnologiyaga nisbatan ishonch yetishmasligi sababli undan keng foydalanishda muammolar mavjud.",
+    "tags": [
+      "mehnat bozori",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 21.6,
+    "published": "2026-12-26T13:00:23.000Z",
+    "created": "2026-12-27T12:03:00.789Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d7bbb5154d79",
+    "slug": "yaponiyada-ai-sabab-ish-yoqotish-yili-sozi-deb-topildi-d7bbb5",
+    "title": "Yaponiyada AI sabab ish yo'qotish yili so'zi deb topildi",
+    "summary": "Yaponiyada sun'iy intellekt sababli ish o'rnini yo'qotishni anglatuvchi \"gyurareru\" atamasi yil so'zi deb topildi. Ushbu ibora texnologiyalar sabab ishini yo'qotgan shaxslarga nisbatan qo'llaniladi.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 20.2,
+    "published": "2026-12-27T09:16:39.000Z",
+    "created": "2026-12-27T12:03:00.789Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://nippon.com/en/articles/-/58275",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6c107aca374e",
+    "slug": "banklar-ai-hujumlariga-qarshi-kurashda-qiyinchilikka-uchramo-6c107a",
+    "title": "Banklar AI hujumlariga qarshi kurashda qiyinchilikka uchramoqda",
+    "summary": "Banklar sun'iy intellekt yordamida amalga oshirilayotgan kiberhujumlarga duch kelmoqda. Bu esa CrowdStrike kabi kiberxavfsizlik guruhlarining ish yuklamasi keskin ortishiga sabab bo'lmoqda. Ayrim banklar himoyani sinash uchun ARTEX tizimidan foydalanmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-27T10:01:03.000Z",
+    "created": "2026-12-27T12:03:00.789Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261227/p7",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "def1cce89305",
+    "slug": "bose-rahbari-birinchi-taassurot-boyicha-fikrini-bildirdi-def1cc",
+    "title": "Bose rahbari birinchi taassurot bo'yicha fikrini bildirdi",
+    "summary": "Bose kompaniyasi bosh ijrochi direktori Lila Snayder sun'iy intellekt tayyorgarlik ko'rishni osonlashtirganini aytdi. Uning so'zlariga ko'ra, endilikda nomzodlarning ishtiyoqi yaxshi taassurot qoldirishda asosiy omilga aylangan.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-27T10:00:01.000Z",
+    "created": "2026-12-27T12:03:00.789Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/bose-ceo-first-impression-ai-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "862af923d3d7",
     "slug": "pangram-ai-detektorining-ishonchliligi-pastligi-aytildi-862af9",
     "title": "Pangram AI detektorining ishonchliligi pastligi aytildi",
