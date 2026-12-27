@@ -1,5 +1,110 @@
 [
   {
+    "id": "e37269fcbe48",
+    "slug": "britaniyaning-suniy-intellekt-xurujiga-qarshi-himoyasi-zaif-e37269",
+    "title": "Britaniyaning sun'iy intellekt xurujiga qarshi himoyasi zaif",
+    "summary": "Britaniyadagi suv, energiya va transport tizimlari internetga ulangani sababli kiberhujumlar xavfi yuqoriligicha qolmoqda. Mutaxassislar ushbu infratuzilmalarni himoya qilish choralari yetarli emasligini ta'kidladi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-27T16:03:10.000Z",
+    "created": "2026-12-27T17:02:04.170Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3e8168eac7fc",
+    "slug": "suniy-intellekt-matn-va-tasvirlari-nazoratga-muhtoj-3e8168",
+    "title": "Sun'iy intellekt matn va tasvirlari nazoratga muhtoj",
+    "summary": "Sun'iy intellekt tomonidan yaratilgan matn va afishalar silliq ko'ringani bilan chuqur ma'noga ega emas. Muharrirlar sun'iy intellekt yozuvlaridagi mazmun yetishmovchiligiga inson nazorati zarurligini bildirdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-27T16:02:01.000Z",
+    "created": "2026-12-27T17:02:04.170Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4d82542c8b76",
+    "slug": "superkompyuterlar-va-suniy-intellekt-tizimlari-oxshash-muamm-4d8254",
+    "title": "Superkompyuterlar va sun'iy intellekt tizimlari o'xshash muammolarga duch keldi",
+    "summary": "Superkompyuterlarni boshqarishda yuzaga keladigan tarmoq va jihozlash qiyinchiliklari sun'iy intellekt tizimlarini yaratishda ham uchramoqda. Mutaxassislar ushbu muammolarni hal qilish yo'llarini muhokama qildi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 1,
+    "score": 19,
+    "published": "2026-12-27T11:41:00.000Z",
+    "created": "2026-12-27T17:02:04.170Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9715a9f88bb0",
+    "slug": "model-citizens-40-xaos-aloqa-kongressi-bolib-otdi-9715a9",
+    "title": "Model_Citizens: 40-Xaos aloqa kongressi bo'lib o'tdi",
+    "summary": "Tadbirda sun'iy intellekt modellari va ularning jamiyatdagi o'rni muhokama qilindi. Ishtirokchilar sohadagi so'nggi o'zgarishlar yuzasidan o'z fikrlarini bildirdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 17,
+    "published": "2026-12-27T15:05:27.000Z",
+    "created": "2026-12-27T17:02:04.170Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "40308be52191",
+    "slug": "grok-4-8-modeli-rojdestvo-arafasida-yangilandi-40308b",
+    "title": "Grok 4.8 modeli Rojdestvo arafasida yangilandi",
+    "summary": "xAI kompaniyasining Grok 4.8 modeli bayram oldidan boshqa versiyaga o'zgartirildi. O'zgarishlar modelning ishlash jarayoniga ta'sir ko'rsatdi.",
+    "tags": [
+      "xAI"
+    ],
+    "importance": 1,
+    "score": 4,
+    "published": "2026-12-26T13:57:16.000Z",
+    "created": "2026-12-27T17:02:04.170Z",
+    "coverage": 1,
+    "source": {
+      "name": "Medium",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWxFdVAxUW1UTDJqSmxCNEdydThsdVM4aFVaQjk3eXlYaTNGSjlSSUVTV3NiYXRCU1JiYVp6SFJucGFmaWs2eWJ6MnZYUC03NWptVVpRNU1NNFhJUmlPOHVvMVQ0dlhJRXI3Uk8wZnY4U28tVU9uaWV2ZFFCbVkzR3VpeGFjSkdxejhOcHJmR3NPQ2EwaG1yakVjREtTQkhDTFdnV1UzSHJmQQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "77b5f5e0bebf",
     "slug": "shifoxonalarni-moliyalashtirish-modeli-boyicha-izoh-berildi-77b5f5",
     "title": "Shifoxonalarni moliyalashtirish modeli bo'yicha izoh berildi",
