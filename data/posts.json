@@ -1,5 +1,57 @@
 [
   {
+    "id": "862af923d3d7",
+    "slug": "pangram-ai-detektorining-ishonchliligi-pastligi-aytildi-862af9",
+    "title": "Pangram AI detektorining ishonchliligi pastligi aytildi",
+    "summary": "XDA Developers muharriri Adam Conway Pangram AI detektorini sinovdan o'tkazdi. Tizim inson diktovka qilgan matnni to'liq AI yaratgan deb topdi, ChatGPT matnini esa inson yozgan deb baholadi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-27T09:50:42.000Z",
+    "created": "2026-12-27T10:04:20.447Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3c0f9ce29e1f",
+    "slug": "tramp-ai-chiplari-boyicha-qonun-loyihasiga-veto-qoymaydi-3c0f9c",
+    "title": "Tramp AI chiplari bo'yicha qonun loyihasiga veto qo'ymaydi",
+    "summary": "Donald Tramp AQSH Kongressining Xitoyga AI chiplarini cheklovchi qonun loyihasiga veto qo'ymaydi. Bunga javoban Xitoy iqtisodiy tartibsizlik va qarshi choralar ko'rilishidan ogohlantirdi.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 16.2,
+    "published": "2026-12-26T15:06:00.000Z",
+    "created": "2026-12-27T10:04:20.447Z",
+    "coverage": 3,
+    "source": {
+      "name": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn",
+      "indirect": true
+    },
+    "also": [
+      {
+        "name": "NiftyTrader",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZVFZldGtXSmx3M1VwT1dSZElBNmdHcU42WW1YQzhtbHM5anRWZDBaS0daUHoxa3JzZU02YktMSkpPbXVRVlRlb05Ib2J3YmhHWjhGeWItTzBDRzlTb04yWi01dmpCb1p1NkFFbjVDR3pkZGpzd2NRU2twTWd6dw"
+      },
+      {
+        "name": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEJvOGUydlUzdm5FTGU5bllzTHV4cEo4RXhLWVF1b3FTQlJVdjlZOVo2Ulp1QzE0N09NaWJGT2lGSmV5LU5xaTlkMzJzUWhtRk96T3hPNFl6MmtGRTdIRmUtYm1XVXZSazhHZVNNd3Q5LXRDODdMdkNfaGIzV1R3UUpLSGVyZl9sbTV1NGh3VGE4cVFweWk2VWpDbXhuSDJzNThJdg"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "d56ad99f5369",
     "slug": "sk-hynix-yangi-ai-xotira-chiplarini-chiqarishni-boshladi-d56ad9",
     "title": "SK Hynix yangi AI xotira chiplarini chiqarishni boshladi",
