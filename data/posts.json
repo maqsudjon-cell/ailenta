@@ -1,5 +1,27 @@
 [
   {
+    "id": "ac6ae18c59f9",
+    "slug": "mutaxassislar-kiberhujumlar-uchun-moljallangan-agentlarni-an-ac6ae1",
+    "title": "Mutaxassislar kiberhujumlar uchun mo'ljallangan agentlarni aniqladi",
+    "summary": "Google Threat Intelligence Group va Mandiant mutaxassislari xakerlar foydalanadigan ko'p agentli LLM tizimlari haqida hisobot e'lon qildi. Jinoyatchilar kiberhujumlar va tarmoqlarni tekshirish vazifalarini sun'iy intellekt agentlariga topshira boshladi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 11,
+    "published": "2026-12-27T17:59:34.000Z",
+    "created": "2026-12-27T23:19:58.850Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/globalsign/articles/1125806",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6b145269f384",
     "slug": "aqshda-ai-modellarini-yuklash-boyicha-qonun-loyihasi-6b1452",
     "title": "AQSHda AI modellarini yuklash bo'yicha qonun loyihasi",
