@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 28 Dec 2026 09:14:04 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:53:21 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Basalt-Ampere va llama.cpp tezligi taqqoslandi</title>
+    <link>https://ailenta.uz/x/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:09:01 GMT</pubDate>
+    <description>RTX 3080 videokartasida Qwen4-35B-A3B modelini sinash jarayonida Basalt-Ampere va llama.cpp ko'rsatkichlari solishtirildi. 29 408 tokenli kiritish so'rovida llama.cpp soniyasiga 99,73 token bergan bo'lsa, Basalt-Ampere 385,34 token tezlik qayd etdi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a.jpg"/>
+  </item>
   <item>
     <title>Dasturchi sun'iy intellekt uchun maxsus sayt yaratdi</title>
     <link>https://ailenta.uz/x/dasturchi-suniy-intellekt-uchun-maxsus-sayt-yaratdi-70cc9a/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ai-dasturlashni-tezlashtirib-texnik-qarzni-oshirdi-129b90.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-dasturlashni-tezlashtirib-texnik-qarzni-oshirdi-129b90.jpg"/>
-  </item>
-  <item>
-    <title>Kremniy vodiysida sun'iy intellektning o'rni muhokama qilinmoqda</title>
-    <link>https://ailenta.uz/x/kremniy-vodiysida-suniy-intellektning-orni-muhokama-qilinmoq-2d874e/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/kremniy-vodiysida-suniy-intellektning-orni-muhokama-qilinmoq-2d874e/</guid>
-    <pubDate>Thu, 24 Dec 2026 18:55:36 GMT</pubDate>
-    <description>Kremniy vodiysida sun'iy intellekt insoniyatni boshqarishi kerakmi yoki yo'qmi degan masala qizg'in baholarga sabab bo'lmoqda. Mutaxassislar bu borada turli fikrlarni bildirishmoqda.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/kremniy-vodiysida-suniy-intellektning-orni-muhokama-qilinmoq-2d874e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/kremniy-vodiysida-suniy-intellektning-orni-muhokama-qilinmoq-2d874e.jpg"/>
   </item>
 </channel>
 </rss>

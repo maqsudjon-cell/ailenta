@@ -1,5 +1,26 @@
 [
   {
+    "id": "48213a9da88d",
+    "slug": "basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a",
+    "title": "Basalt-Ampere va llama.cpp tezligi taqqoslandi",
+    "summary": "RTX 3080 videokartasida Qwen4-35B-A3B modelini sinash jarayonida Basalt-Ampere va llama.cpp ko'rsatkichlari solishtirildi. 29 408 tokenli kiritish so'rovida llama.cpp soniyasiga 99,73 token bergan bo'lsa, Basalt-Ampere 385,34 token tezlik qayd etdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-28T09:09:01.000Z",
+    "created": "2026-12-28T09:37:47.109Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126028",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a77662920a11",
     "slug": "yaroslavlda-neyrodeng-ai-konferensiyasi-bolib-otdi-a77662",
     "title": "Yaroslavlda Neyrodeng AI konferensiyasi bo'lib o'tdi",
