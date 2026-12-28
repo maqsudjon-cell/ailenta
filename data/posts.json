@@ -1,5 +1,112 @@
 [
   {
+    "id": "c2ae3e002004",
+    "slug": "aqshda-ogirligi-bir-gramm-bolgan-dron-yaratildi-c2ae3e",
+    "title": "AQSHda og'irligi bir gramm bo'lgan dron yaratildi",
+    "summary": "AQSHlik muhandislar og‘irligi bir gramm bo‘lgan dron yaratdi. Texnika o‘z vaznidan to‘rt barobar ko‘p yukni ko‘tara oladi. Apparat qutqaruv ishlarida va razvedkada qo‘l keladi.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 45,
+    "published": "2026-12-28T10:34:23.000Z",
+    "created": "2026-12-28T12:02:37.623Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/28/aqshda-muhandislar-ogirligi-bir-gramm-bolgan-dron-yaratdi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e0fb3b1739cb",
+    "slug": "tort-pishiruvchilar-ai-suratlaridan-shikoyat-qilmoqda-e0fb3b",
+    "title": "Tort pishiruvchilar AI suratlaridan shikoyat qilmoqda",
+    "summary": "Mijozlar tort dizayni uchun sun'iy intellektdan ilhom olmoqda. Shu sababli tort pishiruvchilar bajarishi imkonsiz bo'lgan murojaatlarga duch kelmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-28T12:00:19.000Z",
+    "created": "2026-12-28T12:02:37.624Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cdec4ea29b80",
+    "slug": "mistral-ai-kompaniyasi-kiberhujumga-uchradi-cdec4e",
+    "title": "Mistral AI kompaniyasi kiberhujumga uchradi",
+    "summary": "Sun'iy intellekt sohasidagi Mistral kompaniyasi kiberhujumga uchradi. Bu voqea AI sohasi yetakchilari duch kelayotgan xakerlik xavfini ko'rsatadi.",
+    "tags": [
+      "Mistral",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 22,
+    "published": "2026-12-28T11:17:22.000Z",
+    "created": "2026-12-28T12:02:37.624Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a2afe7469b2a",
+    "slug": "ai-jamoaviy-ishlashda-hali-ham-ojiz-ekani-aytildi-a2afe7",
+    "title": "AI jamoaviy ishlashda hali ham ojiz ekani aytildi",
+    "summary": "Google DeepMind tadqiqotchilari AI modellari alohida vazifalarni bajarishda ilg'or bo'lsa-da, jamoaviy ishlashda qiynalayotganini bildirdi. Shu sababli insonlar hozircha o'z ustunligini saqlab turibdi.",
+    "tags": [
+      "Google",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-28T11:11:06.000Z",
+    "created": "2026-12-28T12:02:37.624Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8566941cbf33",
+    "slug": "springer-nature-kiberhujum-sabab-tizimlarni-ochirdi-856694",
+    "title": "Springer Nature kiberhujum sabab tizimlarni o'chirdi",
+    "summary": "Springer Nature nashriyoti 24-dekabr kuni sodir bo'lgan kiberxavfsizlik hodisasi sababli tizimlarini tarmoqdan uzdi. Kompaniya ilmiy tadqiqot ma'lumotlariga zarar yetgani haqida dalillar yo'qligini ma'lum qildi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-28T11:20:00.000Z",
+    "created": "2026-12-28T12:02:37.624Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261228/p10",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "111f94183364",
     "slug": "ai-tasvirlari-fotosurat-madaniyatini-ozgartirmoqda-111f94",
     "title": "AI tasvirlari fotosurat madaniyatini o'zgartirmoqda",
