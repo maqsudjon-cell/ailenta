@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 28 Dec 2026 03:11:34 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 03:45:00 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Hindiston sudlarida sun'iy intellekt yordami muhokama qilinmoqda</title>
@@ -56,6 +56,16 @@
     <category>OpenAI</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/openai-aisi-gipotezani-olti-kunda-isbotladi-9684d1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/openai-aisi-gipotezani-olti-kunda-isbotladi-9684d1.jpg"/>
+  </item>
+  <item>
+    <title>Tencent matnni tahrirlanadigan 3D olamlarga aylantiradi</title>
+    <link>https://ailenta.uz/x/tencent-matnni-tahrirlanadigan-3d-olamlarga-aylantiradi-c0bd46/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/tencent-matnni-tahrirlanadigan-3d-olamlarga-aylantiradi-c0bd46/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:54:10 GMT</pubDate>
+    <description>Tencent kompaniyasining Hy World 3 modeli matn yoki tasvirlarni foydalanuvchi yurishi va tahrirlashi mumkin bo'lgan 3D sahnalarga aylantiradi. Dasturlash agenti yordamida alohida obyektlarni ko'chirish mumkin. Solishtiruv natijalariga ko'ra, model World Labs va Nvidia raqobatchilaridan ustun keldi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/tencent-matnni-tahrirlanadigan-3d-olamlarga-aylantiradi-c0bd46.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/tencent-matnni-tahrirlanadigan-3d-olamlarga-aylantiradi-c0bd46.jpg"/>
   </item>
   <item>
     <title>Pangram AI detektorining ishonchliligi pastligi aytildi</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/catboost-yordamida-video-qidiruv-optimallashtirildi-8c9cff.jpg"/>
-  </item>
-  <item>
-    <title>34M parametrli BERT modeli semantik qidiruvda sinandi</title>
-    <link>https://ailenta.uz/x/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68/</guid>
-    <pubDate>Thu, 24 Dec 2026 14:19:27 GMT</pubDate>
-    <description>Mutaxassislar 34 million parametrli BERT modelini takomillashtirib, semantik qidiruv sifatini 60 foizga oshirdi. Natijada ushbu model ba'zi vazifalarda o'zidan to'rt baravar katta modeldan o'zib ketdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/34m-parametrli-bert-modeli-semantik-qidiruvda-sinandi-23ba68.jpg"/>
   </item>
 </channel>
 </rss>
