@@ -1,5 +1,196 @@
 [
   {
+    "id": "d81a6100b449",
+    "slug": "hindiston-sudlarida-suniy-intellekt-yordami-muhokama-qilinmo-d81a61",
+    "title": "Hindiston sudlarida sun'iy intellekt yordami muhokama qilinmoqda",
+    "summary": "BBC News xabariga ko'ra, Hindiston sudlarida 50 milliondan ortiq ko'rib chiqilmagan ishlar mavjud. Mutaxassislar ushbu muammoni hal qilishda Adalat AI va Nyaay AI kabi tizimlar yordam berishi mumkinligini o'rganmoqda.",
+    "tags": [
+      "sud",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-28T00:20:31.000Z",
+    "created": "2026-12-28T01:01:53.550Z",
+    "coverage": 1,
+    "source": {
+      "name": "BBC News",
+      "url": "https://bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "491e4401e7ff",
+    "slug": "suniy-intellekt-kelajagiga-tanqidiy-yondashuv-bildirildi-491e44",
+    "title": "Sun'iy intellekt kelajagiga tanqidiy yondashuv bildirildi",
+    "summary": "The Guardian nashri sun'iy intellekt kelajagi muqarrar ekanligi haqidagi qarashlarga qarshi chiqdi. Muallif texnologik taraqqiyotdan moliyaviy foyda ko'radiganlar bu kelajakni ataylab targ'ib qilayotganini ta'kidladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-27T14:00:53.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "19df4dd35ca0",
+    "slug": "anthropic-kloudi-yordamida-shaxsiy-vidjetlar-yaratildi-19df4d",
+    "title": "Anthropic kloudi yordamida shaxsiy vidjetlar yaratildi",
+    "summary": "Wired nashrining yozishicha, foydalanuvchi Anthropic kompaniyasining Claude modeli yordamida bir nechta shaxsiy vidjetlar yasagan. Buning natijasida smartfon ilovalar yig'indisidan ko'ra shaxsiy makonga o'xshab qolgan.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2026-12-27T10:30:00.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d9534ce602a6",
+    "slug": "tahlilchilar-yaratuvchilar-iqtisodiyoti-ustun-kelayotganini--d9534c",
+    "title": "Tahlilchilar yaratuvchilar iqtisodiyoti ustun kelayotganini aytdi",
+    "summary": "Fortune nashri tahlilchilariga tayanib xabar qilishicha, foydalanuvchilar tomonidan yaratilgan kontentni qo'llab-quvvatlovchi ochiq platformalar yopiq raqobatchilardan ustun kelmoqda. Sun'iy intellekt kontentni tezroq topish va yaratish imkonini bermoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-27T22:04:01.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/27/creator-economy-user-generated-content-platforms-social-media-influencers",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cbfeb43883fb",
+    "slug": "aqshda-suniy-intellekt-hisoblash-quvvati-besh-baravardan-osh-cbfeb4",
+    "title": "AQSHda sun'iy intellekt hisoblash quvvati besh baravardan oshadi",
+    "summary": "Hacker News ma'lumotlariga ko'ra, AQSHda sun'iy intellekt uchun zarur bo'lgan hisoblash quvvati 2028-yilga borib besh baravardan ziyodga ko'payadi.",
+    "tags": [
+      "chiplar",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 17.6,
+    "published": "2026-12-27T21:24:28.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "484ead7298c0",
+    "slug": "bloklanmagan-va-operatorga-boglangan-telefonlar-taqqoslandi-484ead",
+    "title": "Bloklanmagan va operatorga bog'langan telefonlar taqqoslandi",
+    "summary": "Engadget nashri bloklanmagan telefon va uyali aloqa operatoriga bog'langan modelni sotib olishning ijobiy hamda salbiy tomonlarini ko'rib chiqdi. Taqqoslashda dastlabki xarajatlar va sayohat erkinligi hisobga olindi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-27T22:00:00.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2354119/pros-cons-unlocked-phones-vs-locked",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "865e9b7a1706",
+    "slug": "agentli-muhandislikning-joriy-holati-muhokama-qilindi-865e9b",
+    "title": "Agentli muhandislikning joriy holati muhokama qilindi",
+    "summary": "Simon Willison blogida agentli muhandislikning hozirgi holati va kelgusidagi qadamlar ko'rib chiqildi. Mutaxassislar ushbu yangi yo'nalish bo'yicha o'z xavotir va mulohazalarini bildirdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 14.6,
+    "published": "2026-12-27T11:54:04.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4a02d7c29f3c",
+    "slug": "dasturchi-agentga-vazifalarni-bolishni-orgatdi-4a02d7",
+    "title": "Dasturchi agentga vazifalarni bo'lishni o'rgatdi",
+    "summary": "Habr nashrida e'lon qilingan maqolaga ko'ra, muallif o'zining agentiga murakkab vazifalarni kichik qismlarga bo'lish va ularni boshqa agentlarga taqsimlash imkoniyatini qo'shdi. Bu jarayon maxsus shlyuz orqali amalga oshirildi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 14,
+    "published": "2026-12-27T16:33:16.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1125792",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "577c5aa62caf",
+    "slug": "dasturlash-agentlari-texnik-qarzga-munosabatni-ozgartirdi-577c5a",
+    "title": "Dasturlash agentlari texnik qarzga munosabatni o'zgartirdi",
+    "summary": "Simon Willison intervyusiga ko'ra, kod yozish agentlaridan foydalanish boshlangandan beri texnik qarzga nisbatan chidamlilik keskin kamaygan. Endilikda agentlarga kodni qayta tuzish bo'lib topshiriqni oddiy so'rov orqali berish mumkin.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 13.8,
+    "published": "2026-12-27T10:05:56.000Z",
+    "created": "2026-12-28T01:01:53.551Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "cc38d42650ee",
     "slug": "sarvam-ai-kompaniyasining-zarari-uch-baravardan-oshdi-cc38d4",
     "title": "Sarvam AI kompaniyasining zarari uch baravardan oshdi",
