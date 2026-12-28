@@ -1,5 +1,89 @@
 [
   {
+    "id": "59847627a595",
+    "slug": "suniy-intellekt-insoniyat-tarixidagi-eng-yomon-ixtiro-deya-b-598476",
+    "title": "Sun'iy intellekt insoniyat tarixidagi eng yomon ixtiro deya baholandi",
+    "summary": "Hacker News nashrida tarqatilgan fikrlarga ko'ra, ayrim kuzatuvchilar sun'iy intellektni insoniyat tarixi davomidagi eng zararli ixtiro deb atamoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 16.8,
+    "published": "2026-12-28T13:25:04.000Z",
+    "created": "2026-12-28T18:37:36.886Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a97384c81c75",
+    "slug": "amazon-elektron-kitoblarini-oqish-uchun-kindle-shart-emas-a97384",
+    "title": "Amazon elektron kitoblarini o'qish uchun Kindle shart emas",
+    "summary": "Engadget xabar qilishicha, Amazon elektron kitoblarini mutolaa qilish uchun maxsus Kindle qurilmasiga ega bo'lish shart emas. Nashr foydalanuvchilarga boshqa imkoniyatlarni eslatdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-28T13:45:00.000Z",
+    "created": "2026-12-28T18:37:36.886Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2354281/amazon-ebooks-without-kindle",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e6b5d5e5b0b6",
+    "slug": "elektron-pochtani-suniy-intellektga-topshirish-imkoniyati-ko-e6b5d5",
+    "title": "Elektron pochtani sun'iy intellektga topshirish imkoniyati ko'rib chiqildi",
+    "summary": "The Verge nashri muallifi elektron pochta qutisini boshqarishni sun'iy intellektga topshirishga tayyorligini bildirdi. Xabarda xat-xabarlarni tartibga solishdagi qiyinchiliklar qayd etildi.",
+    "tags": [
+      "bulut"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2026-12-28T13:00:00.000Z",
+    "created": "2026-12-28T18:37:36.886Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "08cf05ff79a4",
+    "slug": "suniy-intellekt-sohasidagi-eng-qizgin-yil-sarhisob-qilindi-08cf05",
+    "title": "Sun'iy intellekt sohasidagi eng qizg'in yil sarhisob qilindi",
+    "summary": "The Rundown AI nashri o'tgan davr mobaynida sun'iy intellekt sohasida sodir bo'lgan muhim voqealarni esladi. Yil davomidagi o'zgarishlar qisqacha jamlandi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2026-12-28T13:00:44.000Z",
+    "created": "2026-12-28T18:37:36.886Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Rundown AI",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUGR2ZmMzcEVSTHVLLV9ERy1MeFU0OHBiUzNKVnhRc2ZVV2tLaFdiMUxpUGFBdnZOS1RJTXhLd1E2SXZSd1dFNUcxZkV6blJoNVJfaHk0dnNLZHR1c1ZQOEtkMDh5NlEtTGF3Yg",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "12dfd224d47c",
     "slug": "toshkentda-elektr-va-gaz-tizimi-raqamlashtirilmoqda-12dfd2",
     "title": "Toshkentda elektr va gaz tizimi raqamlashtirilmoqda",
