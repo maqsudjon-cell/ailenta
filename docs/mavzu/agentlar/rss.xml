@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Mon, 28 Dec 2026 04:40:11 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 05:13:52 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Ko'p modellar bilan ishlash usullari o'rganilmoqda</title>
+    <link>https://ailenta.uz/x/kop-modellar-bilan-ishlash-usullari-organilmoqda-06e97e/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/kop-modellar-bilan-ishlash-usullari-organilmoqda-06e97e/</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:19 GMT</pubDate>
+    <description>Agentli sun'iy intellekt davrida bitta xizmatga bog'lanib qolmaslik muhimligi ta'kidlandi. Foydalanuvchilarga bir nechta modellar bilan bir vaqtda ishlash ko'nikmalarini egallash tavsiya etildi.</description>
+    <category>agentlar</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/kop-modellar-bilan-ishlash-usullari-organilmoqda-06e97e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/kop-modellar-bilan-ishlash-usullari-organilmoqda-06e97e.jpg"/>
+  </item>
   <item>
     <title>Dasturchi agentga vazifalarni bo'lishni o'rgatdi</title>
     <link>https://ailenta.uz/x/dasturchi-agentga-vazifalarni-bolishni-orgatdi-4a02d7/</link>
@@ -296,16 +306,6 @@
     <category>tibbiyot</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/ascertain-tibbiyot-ai-loyihasi-uchun-24-mln-dollar-topladi-5da94b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ascertain-tibbiyot-ai-loyihasi-uchun-24-mln-dollar-topladi-5da94b.jpg"/>
-  </item>
-  <item>
-    <title>Tadqiqotchilar AI kiberhujumlarini o'yinlar bilan to'xtatdi</title>
-    <link>https://ailenta.uz/x/tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8/</guid>
-    <pubDate>Sat, 12 Dec 2026 19:13:02 GMT</pubDate>
-    <description>Tracebit xavfsizlik firmasi videoo'yinlar kiberhujumlarni amalga oshiruvchi AI agentlarini chalg'itishi mumkinligini ko'rsatdi. Tajriba davomida AWS muhitini tekshirayotgan agentlar yo'liga Tetris va Space Invaders kabi o'yinlar to'siq sifatida qo'yildi.</description>
-    <category>xavfsizlik</category><category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/tadqiqotchilar-ai-kiberhujumlarini-oyinlar-bilan-toxtatdi-15f1b8.jpg"/>
   </item>
 </channel>
 </rss>
