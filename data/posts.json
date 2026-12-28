@@ -1,5 +1,112 @@
 [
   {
+    "id": "111f94183364",
+    "slug": "ai-tasvirlari-fotosurat-madaniyatini-ozgartirmoqda-111f94",
+    "title": "AI tasvirlari fotosurat madaniyatini o'zgartirmoqda",
+    "summary": "Sun'iy intellekt yordamida yaratilgan tasvirlar vizual madaniyatda jiddiy o'zgarishlarni keltirib chiqarmoqda. NYT nashrining ta'kidlashicha, bunday suratlar fotosuratchilikning ijtimoiy institut sifatidagi o'rniga ta'sir ko'rsatmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 30,
+    "published": "2026-12-28T10:02:31.000Z",
+    "created": "2026-12-28T11:04:20.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "The New York Times",
+      "url": "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "97ded3cc81d3",
+    "slug": "xitoy-banklari-tolov-nazoratini-kuchaytirmoqda-97ded3",
+    "title": "Xitoy banklari to'lov nazoratini kuchaytirmoqda",
+    "summary": "Bloomberg manbalariga ko'ra, Xitoy banklari va kompaniyalari sun'iy intellekt yordamida amalga oshirilgan kiberhujumlardan so'ng to'lov nazoratini kuchaytirmoqda. Tizimlarda tungi tranzaksiyalarga cheklovlar va boshqa xavfsizlik choralari joriy etilmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "iqtisod"
+    ],
+    "importance": 4,
+    "score": 15,
+    "published": "2026-12-28T10:55:01.000Z",
+    "created": "2026-12-28T11:04:20.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261228/p8",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b2aa68b196db",
+    "slug": "ai-davrida-ornini-bosib-bolmas-xodim-bolish-zarari-b2aa68",
+    "title": "AI davrida o'rnini bosib bo'lmas xodim bo'lish zarari",
+    "summary": "AWS vitse-prezidenti Mark Bruker AI davrida ishda o'rnini bosib bo'lmaydigan xodim bo'lish yaxshi emasligini ta'kidladi. Uning fikricha, texnologiyalar rivojlanayotgan davrda bu kabi yondashuv mutaxassislarga foyda keltirmaydi.",
+    "tags": [
+      "Amazon",
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-28T10:29:01.000Z",
+    "created": "2026-12-28T11:04:20.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/aws-vp-risk-being-indispensable-work-ai-2026-11",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "71d0be48e906",
+    "slug": "gitverse-agenti-yordamida-kod-tahrirlash-sinab-korildi-71d0be",
+    "title": "GitVerse agenti yordamida kod tahrirlash sinab ko'rildi",
+    "summary": "Habr muallifi dasturdagi xatolarni tuzatish va o'zgarishlar kiritish vazifasini sun'iy intellekt agentiga topshirish jarayonini sinab ko'rdi. Tajriba doirasida agentning kod bazasini mustaqil tahlil qilish imkoniyati o'rganildi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-28T10:16:23.000Z",
+    "created": "2026-12-28T11:04:20.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/specials/1125200",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6d8becc48a6c",
+    "slug": "aiga-konikmalarni-topshirish-oqibatlari-muhokama-qilindi-6d8bec",
+    "title": "AI'ga ko'nikmalarni topshirish oqibatlari muhokama qilindi",
+    "summary": "Edge AI yo'nalishi rahbari Aleksandr Sapronov AI'ga vazifalarni topshirish orqali xodimlar tajriba orttirish imkoniyatini yo'qotayotganini ta'kidladi. Uning so'zlariga ko'ra, ilgarigi amaliy topshiriqlar muhandislarga xatolarni payqashni o'rgatgan.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-28T09:59:17.000Z",
+    "created": "2026-12-28T11:04:20.183Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1126020",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "48213a9da88d",
     "slug": "basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a",
     "title": "Basalt-Ampere va llama.cpp tezligi taqqoslandi",
