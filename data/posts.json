@@ -1,5 +1,49 @@
 [
   {
+    "id": "2dbff5ccaf8e",
+    "slug": "ibm-ai-davrida-ananaviy-konsultantlarni-yollamoqchi-2dbff5",
+    "title": "IBM AI davrida an'anaviy konsultantlarni yollamoqchi",
+    "summary": "IBM kompaniyasi sun'iy intellekt davrida ko'plab raqobatchilaridan farqli yo'l tutmoqda. U texnologiya mutaxassislaridan ko'ra an'anaviy biznes-konsultantlarni ishga olishga e'tibor qaratmoqda.",
+    "tags": [
+      "IBM",
+      "mehnat bozori"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-29T10:50:57.000Z",
+    "created": "2026-12-29T12:02:13.656Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/ibm-consulting-hires-transforming-for-ai-era-mohamad-ali-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4a22cbf5fd00",
+    "slug": "ai-agentlarining-ishlash-muhiti-boyicha-tadqiqot-otkazildi-4a22cb",
+    "title": "AI agentlarining ishlash muhiti bo'yicha tadqiqot o'tkazildi",
+    "summary": "Kaliforniya universiteti va Arena tadqiqotchilari dasturlash agentlari uchun muhit qanchalik muhimligini o'rganishdi. Ular Claude Code va boshqa tizimlarda 7092 marotaba sinov o'tkazib, xarajatlar hamda samaradorlikni baholashdi.",
+    "tags": [
+      "agentlar",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-29T11:12:45.000Z",
+    "created": "2026-12-29T12:02:13.656Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126618",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "94605790cd07",
     "slug": "mistral-ai-xavfsizlik-buzilishi-haqida-malumot-berdi-946057",
     "title": "Mistral AI xavfsizlik buzilishi haqida ma'lumot berdi",
