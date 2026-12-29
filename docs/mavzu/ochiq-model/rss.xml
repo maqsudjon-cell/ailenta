@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 29 Dec 2026 05:27:24 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 06:16:49 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Ant Digital Technologies hujjatlarni tahlil qilish modelini chiqazdi</title>
+    <link>https://ailenta.uz/x/ant-digital-technologies-hujjatlarni-tahlil-qilish-modelini--336047/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ant-digital-technologies-hujjatlarni-tahlil-qilish-modelini--336047/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:53:20 GMT</pubDate>
+    <description>Ant Digital Technologies Qwen3.5 asosida tayyorlangan DT-OCR-1.0 nomli 0.8B hajmli hujjatlarni tahlil qilish modelini ochiq kodli qildi. Model OmniDocBench sinovida yuqori natija qayd etdi.</description>
+    <category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/ant-digital-technologies-hujjatlarni-tahlil-qilish-modelini--336047.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ant-digital-technologies-hujjatlarni-tahlil-qilish-modelini--336047.jpg"/>
+  </item>
   <item>
     <title>Ko'p modellar bilan ishlash usullari o'rganilmoqda</title>
     <link>https://ailenta.uz/x/kop-modellar-bilan-ishlash-usullari-organilmoqda-06e97e/</link>
@@ -296,16 +306,6 @@
     <category>Anthropic</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/minecraft-yaratuvchisi-aiga-qarshi-fikrini-ozgartirdi-bc6da7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/minecraft-yaratuvchisi-aiga-qarshi-fikrini-ozgartirdi-bc6da7.jpg"/>
-  </item>
-  <item>
-    <title>Amap interaktiv video uchun Iris og'irliklarini chiqardi</title>
-    <link>https://ailenta.uz/x/amap-interaktiv-video-uchun-iris-ogirliklarini-chiqardi-0b553f/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/amap-interaktiv-video-uchun-iris-ogirliklarini-chiqardi-0b553f/</guid>
-    <pubDate>Wed, 25 Nov 2026 02:18:36 GMT</pubDate>
-    <description>Amap interaktiv video uchun 5B Iris og'irliklarini chiqardi. Kompaniyaning kattaroq Halo audio-video modeli alohida bo'lib, umumiy bulutga kirish imkoniyati tasdiqlanmagan.</description>
-    <category>ochiq model</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/amap-interaktiv-video-uchun-iris-ogirliklarini-chiqardi-0b553f.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/amap-interaktiv-video-uchun-iris-ogirliklarini-chiqardi-0b553f.jpg"/>
   </item>
 </channel>
 </rss>

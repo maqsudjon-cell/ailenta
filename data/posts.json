@@ -1,5 +1,26 @@
 [
   {
+    "id": "336047790add",
+    "slug": "ant-digital-technologies-hujjatlarni-tahlil-qilish-modelini--336047",
+    "title": "Ant Digital Technologies hujjatlarni tahlil qilish modelini chiqazdi",
+    "summary": "Ant Digital Technologies Qwen3.5 asosida tayyorlangan DT-OCR-1.0 nomli 0.8B hajmli hujjatlarni tahlil qilish modelini ochiq kodli qildi. Model OmniDocBench sinovida yuqori natija qayd etdi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-29T01:53:20.000Z",
+    "created": "2026-12-29T06:01:22.505Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-digital-technologies-dt-ocr-1-0-document-parsing-model",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2a48b3e683c2",
     "slug": "stem-fission-musiqa-manbalarini-ajratuvchi-model-2a48b3",
     "title": "Stem Fission musiqa manbalarini ajratuvchi model",
