@@ -1,5 +1,92 @@
 [
   {
+    "id": "8ff09014a03b",
+    "slug": "aqsh-vakillar-palatasi-ai-rahbarlari-bilan-eshituv-otkazadi-8ff090",
+    "title": "AQSH Vakillar palatasi AI rahbarlari bilan eshituv o'tkazadi",
+    "summary": "Reuters xabariga ko'ra, AQSH Vakillar palatasi komissiyasi fevral oyida etakchi sun'iy intellekt rahbarlari ishtirokida eshituv o'tkazishni belgiladi. Unda soha rahbarlari bilan uchrashuv rejalashtirilgan.",
+    "tags": [
+      "siyosat",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 27,
+    "published": "2026-12-29T16:34:05.000Z",
+    "created": "2026-12-29T17:03:10.162Z",
+    "coverage": 1,
+    "source": {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "ba1488b8e819",
+    "slug": "marlin-4b-modeli-mistral-va-gemmani-ortda-qoldirdi-ba1488",
+    "title": "Marlin-4B modeli Mistral va Gemma'ni ortda qoldirdi",
+    "summary": "Hacker News platformasida Marlin-4B nomli 2.6 GB hajmli model taqdim etildi. U sekundiga 115 token tezlikda ishlab, Mistral 24B hamda Gemma 12B modellaridan ustun natija ko'rsatdi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 22.2,
+    "published": "2026-12-29T15:45:09.000Z",
+    "created": "2026-12-29T17:03:10.162Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://github.com/simeronAI/marlin",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1e591b4e3596",
+    "slug": "yevropa-kompaniyalari-amerika-ai-xizmatlaridan-voz-kechmoqda-1e591b",
+    "title": "Yevropa kompaniyalari Amerika AI xizmatlaridan voz kechmoqda",
+    "summary": "Business Insider xabariga ko'ra, Yevropa kompaniyalari Amerika sun'iy intellekt xizmatlaridan foydalanishni to'xtatmoqda. Ular AQSH texnologiyalariga qaram bo'lib qolishdan va tizimlar uzib qo'yilishidan xavotirda.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-29T10:30:00.000Z",
+    "created": "2026-12-29T17:03:10.162Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGoySWRMLTdTN0NyUnIyMzQ4cktIY2w3cEotWTRKQzhZSmVaZTc0Yjdub0w0RHVZOEloSGpVNnhEUnFVR1VSMlJ3c0daUTlQM0MtOENDQmd5SmEyUGpnTGJRZXEyYTlLT0lyVjlESE5ZNlFYQm91TXh6Yk9QUTI1Zi1GekFXTzFtNWhrbXp3NA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "3990fdb7621f",
+    "slug": "amazon-health-ai-oz-kodidagi-zaiflikni-korsatdi-3990fd",
+    "title": "Amazon Health AI o'z kodidagi zaiflikni ko'rsatdi",
+    "summary": "Rein Security tadqiqotchilari oddiy so'rovlar orqali Amazon tibbiy AI yordamchisini o'z kodini tasvirlashga va bemorlar ma'lumotlariga xavfni ko'rsatishga majbur qildi. Amazon esa xavf oshirib ko'rsatilganini bildirdi.",
+    "tags": [
+      "Amazon",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-29T10:01:39.000Z",
+    "created": "2026-12-29T17:03:10.162Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "1419eddc96be",
     "slug": "ozbekistonda-zoovax-raqamli-ekotizimi-ishga-tushdi-1419ed",
     "title": "O'zbekistonda ZooVaX raqamli ekotizimi ishga tushdi",
