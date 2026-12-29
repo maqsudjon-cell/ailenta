@@ -1,5 +1,48 @@
 [
   {
+    "id": "70c27d3bbe64",
+    "slug": "buyuk-britaniyada-ai-sababli-ish-orinlari-keskin-kamaydi-70c27d",
+    "title": "Buyuk Britaniyada AI sababli ish o'rinlari keskin kamaydi",
+    "summary": "Reed rekruting kompaniyasi rahbari James Reed sun'iy intellekt Buyuk Britaniyadagi mehnat bozoriga ta'sir ko'rsatayotganini aytdi. So'nggi to'rt yilda kompaniya saytida bitiruvchilar uchun e'lon qilingan ish o'rinlari soni 180 mingdan 40 mingga tushgan.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 4,
+    "score": 26,
+    "published": "2026-12-29T10:09:46.000Z",
+    "created": "2026-12-29T12:36:29.806Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "275a1740d585",
+    "slug": "sony-playstation-maxfiylik-qoidalariga-ai-shartini-kiritdi-275a17",
+    "title": "Sony PlayStation maxfiylik qoidalariga AI shartini kiritdi",
+    "summary": "Sony kompaniyasi PlayStation maxfiylik siyosatiga sun'iy intellektga oid yangi qoidalarni kiritdi. Foydalanuvchilar ushbu shartlarni rad etish imkoniyatiga ega emas.",
+    "tags": [
+      "maxfiylik",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2026-12-29T11:37:46.000Z",
+    "created": "2026-12-29T12:36:29.806Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2dbff5ccaf8e",
     "slug": "ibm-ai-davrida-ananaviy-konsultantlarni-yollamoqchi-2dbff5",
     "title": "IBM AI davrida an'anaviy konsultantlarni yollamoqchi",
