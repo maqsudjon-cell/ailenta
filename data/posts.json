@@ -1,5 +1,52 @@
 [
   {
+    "id": "0b23b08d87a7",
+    "slug": "ai-modellarini-baholashda-perplexity-usuli-korib-chiqildi-0b23b0",
+    "title": "AI modellarini baholashda perplexity usuli ko'rib chiqildi",
+    "summary": "Perplexity ilg'or AI modellarining imkoniyatlarini aniq o'lchash usulini taklif etmoqda. Biroq ushbu yondashuvni amalda qo'llash aytilganidek oddiy emas.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2026-12-28T21:27:00.000Z",
+    "created": "2026-12-29T00:01:51.529Z",
+    "coverage": 2,
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "77c8666ce07e",
+    "slug": "bir-nechta-ai-agentlari-yagona-tizimga-birlashtirildi-77c866",
+    "title": "Bir nechta AI agentlari yagona tizimga birlashtirildi",
+    "summary": "Dasturchi Claude Code, Codex va OpenCode agent muhitlarini yagona tizimga birlashtirdi. Tizimda AI agentlari topshiriqlarni mustaqil taqsimlaydi va o'zaro muloqot qiladi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-28T21:42:53.000Z",
+    "created": "2026-12-29T00:01:51.529Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126396",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "107c99eac14c",
     "slug": "xitoyning-chip-cheklovlari-boyicha-siyosat-muhokamada-107c99",
     "title": "Xitoyning chip cheklovlari bo'yicha siyosat muhokamada",
