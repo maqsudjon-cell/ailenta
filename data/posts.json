@@ -1,5 +1,48 @@
 [
   {
+    "id": "1419eddc96be",
+    "slug": "ozbekistonda-zoovax-raqamli-ekotizimi-ishga-tushdi-1419ed",
+    "title": "O'zbekistonda ZooVaX raqamli ekotizimi ishga tushdi",
+    "summary": "O‘zbekistonda uy hayvonlari egalari uchun ZooVaX raqamli ekotizimi ishga tushirildi. Ilovada bozor, xizmatlar, sun’iy intellekt yordamchisi va salomatlik kuzatuvi kabi yetti yo‘nalish hamda Zoogram ijtimoiy tarmog‘i birlashtirilgan.",
+    "tags": [
+      "O'zbekiston"
+    ],
+    "importance": 2,
+    "score": 48,
+    "published": "2026-12-29T14:30:40.000Z",
+    "created": "2026-12-29T16:03:27.444Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/29/zoovax-bozordan-tortib-zoogramgacha-uy-hayvonlari-uchun-yagona-ilova",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d8a4ca49afc7",
+    "slug": "yurist-ai-ishlatgani-sababli-mijoz-jarimaga-tortildi-d8a4ca",
+    "title": "Yurist AI ishlatgani sababli mijoz jarimaga tortildi",
+    "summary": "Yurist kassatsiya shikoyati uchun sud amaliyotini sun'iy intellekt servisi yordamida tanlab olganini bildirdi. U shikoyatni o'zi tayyorlaganini aytganiga qaramay, sud murojaat qilgan tadbirkorga jarima soldi.",
+    "tags": [
+      "sud",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-29T15:49:31.000Z",
+    "created": "2026-12-29T16:03:27.444Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126734",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "184d82f51b5b",
     "slug": "hpe-rahbari-ai-sohasida-pufak-yoqligini-aytdi-184d82",
     "title": "HPE rahbari AI sohasida pufak yo'qligini aytdi",
