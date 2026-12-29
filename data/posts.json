@@ -1,5 +1,91 @@
 [
   {
+    "id": "45998111fe3b",
+    "slug": "inson-miyasi-va-aini-birlashtirish-taklif-qilinmoqda-459981",
+    "title": "Inson miyasi va AIni birlashtirish taklif qilinmoqda",
+    "summary": "Mutaxassislar inson va sun'iy intellektni miya-kompyuter interfeyslari orqali birlashtirishni rejalashtirmoqda. Ushbu g'oya bir necha yildan beri muhokama qilib kelinmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2026-12-29T11:00:00.000Z",
+    "created": "2026-12-29T13:50:45.092Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "429d0ab5d9b8",
+    "slug": "aqshning-kubaga-hujumidan-song-soxta-ai-videolari-tarqaldi-429d0a",
+    "title": "AQSHning Kubaga hujumidan so'ng soxta AI videolari tarqaldi",
+    "summary": "AQSHning Kubaga harbiy zarbasidan so'ng ijtimoiy tarmoqlarda sun'iy intellekt yordamida yaratilgan soxta videolar tarqaldi. Ekspertlarning ta'kidlashicha, ushbu videolar yolg'on ma'lumotlarni tarqatishga xizmat qilmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-29T13:00:54.000Z",
+    "created": "2026-12-29T13:50:45.093Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "66c9181689de",
+    "slug": "claude-chatbotida-hujjatlar-yaratish-imkoniyati-paydo-boldi-66c918",
+    "title": "Claude chatbotida hujjatlar yaratish imkoniyati paydo bo'ldi",
+    "summary": "Claude platformasida Google Docs kabi hujjatlar yaratish va ularni ulashish imkoniyati qo'shildi. Foydalanuvchilar endi to'g'ridan-to'g'ri chatbot ichida ishchi hujjatlarni shakllantirishi mumkin.",
+    "tags": [
+      "Anthropic"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-29T13:00:00.000Z",
+    "created": "2026-12-29T13:50:45.093Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fee32bab3b99",
+    "slug": "masayoshi-son-softbankni-boshqarishda-davom-etadi-fee32b",
+    "title": "Masayoshi Son SoftBank'ni boshqarishda davom etadi",
+    "summary": "SoftBank rahbari Masayoshi Son kompaniyani yana 10-15 yil boshqarishini aytdi. U sun'iy intellekt infratuzilmasini yaratib, biznes qiymatini bir kvadrillion iyenaga yetkazishni maqsad qilgan.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-29T13:34:17.000Z",
+    "created": "2026-12-29T13:50:45.093Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126708",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "70c27d3bbe64",
     "slug": "buyuk-britaniyada-ai-sababli-ish-orinlari-keskin-kamaydi-70c27d",
     "title": "Buyuk Britaniyada AI sababli ish o'rinlari keskin kamaydi",
