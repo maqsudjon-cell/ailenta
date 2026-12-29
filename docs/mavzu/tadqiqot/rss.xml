@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:11:08 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 02:15:47 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>AI modellarini baholashda perplexity usuli ko'rib chiqildi</title>
@@ -126,6 +126,16 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/terens-tao-aiga-haddan-tashqari-tayanmaslikka-chaqirdi-518e60.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/terens-tao-aiga-haddan-tashqari-tayanmaslikka-chaqirdi-518e60.jpg"/>
+  </item>
+  <item>
+    <title>AI modeliga oddiy so'z orqali zaiflik joylash aniqlandi</title>
+    <link>https://ailenta.uz/x/ai-modeliga-oddiy-soz-orqali-zaiflik-joylash-aniqlandi-240b6d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-modeliga-oddiy-soz-orqali-zaiflik-joylash-aniqlandi-240b6d/</guid>
+    <pubDate>Sun, 27 Dec 2026 19:53:44 GMT</pubDate>
+    <description>Tadqiqotchilar AI modeliga oddiy &quot;hey&quot; so'zi orqali yashirin zaiflik joylashtirish mumkinligini aniqlashdi. Ushbu kashfiyot AI modellarining xavfsizligi bo'yicha yangi xavflarni ko'rsatmoqda.</description>
+    <category>xavfsizlik</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ai-modeliga-oddiy-soz-orqali-zaiflik-joylash-aniqlandi-240b6d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-modeliga-oddiy-soz-orqali-zaiflik-joylash-aniqlandi-240b6d.jpg"/>
   </item>
   <item>
     <title>Sun'iy intellekt matn va tasvirlari nazoratga muhtoj</title>
@@ -296,16 +306,6 @@
     <category>ochiq model</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/gigachat-4-va-kandinsky-6-5-modellar-toplami-chiqdi-4219c7.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/gigachat-4-va-kandinsky-6-5-modellar-toplami-chiqdi-4219c7.jpg"/>
-  </item>
-  <item>
-    <title>MIT AIning insonga ta'sirini o'lchash mezonini yaratdi</title>
-    <link>https://ailenta.uz/x/mit-aining-insonga-tasirini-olchash-mezonini-yaratdi-c4b9ab/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/mit-aining-insonga-tasirini-olchash-mezonini-yaratdi-c4b9ab/</guid>
-    <pubDate>Fri, 25 Dec 2026 12:35:15 GMT</pubDate>
-    <description>Massachusets texnologiya instituti tadqiqotchilari sun'iy intellektning insonga ta'sirini baholovchi ImpactBench sinov to'plamini ishlab chiqdi. Ushbu tizim 809 ta parametr bo'yicha ruhiy, jismoniy va ijtimoiy sohalarni baholaydi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/mit-aining-insonga-tasirini-olchash-mezonini-yaratdi-c4b9ab.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/mit-aining-insonga-tasirini-olchash-mezonini-yaratdi-c4b9ab.jpg"/>
   </item>
 </channel>
 </rss>
