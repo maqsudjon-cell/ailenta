@@ -1,21 +1,42 @@
 [
   {
     "id": "b3cebc9c71a9",
-    "slug": "ai-sogliqni-saqlashdagi-tengsizlikni-korsatmoqda-b3cebc",
-    "title": "AI sog'liqni saqlashdagi tengsizlikni ko'rsatmoqda",
-    "summary": "Science Corporation asoschisi Maks Xodak kelajakdagi tibbiy imkoniyatlar faqat to'lay oladigan odamlar uchun bo'lishini ta'kidladi. Uning fikricha, texnologiya sohadagi moliyaviy tafovutni oshirmoqda.",
+    "slug": "sogliqni-saqlashda-ai-tengsizlikni-korsatmoqda-b3cebc",
+    "title": "Sog'liqni saqlashda AI tengsizlikni ko'rsatmoqda",
+    "summary": "Science Corporation asoschisi va bosh direktori Maks Xodak kelajak texnologiyalaridan foydalanish imkoniyati haqida gapirdi. Uning ta'kidlashicha, ushbu kelajak faqat to'lov qila oladigan odamlarga nasib etmoqda.",
     "tags": [
-      "tibbiyot",
-      "biznes"
+      "tibbiyot"
     ],
     "importance": 2,
     "score": 19,
     "published": "2026-12-30T17:01:40.000Z",
-    "created": "2026-12-30T18:40:42.438Z",
+    "created": "2026-12-30T19:16:00.374Z",
     "coverage": 1,
     "source": {
       "name": "Semafor",
       "url": "https://semafor.com/article/12/30/2026/billionaires-are-beating-cancer-and-youre-not",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "635143997a64",
+    "slug": "nejm-ai-jurnali-taqrizga-ai-tekshiruvini-joriy-etadi-635143",
+    "title": "NEJM AI jurnali taqrizga AI tekshiruvini joriy etadi",
+    "summary": "2027-yildan boshlab NEJM AI jurnali taqriz jarayonida AI tekshiruvlaridan foydalanishni standartga aylantiradi. AI vositalari xatolarni ko'rsatishi mumkin, lekin tavsiya bermaydi. Yakuniy qarorlarni inson muharrirlari qabul qiladi.",
+    "tags": [
+      "tibbiyot",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-30T18:17:47.000Z",
+    "created": "2026-12-30T19:16:00.374Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
       "indirect": false
     },
     "also": [],
