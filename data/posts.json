@@ -1,5 +1,108 @@
 [
   {
+    "id": "caeb3b52e53a",
+    "slug": "yerdan-tashqarida-hayot-qanday-topiladi-caeb3b",
+    "title": "Yerdan tashqarida hayot qanday topiladi",
+    "summary": "MIT Technology Review nashri olimlarning Mars va boshqa sayyoralardan hayot topish izlanishlari haqida tushuntirish berdi. Ellik yil oldin Marsga qo'ngan birinchi robot namuna yig'ishni boshlagan edi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 13.8,
+    "published": "2026-12-29T10:00:00.000Z",
+    "created": "2026-12-30T21:02:36.311Z",
+    "coverage": 1,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "da1b5fd08c86",
+    "slug": "the-guardian-oquvchilari-maktublari-da1b5f",
+    "title": "The Guardian o'quvchilari maktublari",
+    "summary": "The Guardian nashrining maktublar bo'limida 1975-yilning tarixdagi ahamiyati haqida fikrlar bildirildi. Mualliflar AQSHning Vetnamdagi o'rni va ijtimoiy kurashlarni eslab o'tdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 19.7,
+    "published": "2026-12-29T17:23:37.000Z",
+    "created": "2026-12-30T21:02:42.174Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "932912c91bd1",
+    "slug": "xitoy-chip-yetkazib-beruvchilari-gonkongdagi-debyutida-keski-932912",
+    "title": "Xitoy chip yetkazib beruvchilari Gonkongdagi debyutida keskin o'sdi",
+    "summary": "Xitoyning XTX xotir chiplari ishlab chiqaruvchisi 114 foizga, CVA Innovation chip dizayneri esa 110 foizga o'sdi. Bu Gonkong fond birjasida 2010-yildan beri kuzatilgan eng yirik IPO mavsumiga to'g'ri keldi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-30T21:00:12.000Z",
+    "created": "2026-12-30T21:02:42.174Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261230/p30",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b3fc33f155be",
+    "slug": "samsung-ces-korgazmasida-oled-oyin-monitorini-namoyish-etadi-b3fc33",
+    "title": "Samsung CES ko'rgazmasida OLED o'yin monitorini namoyish etadi",
+    "summary": "Samsung kompaniyasi CES ko'rgazmasida televizor o'lchamidagi OLED o'yin monitorini taqdim etishni rejalashtirmoqda. Shuningdek, kompaniya foydalanuvchilar uchun 57 dyuymli yangi modelni ham tayyorlagan.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-30T20:13:55.000Z",
+    "created": "2026-12-30T21:02:42.174Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c394199e9782",
+    "slug": "it-sohasiga-qanday-keldim-va-neyrosetlar-haqida-nima-oylayma-c39419",
+    "title": "IT sohasiga qanday keldim va neyrosetlar haqida nima o'ylayman",
+    "summary": "Muallif o'zining axborot texnologiyalari sohasiga tasodifiy kelib qolgani va neyrotarmoqlar hayotini qanday o'zgartirgani haqida hikoya qildi. U ishsiz qolganidan keyin sun'iy intellektning kundalik ishga ta'sirini o'rtoqlashdi.",
+    "tags": [],
+    "importance": 1,
+    "score": 11,
+    "published": "2026-12-30T17:32:21.000Z",
+    "created": "2026-12-30T21:02:42.174Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127192",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "b3cebc9c71a9",
     "slug": "sogliqni-saqlashda-ai-tengsizlikni-korsatmoqda-b3cebc",
     "title": "Sog'liqni saqlashda AI tengsizlikni ko'rsatmoqda",
