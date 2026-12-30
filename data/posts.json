@@ -1,5 +1,90 @@
 [
   {
+    "id": "694c0d2f90b1",
+    "slug": "toshkentda-ai-boshqaradigan-svetofor-ishga-tushirildi-694c0d",
+    "title": "Toshkentda AI boshqaradigan svetofor ishga tushirildi",
+    "summary": "Toshkentdagi Yangishahar va Chinobod ko‘chalari kesishmasida sun’iy intellekt yordamida boshqariladigan svetofor ishga tushirildi. Natijada transport oqimining o‘rtacha tezligi 5 foizga, ertalabki tig‘iz vaqtda esa 7 foizgacha oshdi.",
+    "tags": [
+      "O'zbekiston"
+    ],
+    "importance": 3,
+    "score": 48,
+    "published": "2026-12-30T12:11:14.000Z",
+    "created": "2026-12-30T12:36:54.920Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "25d5347fb791",
+    "slug": "aqsh-ai-laboratoriyalari-mulk-ogirlanishiga-zaif-25d534",
+    "title": "AQSH AI laboratoriyalari mulk o'g'irlanishiga zaif",
+    "summary": "Redwood Research hisobotiga ko'ra, AQSH sun'iy intellekt laboratoriyalari algoritmik sirlari va kodlar bazasi o'g'irlanishidan yetarlicha himoyalanmagan. Bunday o'g'riliklar Xitoyga texnologik ortda qolishni qisqartirishga yordam berishi mumkin.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-30T12:15:00.000Z",
+    "created": "2026-12-30T12:36:54.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261230/p18",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2d11b96333c3",
+    "slug": "telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9",
+    "title": "Telegram uchun TinyASR nutqni aniqlash modeli taqdim etildi",
+    "summary": "Telegram ilovalari uchun 75 tilda ishlaydigan TinyASR nutqni aniqlash modeli yaratildi. Bepul ochiq model qurilmaning o'zida ishlaydi va rus hamda aralash nutqni tanib olish sinovlarida yaxshi natija ko'rsatdi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 17,
+    "published": "2026-12-30T12:22:38.000Z",
+    "created": "2026-12-30T12:36:54.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126852",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d341c23380dd",
+    "slug": "robin-ai-agenti-dori-vositalarini-izlashda-ustun-keldi-d341c2",
+    "title": "Robin AI agenti dori vositalarini izlashda ustun keldi",
+    "summary": "Nature jurnalidagi maqolaga ko'ra, Robin maxsus ilmiy AI agenti dori vositalarini izlashda OpenAI kompaniyasining Deep Research tizimidan ustun keldi. Laboratoriya sinovlarida Robin taklif qilgan nomzod preparatlar amalda samaradorlik ko'rsatdi.",
+    "tags": [
+      "tibbiyot",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 11,
+    "published": "2026-12-30T12:00:35.000Z",
+    "created": "2026-12-30T12:36:54.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1111476",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f4efba1e4fb2",
     "slug": "ai-muzliklar-opirilishini-prognoz-qilishda-qollanilmoqda-f4efba",
     "title": "AI muzliklar o'pirilishini prognoz qilishda qo'llanilmoqda",
