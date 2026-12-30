@@ -1,5 +1,48 @@
 [
   {
+    "id": "ba8522858cce",
+    "slug": "lynook-suniy-intellekt-uchun-kichik-shahar-yaratdi-ba8522",
+    "title": "LYNOOK sun'iy intellekt uchun kichik shahar yaratdi",
+    "summary": "LYNOOK asoschisi Jingmin Luo sun'iy intellektni chat qismidan chiqarish maqsadida unga uy qurdi. Keyinchalik bu uylar bitta shaharchaga birlashtirildi.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-29T12:43:39.000Z",
+    "created": "2026-12-30T00:36:13.309Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/why-lynook-put-a-small-town-on-your-desk",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8d516dbcca0b",
+    "slug": "dasturchi-amd-tezlatgichlari-asosida-uy-serverini-tuzdi-8d516d",
+    "title": "Dasturchi AMD tezlatgichlari asosida uy serverini tuzdi",
+    "summary": "Dasturchi ikkita AMD MI50 server tezlatgichi yordamida uy sharoitida ishlaydigan tizim yig'di. U sun'iy intellekt botlari va subagentlar jamoasini ushbu tugun ustida ishga tushirdi.",
+    "tags": [
+      "AMD",
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-29T19:39:29.000Z",
+    "created": "2026-12-30T00:36:13.309Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126820",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c34989cc69f9",
     "slug": "mathematica-asoschisi-ai-matematika-yutuqlarini-baholadi-c34989",
     "title": "Mathematica asoschisi AI matematika yutuqlarini baholadi",
