@@ -1,5 +1,98 @@
 [
   {
+    "id": "0aceb9f81f42",
+    "slug": "bank-mobil-ilovalari-funksiyalari-cheklanishi-mumkin-0aceb9",
+    "title": "Bank mobil ilovalari funksiyalari cheklanishi mumkin",
+    "summary": "Markaziy bank raqamli firibgarlikka qarshi kurashish ishlarini olib bormoqda. CardBlock tizimi orqali o'n oyda yuz milliardlab so'mlik pul o'tkazmalari bloklandi.",
+    "tags": [
+      "biznes",
+      "iqtisod"
+    ],
+    "importance": 2,
+    "score": 51,
+    "published": "2026-12-30T15:53:03.000Z",
+    "created": "2026-12-30T16:02:04.194Z",
+    "coverage": 2,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2026/12/30/ozbekistonda-banklarning-mobil-ilovalaridagi-ayrim-funksiyalar-vaqtincha-cheklanishi-mumkin",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "Kun.uz",
+        "url": "https://kun.uz/news/2026/12/30/bank-mobil-ilovalarining-ayrim-funktsiyalari-vaqtincha-cheklanishi-mumkin-67142"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "fa6b9fc81a55",
+    "slug": "infarkt-va-insultga-qarshi-yangi-algoritm-ishga-tushdi-fa6b9f",
+    "title": "Infarkt va insultga qarshi yangi algoritm ishga tushdi",
+    "summary": "O'zbekistonda shoshilinch tibbiy yordam tizimi takomillashtirildi. Natijada tez yordam chaqiruvidan bemorni shifoxonaga yotqizgacha bo'lgan vaqt qisqardi va minglab insonlarning hayoti saqlab qolindi.",
+    "tags": [
+      "tibbiyot",
+      "O'zbekiston"
+    ],
+    "importance": 4,
+    "score": 45,
+    "published": "2026-12-30T13:26:49.000Z",
+    "created": "2026-12-30T16:02:04.194Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2026/12/30/infarkt-va-insultga-qarshi-oltin-soat-algoritmi-ishga-tushdi-67127",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4a05a257f6c3",
+    "slug": "helen-toner-googlening-eloniga-munosabat-bildirdi-4a05a2",
+    "title": "Helen Toner Google'ning e'loniga munosabat bildirdi",
+    "summary": "Helen Toner Google kompaniyasining noaniq bayonotiga izoh berdi. U agar model og'irliklari o'g'irlanmagan bo'lsa, buni darhol ochiq-oydin tasdiqlash kerakligini ta'kidladi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2026-12-30T12:44:22.000Z",
+    "created": "2026-12-30T16:02:04.194Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c09ecf5e936d",
+    "slug": "yumoney-bank-operatsiyalari-uchun-ai-agentlarini-yaratdi-c09ecf",
+    "title": "Yumoney bank operatsiyalari uchun AI agentlarini yaratdi",
+    "summary": "Yumoney kompaniyasi bankdagi tafovutlarni bartaraf etuvchi AI agentlarini ishlab chiqdi. Yangi tizim minglab operatsiyalarni parallel ravishda qayta ishlashga imkon beradi.",
+    "tags": [
+      "biznes",
+      "agentlar"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-30T15:40:08.000Z",
+    "created": "2026-12-30T16:02:04.195Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/yoomoney/articles/1127150",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "caa2411652f3",
     "slug": "suniy-intellekt-quyosh-tizimida-yangi-obyektni-aniqladi-caa241",
     "title": "Sun'iy intellekt Quyosh tizimida yangi obyektni aniqladi",
