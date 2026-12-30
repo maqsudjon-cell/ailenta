@@ -1,9 +1,95 @@
 [
   {
+    "id": "b3cebc9c71a9",
+    "slug": "ai-sogliqni-saqlashdagi-tengsizlikni-korsatmoqda-b3cebc",
+    "title": "AI sog'liqni saqlashdagi tengsizlikni ko'rsatmoqda",
+    "summary": "Science Corporation asoschisi Maks Xodak kelajakdagi tibbiy imkoniyatlar faqat to'lay oladigan odamlar uchun bo'lishini ta'kidladi. Uning fikricha, texnologiya sohadagi moliyaviy tafovutni oshirmoqda.",
+    "tags": [
+      "tibbiyot",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-30T17:01:40.000Z",
+    "created": "2026-12-30T18:40:42.438Z",
+    "coverage": 1,
+    "source": {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/30/2026/billionaires-are-beating-cancer-and-youre-not",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "952ddd90eaf4",
-    "slug": "ispaniyada-kiberhujum-uchun-gumonlanuvchi-qolga-olindi-952ddd",
-    "title": "Ispaniyada kiberhujum uchun gumonlanuvchi qo'lga olindi",
-    "summary": "Ispaniya politsiyasi yo'l harakati boshqarmasiga qilingan sun'iy intellekt asosidagi kiberhujumga aloqador shaxsni hibsga oldi.",
+    "slug": "ispaniyada-yol-harakati-boshqarmasiga-hujum-qilgan-shaxs-ush-952ddd",
+    "title": "Ispaniyada yo'l harakati boshqarmasiga hujum qilgan shaxs ushlandi",
+    "summary": "Ispaniyada yo'l harakati boshqarmasiga nisbatan sun'iy intellekt yordamida kiberhujum uyushtirganlikda gumon qilingan erkak hibsga olindi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-30T15:42:51.000Z",
+    "created": "2026-12-30T18:40:42.438Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b040620bf0b0",
+    "slug": "amos-venger-kod-yozish-haqida-oz-fikrlarini-bildirdi-b04062",
+    "title": "Amos Venger kod yozish haqida o'z fikrlarini bildirdi",
+    "summary": "Dasturchi Amos Venger qo'lda kod yozishdan voz kechib, generativ modellar yordamida ishlash yangi imkoniyatlar ochishini aytdi. U o'zini dasturchi emas, ixtirochi sifatida ko'rishini ta'kidladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 12.9,
+    "published": "2026-12-30T01:19:23.000Z",
+    "created": "2026-12-30T18:40:42.439Z",
+    "coverage": 1,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8ec2cd133282",
+    "slug": "ai-botlari-global-tasir-operatsiyalarini-ozgartirishi-mumkin-8ec2cd",
+    "title": "AI botlari global ta'sir operatsiyalarini o'zgartirishi mumkin",
+    "summary": "Tadqiqotchilar sun'iy intellektga asoslangan botlar global ta'sir o'tkazish operatsiyalarini tubdan o'zgartirishi mumkinligidan ogohlantirdi. Anadolu Ajansı xabariga ko'ra, bu texnologiya xavf tug'dirmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-30T12:10:31.000Z",
+    "created": "2026-12-30T18:40:42.439Z",
+    "coverage": 1,
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3h4QXItS0ZGbTNWTUhweDkzbU9JT0hpU1R5SkE3MElwSXZvUXduZkQyNk5qTlZfQWpuSlB2UVgzY2F6dE5pSUxtbnl3RjJBNUdDR3hMVEk5M0kwbVZ1RmxUV0pHOFZtY2xManFOcV9KdnUyZ29mMktzcWxMNTBOVFJqS1FNdk1yQXIweWhRUVI0dW13T0hoNGVMdGJTY3pvTzkxbE9hUDlSRzZMRjd6MkxXdURKVVlTMHptdU01S3R4b2ItS0E",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "92d0610d3629",
+    "slug": "qish-kunlari-hayotni-yengillashtiradigan-gadjetlar-92d061",
+    "title": "Qish kunlari hayotni yengillashtiradigan gadjetlar",
+    "summary": "Qishki tirbandliklarda haydovchilarga qulaylik yaratuvchi gadjetlar taqdim etildi. Endi mashinada turli qurilmalar yordamida qahva tayyorlab ichish mumkin.",
     "tags": [
       "xavfsizlik"
     ],
