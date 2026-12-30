@@ -1,5 +1,68 @@
 [
   {
+    "id": "986bde14b372",
+    "slug": "hamkorbank-va-tenge-bank-ilovalarida-uzilishlar-boldi-986bde",
+    "title": "Hamkorbank va Tenge Bank ilovalarida uzilishlar bo'ldi",
+    "summary": "UzDaily xabariga ko'ra, Hamkorbank va Tenge Bank mobil ilovalari texnik ishlar sababli vaqtincha ishlamayapti. Mijozlar bank bo'limlaridagi xizmatlardan foydalanishi mumkin.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 44,
+    "published": "2026-12-29T17:45:00.000Z",
+    "created": "2026-12-30T03:01:24.894Z",
+    "coverage": 1,
+    "source": {
+      "name": "UzDaily",
+      "url": "https://uzdaily.uz/uz/hamkorbank-va-tenge-bank-ilovalari-i%C5%9Fida-uzili%C5%9Flar-kuzatildi",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "158ab5031f1c",
+    "slug": "openaining-skydive-ilovasiga-raqobatchi-chiqdi-158ab5",
+    "title": "OpenAI'ning Skydive ilovasiga raqobatchi chiqdi",
+    "summary": "TechNode xabariga ko'ra, Xitoyning CyboPal startups PauliBot nomli ish stoli yordamchisini taqdim etdi. Ushbu qurilma OpenAI yaqinda tanishtirgan Skydive xizmatiga o'xshaydi.",
+    "tags": [
+      "OpenAI"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-30T02:52:36.000Z",
+    "created": "2026-12-30T03:01:24.894Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0a9acb7a5546",
+    "slug": "moore-threads-yangi-musa-6-hisoblash-majmuasini-chiqardi-0a9acb",
+    "title": "Moore Threads yangi MUSA 6 hisoblash majmuasini chiqardi",
+    "summary": "Pandaily xabariga ko'ra, Moore Threads kompaniyasi MUSA 6 GPU hisoblash majmuasini taqdim etdi. U Xitoyda Windows va WSL'ni qo'llab-quvvatlovchi ilk tizim bo'lib, 10 000 dan ortiq modelni ishga tushira oladi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-30T02:11:38.000Z",
+    "created": "2026-12-30T03:01:24.894Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/moore-threads-musa-6-gpu-compute-suite-windows-wsl-support",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ca6b9ce61c72",
     "slug": "nomalum-shaxs-langlands-dasturini-ai-yordamida-isbotladi-ca6b9c",
     "title": "Noma'lum shaxs Langlands dasturini AI yordamida isbotladi",
