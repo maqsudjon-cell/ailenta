@@ -1,5 +1,110 @@
 [
   {
+    "id": "9a6513e3b296",
+    "slug": "bloomberg-ai-sohasidagi-ozgarishlar-galati-tus-olmoqda-9a6513",
+    "title": "Bloomberg: AI sohasidagi o'zgarishlar g'alati tus olmoqda",
+    "summary": "Bloomberg nashri sun'iy intellekt sohasi tobora g'alati tus olayotgani haqida maqola e'lon qildi. Unda sohada yuz berayotgan kutilmagan holatlar tahlil qilindi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 27,
+    "published": "2026-12-31T15:54:05.000Z",
+    "created": "2026-12-31T18:01:31.877Z",
+    "coverage": 1,
+    "source": {
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "20b4bf235cdb",
+    "slug": "fortune-iqtisodiyot-professori-ai-kelajagidan-xavotirda-20b4bf",
+    "title": "Fortune: Iqtisodiyot professori AI kelajagidan xavotirda",
+    "summary": "Amerikalik iqtisodiyot professori sun'iy intellekt kelajagidan tashvishda ekanini bildirdi. Uning fikricha, ilgari har bir mashinaga inson o'ylashi kerak bo'lgan bo'lsa, endi sun'iy intellekt bu vazifani o'zi bajarishi mumkin.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-31T13:30:00.000Z",
+    "created": "2026-12-31T18:01:31.877Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/article/tenured-economics-professor-safest-job-america-worried-ai-college",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "01d3a234679e",
+    "slug": "endryu-garfild-sem-oltmanga-nima-demoqchi-ekanini-aytdi-01d3a2",
+    "title": "Endryu Garfild Sem Oltmanga nima demoqchi ekanini aytdi",
+    "summary": "Aktyor Endryu Garfild Axios nashriga bergan intervyusida OpenAI rahbaridan xavflarni bila turib nima uchun sun'iy intellektni rivojlantirayotganini so'rashini aytdi. U haqiqat zardobini ichgan taqdirda shu savolni berishini ta'kidladi.",
+    "tags": [
+      "OpenAI"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2026-12-31T16:25:06.000Z",
+    "created": "2026-12-31T18:01:31.877Z",
+    "coverage": 1,
+    "source": {
+      "name": "Business Insider",
+      "url": "https://businessinsider.com/artificial-sam-altman-andrew-garfield-question-2026-12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "0f6c36eaeb97",
+    "slug": "jastin-dreyk-foydalanuvchilarni-maxfiylik-protokollaridan-ch-0f6c36",
+    "title": "Jastin Dreyk foydalanuvchilarni maxfiylik protokollaridan chiqishga chaqirdi",
+    "summary": "Ethereum tadqiqotchisi Jastin Dreyk foydalanuvchilarni Tornado Cash, RAILGUN va Privacy Pools xizmatlaridan xavfsiz chiqishga undadi. Unga ko'ra, ushbu tizimlar tayanadigan BN254 egrisi sun'iy intellekt hujumlariga qarshi zaif hisoblanadi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2026-12-31T17:35:02.000Z",
+    "created": "2026-12-31T18:01:31.877Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261231/p12",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4279d48629de",
+    "slug": "dasturchi-dostlari-uchun-soz-oyinini-yaratdi-4279d4",
+    "title": "Dasturchi do'stlari uchun so'z o'yinini yaratdi",
+    "summary": "Dasturchi do'stlari bilan o'ynash uchun maxsus so'z o'yinini tuzdi. Keyinchalik bu jarayonga neyrosetlar va sun'iy intellekt agentlari jalb etilib, sinov to'plamlari va musobaqalar tashkil qilindi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 14,
+    "published": "2026-12-31T12:29:31.000Z",
+    "created": "2026-12-31T18:01:31.877Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1126826",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9b6311726982",
     "slug": "ai-imkoniyatiga-ega-manxos-operatsion-tizimi-taqdim-etildi-9b6311",
     "title": "AI imkoniyatiga ega ManxOS operatsion tizimi taqdim etildi",
