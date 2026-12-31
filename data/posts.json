@@ -1,5 +1,47 @@
 [
   {
+    "id": "890d0f549b40",
+    "slug": "osiyoda-ai-yordamida-kiberhujumlar-tolqini-yuz-berdi-890d0f",
+    "title": "Osiyoda AI yordamida kiberhujumlar to'lqini yuz berdi",
+    "summary": "Osiyodagi banklar, shifoxonalar va aeroportlar sun'iy intellektdan foydalanilgan kiberhujumlarga uchramoqda. Woolworths kompaniyasiga 647 million dollar zarar yetdi, Gonkongda esa soniyasiga 17 ta hujum qayd etilmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 19,
+    "published": "2026-12-31T09:57:38.000Z",
+    "created": "2026-12-31T12:36:32.755Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a1a3decf9fa1",
+    "slug": "ai-toqqizinchi-planetani-qidirishda-qollandi-a1a3de",
+    "title": "AI To'qqizinchi planetani qidirishda qo'llandi",
+    "summary": "Toronto universiteti aspiranti Nolan Koblishke astronomik arxivlardan To'qqizinchi planetani izlash uchun AI modelidan foydalandi. Model bir necha soat ichida ma'lumotlarni tahlil qilib, o'z javobini taqdim etdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 14,
+    "published": "2026-12-31T10:00:42.000Z",
+    "created": "2026-12-31T12:36:32.755Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127174",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "e2001c438e9a",
     "slug": "aqsh-idoralari-shifrlash-algoritmlarini-almashtirishni-sorad-e2001c",
     "title": "AQSH idoralari shifrlash algoritmlarini almashtirishni so'radi",
