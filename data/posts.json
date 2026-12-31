@@ -1,5 +1,48 @@
 [
   {
+    "id": "99c9be6c8bf6",
+    "slug": "shifokor-qabulidagi-ai-stenoqraflari-haqida-99c9be",
+    "title": "Shifokor qabulidagi AI stenoqraflari haqida",
+    "summary": "Shifokor qabulida suhbatlarni yozib olish va matnga aylantirish uchun AI tibbiy stenoqraflaridan foydalanilishi mumkin. Mutaxassis ushbu texnologiyaning afzalliklari, xatarlari va bemorlarning huquqlari haqida ma'lumot berdi.",
+    "tags": [
+      "tibbiyot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-31T10:30:00.000Z",
+    "created": "2026-12-31T15:35:56.979Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "59a42502f575",
+    "slug": "shri-lankada-ai-orqali-nafrat-tarqatish-orgatilmoqda-59a425",
+    "title": "Shri-Lankada AI orqali nafrat tarqatish o'rgatilmoqda",
+    "summary": "Shri-Lankadagi akademiya Buyuk Britaniyaga sun'iy intellekt yordamida yaratilgan nafrat mazmunidagi xabarlarni yuborish uchun yuzlab odamlarni o'qitmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 23,
+    "published": "2026-12-31T09:16:33.000Z",
+    "created": "2026-12-31T15:35:56.979Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "40b4df0742ac",
     "slug": "davlat-organlarida-2-347-ta-shtat-birligi-qisqartiriladi-40b4df",
     "title": "Davlat organlarida 2 347 ta shtat birligi qisqartiriladi",
