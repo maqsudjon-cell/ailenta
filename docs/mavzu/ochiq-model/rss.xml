@@ -5,18 +5,8 @@
   <link>https://ailenta.uz/mavzu/ochiq-model/</link>
   <description>&quot;ochiq model&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 31 Dec 2026 07:16:46 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 07:51:17 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/ochiq-model/rss.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title>Ant Group keng ko'lamli vizual til modelini taqdim etdi</title>
-    <link>https://ailenta.uz/x/ant-group-keng-kolamli-vizual-til-modelini-taqdim-etdi-1ee9bf/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/ant-group-keng-kolamli-vizual-til-modelini-taqdim-etdi-1ee9bf/</guid>
-    <pubDate>Thu, 31 Dec 2026 01:42:54 GMT</pubDate>
-    <description>Ant Group kompaniyasining inclusionAI bo'linmasi LLaDA3.0-Air-Preview nomli yangi modelini ochiq kodli qilib chiqardi. MIT litsenziyasi asosida taqdim etilgan 124B hajmli mazkur vizual til modeli blokli diffuziya yordamida ishlaydi.</description>
-    <category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/ant-group-keng-kolamli-vizual-til-modelini-taqdim-etdi-1ee9bf.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/ant-group-keng-kolamli-vizual-til-modelini-taqdim-etdi-1ee9bf.jpg"/>
-  </item>
   <item>
     <title>Telegram uchun TinyASR nutqni aniqlash modeli taqdim etildi</title>
     <link>https://ailenta.uz/x/telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9/</link>
@@ -306,6 +296,16 @@
     <category>tadqiqot</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/crowdgpt-hamkorlikda-o-qitilgan-ai-modeli-0540a5.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/crowdgpt-hamkorlikda-o-qitilgan-ai-modeli-0540a5.jpg"/>
+  </item>
+  <item>
+    <title>InternLM 35 milliard parametrli tibbiy modelni e'lon qildi</title>
+    <link>https://ailenta.uz/x/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:01:38 GMT</pubDate>
+    <description>InternLM jamoasi 35 milliard parametrga ega Sage-Med-Preview tibbiy modelining og'irliklarini e'lon qildi. Ushbu modelda litsenziya ko'rsatilmagan va u klinik yordamga tayyor deb da'vo qilinmagan.</description>
+    <category>tibbiyot</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/internlm-35-milliard-parametrli-tibbiy-modelni-elon-qildi-f48bd8.jpg"/>
   </item>
 </channel>
 </rss>
