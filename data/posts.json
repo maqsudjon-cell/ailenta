@@ -1,50 +1,23 @@
 [
   {
-    "id": "0c9942a5a3b7",
-    "slug": "mxx-xabarnomasi-0c9942",
-    "title": "MXX xabarnomasi",
-    "summary": "MXX xabariga ko'ra, sun'iy intellekt xabar almashish va bank tizimlaridagi shifrlash xavfsizligiga tahdid solmoqda. Mutaxassislar ushbu xavflarni bartaraf etish choralarini ko'rib chiqmoqda.",
+    "id": "9b6f6b88643f",
+    "slug": "openbmb-minicpm-o-5-5-modellarini-taqdim-etdi-9b6f6b",
+    "title": "OpenBMB MiniCPM-o 5.5 modellarini taqdim etdi",
+    "summary": "OpenBMB jamoasi ovoz va video ma'lumotlarini qayta ishlashga mo'ljallangan MiniCPM-o 5.5 modelining og'irliklarini chiqardi. Model foydalanuvchilar tomonidan o'z serverlarida ishlatilishi mumkin.",
     "tags": [
-      "xavfsizlik"
+      "ochiqlik"
     ],
-    "importance": 3,
-    "score": 27,
-    "published": "2026-12-30T22:22:52.000Z",
-    "created": "2026-12-30T23:53:07.143Z",
+    "importance": 2,
+    "score": 7,
+    "published": "2026-12-30T13:15:07.000Z",
+    "created": "2026-12-31T00:10:00.796Z",
     "coverage": 1,
     "source": {
-      "name": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJmZEl4bzZNUE5rbDByUXRMREdvZS1mc3ZzelprRGpWQWpqVDFFRzZrV2YyOXU0UkcwWUZHd0cxLTB2TTlHXzJhOTNqMDRjSmFfcFdZQUVFTUppbDdONFlTd3hlUjBjNG1LOW5QeXBzN3VqQ2Q4VmprZ2ZOZkFuTmFTZw",
+      "name": "ts2.tech",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkJmbEQydUZXczVmRVNOMUVqYmVhYzJyZEViTDVPVGZwdkZaeFYtRnRtb000Mm1qTWFtRzZvbG94YVdRMmltVDVxNWZ5YVJ0WG9BSVZrSHNESnlna3pxRVA1Y092WTNRSUl3NGlkdzF3M0RMdkxmWnVScTRIcjZ5amtGdENkRE43RGJBQVNIV0lLcjRJaWpWbUhSRnBEUQ",
       "indirect": true
     },
     "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "97e938af3ee3",
-    "slug": "alphabrain-2-0-modeli-97e938",
-    "title": "AlphaBrain 2.0 modeli",
-    "summary": "AI² Robotics kompaniyasi soatlik xotiraga ega AlphaBrain 2.0 modelining texnik hisobotini e'lon qildi. Shuningdek, mazkur model ochiq manbali bo'lishi ma'lum qilindi.",
-    "tags": [
-      "robototexnika",
-      "tadqiqot"
-    ],
-    "importance": 3,
-    "score": 22.2,
-    "published": "2026-12-30T07:23:11.000Z",
-    "created": "2026-12-30T23:53:07.144Z",
-    "coverage": 2,
-    "source": {
-      "name": "Pandaily",
-      "url": "https://pandaily.com/ai2-robotics-alphabrain-2-embodied-model-hour-scale-memory",
-      "indirect": false
-    },
-    "also": [
-      {
-        "name": "Pandaily",
-        "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
-      }
-    ],
     "model": "gemini"
   },
   {
