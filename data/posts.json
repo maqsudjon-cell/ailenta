@@ -1,5 +1,53 @@
 [
   {
+    "id": "7f7a5e475ca8",
+    "slug": "tramp-ai-eksport-nazorati-qonunini-imzolamasligini-bildirdi-7f7a5e",
+    "title": "Tramp AI eksport nazorati qonunini imzolamasligini bildirdi",
+    "summary": "Donald Tramp qattiqroq sun'iy intellekt eksport nazorati qonun loyihasini imzolashdan bosh tortdi. Shunga qaramay, hujjat baribir qonun kuchiga kirishiga ruxsat berildi.",
+    "tags": [
+      "qonun",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19.8,
+    "published": "2026-12-30T01:00:00.000Z",
+    "created": "2026-12-31T02:01:25.461Z",
+    "coverage": 2,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "2a24d2987963",
+    "slug": "huawei-router-modeli-sinovlarda-yetakchilik-qilmoqda-2a24d2",
+    "title": "Huawei router modeli sinovlarda yetakchilik qilmoqda",
+    "summary": "Huawei kompaniyasining openJiuwen tizimi model yo'naltirish bo'yicha ikkita sinov to'plamida birinchi o'rinlarni egalladi. LLMRouterBench natijalariga ko'ra, yangi marshrutizator har bir raund xarajatlarini 66.54 foizga qisqartirdi.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-31T01:42:53.000Z",
+    "created": "2026-12-31T02:01:25.461Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/huawei-openjiuwen-jiuwenrouter-model-routing-benchmark-results",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "9b6f6b88643f",
     "slug": "openbmb-minicpm-o-5-5-modellarini-taqdim-etdi-9b6f6b",
     "title": "OpenBMB MiniCPM-o 5.5 modellarini taqdim etdi",
