@@ -1,5 +1,68 @@
 [
   {
+    "id": "65f6ff1c11ab",
+    "slug": "texnologiyalar-taraqqiyoti-va-inson-istaklari-65f6ff",
+    "title": "Texnologiyalar taraqqiyoti va inson istaklari",
+    "summary": "Ilmiy-fantastika yozuvchisi sun'iy intellekt va texnologiyalarning tezkor rivojlanishiga insonning tugamaydigan istaklari sabab bo'lishini ta'kidladi. Uning fikricha, odamlar doimo yangi narsaga intiladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2026-12-31T06:00:42.000Z",
+    "created": "2026-12-31T07:00:44.112Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "1ee9bf3cbf76",
+    "slug": "ant-group-keng-kolamli-vizual-til-modelini-taqdim-etdi-1ee9bf",
+    "title": "Ant Group keng ko'lamli vizual til modelini taqdim etdi",
+    "summary": "Ant Group kompaniyasining inclusionAI bo'linmasi LLaDA3.0-Air-Preview nomli yangi modelini ochiq kodli qilib chiqardi. MIT litsenziyasi asosida taqdim etilgan 124B hajmli mazkur vizual til modeli blokli diffuziya yordamida ishlaydi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-31T01:42:54.000Z",
+    "created": "2026-12-31T07:00:44.112Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a8dffba98dcd",
+    "slug": "xitoy-oziq-ovqat-yetkazib-berish-boyicha-yangi-qoidalarni-ta-a8dffb",
+    "title": "Xitoy oziq-ovqat yetkazib berish bo'yicha yangi qoidalarni tasdiqladi",
+    "summary": "Xitoy bozor regulyatori tergov natijalariga ko'ra oziq-ovqat yetkazib berish bo'yicha 10 ta qoidani e'lon qildi. Yangi cheklovlarga narxlarni tannaxshdan pastga tushiruvchi subsidiyalarni taqiqlash ham kiritildi.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-31T05:30:02.000Z",
+    "created": "2026-12-31T07:00:44.112Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261231/p1",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "7f7a5e475ca8",
     "slug": "tramp-ai-eksport-nazorati-qonunini-imzolamasligini-bildirdi-7f7a5e",
     "title": "Tramp AI eksport nazorati qonunini imzolamasligini bildirdi",
