@@ -1,5 +1,69 @@
 [
   {
+    "id": "9b6311726982",
+    "slug": "ai-imkoniyatiga-ega-manxos-operatsion-tizimi-taqdim-etildi-9b6311",
+    "title": "AI imkoniyatiga ega ManxOS operatsion tizimi taqdim etildi",
+    "summary": "Man adasi sharafiga nomlangan ManxOS operatsion tizimi taqdim etildi. Kubuntu asosidagi ushbu yangi distributiv raqamli suverenitetga qaratilgan bo'lib, unga sun'iy intellekt imkoniyatlari qo'shilgan.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 19,
+    "published": "2026-12-31T16:30:00.000Z",
+    "created": "2026-12-31T17:34:03.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b3a7a5dcc052",
+    "slug": "veb-chat-orqali-kod-yozish-uchun-utilita-yaratildi-b3a7a5",
+    "title": "Veb-chat orqali kod yozish uchun utilita yaratildi",
+    "summary": "Dasturchi veb-chat orqali kod yozishga yordam beruvchi Python utilitasini ochiq manba sifatida chiqardi. Ushbu ish stoli dasturi loyiha kontekstini yig'adi va neyrotarmoq javoblarini fayllarga joylashtiradi.",
+    "tags": [
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 17,
+    "published": "2026-12-31T11:31:52.000Z",
+    "created": "2026-12-31T17:34:03.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127284",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4bd2e03e53b5",
+    "slug": "chain-of-thought-tizimida-steganografiya-organildi-4bd2e0",
+    "title": "Chain of Thought tizimida steganografiya o'rganildi",
+    "summary": "Mutaxassis Chain of Thought fikrlash zanjirida yashirin ma'lumotlarni aniqlash bo'yicha tadqiqot o'tkazdi. Sinov davomida Llama modeliga javob matnida maxsus so'zni yashirish topshirig'i berildi.",
+    "tags": [
+      "Meta",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2026-12-31T11:57:43.000Z",
+    "created": "2026-12-31T17:34:03.567Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127180",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "906af0ccad1a",
     "slug": "mit-ai-yordamida-kuchli-magnitlarni-simulyatsiya-qildi-906af0",
     "title": "MIT AI yordamida kuchli magnitlarni simulyatsiya qildi",
