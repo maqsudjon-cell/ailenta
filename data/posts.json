@@ -1,5 +1,48 @@
 [
   {
+    "id": "e2001c438e9a",
+    "slug": "aqsh-idoralari-shifrlash-algoritmlarini-almashtirishni-sorad-e2001c",
+    "title": "AQSH idoralari shifrlash algoritmlarini almashtirishni so'radi",
+    "summary": "AQSHning beshta idorasi, jumladan Milliy xavfsizlik agentligi post-kvant davriga o'tish uchun kompaniyalar birinchi navbatda almashtirishi kerak bo'lgan shifrlash algoritmlarini e'lon qildi. Mutaxassislar DSA, P-256 va Ed25519 algoritmlaridan tezda voz kechishni tavsiya qilmoqda.",
+    "tags": [
+      "xavfsizlik",
+      "qonun"
+    ],
+    "importance": 3,
+    "score": 18,
+    "published": "2026-12-31T09:55:57.000Z",
+    "created": "2026-12-31T12:07:42.550Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "14b5e4ce158d",
+    "slug": "timekettle-suhbatlarda-ismlarni-eslab-qoluvchi-funksiyani-ta-14b5e4",
+    "title": "Timekettle suhbatlarda ismlarni eslab qoluvchi funksiyani taqdim etdi",
+    "summary": "Timekettle kompaniyasi real vaqtda tarjima tizimlari uchun ismlar va maxsus atamalarni eslab qolish imkonini beruvchi AI Memory+ funksiyasini e'lon qildi. Yangi texnologiya Las-Vegasdagi CES ko'rgazmasida namoyish etiladi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2026-12-31T11:17:11.000Z",
+    "created": "2026-12-31T12:07:42.550Z",
+    "coverage": 1,
+    "source": {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/31/timekettle-previews-ai-translation-feature-that-remembers-names-and-terminology-across-conversations",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "277a081e830b",
     "slug": "eng-yaxshi-ai-rasm-generatorlari-reytingi-tuzildi-277a08",
     "title": "Eng yaxshi AI rasm generatorlari reytingi tuzildi",
