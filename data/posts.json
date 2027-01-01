@@ -1,5 +1,50 @@
 [
   {
+    "id": "20f787240235",
+    "slug": "pentagon-soraganidan-kamroq-qoshimcha-mablag-oladi-20f787",
+    "title": "Pentagon so'raganidan kamroq qo'shimcha mablag' oladi",
+    "summary": "Pentagon 1,5 trillion dollar so'ragan bo'lsa-da, vaqtinchalik qonun loyihasi unga 30 milliard dollar ajratdi. Shunga qaramay, sun'iy intellekt va Palantir kompaniyasining Maven tizimini moliyalashtirish ko'paytirildi.",
+    "tags": [
+      "iqtisod",
+      "siyosat"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2027-01-01T12:16:00.000Z",
+    "created": "2027-01-01T15:36:51.520Z",
+    "coverage": 1,
+    "source": {
+      "name": "Fortune",
+      "url": "https://fortune.com/2027/01/01/pentagon-budget-stopgap-continuing-resolution",
+      "title": "‘DOD faces uncertainty’: The Pentagon wanted $1.5 trillion. A stopgap bill gives it a $30 billion bump instead",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5c44b3dbac34",
+    "slug": "aqsh-xitoyga-eng-ilgor-ai-chiplari-sotuvini-taqiqladi-5c44b3",
+    "title": "AQSH Xitoyga eng ilg'or AI chiplari sotuvini taqiqladi",
+    "summary": "AQSH Donald Tramp imzolamagan qonunga ko'ra Xitoyga eng ilg'or sun'iy intellekt chiplarini sotishni taqiqladi. Cheklov eng zamonaviy AI chiplari eksportiga taalluqlidir.",
+    "tags": [
+      "chiplar",
+      "siyosat"
+    ],
+    "importance": 4,
+    "score": 7,
+    "published": "2027-01-01T13:44:39.000Z",
+    "created": "2027-01-01T15:37:28.801Z",
+    "coverage": 1,
+    "source": {
+      "name": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdXBpZnJ3d3JVYzdnNWN2N2pXLWxBMmtsY0wtbWlSRUwxQlozd3pySDNScXBINTFJWjBMbXJlaWhEVzZKcTFHbDZ1di10Y0t0aWNiR2dFZllucU9Gb1E3QUpBY1dydEk",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "de898db6e191",
     "slug": "virjiniya-shtatida-kiberhujum-favqulodda-holati-elon-qilindi-de898d",
     "title": "Virjiniya shtatida kiberhujum favqulodda holati e'lon qilindi",
