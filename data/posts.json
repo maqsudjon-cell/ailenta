@@ -1,5 +1,153 @@
 [
   {
+    "id": "6e82d90eed69",
+    "slug": "muqobil-ai-tezlatkichlari-ommalashmoqda-6e82d9",
+    "title": "Muqobil AI tezlatkichlari ommalashmoqda",
+    "summary": "Grafik protsessorlar yetishmovchiligi fonida muqobil sun'iy intellekt tezlatkichlariga talab oshib bormoqda. Mutaxassislar ushbu yo'nalishga e'tibor qaratmoqda.",
+    "tags": [
+      "chiplar"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2027-01-01T09:14:00.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "fa35ced1d3e0",
+    "slug": "ai-emas-uning-rahbarlari-nazoratdan-chiqqani-aytildi-fa35ce",
+    "title": "AI emas, uning rahbarlari nazoratdan chiqqani aytildi",
+    "summary": "Mutaxassislar fikricha, sun'iy intellektning o'zi nazoratdan chiqqani yo'q. Asosiy muammo uni boshqarayotgan rahbarlarning xatti-harakatlarida namoyon bo'lmoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 22,
+    "published": "2027-01-01T01:20:18.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "e9ef8d3213c9",
+    "slug": "ai-yangi-matematik-goyalarni-yaratmoqda-e9ef8d",
+    "title": "AI yangi matematik g'oyalarni yaratmoqda",
+    "summary": "OpenAI agentlari Riman gipotezasini va boshqa murakkab masalalarni yechishda tensor geometriyasi kabi yangi g'oyalarni qo'lladi. Ilgari shubh bilan qaragan mutaxassislar buni e'tirof etmoqda.",
+    "tags": [
+      "OpenAI",
+      "tadqiqot"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2027-01-01T07:30:01.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/270101/p4",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a0ec7eebc2e3",
+    "slug": "ai-agentlari-davrida-modulli-arxitektura-masalasi-a0ec7e",
+    "title": "AI agentlari davrida modulli arxitektura masalasi",
+    "summary": "Dasturlashda kod yozish tezlashgani sari modulli arxitekturani saqlash qiyinlashmoqda. AI agentlari yordamida tizim tuzilishini nazorat qilish masalasi dolzarb bo'lib bormoqda.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-01T09:49:16.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127378",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "043d59680904",
+    "slug": "oksfordlik-olim-ai-matematikada-nazariya-yaratayotganini-ayt-043d59",
+    "title": "Oksfordlik olim AI matematikada nazariya yaratayotganini aytdi",
+    "summary": "Oksford universiteti vakili Maynardning fikricha, sun'iy intellekt matematika sohasida haqiqiy nazariya qurish ishlarini amalga oshirmoqda. Bu ilmiy doiralarda muhokama qilinmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 7,
+    "published": "2027-01-01T07:56:43.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXNFYmltck9FR1R2WU1SNW1DMVc3RkVQRVlKc2dFMzNiWjB4eUE1anRxMDB6Skk3UDktZkxFYlRpcWsxNlBIc0ctOXZRM29scWlMZVNNZU1mc0FyblF0SkU2ajBVdGJFNWd4cnRZY3hmaDg1VG5NZkxPVlBDNjR2RnhRTjRxNGZhMlN1TWxn",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "cd26b275cea0",
+    "slug": "nima-uchun-xakerlar-ai-laboratoriyalariga-hujum-qilmoqda-cd26b2",
+    "title": "Nima uchun xakerlar AI laboratoriyalariga hujum qilmoqda",
+    "summary": "Tahliliy maqolalarda xakerlarning sun'iy intellekt laboratoriyalariga kirishga urinish sabablari tushuntirildi. Bu sohadagi xavfsizlik choralarini kuchaytirish zarurligini ko'rsatmoqda.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 1.6,
+    "published": "2026-12-31T00:30:00.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjBOcXNwdjhoNnFBSmlFQ21zcmtxcnpWb3QzXzlTalJqSERTYlc4bFNrMlZsbS1KVmh3aGtrZDctZ3NKQXFuQm9rMmswQjFxbTBlMFgyYUZfS29Gb3RjM0F1Si0yaWJJVTVHTmg2cFJuSFJjNjdWbW9rVFRYTEY2TUdsZ3o0N3kxU1d6NUFnbTRMaE5zMHVOQUpOVlFnUEo4Vl9QUUJaeS1ONkJkckNHVTJYMGhzU0pIQW1XUzF0UjB0MEs3NTBNMHFmNkVJS0djOUQ00gHYAUFVX3lxTE5CeU5iOHdMTVhsWFpmYUpmQUxKMEk0eVVCUV9ob1FSVURoOVZnMVFxYWpmWEVObkRQTVJsRkRXX0FRYldRWjRVQV9jMDZ1cEI4WjNjalVkdXZfeTJ0bEN2RE9SM2R3Vkl3REdPYjEzQklUZ0dwVU15QzRZcHFYWUN1SEtPNVpxeC1vZjJkeS1ZM285ODVCa0NsdmxRUDZXbWVRbHdfdDZfbnExdkxnV2pIbUcwRktoTWZCWHh6cFI4cjFVVFRKcnFWVDFQNldyX0dUa3lvRHdUeA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b28b9a1f8229",
+    "slug": "ai-milliarderi-munozarali-bayonotidan-keyin-uzr-soradi-b28b9a",
+    "title": "AI milliarderi munozarali bayonotidan keyin uzr so'radi",
+    "summary": "Taniqli sun'iy intellekt milliarderi o'zining bahsli bayonotidan so'ng jamoatchilikdan uzr so'radi. Bu holat internetda keng muhokamalarga sabab bo'ldi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 1.1,
+    "published": "2026-12-31T09:12:58.000Z",
+    "created": "2027-01-01T12:05:14.921Z",
+    "coverage": 1,
+    "source": {
+      "name": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42NXl4cUpMSTVVc1FGUHVXbTh0VWoyczVBQV8xcFBFa2I3Q3NEd0FYOVF1UTlrLUl0R0w4NWFPY0VJTjR0bXBFOWxzMkw4ZTFZLVRLd0xmV3UyZ1VSVUdhZk1naHlQb3NBaHhHelVBb1d1cEhVWkNYWDIzMA",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f61bf4055287",
     "slug": "galbot-rua-agenti-robodojo-trekida-golib-chiqdi-f61bf4",
     "title": "Galbot-RUA agenti RoboDojo trekida g'olib chiqdi",

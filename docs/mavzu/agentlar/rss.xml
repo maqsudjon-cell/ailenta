@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Fri, 01 Jan 2027 11:53:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 12:17:54 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agentlari davrida modulli arxitektura masalasi</title>
+    <link>https://ailenta.uz/x/ai-agentlari-davrida-modulli-arxitektura-masalasi-a0ec7e/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentlari-davrida-modulli-arxitektura-masalasi-a0ec7e/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:49:16 GMT</pubDate>
+    <description>Dasturlashda kod yozish tezlashgani sari modulli arxitekturani saqlash qiyinlashmoqda. AI agentlari yordamida tizim tuzilishini nazorat qilish masalasi dolzarb bo'lib bormoqda.</description>
+    <category>agentlar</category>
+    <media:content url="https://ailenta.uz/og/ai-agentlari-davrida-modulli-arxitektura-masalasi-a0ec7e.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agentlari-davrida-modulli-arxitektura-masalasi-a0ec7e.jpg"/>
+  </item>
   <item>
     <title>ByteDance agentlar jamoasi yangi funksiyalarga ega bo'ldi</title>
     <link>https://ailenta.uz/x/bytedance-agentlar-jamoasi-yangi-funksiyalarga-ega-boldi-3c50fe/</link>
@@ -296,16 +306,6 @@
     <category>agentlar</category>
     <media:content url="https://ailenta.uz/og/ai-agentlar-yordamida-sorovlarning-yarmi-avtomatlashtirildi-fd58dd.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-agentlar-yordamida-sorovlarning-yarmi-avtomatlashtirildi-fd58dd.jpg"/>
-  </item>
-  <item>
-    <title>Sotuvchilar uchun kassa uzilishi kalkulyatori</title>
-    <link>https://ailenta.uz/x/sotuvchilar-uchun-kassa-uzilishi-kalkulyatori-96b9a0/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/sotuvchilar-uchun-kassa-uzilishi-kalkulyatori-96b9a0/</guid>
-    <pubDate>Thu, 17 Dec 2026 18:49:50 GMT</pubDate>
-    <description>Marketpleys to'lovlari kechikishi sababli yuzaga keladigan kassa uzilishini hisoblovchi formula va kalkulyator e'lon qilindi. Shuningdek, ma'lumotlarni AI agenti orqali so'rash uchun MCP-server imkoniyati taqdim etildi.</description>
-    <category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/sotuvchilar-uchun-kassa-uzilishi-kalkulyatori-96b9a0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/sotuvchilar-uchun-kassa-uzilishi-kalkulyatori-96b9a0.jpg"/>
   </item>
 </channel>
 </rss>
