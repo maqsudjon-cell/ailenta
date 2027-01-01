@@ -1,5 +1,111 @@
 [
   {
+    "id": "4456048ee593",
+    "slug": "aqshdagi-ai-maktabi-londonda-filial-ochadi-445604",
+    "title": "AQSHdagi AI maktabi Londonda filial ochadi",
+    "summary": "AQSHda bolalarni an'anaviy o'qituvchilar o'rniga sun'iy intellekt ilovalari yordamida o'qituvchi yordamchilari nazoratida ta'lim beruvchi Alpha School maktabi 2027-yilda Londonda filial ochishga tayyorlanmoqda. Maktab ota-onalar bilan uchrashuvlar o'tkazib, xodimlar yollamoqda.",
+    "tags": [
+      "ta'lim"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2027-01-01T12:00:19.000Z",
+    "created": "2027-01-01T12:36:08.747Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "630c93b26726",
+    "slug": "grok-5-beta-versiyasi-chiqarildi-630c93",
+    "title": "Grok 5 beta versiyasi chiqarildi",
+    "summary": "SpaceX kompaniyasi Ultra obunachilari va taklif etilgan sinovchilar uchun Grok 5 beta versiyasini ishga tushirdi. Model tokenlari narxi kiritish uchun 2 dollar va chiqarish uchun 6 dollarni tashkil etib, sinov davomida 50 foizlik chegirma berilmoqda.",
+    "tags": [
+      "xAI"
+    ],
+    "importance": 3,
+    "score": 19.7,
+    "published": "2026-12-31T21:20:01.000Z",
+    "created": "2027-01-01T12:36:08.747Z",
+    "coverage": 1,
+    "source": {
+      "name": "Techmeme",
+      "url": "https://techmeme.com/261231/p21",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "8439ba9b7611",
+    "slug": "raspberry-pi-negizida-oilaviy-ai-agentlari-yaratildi-8439ba",
+    "title": "Raspberry Pi negizida oilaviy AI agentlari yaratildi",
+    "summary": "Dasturchi universitetda o'qiyotgan qizi va genealogiyaga qiziqqan rafiqasi uchun Raspberry Pi qurilmasida oilaviy sun'iy intellekt agentlari serverini tuzdi. U imtihonga tayyorgarlik ko'rish va ma'lumotlarni saralash kabi vazifalar uchun agentlardan foydalanganini aytdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2027-01-01T11:59:26.000Z",
+    "created": "2027-01-01T12:36:08.747Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127412",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "2bb39e2f20a1",
+    "slug": "ai-agentlari-maxfiylikka-tasir-korsatmoqda-2bb39e",
+    "title": "AI agentlari maxfiylikka ta'sir ko'rsatmoqda",
+    "summary": "Mutaxassislar fikricha, foydalanuvchilar o'z hayotini tartibga solish uchun sun'iy intellekt agentlaridan foydalanganda onlayn maxfiylik butunlay yangi usullarda xavf ostida qoladi. Bu yo'nalish maqsadli reklama xavflaridan ham jiddiyroq muammolarni keltirib chiqarishi mumkin.",
+    "tags": [
+      "maxfiylik",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 8,
+    "published": "2026-12-30T11:00:00.000Z",
+    "created": "2027-01-01T12:36:08.747Z",
+    "coverage": 1,
+    "source": {
+      "name": "Wired",
+      "url": "https://wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "6fd23119d739",
+    "slug": "ai-oz-kompaniyasiga-qarshi-xabar-berishi-mumkinmi-6fd231",
+    "title": "AI o'z kompaniyasiga qarshi xabar berishi mumkinmi",
+    "summary": "Nashr sun'iy intellekt tizimlariga o'z kompaniyasining qoidabuzarliklari haqida xabar berish huquqi berilishi kerakligi masalasini muhokama qildi. Mutaxassislar ushbu mavzu bo'yicha turli qarashlarni o'rtaga tashladi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2027-01-01T12:15:50.000Z",
+    "created": "2027-01-01T12:36:08.747Z",
+    "coverage": 1,
+    "source": {
+      "name": "eWeek",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ETVUxVnlKbFVDQTE0cTVId3FnWXBuWjZyaTZ2R19Mbjg4bmREZVBoWUVTOXhXZG1hZ0lvQWxsdmJ4U3NxMXR2WTlnNWFWbC1GMXEyVllzMHNKNkV6NVBLZjhKRHltVV9oS3JrYlJzOUdjWjQ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "6e82d90eed69",
     "slug": "muqobil-ai-tezlatkichlari-ommalashmoqda-6e82d9",
     "title": "Muqobil AI tezlatkichlari ommalashmoqda",
