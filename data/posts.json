@@ -1,5 +1,31 @@
 [
   {
+    "id": "8b75178096b7",
+    "slug": "spacex-grok-5-modelini-taqdim-etdi-8b7517",
+    "title": "SpaceX Grok 5 modelini taqdim etdi",
+    "summary": "SpaceX Super Intelligence yangi Grok 5 modelini e'lon qildi. Kompaniya ichki sinovlariga ko'ra, u barcha ochiq modellardan ustun kelib, Gemini 4 Neon bilan teng natija ko'rsatdi.",
+    "tags": [
+      "xAI"
+    ],
+    "importance": 3,
+    "score": 30,
+    "published": "2026-12-31T23:33:36.000Z",
+    "created": "2027-01-01T00:35:41.251Z",
+    "coverage": 2,
+    "source": {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "indirect": false
+    },
+    "also": [
+      {
+        "name": "CASRAI",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlRiaWxTR3daMmd3M0JSdENNVDNTZkNnNHRXQzlQdkQ3OFJNZ1RsTHo3S3htdkVndENqd2RUQlE1Z01tWlc1NGpmcFExbno3V1BuLVJkcU03eUd2OUFoTS05aW9WZUJ6WjN3cXZNOUFuMDgtaktsTERqSnpEVTdIMEhYbzE"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
     "id": "6a1ecda269e9",
     "slug": "ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd",
     "title": "Ilmiy maqolalarni AI yordamida tekshirish muhokamada",
