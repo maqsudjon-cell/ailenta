@@ -1,5 +1,26 @@
 [
   {
+    "id": "6a1ecda269e9",
+    "slug": "ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd",
+    "title": "Ilmiy maqolalarni AI yordamida tekshirish muhokamada",
+    "summary": "Ilmiy maqolalarni sun'iy intellekt yordamida tekshirish va audit qilish jarayonida yuzaga kelayotgan xatolar hamda firgarlik holatlari ko'plab savollarni keltirib chiqardi. Mutaxassislar bu borada yangi savollarni muhokama qilmoqda.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17.8,
+    "published": "2026-12-31T22:05:10.000Z",
+    "created": "2026-12-31T23:55:30.392Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "c0d9030908fd",
     "slug": "ai-mutaxassislarni-ajablantiradigan-matematika-goyalarini-be-c0d903",
     "title": "AI mutaxassislarni ajablantiradigan matematika g'oyalarini bermoqda",

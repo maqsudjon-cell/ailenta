@@ -5,8 +5,18 @@
   <link>https://ailenta.uz</link>
   <description>Dunyodagi sun'iy intellekt yangiliklari o'zbek tilida. Har soatda yangilanadi, har bir xabarda asl manbaga havola.</description>
   <language>uz</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:13:55 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:08:21 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Ilmiy maqolalarni AI yordamida tekshirish muhokamada</title>
+    <link>https://ailenta.uz/x/ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd/</guid>
+    <pubDate>Thu, 31 Dec 2026 22:05:10 GMT</pubDate>
+    <description>Ilmiy maqolalarni sun'iy intellekt yordamida tekshirish va audit qilish jarayonida yuzaga kelayotgan xatolar hamda firgarlik holatlari ko'plab savollarni keltirib chiqardi. Mutaxassislar bu borada yangi savollarni muhokama qilmoqda.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ilmiy-maqolalarni-ai-yordamida-tekshirish-muhokamada-6a1ecd.jpg"/>
+  </item>
   <item>
     <title>AI mutaxassislarni ajablantiradigan matematika g'oyalarini bermoqda</title>
     <link>https://ailenta.uz/x/ai-mutaxassislarni-ajablantiradigan-matematika-goyalarini-be-c0d903/</link>
@@ -496,16 +506,6 @@
     <category>Google</category><category>xavfsizlik</category>
     <media:content url="https://ailenta.uz/og/helen-toner-googlening-eloniga-munosabat-bildirdi-4a05a2.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/helen-toner-googlening-eloniga-munosabat-bildirdi-4a05a2.jpg"/>
-  </item>
-  <item>
-    <title>Telegram uchun TinyASR nutqni aniqlash modeli taqdim etildi</title>
-    <link>https://ailenta.uz/x/telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9/</guid>
-    <pubDate>Wed, 30 Dec 2026 12:22:38 GMT</pubDate>
-    <description>Telegram ilovalari uchun 75 tilda ishlaydigan TinyASR nutqni aniqlash modeli yaratildi. Bepul ochiq model qurilmaning o'zida ishlaydi va rus hamda aralash nutqni tanib olish sinovlarida yaxshi natija ko'rsatdi.</description>
-    <category>ochiq model</category>
-    <media:content url="https://ailenta.uz/og/telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/telegram-uchun-tinyasr-nutqni-aniqlash-modeli-taqdim-etildi-2d11b9.jpg"/>
   </item>
 </channel>
 </rss>
