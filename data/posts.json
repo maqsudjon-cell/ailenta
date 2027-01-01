@@ -1,5 +1,114 @@
 [
   {
+    "id": "876d8d407beb",
+    "slug": "suniy-intellekt-kiberhujumlarni-osonlashtirdi-876d8d",
+    "title": "Sun'iy intellekt kiberhujumlarni osonlashtirdi",
+    "summary": "Bayram kunlari o'nlab kiberhujumlar davlat idoralari va bizneslarga zarar yetkazdi. Microsoft tadqiqotlariga ko'ra, sun'iy intellekt xakerlarga agentlarni arzon narxda ishga tushirish imkonini berdi.",
+    "tags": [
+      "xavfsizlik",
+      "Microsoft"
+    ],
+    "importance": 3,
+    "score": 15,
+    "published": "2027-01-01T17:12:50.000Z",
+    "created": "2027-01-01T17:52:22.382Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "16beaebc4863",
+    "slug": "plaud-foydalanuvchilarining-malumotlariga-ruxsatsiz-kirildi-16beae",
+    "title": "Plaud foydalanuvchilarining ma'lumotlariga ruxsatsiz kirildi",
+    "summary": "Plaud foydalanuvchilarining yozuvlari, matnga o'girilgan nusxalari va sun'iy intellekt xulosalariga xavfsizlik buzilishi oqibatida kirishgani aniqlandi. Mazkur holat 15 dekabr kuni topildi.",
+    "tags": [
+      "maxfiylik",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 15,
+    "published": "2027-01-01T16:50:29.000Z",
+    "created": "2027-01-01T17:52:22.382Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "74b0ea3faeb5",
+    "slug": "antrofik-matematigining-claude-yordamidagi-yutugi-74b0ea",
+    "title": "Antrofik matematigining Claude yordamidagi yutug'i",
+    "summary": "Anthropic matematigi Levent Alpöge Claude yordamida Riman gipotezasini isbotladi. U bu yutug'ni yetakchi yo'naltiruvchi kuchning yo'qolishi deb ta'riflab, matematik isbotlar oddiy so'rovga aylanganini bildirdi.",
+    "tags": [
+      "Anthropic",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 11.7,
+    "published": "2026-12-31T13:59:56.000Z",
+    "created": "2027-01-01T17:52:22.382Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "160dea69173a",
+    "slug": "dosbox-emulyatorining-yangi-versiyasi-yaratildi-160dea",
+    "title": "DOSBox emulyatorining yangi versiyasi yaratildi",
+    "summary": "Windows NT 3.1 va undan keyingi tizimlar uchun DOS emulyatorini yaratish jarayoni davom etdi. Muallif mazkur ish davomida brauzerdagi DeepSeek chatidan foydalanganini ma'lum qildi.",
+    "tags": [
+      "DeepSeek",
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 11,
+    "published": "2027-01-01T17:45:33.000Z",
+    "created": "2027-01-01T17:52:22.382Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127474",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "472d07df7d49",
+    "slug": "pangram-modeli-boyicha-tekshiruv-natijasi-472d07",
+    "title": "Pangram modeli bo'yicha tekshiruv natijasi",
+    "summary": "Pangram o'zining sun'iy intellektni aniqlash modellarini foydalanuvchilar kontenti asosida o'qitganiga doir hech qanday dalil topilmadi.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 1,
+    "score": -0.5,
+    "published": "2026-12-31T11:00:00.000Z",
+    "created": "2027-01-01T17:52:22.382Z",
+    "coverage": 1,
+    "source": {
+      "name": "Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Fxc0lfVk80elQ2SzM4TlEzQWRQdWFRQmZCSlkxc1huUUE3SXByUDkwc2RnbDBKV01ROXZJSXAzdU1VWVE5Q1ktRzhtLW5mbDdrTHVDR2FlbnBldm0wMmFjanB3bjB5UzdQMzRXNUpKUUcwSjd2TDhxODBCTnIzYXVHb1N0c2lwcUkwZHBVX1k",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "facb97d05f5b",
     "slug": "suniy-intellekt-sohasidagi-yangi-atamalar-izohlandi-facb97",
     "title": "Sun'iy intellekt sohasidagi yangi atamalar izohlandi",
