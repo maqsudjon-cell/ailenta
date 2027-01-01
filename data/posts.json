@@ -1,5 +1,48 @@
 [
   {
+    "id": "facb97d05f5b",
+    "slug": "suniy-intellekt-sohasidagi-yangi-atamalar-izohlandi-facb97",
+    "title": "Sun'iy intellekt sohasidagi yangi atamalar izohlandi",
+    "summary": "The Guardian nashri kundalik hayotga kirib kelgan \"agentic\" va \"vibe coding\" kabi sun'iy intellektga oid atamalar ma'nosini tushuntirdi. Yangi texnologiyalar tarqalishi bilan jamoatchilik uchun mo'ljallangan maxsus so'zlar ko'paymoqda.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 26,
+    "published": "2027-01-01T15:00:23.000Z",
+    "created": "2027-01-01T17:01:30.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "72ebf031039c",
+    "slug": "agentlarga-moljallangan-blood-tili-yaratildi-72ebf0",
+    "title": "Agentlarga mo'ljallangan Blood tili yaratildi",
+    "summary": "Anomaly kompaniyasi agentlarga birinchi navbatda e'tibor qaratuvchi Blood dasturlash tilini taqdim etdi. Til dasturchilar orasida tezda mashhurlik qozonib, GitHub platformasida ko'plab yulduzchalarni yig'di.",
+    "tags": [
+      "agentlar",
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 19,
+    "published": "2027-01-01T16:30:00.000Z",
+    "created": "2027-01-01T17:01:30.228Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Register",
+      "url": "https://theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "58df5a5d4b8e",
     "slug": "xitoy-nazoratdan-chiqqan-ai-modellarini-tartibga-solmoqda-58df5a",
     "title": "Xitoy nazoratdan chiqqan AI modellarini tartibga solmoqda",

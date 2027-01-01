@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Fri, 01 Jan 2027 16:21:56 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:14:41 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Agentlarga mo'ljallangan Blood tili yaratildi</title>
+    <link>https://ailenta.uz/x/agentlarga-moljallangan-blood-tili-yaratildi-72ebf0/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/agentlarga-moljallangan-blood-tili-yaratildi-72ebf0/</guid>
+    <pubDate>Fri, 01 Jan 2027 16:30:00 GMT</pubDate>
+    <description>Anomaly kompaniyasi agentlarga birinchi navbatda e'tibor qaratuvchi Blood dasturlash tilini taqdim etdi. Til dasturchilar orasida tezda mashhurlik qozonib, GitHub platformasida ko'plab yulduzchalarni yig'di.</description>
+    <category>agentlar</category><category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/agentlarga-moljallangan-blood-tili-yaratildi-72ebf0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/agentlarga-moljallangan-blood-tili-yaratildi-72ebf0.jpg"/>
+  </item>
   <item>
     <title>Oksfordlik olim AI matematikada nazariya yaratayotganini aytdi</title>
     <link>https://ailenta.uz/x/oksfordlik-olim-ai-matematikada-nazariya-yaratayotganini-ayt-043d59/</link>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ai-tasvirlari-fotosurat-madaniyatini-ozgartirmoqda-111f94.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-tasvirlari-fotosurat-madaniyatini-ozgartirmoqda-111f94.jpg"/>
-  </item>
-  <item>
-    <title>Basalt-Ampere va llama.cpp tezligi taqqoslandi</title>
-    <link>https://ailenta.uz/x/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:09:01 GMT</pubDate>
-    <description>RTX 3080 videokartasida Qwen4-35B-A3B modelini sinash jarayonida Basalt-Ampere va llama.cpp ko'rsatkichlari solishtirildi. 29 408 tokenli kiritish so'rovida llama.cpp soniyasiga 99,73 token bergan bo'lsa, Basalt-Ampere 385,34 token tezlik qayd etdi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/basalt-ampere-va-llama-cpp-tezligi-taqqoslandi-48213a.jpg"/>
   </item>
 </channel>
 </rss>
