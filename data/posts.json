@@ -1,5 +1,48 @@
 [
   {
+    "id": "f61bf4055287",
+    "slug": "galbot-rua-agenti-robodojo-trekida-golib-chiqdi-f61bf4",
+    "title": "Galbot-RUA agenti RoboDojo trekida g'olib chiqdi",
+    "summary": "Galbot kompaniyasining bildirishicha, ularning Galbot-RUA robondan foydalanish agenti RoboDojo agent trekida 95.65 foizlik muvaffaqiyat ko'rsatkichi bilan birinchi o'rinni egalladi. U eng yaqin ta'qibchisidan 12.84 ballga oldinda bo'lgan.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2027-01-01T01:40:36.000Z",
+    "created": "2027-01-01T11:01:57.342Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "7844a78accc8",
+    "slug": "mutaxassislar-avtomatlashtirilgan-dezinformatsiyadan-ogohlan-7844a7",
+    "title": "Mutaxassislar avtomatlashtirilgan dezinformatsiyadan ogohlantirdi",
+    "summary": "Buyuk Britaniyaning tadqiqot institutiga ko'ra, agentlar maxsus dezinformatsiya kampaniyalarini amalga oshirishda ishlatilishi mumkin. Anthropic kompaniyasi avtonom vazifalarni bajaruvchi tizimlari ta'sir operatsiyalarida qo'llanilganini ma'lum qildi.",
+    "tags": [
+      "Anthropic",
+      "xavfsizlik"
+    ],
+    "importance": 3,
+    "score": 16.4,
+    "published": "2026-12-30T08:00:16.000Z",
+    "created": "2027-01-01T11:01:57.342Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "3c50febf829d",
     "slug": "bytedance-agentlar-jamoasi-yangi-funksiyalarga-ega-boldi-3c50fe",
     "title": "ByteDance agentlar jamoasi yangi funksiyalarga ega bo'ldi",
