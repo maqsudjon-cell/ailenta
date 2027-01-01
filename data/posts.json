@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d418c92aa20",
+    "slug": "show-hn-ruknidagi-ai-mavzusidagi-muhokamalar-0d418c",
+    "title": "Show HN ruknidagi AI mavzusidagi muhokamalar",
+    "summary": "Hacker News platformasida sun'iy intellekt davrida Show HN ruknida e'lon qilinayotgan loyihalar va ularning qiyinchiliklari muhokama qilindi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 23,
+    "published": "2027-01-01T15:42:20.000Z",
+    "created": "2027-01-01T22:01:08.764Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ac4e29acebd9",
     "slug": "grok-5-sinov-testida-golib-chiqdi-ac4e29",
     "title": "Grok 5 sinov testida g'olib chiqdi",
