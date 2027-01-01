@@ -1,5 +1,111 @@
 [
   {
+    "id": "7dbf9a3d6410",
+    "slug": "britaniyada-datacentre-qurish-xavflari-7dbf9a",
+    "title": "Britaniyada datacentre qurish xavflari",
+    "summary": "Britaniya parlamenti qo'mitasi rahbari Toby Perkins hukumat ma'lumotlar markazlari bo'yicha siyosatni ehtiyotsizlik bilan olib borsa, iqtisodiy o'sish va ekologik maqsadlar xavf ostida qolishidan ogohlantirdi. U tegishli xavfsizlik choralarini ko'rishga chaqirdi.",
+    "tags": [
+      "siyosat",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 22.2,
+    "published": "2027-01-01T06:00:11.000Z",
+    "created": "2027-01-01T20:01:45.198Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "685864ff4a58",
+    "slug": "h-264-formatiga-otkazilgan-kichik-model-685864",
+    "title": "H.264 formatiga o'tkazilgan kichik model",
+    "summary": "DINO.mp4 deb nomlangan kichik ko'rish modeli H.264 formatiga kompilyatsiya qilindi. Ushbu kichik model texnik imkoniyatlarni namoyish etadi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 17.6,
+    "published": "2027-01-01T15:29:57.000Z",
+    "created": "2027-01-01T20:01:45.198Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "b0a3c464888c",
+    "slug": "ochiq-d-d-oyin-serveri-va-ai-zindon-ustasi-b0a3c4",
+    "title": "Ochiq D&D o'yin serveri va AI zindon ustasi",
+    "summary": "Open Game Master o'z serverida ishlaydigan D&D o'yin serverini taqdim etdi. Ushbu tizimda zindon ustasi vazifasini sun'iy intellekt bajaradi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 14.1,
+    "published": "2027-01-01T01:22:38.000Z",
+    "created": "2027-01-01T20:01:45.198Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://opengamemaster.com",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "401cd02f8e9e",
+    "slug": "praud-ai-bulutli-xotirasida-malumotlar-sizib-chiqdi-401cd0",
+    "title": "Praud AI bulutli xotirasida ma'lumotlar sizib chiqdi",
+    "summary": "Praud AI kompaniyasining AWS bulutli xotirasiga begona shaxslar kirgani ma'lum bo'ldi. Kompaniya jabrlanganlarga 90 kunlik bepul obuna taklif qildi.",
+    "tags": [
+      "maxfiylik"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-01T18:15:49.000Z",
+    "created": "2027-01-01T20:01:45.198Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127480",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "547bea62dd9f",
+    "slug": "tian-yuandongning-yillik-maqolasi-547bea",
+    "title": "Tian Yuandong'ning yillik maqolasi",
+    "summary": "Tian Yuandong yirik modelni to'rt oy ichida yaratish tajribasi haqida maqola yozdi. U hisoblash quvvati oshgani sari tadqiqot qadr-qimmati ham ortib borishini ta'kidladi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": -4.4,
+    "published": "2026-12-31T03:25:00.000Z",
+    "created": "2027-01-01T20:01:45.199Z",
+    "coverage": 1,
+    "source": {
+      "name": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRDdMRnhwWlhJajA4MnBnZTI2dEU5UDJvNFczcFdtSl9maUhxb3VQRTE0X0RSQjduWDVRdl9WWTRUbWEwb2wyUFlyZlkzTmoxSE9jX1pVZ21rN1VORzYya0RwZHVxUE44X0V6bWpfYm9Pb1E5b1E",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "876d8d407beb",
     "slug": "suniy-intellekt-kiberhujumlarni-osonlashtirdi-876d8d",
     "title": "Sun'iy intellekt kiberhujumlarni osonlashtirdi",
