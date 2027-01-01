@@ -1,5 +1,27 @@
 [
   {
+    "id": "ff673f04982c",
+    "slug": "openai-ish-stoli-ilovasi-foydalanuvchilar-kodini-yuborgan-ff673f",
+    "title": "OpenAI ish stoli ilovasi foydalanuvchilar kodini yuborgan",
+    "summary": "ChatGPT va Codex uchun mo'ljallangan OpenAI ilovasi analitika o'chirilgan bo'lsa ham mahalliy kodlarni serverga yuborib turgan. Har bir muloqot paytida bir megabaytgacha ochiq matnli fayllar yuklangan. OpenAI ushbu funksiyani o'chirib qo'ydi.",
+    "tags": [
+      "OpenAI",
+      "maxfiylik"
+    ],
+    "importance": 4,
+    "score": 21,
+    "published": "2027-01-01T09:01:47.000Z",
+    "created": "2027-01-01T09:37:01.299Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "70e8adff4714",
     "slug": "komron-olimov-aqshda-logistika-ai-tizimini-yaratmoqda-70e8ad",
     "title": "Komron Olimov AQSHda logistika AI tizimini yaratmoqda",
