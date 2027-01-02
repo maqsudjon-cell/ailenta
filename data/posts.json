@@ -1,5 +1,54 @@
 [
   {
+    "id": "723f717f0a0b",
+    "slug": "grok-5-sinov-natijalari-va-xarajatlari-723f71",
+    "title": "Grok 5 sinov natijalari va xarajatlari",
+    "summary": "Latin Times nashrining xabar berishicha, Grok 5 sinov testlarida to'rtinchi o'rinni egalladi. Biroq uning vazifalarni bajarish narxi raqobatchilarnikidan ancha past ekani ma'lum bo'ldi.",
+    "tags": [
+      "xAI",
+      "biznes"
+    ],
+    "importance": 2,
+    "score": 16,
+    "published": "2027-01-01T23:30:41.000Z",
+    "created": "2027-01-02T06:35:44.681Z",
+    "coverage": 2,
+    "source": {
+      "name": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9USENFRmlld0FsZWFTTjBPUnB5eGdMMEM0VG5Oci1SdGU4WGRBRENCMFJzWDdPNHNDQjJkMEtxdUtpOHU5cGZJZU5BbVo5bFMydTZmampfcElDZ1UyQW94MUFXb0FKMmZlakZXcEdpOXJudE1tWkhNWElaRQ",
+      "indirect": true
+    },
+    "also": [
+      {
+        "name": "The Next Web",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc25NZ1hGSlpVSjJ3TXRzQ19maDdMYmRRbkZZcllFenkwOFNuQkp1SnVGRVhCZGl5VmQzRlFOSk9ZVUd6Q0c0YUd5LWFubzNubWJNczRhV0ZxcVY4Mk92Z1JVd2N5aTdsUTE0TkdSZnYxZDZRYTc0R1hFTkRDTmw3M1hsek0yUQ"
+      }
+    ],
+    "model": "gemini"
+  },
+  {
+    "id": "6df598163a5f",
+    "slug": "til-modellarida-xotira-va-malumotni-izlash-6df598",
+    "title": "Til modellarida xotira va ma'lumotni izlash",
+    "summary": "arXiv platformasida e'lon qilingan tadqiqot til modellarining o'tmishdagi ma'lumotlarni qanday eslab qolishi va qidirishini o'rganadi. Tajribalar davomida model aniq eslay olmagan faktlarni aniqlash usullari sinovdan o'tkazildi.",
+    "tags": [
+      "tadqiqot",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2027-01-02T05:00:00.000Z",
+    "created": "2027-01-02T06:35:44.681Z",
+    "coverage": 1,
+    "source": {
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ed1b5aabf3a5",
     "slug": "ukraina-harbiylari-ballarni-dronlarga-almashtirmoqda-ed1b5a",
     "title": "Ukraina harbiylari ballarni dronlarga almashtirmoqda",
