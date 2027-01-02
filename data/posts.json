@@ -1,16 +1,37 @@
 [
   {
+    "id": "1bb0fa0357dd",
+    "slug": "ai-unumdorlikni-oshirgani-sezilmadi-1bb0fa",
+    "title": "AI unumdorlikni oshirgani sezilmadi",
+    "summary": "Hacker News nashrining yozishicha, sun'iy intellekt ish unumdorligining sezilarli darajada oshishiga sabab bo'lgani hozircha ko'rinmayapti. Mutaxassislar bu bordagi natijalarni tahlil qilishmoqda.",
+    "tags": [
+      "mehnat bozori"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2027-01-02T16:32:42.000Z",
+    "created": "2027-01-02T21:39:58.960Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "85ac8da89e46",
-    "slug": "svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d",
-    "title": "SVG fayl ichiga joylashtirilgan diffuziya modellari",
-    "summary": "Hacker News xabariga ko'ra, dasturchilar diffuziya modellarini SVG formatidagi fayllar ichiga muvaffaqiyatli joylashtirdi. Bu texnologiya tasvirlar bilan ishlashda yangi imkoniyatlarni ochadi.",
+    "slug": "svg-fayliga-diffuziya-modellari-joylandi-85ac8d",
+    "title": "SVG fayliga diffuziya modellari joylandi",
+    "summary": "Hacker News ma'lumotiga ko'ra, dasturchilar diffuziya modellarini SVG formatidagi fayl ichiga joylashtirishdi. Bu usul tasvirlar bilan ishlashda yangi imkoniyatlarni ochib beradi.",
     "tags": [
       "tadqiqot"
     ],
-    "importance": 2,
-    "score": 17.2,
+    "importance": 1,
+    "score": 17.6,
     "published": "2027-01-02T10:56:12.000Z",
-    "created": "2027-01-02T21:17:52.981Z",
+    "created": "2027-01-02T21:39:58.961Z",
     "coverage": 1,
     "source": {
       "name": "Hacker News",
@@ -22,21 +43,63 @@
   },
   {
     "id": "a201e5b05416",
-    "slug": "aeroportda-telefonni-tekshirish-huquqi-muhokama-qilindi-a201e5",
-    "title": "Aeroportda telefonni tekshirish huquqi muhokama qilindi",
-    "summary": "Engadget nashrining yozishicha, aeroport xavfsizlik xodimlari yo'lovchilardan telefonlari yordamida ayrim harakatlarni bajarishni talab qilish huquqiga ega. Bu qoidalar xavfsizlikni ta'minlash uchun qo'llaniladi.",
+    "slug": "aeroport-xodimi-telefonni-tekshirishi-mumkin-a201e5",
+    "title": "Aeroport xodimi telefonni tekshirishi mumkin",
+    "summary": "Engadget nashrining yozishicha, aeroport xavfsizlik punktidagi TSA xodimi yo'lovchidan telefoni yordamida ayrim harakatlarni bajarishni talab qilish huquqiga ega. Bu xavfsizlik qoidalariga doir protsedura hisoblanadi.",
     "tags": [
-      "qonun"
+      "maxfiylik"
     ],
     "importance": 1,
     "score": 15,
     "published": "2027-01-02T21:00:00.000Z",
-    "created": "2027-01-02T21:17:52.981Z",
+    "created": "2027-01-02T21:39:58.961Z",
     "coverage": 1,
     "source": {
       "name": "Engadget",
       "url": "https://engadget.com/2357790/tsa-can-it-look-through-your-phone-airport",
       "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "157e82a3f9fc",
+    "slug": "ai-agentlari-uchun-mobil-interfeys-yaratildi-157e82",
+    "title": "AI agentlari uchun mobil interfeys yaratildi",
+    "summary": "HackerNoon ma'lumotiga ko'ra, dasturlashga mo'ljallangan sun'iy intellekt agentlari uchun mustaqil ravishda joylashtiriladigan mobil interfeys ishlab chiqildi. Ushbu vosita foydalanuvchilarga agentlarni o'z qurilmalarida boshqarish imkonini beradi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2027-01-02T17:30:57.000Z",
+    "created": "2027-01-02T21:39:58.961Z",
+    "coverage": 1,
+    "source": {
+      "name": "HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVAzbHBhcldqdW51elFGUms4X3pPTHFOZnQ1WGZLT1p1OElFbjFySWFfajdjWi1VRTZILUpsR210cDNGYmpVU3A0YjRqNGZkVEF4OVljemdMTkt3aXhiQ1p3UUxNQkpWUTN5eHNCZGkxeENheWQzOXdoWVBhYjB1SklNeUFvcVJmQzFz",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "442578ab4db0",
+    "slug": "yangi-ilova-ornatish-shart-emasligi-aytildi-442578",
+    "title": "Yangi ilova o'rnatish shart emasligi aytildi",
+    "summary": "The Ely Echo nashrida foydalanuvchilarga qo'shimcha ilovalar o'rnatmasdan turib ish ko'rish imkoniyatlari haqida so'z boradi. Muallif mavjud vositalar orqali vazifalarni bajarish usullarini ko'rsatib o'tdi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 7,
+    "published": "2027-01-02T12:00:00.000Z",
+    "created": "2027-01-02T21:39:58.961Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Ely Echo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemgtbkx2MC1IY0VyV2Z5M2JqMnQ4TXJhMEtqUjM4ejVqOFh3WFgxR2dXRUc3MGxObU9xOUdXRHFZNWtJQWdIQTRWWkpjTXlxZWxtQTh4dnVxTDFYT0diT2doVXFtZ1BnU3RjUlhoVEZRZzZ3VDBIamFZZTUzWmRvYmFDRnpna1ZCWDRB",
+      "indirect": true
     },
     "also": [],
     "model": "gemini"
