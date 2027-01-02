@@ -1,5 +1,70 @@
 [
   {
+    "id": "ad5ba4090bd6",
+    "slug": "ozbekiston-banklarida-uzilishlar-kuzatildi-ad5ba4",
+    "title": "O'zbekiston banklarida uzilishlar kuzatildi",
+    "summary": "So'nggi kunlarda O'zbekistondagi bir nechta bank mobil ilovalarida uzilishlar yuz berdi. Banklar buni texnik ishlar bilan izohladi. Markaziy bank esa hakerlar sun'iy intellekt yordamida bir nechta bank tizimiga kirishga urinishganini tasdiqladi.",
+    "tags": [
+      "biznes",
+      "xavfsizlik"
+    ],
+    "importance": 4,
+    "score": 48,
+    "published": "2027-01-02T10:55:29.000Z",
+    "created": "2027-01-02T13:06:07.004Z",
+    "coverage": 1,
+    "source": {
+      "name": "Kun.uz",
+      "url": "https://kun.uz/news/2027/01/02/bank-ilovalaridagi-uzilishlar-texnik-ishmi-yoki-kiberhujum-67372",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "54b29b99ef1a",
+    "slug": "ai-yordamchisi-firibgarni-aniqlashga-urindi-54b29b",
+    "title": "AI yordamchisi firibgarni aniqlashga urindi",
+    "summary": "Foydalanuvchi mojaroli vaziyatda sun'iy intellekt yordamchisi firibgarni direktor bilan adashtirib yuborganini tekshirib ko'rdi. Tajriba davomida yordamchi turli xil javoblar qaytardi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-02T12:36:06.000Z",
+    "created": "2027-01-02T13:06:07.004Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/companies/bothub/articles/1127602",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "9bf4a2fb0a84",
+    "slug": "mahalliy-qurilmalarda-llm-imkoniyatlari-sinaldi-9bf4a2",
+    "title": "Mahalliy qurilmalarda LLM imkoniyatlari sinaldi",
+    "summary": "Mutaxassislar cheklangan resurslarga ega qurilmalarda lokal til modellarining ishlash imkoniyatlarini tekshirib ko'rishdi. Tajriba natijalari mavjud temir yo'l imkoniyatlarini baholashga yordam berdi.",
+    "tags": [
+      "chiplar",
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-02T12:32:22.000Z",
+    "created": "2027-01-02T13:06:07.004Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127600",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "f8d3b7eb0626",
     "slug": "yuanjing-xizmati-tencent-workbuddy-ilovasiga-ulandi-f8d3b7",
     "title": "Yuanjing xizmati Tencent WorkBuddy ilovasiga ulandi",
