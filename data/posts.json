@@ -1,5 +1,47 @@
 [
   {
+    "id": "ed1b5aabf3a5",
+    "slug": "ukraina-harbiylari-ballarni-dronlarga-almashtirmoqda-ed1b5a",
+    "title": "Ukraina harbiylari ballarni dronlarga almashtirmoqda",
+    "summary": "Ukraina bo‘linmalari tasdiqlangan har bir jangovar natija uchun ball oladi va o‘zi tanlagan texnikani buyurtma qiladi. Bir ball taxminan 100 yevroga teng.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 2,
+    "score": 45,
+    "published": "2027-01-02T06:01:13.000Z",
+    "created": "2027-01-02T06:03:33.740Z",
+    "coverage": 1,
+    "source": {
+      "name": "Daryo",
+      "url": "https://daryo.uz/2027/01/02/bir-askar-12-ball-ukraina-harbiylari-jangovar-natijalarini-dron-va-robotlarga-almashtirmoqda",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "c1cd38e99949",
+    "slug": "aidan-samarali-foydalanish-imkoniyatlari-haqida-c1cd38",
+    "title": "AI'dan samarali foydalanish imkoniyatlari haqida",
+    "summary": "Sun'iy intellekt foydali ishlarni avtomatlashtirishi va tezlashtirishi mumkin. Biroq texnologiyadan noto'g'ri foydalanish hamda insoniyat kelajagi haqidagi salbiy gaplar bu afzalliklarni ko'rishni qiyinlashtiradi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 19.8,
+    "published": "2027-01-01T10:00:00.000Z",
+    "created": "2027-01-02T06:03:33.740Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Washington Post",
+      "url": "https://washingtonpost.com/technology/2027/01/01/how-most-out-ai-what-gives-technology-bad-reputation",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "234684d4fce1",
     "slug": "ai-modellarining-yopiq-yollarda-mashina-boshqarishi-234684",
     "title": "AI modellarining yopiq yo'llarda mashina boshqarishi",
