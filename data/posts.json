@@ -1,5 +1,27 @@
 [
   {
+    "id": "60b0ff20e4a3",
+    "slug": "openai-agentlariga-maqsadsiz-izlanishga-ruxsat-berdi-60b0ff",
+    "title": "OpenAI agentlariga maqsadsiz izlanishga ruxsat berdi",
+    "summary": "OpenAI sun'iy intellekt agentlariga matematika va kompyuter fanlarida muammolarni aniq maqsadsiz mustaqil tanlash imkonini berdi. Agentlar Tensor Geometry usuli yordamida gipotezalarni yechishda qo'llanmoqda. Oksford matematigi Jeyms Meynard AI haqiqiy nazariyalarni rivojlantirayotganini ta'kidladi.",
+    "tags": [
+      "OpenAI",
+      "agentlar"
+    ],
+    "importance": 4,
+    "score": 18,
+    "published": "2027-01-02T14:12:20.000Z",
+    "created": "2027-01-02T16:52:24.227Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "a86773c0bfed",
     "slug": "keksalar-xavfsizligi-uchun-nova-roboti-yaratildi-a86773",
     "title": "Keksalar xavfsizligi uchun Nova roboti yaratildi",
