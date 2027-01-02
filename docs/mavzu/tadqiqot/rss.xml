@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 02 Jan 2027 07:14:02 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:27:15 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Til modellarida xotira va ma'lumotni izlash</title>
@@ -16,6 +16,16 @@
     <category>tadqiqot</category><category>ochiq model</category>
     <media:content url="https://ailenta.uz/og/til-modellarida-xotira-va-malumotni-izlash-6df598.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/til-modellarida-xotira-va-malumotni-izlash-6df598.jpg"/>
+  </item>
+  <item>
+    <title>Sun'iy intellektsiz nutqni aniqlash usuli yaratildi</title>
+    <link>https://ailenta.uz/x/suniy-intellektsiz-nutqni-aniqlash-usuli-yaratildi-16424d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/suniy-intellektsiz-nutqni-aniqlash-usuli-yaratildi-16424d/</guid>
+    <pubDate>Fri, 01 Jan 2027 20:54:03 GMT</pubDate>
+    <description>Hacker News ma'lumotlariga ko'ra, dasturchilar C tilida atigi 18 KiB hajmni egallovchi va sun'iy intellektdan foydalanmaydigan nutqni aniqlash dasturini ishlab chiqdi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/suniy-intellektsiz-nutqni-aniqlash-usuli-yaratildi-16424d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/suniy-intellektsiz-nutqni-aniqlash-usuli-yaratildi-16424d.jpg"/>
   </item>
   <item>
     <title>Agentlarga mo'ljallangan Blood tili yaratildi</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/suniy-intellekt-insoniyat-tarixidagi-eng-yomon-ixtiro-deya-b-598476.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/suniy-intellekt-insoniyat-tarixidagi-eng-yomon-ixtiro-deya-b-598476.jpg"/>
-  </item>
-  <item>
-    <title>Dasturchi Casio kalkulyatorida AI modelini ishga tushirdi</title>
-    <link>https://ailenta.uz/x/dasturchi-casio-kalkulyatorida-ai-modelini-ishga-tushirdi-d35441/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/dasturchi-casio-kalkulyatorida-ai-modelini-ishga-tushirdi-d35441/</guid>
-    <pubDate>Mon, 28 Dec 2026 13:08:21 GMT</pubDate>
-    <description>Mingaycat nikli dasturchi 155 ming parametrga ega USTM-1 modelini noldan o'qitib, Casio fx-9750GIII kalkulyatorida ishga tushirdi. Model 98,25 KB flash xotirani egallaydi va muloqot qilishni qo'llab-quvvatlaydi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/dasturchi-casio-kalkulyatorida-ai-modelini-ishga-tushirdi-d35441.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/dasturchi-casio-kalkulyatorida-ai-modelini-ishga-tushirdi-d35441.jpg"/>
   </item>
 </channel>
 </rss>

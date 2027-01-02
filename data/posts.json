@@ -1,5 +1,48 @@
 [
   {
+    "id": "16424d3f7c68",
+    "slug": "suniy-intellektsiz-nutqni-aniqlash-usuli-yaratildi-16424d",
+    "title": "Sun'iy intellektsiz nutqni aniqlash usuli yaratildi",
+    "summary": "Hacker News ma'lumotlariga ko'ra, dasturchilar C tilida atigi 18 KiB hajmni egallovchi va sun'iy intellektdan foydalanmaydigan nutqni aniqlash dasturini ishlab chiqdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 23,
+    "published": "2027-01-01T20:54:03.000Z",
+    "created": "2027-01-02T07:17:30.118Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "85003253fc99",
+    "slug": "google-modellari-ogirlanishining-xavflari-muhokama-qilindi-850032",
+    "title": "Google modellari o'g'irlanishining xavflari muhokama qilindi",
+    "summary": "Modern Ghana nashrining yozishicha, Google kompaniyasining eng ilg'or modellari o'g'irlanishi qanchalik xavfli ekani haqida savollar o'rtaga tashlandi. Mutaxassislar ushbu holatning oqibatlarini ko'rib chiqdi.",
+    "tags": [
+      "Google",
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 7,
+    "published": "2027-01-02T01:43:00.000Z",
+    "created": "2027-01-02T07:17:30.119Z",
+    "coverage": 1,
+    "source": {
+      "name": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHBZOWZmV0QwcWNZS1pYUlExOUphcURqRVM4TkN4V2xMV09VZ2FQcVpNY1J4VFd3VzBLM1AtenZRQ1JKZDN5MXBoZkRUZ1VYdDFfci05OWNKNjFwTzB4R1E3aGFVR3hJaHpaSVhtc2FocEU4QVdvc0x6WEE4aE9jQzgxSkpoeFFTTE9xQnAxQ29rZnFEUkd5ZdIBlwFBVV95cUxObno2Nm93eXRJaGNFVXV5bWdqb19tUDNyQ0pBZi1HelM0SVgyX0cxOF9fZ2hLY0FJQ0EtcjNKTlhZZmZ6U2ktODZxZjZJWU9LWUxOeW9sUjlDTm5TaWFZdUFjbXU3bXAxNHg0NV9LTFFqTDY1c1luZW5iNGNzczlsZ2JHY081MWZXbzZ5OHA0alN4ZE9DRmVz",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "723f717f0a0b",
     "slug": "grok-5-sinov-natijalari-va-xarajatlari-723f71",
     "title": "Grok 5 sinov natijalari va xarajatlari",
