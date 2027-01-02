@@ -1,9 +1,51 @@
 [
   {
+    "id": "85ac8da89e46",
+    "slug": "svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d",
+    "title": "SVG fayl ichiga joylashtirilgan diffuziya modellari",
+    "summary": "Hacker News xabariga ko'ra, dasturchilar diffuziya modellarini SVG formatidagi fayllar ichiga muvaffaqiyatli joylashtirdi. Bu texnologiya tasvirlar bilan ishlashda yangi imkoniyatlarni ochadi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 17.2,
+    "published": "2027-01-02T10:56:12.000Z",
+    "created": "2027-01-02T21:17:52.981Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "a201e5b05416",
+    "slug": "aeroportda-telefonni-tekshirish-huquqi-muhokama-qilindi-a201e5",
+    "title": "Aeroportda telefonni tekshirish huquqi muhokama qilindi",
+    "summary": "Engadget nashrining yozishicha, aeroport xavfsizlik xodimlari yo'lovchilardan telefonlari yordamida ayrim harakatlarni bajarishni talab qilish huquqiga ega. Bu qoidalar xavfsizlikni ta'minlash uchun qo'llaniladi.",
+    "tags": [
+      "qonun"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2027-01-02T21:00:00.000Z",
+    "created": "2027-01-02T21:17:52.981Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2357790/tsa-can-it-look-through-your-phone-airport",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "62e171b47017",
-    "slug": "ai-agentlari-23-926-ta-whatsapp-tokenini-yigdi-62e171",
-    "title": "AI agentlari 23 926 ta WhatsApp tokenini yig'di",
-    "summary": "Sun'iy intellekt agentlari 55 ta hamkor bo'ylab 23 926 ta WhatsApp Business tokenini yig'ib oldi.",
+    "slug": "suniy-intellekt-agentlari-whatsapp-tokenlarini-yigdi-62e171",
+    "title": "Sun'iy intellekt agentlari WhatsApp tokenlarini yig'di",
+    "summary": "MLQ.ai nashrining yozishicha, sun'iy intellekt agentlari 55 ta hamkor bo'ylab jami 23 926 ta WhatsApp Business tokenlarini yig'ib olgan. Holat bo'yicha qo'shimcha ma'lumotlar o'rganilmoqda.",
     "tags": [
       "agentlar",
       "xavfsizlik"
@@ -11,7 +53,7 @@
     "importance": 3,
     "score": 7,
     "published": "2027-01-02T14:24:04.000Z",
-    "created": "2027-01-02T20:59:58.549Z",
+    "created": "2027-01-02T21:17:52.981Z",
     "coverage": 1,
     "source": {
       "name": "MLQ.ai",
@@ -22,44 +64,21 @@
     "model": "gemini"
   },
   {
-    "id": "f41ba8c6fc73",
-    "slug": "xitoy-ai-uchun-inson-nazoratini-majburiy-qilmoqchi-f41ba8",
-    "title": "Xitoy AI uchun inson nazoratini majburiy qilmoqchi",
-    "summary": "Xitoy sun'iy intellekt tizimlari uchun inson nazorati va favqulodda o'chirish imkoniyatini majburiy etib belgilash bo'yicha choralar ko'rmoqda.",
+    "id": "442578ab4db0",
+    "slug": "qoshimcha-ilovalar-kerak-emasligi-takidlandi-442578",
+    "title": "Qo'shimcha ilovalar kerak emasligi ta'kidlandi",
+    "summary": "The Ely Echo nashrining yozishicha, foydalanuvchilarga har bir vazifa uchun alohida ilova o'rnatish talab etilmaydi. Mavjud vositalar orqali barcha imkoniyatlardan foydalanish mumkin.",
     "tags": [
-      "siyosat",
-      "xavfsizlik"
+      "biznes"
     ],
-    "importance": 4,
-    "score": 5.3,
-    "published": "2027-01-02T04:45:00.000Z",
-    "created": "2027-01-02T20:59:58.549Z",
+    "importance": 1,
+    "score": 7,
+    "published": "2027-01-02T12:00:00.000Z",
+    "created": "2027-01-02T21:17:52.981Z",
     "coverage": 1,
     "source": {
-      "name": "primetimer.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnNKV0pSNnlJVmRCRnV2WS1oVGhOSGllWkYyUHVQVmx2bjg2elZtcGt2VWpRbzU5Y19hNS1SRTlpY2R6ZW52alUyY0xicGh5ZUhFdmdpcjVSUWNkUy1yZ29hazd5dUo4T1dqcURTM2Q2RG5mekZIZ3ZjQUNvTE9KeHgzdlBEazBVNjROTWdrN3FFZjBFMlNZTnZZSGh0RHRh",
-      "indirect": true
-    },
-    "also": [],
-    "model": "gemini"
-  },
-  {
-    "id": "1e4a1ffb451c",
-    "slug": "nyu-york-oltita-ai-laboratoriyasini-royxatga-oldi-1e4a1f",
-    "title": "Nyu-York oltita AI laboratoriyasini ro'yxatga oldi",
-    "summary": "Nyu-Yorkda 72 soatlik xavfsizlik qonuni kuchga kirishi munosabati bilan ro'yxatdan o'tgan oltita sun'iy intellekt laboratoriyasi nomi e'lon qilindi.",
-    "tags": [
-      "qonun",
-      "xavfsizlik"
-    ],
-    "importance": 3,
-    "score": -0.4,
-    "published": "2027-01-01T14:31:00.000Z",
-    "created": "2027-01-02T20:59:58.549Z",
-    "coverage": 1,
-    "source": {
-      "name": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1JaZFN4T0h4RW9NUU1UUkJwZWFEMGZzVS1nWHdhX1I1MVlxdHJLM3p6dFg4QklWNVVNYTh4RTZuR1BjMlZ2dHptcFNkVjJ5N3FNQTdmSGxCMWNsa1JiNlpRa0xpQzZGQjlWcUdEQ0FxVmlqNmJMNDZGc1NNd0kwUl9QdGpXWFkwMjQ1UlhGakJfSFU",
+      "name": "The Ely Echo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemgtbkx2MC1IY0VyV2Z5M2JqMnQ4TXJhMEtqUjM4ejVqOFh3WFgxR2dXRUc3MGxObU9xOUdXRHFZNWtJQWdIQTRWWkpjTXlxZWxtQTh4dnVxTDFYT0diT2doVXFtZ1BnU3RjUlhoVEZRZzZ3VDBIamFZZTUzWmRvYmFDRnpna1ZCWDRB",
       "indirect": true
     },
     "also": [],

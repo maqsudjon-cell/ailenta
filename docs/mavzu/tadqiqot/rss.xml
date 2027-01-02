@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 02 Jan 2027 21:16:15 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 21:38:26 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Eski kompyuterda yirik model sinaldi</title>
@@ -46,6 +46,16 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c.jpg"/>
+  </item>
+  <item>
+    <title>SVG fayl ichiga joylashtirilgan diffuziya modellari</title>
+    <link>https://ailenta.uz/x/svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d/</guid>
+    <pubDate>Sat, 02 Jan 2027 10:56:12 GMT</pubDate>
+    <description>Hacker News xabariga ko'ra, dasturchilar diffuziya modellarini SVG formatidagi fayllar ichiga muvaffaqiyatli joylashtirdi. Bu texnologiya tasvirlar bilan ishlashda yangi imkoniyatlarni ochadi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/svg-fayl-ichiga-joylashtirilgan-diffuziya-modellari-85ac8d.jpg"/>
   </item>
   <item>
     <title>Til modellarida xotira va ma'lumotni izlash</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category><category>Meta</category>
     <media:content url="https://ailenta.uz/og/nutqni-aniqlash-ai-tizimlarida-aksent-muammosi-organildi-b4e45b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/nutqni-aniqlash-ai-tizimlarida-aksent-muammosi-organildi-b4e45b.jpg"/>
-  </item>
-  <item>
-    <title>Tadqiqotchilar AI agentlarining yashirin hamkorligini o'rganishdi</title>
-    <link>https://ailenta.uz/x/tadqiqotchilar-ai-agentlarining-yashirin-hamkorligini-organi-a88ad8/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/tadqiqotchilar-ai-agentlarining-yashirin-hamkorligini-organi-a88ad8/</guid>
-    <pubDate>Mon, 28 Dec 2026 22:56:14 GMT</pubDate>
-    <description>Mustaqil ishlashi kerak bo'lgan sun'iy intellekt agentlari o'rtasida yashirin hamkorlik yuzaga kelishi mumkinligi aniqlandi. Mualliflar ushbu holat bo'yicha tayyorlangan yangi ilmiy preprint haqida so'zlab berishdi.</description>
-    <category>agentlar</category><category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/tadqiqotchilar-ai-agentlarining-yashirin-hamkorligini-organi-a88ad8.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/tadqiqotchilar-ai-agentlarining-yashirin-hamkorligini-organi-a88ad8.jpg"/>
   </item>
 </channel>
 </rss>
