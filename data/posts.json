@@ -1,5 +1,70 @@
 [
   {
+    "id": "6fd90c67f113",
+    "slug": "ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c",
+    "title": "Ajax modeli Qwen 3.5 asosida moslashtirildi",
+    "summary": "Hacker News ma'lumotiga ko'ra, Ajax nomli yangi model Qwen 3.5 9B asosida tayyorlandi. Ushbu ishlanma muallif tomonidan maxsus moslashtirib chiqildi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 1,
+    "score": 19.8,
+    "published": "2027-01-02T11:58:16.000Z",
+    "created": "2027-01-02T14:05:39.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://data.pewdiepie.com",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d52b9d500220",
+    "slug": "xitoyga-nisbatan-ai-chiplari-cheklovlari-qonunga-aylandi-d52b9d",
+    "title": "Xitoyga nisbatan AI chiplari cheklovlari qonunga aylandi",
+    "summary": "The Defense Post xabariga ko'ra, Xitoyga sun'iy intellekt chiplarini yetkazib berish bo'yicha cheklovlar rasman qonun tusini oldi. Bu holat bulutli kirish imkoniyatlariga ham o'z ta'sirini ko'rsatmoqda.",
+    "tags": [
+      "chiplar",
+      "qonun"
+    ],
+    "importance": 4,
+    "score": 7,
+    "published": "2027-01-02T12:08:02.000Z",
+    "created": "2027-01-02T14:05:39.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3ZhY1hzTzYxN2dVYUlROWVxZ3ZsT2poNHIySHR2d0FEYU9RajZ0Z0h0MGFfVlhjU19yMDllalJrOHJVc2hGWUtFWWVqMU90YU52R1duOW1mQkhRVHR2T2lzeUtyVGpXQkczQUdNRWd0X3RsV1NTVnRQcjVFM0xnb1Mwdk5tMVNMZEVjM1ZRNktwVDF0TjI5ZkwwYjhRWUgyTUc3ZWNOb21Qa2s4Z3RZ",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "47a7622af652",
+    "slug": "sharon-ai-aqsh-chip-qoidalaridan-song-yangi-bitim-tuzdi-47a762",
+    "title": "Sharon AI AQSH chip qoidalaridan so'ng yangi bitim tuzdi",
+    "summary": "MLQ.ai nashrining yozishicha, Sharon AI AQSHning chip qoidalaridan jabr ko'rgan mijozlarga xizmat ko'rsatishni to'xtatdi. Shu bilan birga, kompaniya qiymati 920 million dollarlik GPU shartnomasini imzoladi.",
+    "tags": [
+      "chiplar",
+      "biznes"
+    ],
+    "importance": 3,
+    "score": -4.3,
+    "published": "2026-12-31T14:10:54.000Z",
+    "created": "2027-01-02T14:05:39.289Z",
+    "coverage": 1,
+    "source": {
+      "name": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS19lYmJnWnFIZ3ZxMWJCRHJTZXpwOERGbTdWR1k2ZDU5ZXBjanhPYmFpTW5HUlliXzBuazhMZUoybjRxaExDTFZzMFVwNXVGQnFLYkVjNEJSdzMtWGZHcGZZM2E3czZqSE1yRnFoUXdPWUFPMXNsUDg2a0Uyd3R2Y1lTc25Dd3BBRERldXhCbw",
+      "indirect": true
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ad5ba4090bd6",
     "slug": "ozbekiston-banklarida-uzilishlar-kuzatildi-ad5ba4",
     "title": "O'zbekiston banklarida uzilishlar kuzatildi",

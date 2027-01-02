@@ -5,7 +5,7 @@
   <link>https://ailenta.uz/mavzu/tadqiqot/</link>
   <description>&quot;tadqiqot&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:16:02 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 14:21:56 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/tadqiqot/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Mahalliy qurilmalarda LLM imkoniyatlari sinaldi</title>
@@ -16,6 +16,16 @@
     <category>chiplar</category><category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/mahalliy-qurilmalarda-llm-imkoniyatlari-sinaldi-9bf4a2.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/mahalliy-qurilmalarda-llm-imkoniyatlari-sinaldi-9bf4a2.jpg"/>
+  </item>
+  <item>
+    <title>Ajax modeli Qwen 3.5 asosida moslashtirildi</title>
+    <link>https://ailenta.uz/x/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c/</guid>
+    <pubDate>Sat, 02 Jan 2027 11:58:16 GMT</pubDate>
+    <description>Hacker News ma'lumotiga ko'ra, Ajax nomli yangi model Qwen 3.5 9B asosida tayyorlandi. Ushbu ishlanma muallif tomonidan maxsus moslashtirib chiqildi.</description>
+    <category>tadqiqot</category>
+    <media:content url="https://ailenta.uz/og/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ajax-modeli-qwen-3-5-asosida-moslashtirildi-6fd90c.jpg"/>
   </item>
   <item>
     <title>Til modellarida xotira va ma'lumotni izlash</title>
@@ -296,16 +306,6 @@
     <category>tadqiqot</category>
     <media:content url="https://ailenta.uz/og/ai-modellarini-baholashda-perplexity-usuli-korib-chiqildi-0b23b0.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/ai-modellarini-baholashda-perplexity-usuli-korib-chiqildi-0b23b0.jpg"/>
-  </item>
-  <item>
-    <title>Neyrotarmoqlarning fitnes tavsiyalari sinab ko'rildi</title>
-    <link>https://ailenta.uz/x/neyrotarmoqlarning-fitnes-tavsiyalari-sinab-korildi-30d9d1/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/neyrotarmoqlarning-fitnes-tavsiyalari-sinab-korildi-30d9d1/</guid>
-    <pubDate>Mon, 28 Dec 2026 16:41:08 GMT</pubDate>
-    <description>Fitnes-trener Vladislav Avdeev yettita neyrotarmoq bergan mashg'ulot ko'rsatmalarini boshqa modellar yordamida baholatdi. GigaChat berilgan tavsiyaga 100 dan 97 ball qo'ydi, GPT esa 51 ball berib uni rad etishni taklif qildi.</description>
-    <category>tadqiqot</category>
-    <media:content url="https://ailenta.uz/og/neyrotarmoqlarning-fitnes-tavsiyalari-sinab-korildi-30d9d1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/neyrotarmoqlarning-fitnes-tavsiyalari-sinab-korildi-30d9d1.jpg"/>
   </item>
 </channel>
 </rss>
