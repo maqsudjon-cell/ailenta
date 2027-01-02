@@ -1,16 +1,17 @@
 [
   {
     "id": "a86773c0bfed",
-    "slug": "nova-nomli-ai-robot-it-zaif-insonlarni-himoya-qiladi-a86773",
-    "title": "Nova nomli AI robot it zaif insonlarni himoya qiladi",
-    "summary": "Dasturchilar zaif insonlar xavfsizligini ta'minlash uchun Nova nomli robot itni yaratdi. U yiqilish xavfi yoki xonada ochiq alanga bo'lsa, ogohlantirish beradi. Kelajakda bu qurilma kognitiv pasayish belgilarini ham aniqlay olishi kutilmoqda.",
+    "slug": "keksalar-xavfsizligi-uchun-nova-roboti-yaratildi-a86773",
+    "title": "Keksalar xavfsizligi uchun Nova roboti yaratildi",
+    "summary": "Dasturchilar qariyalar uylaridagi odamlarni nazorat qilish uchun Nova robot-itini yaratishdi. U yiqilish xavfi yoki xonadagi ochiq olov haqida ogohlantiradi. Kelajakda u kognitiv pasayish va sepsis belgilarini ham aniqlashi kutilmoqda.",
     "tags": [
-      "robototexnika"
+      "robototexnika",
+      "tibbiyot"
     ],
     "importance": 3,
     "score": 26,
     "published": "2027-01-02T13:00:50.000Z",
-    "created": "2027-01-02T15:38:15.779Z",
+    "created": "2027-01-02T15:57:31.765Z",
     "coverage": 1,
     "source": {
       "name": "The Guardian",
@@ -22,16 +23,17 @@
   },
   {
     "id": "4344a7263e5d",
-    "slug": "ai-goyalari-ilm-fan-kolamini-toraytirishi-mumkin-4344a7",
-    "title": "AI g'oyalari ilm-fan ko'lamini toraytirishi mumkin",
-    "summary": "Vanderbilt universiteti tadqiqotchilari 496 000 ta AI g'oyalarini tahlil qilib, bilish inqirozi haqida ogohlantirdi. GPT-4o-mini va Claude Fable 5.2 modellari takliflari mavzu xilma-xilligi bo'yicha nashr etilgan maqolalardan ikki baravar past natija ko'rsatdi. Modellar o'z g'oyalariga tayanganda bu ko'rsatkich yanada pasaygan.",
+    "slug": "ai-tadqiqot-mavzularini-toraytirib-qoyishi-mumkin-4344a7",
+    "title": "AI tadqiqot mavzularini toraytirib qo'yishi mumkin",
+    "summary": "Vanderbilt universiteti tadqiqotchilari sun'iy intellekt taklif etgan 496 mingta g'oyani tahlil qildi. GPT-4o-mini va Claude Fable 5.2 modellarining mavzu xilma-xilligi chop etilgan maqolalarga qaraganda ikki baravar past bo'lib chiqdi. Modellarning o'z g'oyalariga tayanishi bu ko'rsatkichni yanada pasaytiradi.",
     "tags": [
-      "tadqiqot"
+      "tadqiqot",
+      "OpenAI"
     ],
     "importance": 3,
     "score": 21,
     "published": "2027-01-02T15:11:00.000Z",
-    "created": "2027-01-02T15:38:15.779Z",
+    "created": "2027-01-02T15:57:31.765Z",
     "coverage": 1,
     "source": {
       "name": "The Decoder",
