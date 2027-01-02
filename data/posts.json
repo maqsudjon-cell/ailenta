@@ -1,5 +1,111 @@
 [
   {
+    "id": "18fd5790a590",
+    "slug": "eski-kompyuterda-yirik-model-sinaldi-18fd57",
+    "title": "Eski kompyuterda yirik model sinaldi",
+    "summary": "Hacker News ma'lumotiga ko'ra, eski Dell Optiplex qurilmasida 27B hajmli model soniyasiga 15 token tezlikda ishga tushirildi. Bu cheklangan resurslarda ham modellarni ishlatish mumkinligini ko'rsatdi.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 2,
+    "score": 21.1,
+    "published": "2027-01-02T15:19:13.000Z",
+    "created": "2027-01-02T20:01:39.056Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "d35dfff3e1d2",
+    "slug": "agentli-ai-davrida-dasturlashni-oqitish-d35dff",
+    "title": "Agentli AI davrida dasturlashni o'qitish",
+    "summary": "Hacker News nashrida agentli sun'iy intellekt davrida yangi boshlanuvchilarga kompyuter savodxonligi va dasturlashni o'qitish usullari muhokama qilindi. Mutaxassislar ta'lim jarayonidagi o'zgarishlarga e'tibor qaratdi.",
+    "tags": [
+      "ta'lim",
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 20.1,
+    "published": "2027-01-02T11:48:35.000Z",
+    "created": "2027-01-02T20:01:39.056Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5629a9138bb6",
+    "slug": "dasturchining-yillik-ishlari-suniy-intellekt-orqali-olindi-5629a9",
+    "title": "Dasturchining yillik ishlari sun'iy intellekt orqali olindi",
+    "summary": "Hacker News ma'lumotiga ko'ra, mutaxassis o'zi yaratgan 6 yillik mehnat mahsuli sun'iy intellekt yordamida ruxsatsiz olinganidan shikoyat qildi. U buni yurakka pichoq urilgandek og'ir qabul qilganini bildirdi.",
+    "tags": [
+      "xavfsizlik"
+    ],
+    "importance": 2,
+    "score": 18,
+    "published": "2027-01-02T19:36:04.000Z",
+    "created": "2027-01-02T20:01:39.056Z",
+    "coverage": 1,
+    "source": {
+      "name": "Hacker News",
+      "url": "https://levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "050b486e8b5e",
+    "slug": "kindle-batareyasini-almashtirish-narxi-qancha-050b48",
+    "title": "Kindle batareyasini almashtirish narxi qancha",
+    "summary": "Engadget nashrining yozishicha, eski Kindle qurilmasining o'lik batareyasini almashtirish uning modeliga bog'liq. Ayrim qurilmalarda bu jarayon arzon va oson bo'lsa, boshqalarida murakkablik tug'diradi.",
+    "tags": [
+      "biznes"
+    ],
+    "importance": 1,
+    "score": 15,
+    "published": "2027-01-02T16:15:00.000Z",
+    "created": "2027-01-02T20:01:39.056Z",
+    "coverage": 1,
+    "source": {
+      "name": "Engadget",
+      "url": "https://engadget.com/2357726/kindle-battery-replacement-cost",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "5b5db00e52d0",
+    "slug": "ai-agentini-oz-messenjeriga-ulash-yollari-5b5db0",
+    "title": "AI agentini o'z messenjeriga ulash yo'llari",
+    "summary": "Habr nashrida sun'iy intellekt agentini shaxsiy messenjerlarga ulash usullari haqida ma'lumot berildi. Muallif chatlarni faylga yuklashdan tortib to'liq akkauntga kirishgacha bo'lgan variantlarni ko'rib chiqdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-02T17:19:05.000Z",
+    "created": "2027-01-02T20:01:39.056Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127664",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "60b0ff20e4a3",
     "slug": "openai-agentlariga-maqsadsiz-izlanishga-ruxsat-berdi-60b0ff",
     "title": "OpenAI agentlariga maqsadsiz izlanishga ruxsat berdi",
