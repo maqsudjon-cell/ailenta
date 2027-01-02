@@ -1,5 +1,27 @@
 [
   {
+    "id": "ca08c6b11ef5",
+    "slug": "ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6",
+    "title": "AI agentini XWiki platformasiga integratsiya qilish",
+    "summary": "Mutaxassislar til modellarini ochiq manbali Confluence muqobili bo'lgan XWiki platformasiga integratsiya qilishdi. Bu jarayon avvalroq ishlab chiqilgan kengaytmalarning mantiqiy davomi bo'ldi.",
+    "tags": [
+      "agentlar",
+      "ochiq model"
+    ],
+    "importance": 2,
+    "score": 11,
+    "published": "2027-01-02T00:31:18.000Z",
+    "created": "2027-01-02T01:01:29.831Z",
+    "coverage": 1,
+    "source": {
+      "name": "Habr",
+      "url": "https://habr.com/ru/articles/1127510",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "2a3bd6fd4745",
     "slug": "kaliforniyada-yoshlar-uchun-taqiq-vaqtincha-toxtatildi-2a3bd6",
     "title": "Kaliforniyada yoshlar uchun taqiq vaqtincha to'xtatildi",

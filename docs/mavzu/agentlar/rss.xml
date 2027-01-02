@@ -5,8 +5,18 @@
   <link>https://ailenta.uz/mavzu/agentlar/</link>
   <description>&quot;agentlar&quot; mavzusidagi sun'iy intellekt xabarlari o'zbek tilida.</description>
   <language>uz</language>
-  <lastBuildDate>Sat, 02 Jan 2027 00:48:51 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 01:14:19 GMT</lastBuildDate>
   <atom:link href="https://ailenta.uz/mavzu/agentlar/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>AI agentini XWiki platformasiga integratsiya qilish</title>
+    <link>https://ailenta.uz/x/ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6/</link>
+    <guid isPermaLink="true">https://ailenta.uz/x/ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6/</guid>
+    <pubDate>Sat, 02 Jan 2027 00:31:18 GMT</pubDate>
+    <description>Mutaxassislar til modellarini ochiq manbali Confluence muqobili bo'lgan XWiki platformasiga integratsiya qilishdi. Bu jarayon avvalroq ishlab chiqilgan kengaytmalarning mantiqiy davomi bo'ldi.</description>
+    <category>agentlar</category><category>ochiq model</category>
+    <media:content url="https://ailenta.uz/og/ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <media:thumbnail url="https://ailenta.uz/og/ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6.jpg"/>
+  </item>
   <item>
     <title>Agentlarga mo'ljallangan Blood tili yaratildi</title>
     <link>https://ailenta.uz/x/agentlarga-moljallangan-blood-tili-yaratildi-72ebf0/</link>
@@ -296,16 +306,6 @@
     <category>Meta</category><category>agentlar</category>
     <media:content url="https://ailenta.uz/og/meta-ijtimoiy-tarmoqlar-uchun-suniy-intellekt-agentini-yarat-6c04f1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <media:thumbnail url="https://ailenta.uz/og/meta-ijtimoiy-tarmoqlar-uchun-suniy-intellekt-agentini-yarat-6c04f1.jpg"/>
-  </item>
-  <item>
-    <title>AssemblyAI yordamchi agenti natijalari</title>
-    <link>https://ailenta.uz/x/assemblyai-yordamchi-agenti-natijalari-e47e38/</link>
-    <guid isPermaLink="true">https://ailenta.uz/x/assemblyai-yordamchi-agenti-natijalari-e47e38/</guid>
-    <pubDate>Tue, 22 Dec 2026 05:30:55 GMT</pubDate>
-    <description>AssemblyAI o'zining yordamchi agentini ishga tushirdi va u birinchi haftada murojaatlarning 80 foizini yopdi. Biroq botni chetlab o'tib, tirik operatorga ulanish imkoni mavjud emas.</description>
-    <category>agentlar</category>
-    <media:content url="https://ailenta.uz/og/assemblyai-yordamchi-agenti-natijalari-e47e38.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <media:thumbnail url="https://ailenta.uz/og/assemblyai-yordamchi-agenti-natijalari-e47e38.jpg"/>
   </item>
 </channel>
 </rss>
