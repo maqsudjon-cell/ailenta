@@ -1,5 +1,26 @@
 [
   {
+    "id": "f40ca2145dcb",
+    "slug": "huawei-cloud-yangi-agentlar-tizimini-tanishtirdi-f40ca2",
+    "title": "Huawei Cloud yangi agentlar tizimini tanishtirdi",
+    "summary": "Huawei Cloud infratuzilma uchun RSI tizimini taqdim etdi. Bu ko'p agentli tizim Ascend operatorlarini sozlashda ishlatiladi va DeepSeek modelining kechikishini kamaytirdi.",
+    "tags": [
+      "agentlar"
+    ],
+    "importance": 2,
+    "score": 21,
+    "published": "2027-01-02T01:55:14.000Z",
+    "created": "2027-01-02T03:01:13.688Z",
+    "coverage": 1,
+    "source": {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/huawei-cloud-rsi-for-infra-ascend-multi-agent-operator-tuning",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "ca08c6b11ef5",
     "slug": "ai-agentini-xwiki-platformasiga-integratsiya-qilish-ca08c6",
     "title": "AI agentini XWiki platformasiga integratsiya qilish",
