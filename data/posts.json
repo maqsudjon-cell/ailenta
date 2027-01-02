@@ -1,5 +1,47 @@
 [
   {
+    "id": "a86773c0bfed",
+    "slug": "nova-nomli-ai-robot-it-zaif-insonlarni-himoya-qiladi-a86773",
+    "title": "Nova nomli AI robot it zaif insonlarni himoya qiladi",
+    "summary": "Dasturchilar zaif insonlar xavfsizligini ta'minlash uchun Nova nomli robot itni yaratdi. U yiqilish xavfi yoki xonada ochiq alanga bo'lsa, ogohlantirish beradi. Kelajakda bu qurilma kognitiv pasayish belgilarini ham aniqlay olishi kutilmoqda.",
+    "tags": [
+      "robototexnika"
+    ],
+    "importance": 3,
+    "score": 26,
+    "published": "2027-01-02T13:00:50.000Z",
+    "created": "2027-01-02T15:38:15.779Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
+    "id": "4344a7263e5d",
+    "slug": "ai-goyalari-ilm-fan-kolamini-toraytirishi-mumkin-4344a7",
+    "title": "AI g'oyalari ilm-fan ko'lamini toraytirishi mumkin",
+    "summary": "Vanderbilt universiteti tadqiqotchilari 496 000 ta AI g'oyalarini tahlil qilib, bilish inqirozi haqida ogohlantirdi. GPT-4o-mini va Claude Fable 5.2 modellari takliflari mavzu xilma-xilligi bo'yicha nashr etilgan maqolalardan ikki baravar past natija ko'rsatdi. Modellar o'z g'oyalariga tayanganda bu ko'rsatkich yanada pasaygan.",
+    "tags": [
+      "tadqiqot"
+    ],
+    "importance": 3,
+    "score": 21,
+    "published": "2027-01-02T15:11:00.000Z",
+    "created": "2027-01-02T15:38:15.779Z",
+    "coverage": 1,
+    "source": {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science",
+      "indirect": false
+    },
+    "also": [],
+    "model": "gemini"
+  },
+  {
     "id": "4b49c262bb18",
     "slug": "ai-sababli-inson-kiygan-korinishdagi-modaga-talab-ortdi-4b49c2",
     "title": "AI sababli inson kiygan ko'rinishdagi modaga talab ortdi",
